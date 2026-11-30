@@ -29,6 +29,8 @@ import json
 import math
 from pathlib import Path
 
+import criar_star_wars_naves
+
 PASTA = Path(__file__).resolve().parent.parent / "dados" / "generos" / "star_wars"
 PASTA.mkdir(parents=True, exist_ok=True)
 SAGA = "Star Wars Edição Saga"
@@ -110,6 +112,18 @@ def armadura(id_, nome, preco, bonus_reflexo, peso, tipo, descricao, restricao=N
                 restricao=restricao, comercio="Mercado negro" if restricao and "Militar" in restricao else "Loja de armas",
                 fonte=f"{CASA}: armadura {tipo}, +{bonus_reflexo} em Reflexo no Saga → Proteção {protecao}",
                 protecao=protecao)
+
+
+def veiculo(id_, nome):
+    """Speeder pessoal: a ficha vem da mesma conversão da tabela de naves (criar_star_wars_naves.py)."""
+    original = next(v for v in criar_star_wars_naves.SAGA["veiculos"] if v["id"] == id_)
+    ficha = criar_star_wars_naves.nave(original)
+    armas = "; ".join(a["texto"] for a in ficha["armas"])
+    descricao = (f"Tamanho {ficha['tamanho']}, Força {ficha['forca']}, Velocidade {ficha['velocidade']['chao']} "
+                 f"(máximo de {original['velocidade_maxima_kmh']} km/h no Saga), Defesa {ficha['defesa']}, "
+                 f"Resistência {ficha['resistencia']}" + (f"; {armas}" if armas else "") + ". [Casa]")
+    return item(id_, nome, "Veículo", original["custo"], descricao, custo=ficha["custo"], comercio="Concessionária",
+                fonte=ficha["fonte"], velocidade=ficha["velocidade"]["chao"])
 
 
 ION = "Íon: só causa dano a dróides, veículos e eletrônicos; contra seres vivos não tem efeito."
@@ -318,16 +332,8 @@ EQUIPAMENTOS = [
          "Reduz a penalidade de distância de um rifle.", peso=0.2),
 
     # ---- Veículos (só os pessoais; as naves ficam na tabela do escudo e do livro)
-    item("moto_speeder_74z", "Moto speeder 74-Z Aratech", "Veículo", 6750,
-         "Tamanho Grande, Força 1, Velocidade 7 (cerca de 500 km/h), Defesa 10, Resistência 8; "
-         "canhão laser leve. [Casa]", custo=14, peso=None, comercio="Concessionária",
-         fonte=f"{CASA}: preço e velocidade do Saga (cap. 10); ficha de veículo no molde do livro básico",
-         velocidade=7),
-    item("landspeeder_x34", "Landspeeder X-34 SoroSuub", "Veículo", 10550,
-         "Tamanho Grande, Força 3, Velocidade 6 (cerca de 330 km/h), Defesa 8, Resistência 9; "
-         "piloto e um passageiro. [Casa]", custo=13, peso=None, comercio="Concessionária",
-         fonte=f"{CASA}: preço e velocidade do Saga (cap. 10); ficha de veículo no molde do livro básico",
-         velocidade=6),
+    veiculo("moto_speeder_74z", "Moto speeder 74-Z Aratech"),
+    veiculo("landspeeder_x34", "Landspeeder X-34 SoroSuub"),
 ]
 
 gravar("equipment.json", EQUIPAMENTOS)

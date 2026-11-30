@@ -116,9 +116,10 @@ Convertido do *Star Wars Roleplaying Game: Edição Saga* (d20). O livro foi ext
 
 - **Jogador** (`player.json`): as 17 espécies do Saga mais o **Dróide** jogável. O Wookiee é Grande e o Ewok é Pequeno. As 5 classes heróicas (*Jedi*, *Nobre*, *Vigarista*, *Batedor*, *Soldado*) e o *Caçador de recompensas*, cada uma com 4 especializações tiradas das árvores de aptidões do Saga. Dinheiro em créditos (`cr`).
 - **A Força** (`powers.json`): os poderes do Saga num arranjo "A Força". O poder mais caro paga o custo cheio e cada outro custa 1 PP. *Sentir o perigo* e *Sentir a Força* ficam fora do arranjo. Os poderes do Lado Sombrio (*Relâmpago da Força*, *Aperto da Força*, *Fúria Sombria*) são só de NPCs.
-- **Equipamento:** armas, armaduras e itens do Saga com os preços em créditos. O Dano segue a média dos dados (3d6 → 4, 3d8 → 5, 3d10 → 6, 3d12 → 7). O sabre de luz do Jedi vem do Mestre e é pago só em parte. Speeders entram como veículos. As naves ainda vão para uma tabela no escudo e no livro.
+- **Equipamento:** armas, armaduras e itens do Saga com os preços em créditos. O Dano segue a média dos dados (3d6 → 4, 3d8 → 5, 3d10 → 6, 3d12 → 7). O sabre de luz do Jedi vem do Mestre e é pago só em parte. Speeders entram como veículos.
+- **Naves** (`naves.json`, gerado por `ferramentas/criar_star_wars_naves.py`): os 18 veículos e naves do Saga convertidos para fichas de veículo do livro básico, mais as regras de combate de naves do *Mecha & Mangá* com os nomes da 3e.
 - **NPCs:** stormtrooper, oficial imperial, soldado rebelde, capanga do submundo, caçador de recompensas e agente do lado sombrio, mais 6 módulos.
-- **Ainda não tem:** Escudo do Mestre, bestiário (dróides como Construto), livros e a tabela de naves (veja `PENDENCIAS.md`).
+- **Ainda não tem:** Escudo do Mestre (que vai mostrar a tabela de naves), bestiário (dróides como Construto) e livros (veja `PENDENCIAS.md`).
 
 ### Cyberpunk
 

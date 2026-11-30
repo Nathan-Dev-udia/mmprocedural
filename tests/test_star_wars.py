@@ -121,6 +121,57 @@ def test_todos_os_npcs_e_modulos_geram_grupos_validos(dados):
                     assert not npc["validacao"].get("problemas"), (arquetipo_id, np, estilo_id)
 
 
+def _naves():
+    caminho = FONTE.parent.parent / "naves.json"
+    return json.loads(caminho.read_text(encoding="utf-8"))
+
+
+def test_tabela_de_naves_converte_todos_os_veiculos_do_saga():
+    fonte = json.loads((FONTE / "veiculos.json").read_text(encoding="utf-8"))["veiculos"]
+    naves = {n["id"]: n for n in _naves()["naves"]}
+    assert set(naves) == {v["id"] for v in fonte}
+    for nave in naves.values():
+        assert nave["tamanho"] in ("Grande", "Enorme", "Descomunal", "Colossal", "Incrível"), nave["id"]
+        assert nave["velocidade"] and nave["resistencia"] > 0 and nave["custo"] > 0, nave["id"]
+
+
+def test_x_wing_bate_com_o_caca_espacial_do_livro_basico():
+    """Âncoras da conversão: o caça espacial do livro básico tem Velocidade 14 e canhões de Dano 10."""
+    x_wing = next(n for n in _naves()["naves"] if n["id"] == "x_wing_t65b")
+    assert x_wing["velocidade"]["espaco"] == 14
+    assert x_wing["armas"][0]["dano"] == 10
+    assert x_wing["defesa"] == 6
+    assert x_wing["escudos"] >= 1
+    assert any(c["nome"] == "Hiperpropulsor" for c in x_wing["caracteristicas"])
+
+
+def test_naves_capitais_tem_a_regra_de_escala_e_o_tie_nao_tem_escudos():
+    naves = {n["id"]: n for n in _naves()["naves"]}
+    for capital in ("corveta_corelliana", "destroier_estelar_imperial_i"):
+        assert naves[capital]["tamanho"] == "Incrível"
+        assert any("Escala de nave capital" in nota for nota in naves[capital]["notas"])
+    assert naves["tie"]["escudos"] == 0
+
+
+def test_regras_de_combate_de_naves_vem_do_mecha_e_manga_com_nomes_da_3e():
+    regras = _naves()["regras"]
+    assert "Mecha & Mangá" in regras["_fonte"]
+    assert [c["cd"] for c in regras["testes_de_manobra"]["cds"]] == [5, 10, 15, 20, 25, 30]
+    # O _fonte explica a troca de nomes; o resto das regras só usa os nomes da 3e.
+    texto = json.dumps({k: v for k, v in regras.items() if k != "_fonte"}, ensure_ascii=False)
+    for termo_da_2e in ("Pilotar", "Notar", "Computadores", "Ofício"):
+        assert termo_da_2e not in texto
+
+
+def test_speeders_do_equipamento_usam_a_ficha_da_tabela_de_naves(dados):
+    naves = {n["id"]: n for n in _naves()["naves"]}
+    for speeder in ("moto_speeder_74z", "landspeeder_x34"):
+        item = dados["equipamentos"][speeder]
+        assert item["custo"] == naves[speeder]["custo"]
+        assert item["velocidade"] == naves[speeder]["velocidade"]["chao"]
+        assert f"Resistência {naves[speeder]['resistencia']}" in item["descricao"]
+
+
 def test_pagina_do_genero_abre():
     resposta = app.app.test_client().get("/?genero=star_wars")
     assert resposta.status_code == 200

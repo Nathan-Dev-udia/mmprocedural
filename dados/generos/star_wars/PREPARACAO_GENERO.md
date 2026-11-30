@@ -2,7 +2,8 @@
 
 **Estado (30/11/2026):** o **gerador está implementado**. A extração do Saga está em `fonte/saga/`, e
 `ferramentas/criar_star_wars_base.py` grava os JSON do gênero (edite o script, não os JSON). Os testes ficam em
-`tests/test_star_wars.py`. Faltam a tabela de naves, o Escudo do Mestre, o bestiário e os livros (veja `PENDENCIAS.md`).
+`tests/test_star_wars.py`. A tabela de naves está em `naves.json` (`ferramentas/criar_star_wars_naves.py`). Faltam o
+Escudo do Mestre, o bestiário e os livros (veja `PENDENCIAS.md`).
 
 ## Premissa
 
@@ -52,8 +53,11 @@ Toda conversão é **[Casa]**: não há livro de M&M para Star Wars. As regras d
 7. **Equipamento:** o Dano segue a média dos dados do Saga (3d6 → 4, 3d8 → 5, 3d10 → 6, 3d12 → 7). A Proteção é a
    metade do bônus de armadura em Reflexo. Os preços são os do Saga em créditos. A faixa de riqueza mais pobre tem
    1.100 cr, para caber a arma principal de qualquer classe.
-8. **Naves:** só os speeders pessoais entram no equipamento. As 18 naves e veículos do Saga vão para uma tabela no escudo
-   e no livro, convertidas com *Mecha & Mangá* e o conversor para a 3e.
+8. **Naves:** só os speeders pessoais entram no equipamento. As 18 naves e veículos do Saga estão em `naves.json`,
+   gravado por `ferramentas/criar_star_wars_naves.py`. Âncoras da conversão (livro básico, cap. 7): o X-wing sai com
+   Velocidade 14 no espaço, Defesa 6 e canhões de Dano 10, como o caça espacial do livro. As regras de combate
+   (manobras, críticos por local, dano e conserto) vêm do *Mecha & Mangá* (2ª edição) com os nomes da 3e. Os speeders do
+   equipamento usam a mesma conversão.
 9. **Letalidade padrão:** Equilibrada.
 
 ## Fontes

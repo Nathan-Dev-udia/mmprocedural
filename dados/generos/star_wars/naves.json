@@ -1,0 +1,1380 @@
+{
+  "_fonte": "[Casa] conversão do Star Wars Edição Saga (cap. 10) com as regras de veículo do livro básico (cap. 7)",
+  "regras": {
+    "_fonte": "Mecha & Mangá (2ª edição), cap. 3, Combate de Mecha, adaptado ao M&M 3e e a naves [Casa]. Pilotar vira Veículos; Notar vira Percepção; Computadores e Ofício viram Tecnologia; feito vira vantagem.",
+    "pilotagem": "O piloto usa a perícia Veículos para manobrar e Combate à Distância: Armas de Nave para atirar com as armas da nave. A Defesa da nave substitui a Esquiva do piloto contra ataques à nave.",
+    "testes_de_manobra": {
+      "texto": "O piloto só faz teste de Veículos quando tenta algo arriscado. Falhar por menos de 5 perde a ação; falhar por 5 ou mais deixa a nave descontrolada.",
+      "cds": [
+        {
+          "manobra": "Trivial",
+          "cd": 5
+        },
+        {
+          "manobra": "Fácil",
+          "cd": 10
+        },
+        {
+          "manobra": "Moderada",
+          "cd": 15
+        },
+        {
+          "manobra": "Difícil",
+          "cd": 20
+        },
+        {
+          "manobra": "Desafiadora",
+          "cd": 25
+        },
+        {
+          "manobra": "Extrema",
+          "cd": 30
+        }
+      ],
+      "alta_velocidade": "Em velocidade máxima, some à CD a graduação de Velocidade usada (+2 em ritmo acelerado, +3 em ritmo total). O piloto pode voar mais devagar para pagar menos."
+    },
+    "manobras": [
+      {
+        "nome": "Manobra Superior",
+        "texto": "Ação de movimento: teste de Veículos resistido pelo do piloto inimigo. Quem vence escolhe +2 no próximo ataque, +1 no Dano do próximo ataque ou +2 na Defesa até o seu próximo turno, só contra aquele inimigo."
+      },
+      {
+        "nome": "Evitar colisão",
+        "texto": "Reação: teste de Veículos resistido por quem tenta abalroar; contra um obstáculo, CD 5 (menor que a nave) a 20 (duas categorias maior), mais o modificador de alta velocidade."
+      },
+      {
+        "nome": "Escapar da mira",
+        "texto": "Ação livre: teste de Veículos resistido pela Percepção ou Tecnologia de quem travou a mira na nave."
+      },
+      {
+        "nome": "Espaço",
+        "texto": "No espaço não há em cima nem embaixo. Com teste de Veículos CD 15 a nave ganha a vantagem Ação em Movimento naquele turno (sem teste, se o piloto já a tem)."
+      },
+      {
+        "nome": "Esforço extra da nave",
+        "texto": "Teste de Veículos CD 15 para usar esforço extra numa arma ou sistema. Depois disso a nave fica fatigada (superaquecida)."
+      }
+    ],
+    "descontrolada": "A nave segue na mesma direção, na metade da velocidade, fica vulnerável e não evita colisões. O piloto recupera o controle com uma reação: Veículos CD 15.",
+    "dano": [
+      {
+        "condicao": "Ferida",
+        "texto": "Arranhões e amassados; –1 em testes de Resistência como num personagem."
+      },
+      {
+        "condicao": "Desabilitada",
+        "texto": "A nave desliga os sistemas. Ações simples pedem Veículos CD 10; ações de esforço, CD 20. Falhar deixa a nave fatigada ou exausta."
+      },
+      {
+        "condicao": "Destruída (moribunda)",
+        "texto": "A nave quebra e não funciona até ser consertada. Se sofrer qualquer dano nessa condição, é destruída de vez."
+      }
+    ],
+    "criticos": {
+      "texto": "Num acerto crítico contra uma nave, o atacante escolhe +5 no Dano ou dano normal e desabilitar uma parte (role 1d20). Tiro mirado numa parte: Defesa da nave +5 (+10 na cabine).",
+      "tabela": [
+        {
+          "resultado": "1–3",
+          "parte": "Motores",
+          "efeito": "–4 nos testes de Veículos até o conserto."
+        },
+        {
+          "resultado": "4–6",
+          "parte": "Armas",
+          "efeito": "Uma arma (escolha aleatória) para de funcionar."
+        },
+        {
+          "resultado": "7–10",
+          "parte": "Casco",
+          "efeito": "Nave atordoada por uma rodada, depois tonta."
+        },
+        {
+          "resultado": "11–12",
+          "parte": "Sensores",
+          "efeito": "–4 em Percepção e Tecnologia com os sensores."
+        },
+        {
+          "resultado": "13–15",
+          "parte": "Sistema (o Mestre escolhe)",
+          "efeito": "Escudos, hiperpropulsor ou suporte de vida desligam."
+        },
+        {
+          "resultado": "16–18",
+          "parte": "Sistema (o atacante escolhe)",
+          "efeito": "Como acima, à escolha de quem acertou."
+        },
+        {
+          "resultado": "19–20",
+          "parte": "Cabine",
+          "efeito": "O piloto sofre a mesma condição de dano que a nave."
+        }
+      ]
+    },
+    "conserto": "Tecnologia CD 20. Ferida: 1 hora por condição; desabilitada: 1 dia; destruída: 1 semana. Conserto improvisado durante o combate: ação completa, Tecnologia CD 10 + condições de ferida, e as condições voltam no fim do encontro.",
+    "escudos": "Os escudos são Proteção Sustentada: o piloto ou um tripulante pode redirecionar energia (ação de movimento) e um ataque de íon ou um crítico em Sistema pode desligá-los.",
+    "escala": "Armas pessoais quase nunca ferem uma nave de verdade: a Resistência alta já cuida disso. Naves capitais (Incrível) usam a regra de escala de nave capital descrita na própria ficha.",
+    "hiperespaco": "Saltar para o hiperespaço pede um curso: Tecnologia ou Especialidade: Astronavegação CD 15 com o computador de navegação ou um dróide astromecânico (CD 25 sem). O tempo de viagem depende da classe do hiperpropulsor (×1 é o dobro da velocidade de ×2) e fica a critério do Mestre."
+  },
+  "naves": [
+    {
+      "id": "at_at",
+      "nome": "Transporte Blindado de Todos os Terrenos (AT-AT)",
+      "tipo": "Veículo terrestre",
+      "tamanho": "Colossal",
+      "tamanho_saga": "Colossal",
+      "forca": 16,
+      "velocidade": {
+        "chao": 4
+      },
+      "movimento": "Velocidade",
+      "defesa": 3,
+      "resistencia": 15,
+      "escudos": 0,
+      "impenetravel": true,
+      "armas": [
+        {
+          "nome": "Canhões de laser pesados",
+          "dano": 10,
+          "modificadores": [
+            "À Distância",
+            "Área (Explosão)"
+          ],
+          "ion": false,
+          "operador": "artilheiro",
+          "texto": "Dano 10, À Distância, Área (Explosão)",
+          "custo": 30,
+          "saga": "6d10×2"
+        },
+        {
+          "nome": "Canhões blaster",
+          "dano": 8,
+          "modificadores": [
+            "À Distância",
+            "Multiataque"
+          ],
+          "ion": false,
+          "operador": "artilheiro",
+          "texto": "Dano 8, À Distância, Multiataque",
+          "custo": 24,
+          "saga": "3d10×2"
+        }
+      ],
+      "caracteristicas": [],
+      "tripulacao": "5 (especialista)",
+      "passageiros": "40",
+      "carga": "1 ton",
+      "preco": null,
+      "preco_usado": null,
+      "custo": 57,
+      "disponibilidade": "Militar",
+      "descricao": "Quadrúpede imponente de 15,5 m de altura usado pelo Império para sobrepujar fortificações (Hoth, Episódio V).",
+      "notas": [],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga (cap. 10) com as regras de veículo do livro básico (cap. 7); Saga p. 176 do PDF",
+      "saga": {
+        "reflexo": 16,
+        "pontos_de_vida": 300,
+        "reducao_de_dano": 20,
+        "valor_de_escudo": null,
+        "deslocamento": "4 quadrados (velocidade max. 60 km/h)"
+      }
+    },
+    {
+      "id": "at_st",
+      "nome": "Transporte de Exploração de Todos os Terrenos (AT-ST)",
+      "tipo": "Veículo terrestre",
+      "tamanho": "Enorme",
+      "tamanho_saga": "Enorme",
+      "forca": 8,
+      "velocidade": {
+        "chao": 5
+      },
+      "movimento": "Velocidade",
+      "defesa": 6,
+      "resistencia": 9,
+      "escudos": 0,
+      "impenetravel": false,
+      "armas": [
+        {
+          "nome": "Canhões blaster gêmeos",
+          "dano": 9,
+          "modificadores": [
+            "À Distância"
+          ],
+          "ion": false,
+          "operador": "piloto",
+          "texto": "Dano 9, À Distância",
+          "custo": 18,
+          "saga": "4d10×2"
+        },
+        {
+          "nome": "Canhão blaster leve gêmeo",
+          "dano": 8,
+          "modificadores": [
+            "À Distância",
+            "Multiataque"
+          ],
+          "ion": false,
+          "operador": "co-piloto",
+          "texto": "Dano 8, À Distância, Multiataque",
+          "custo": 24,
+          "saga": "3d10×2"
+        },
+        {
+          "nome": "Lança-granadas",
+          "dano": 6,
+          "modificadores": [
+            "À Distância",
+            "Área (Explosão)"
+          ],
+          "ion": false,
+          "operador": "co-piloto",
+          "texto": "Dano 6, À Distância, Área (Explosão)",
+          "custo": 18,
+          "saga": "4d6"
+        }
+      ],
+      "caracteristicas": [],
+      "tripulacao": "2 (especialista)",
+      "passageiros": "nenhum",
+      "carga": "nenhuma",
+      "preco": null,
+      "preco_usado": null,
+      "custo": 50,
+      "disponibilidade": "Militar",
+      "descricao": "Plataforma de armas bípede de 8,5 m, ágil, para reconhecimento e fogo de apoio rápido.",
+      "notas": [],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga (cap. 10) com as regras de veículo do livro básico (cap. 7); Saga p. 176 do PDF",
+      "saga": {
+        "reflexo": 14,
+        "pontos_de_vida": 120,
+        "reducao_de_dano": 10,
+        "valor_de_escudo": null,
+        "deslocamento": "6 quadrados (velocidade max. 90 km/h)"
+      }
+    },
+    {
+      "id": "landspeeder_x34",
+      "nome": "Landspeeder X-34 SoroSuub",
+      "tipo": "Veículo terrestre",
+      "tamanho": "Grande",
+      "tamanho_saga": "Grande",
+      "forca": 4,
+      "velocidade": {
+        "chao": 6
+      },
+      "movimento": "Velocidade",
+      "defesa": 8,
+      "resistencia": 6,
+      "escudos": 0,
+      "impenetravel": false,
+      "armas": [],
+      "caracteristicas": [],
+      "tripulacao": "1 (normal)",
+      "passageiros": "1",
+      "carga": "30 kg",
+      "preco": 10550,
+      "preco_usado": 2500,
+      "custo": 7,
+      "disponibilidade": "Licenciada",
+      "descricao": "Speeder civil popular para duas pessoas, altitude máxima de 1,5 m (usado por Luke em Tatooine, Episódio IV).",
+      "notas": [],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga (cap. 10) com as regras de veículo do livro básico (cap. 7); Saga p. 177 do PDF",
+      "saga": {
+        "reflexo": 14,
+        "pontos_de_vida": 40,
+        "reducao_de_dano": 5,
+        "valor_de_escudo": null,
+        "deslocamento": "12 quadrados (velocidade max. 330 km/h)"
+      }
+    },
+    {
+      "id": "moto_speeder_74z",
+      "nome": "Moto Speeder 74-Z Aratech",
+      "tipo": "Veículo terrestre",
+      "tamanho": "Grande",
+      "tamanho_saga": "Grande",
+      "forca": 4,
+      "velocidade": {
+        "chao": 7
+      },
+      "movimento": "Velocidade",
+      "defesa": 9,
+      "resistencia": 6,
+      "escudos": 0,
+      "impenetravel": false,
+      "armas": [
+        {
+          "nome": "Canhão laser",
+          "dano": 7,
+          "modificadores": [
+            "À Distância",
+            "Multiataque"
+          ],
+          "ion": false,
+          "operador": "piloto",
+          "texto": "Dano 7, À Distância, Multiataque",
+          "custo": 21,
+          "saga": "4d10"
+        }
+      ],
+      "caracteristicas": [],
+      "tripulacao": "1 (especialista)",
+      "passageiros": "1",
+      "carga": "3 kg",
+      "preco": 6750,
+      "preco_usado": 1200,
+      "custo": 30,
+      "disponibilidade": "Restrita",
+      "descricao": "Moto speeder básica para exploração militar e patrulha urbana, com canhão giratório frontal e lugar para um passageiro.",
+      "notas": [],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga (cap. 10) com as regras de veículo do livro básico (cap. 7); Saga p. 177 do PDF",
+      "saga": {
+        "reflexo": 16,
+        "pontos_de_vida": 40,
+        "reducao_de_dano": 5,
+        "valor_de_escudo": null,
+        "deslocamento": "12 quadrados (velocidade max. 550 km/h)"
+      }
+    },
+    {
+      "id": "aat_1",
+      "nome": "AAT-1",
+      "tipo": "Veículo terrestre",
+      "tamanho": "Enorme",
+      "tamanho_saga": "Enorme",
+      "forca": 8,
+      "velocidade": {
+        "chao": 4
+      },
+      "movimento": "Velocidade",
+      "defesa": 7,
+      "resistencia": 10,
+      "escudos": 0,
+      "impenetravel": false,
+      "armas": [
+        {
+          "nome": "Canhão laser pesado",
+          "dano": 10,
+          "modificadores": [
+            "À Distância",
+            "Área (Explosão)"
+          ],
+          "ion": false,
+          "operador": "artilheiro",
+          "texto": "Dano 10, À Distância, Área (Explosão)",
+          "custo": 30,
+          "saga": "6d10×2"
+        },
+        {
+          "nome": "Canhões blaster leves",
+          "dano": 7,
+          "modificadores": [
+            "À Distância"
+          ],
+          "ion": false,
+          "operador": "artilheiro",
+          "texto": "Dano 7, À Distância",
+          "custo": 14,
+          "saga": "2d10×2"
+        },
+        {
+          "nome": "Canhões blaster de repetição",
+          "dano": 8,
+          "modificadores": [
+            "À Distância",
+            "Multiataque"
+          ],
+          "ion": false,
+          "operador": "piloto",
+          "texto": "Dano 8, À Distância, Multiataque",
+          "custo": 24,
+          "saga": "3d10×2"
+        },
+        {
+          "nome": "Lança míssil",
+          "dano": 7,
+          "modificadores": [
+            "À Distância",
+            "Área (Explosão)"
+          ],
+          "ion": false,
+          "operador": "piloto",
+          "texto": "Dano 7, À Distância, Área (Explosão)",
+          "custo": 21,
+          "saga": "6d6"
+        }
+      ],
+      "caracteristicas": [],
+      "tripulacao": "4 (habilidosos)",
+      "passageiros": "6 (externos)",
+      "carga": "500 kg",
+      "preco": null,
+      "preco_usado": null,
+      "custo": 64,
+      "disponibilidade": "Militar",
+      "descricao": "Tanque flutuante pesado da Federação de Comércio, de baixa manobrabilidade e grande poder de fogo, que também leva tropas.",
+      "notas": [],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga (cap. 10) com as regras de veículo do livro básico (cap. 7); Saga p. 177 do PDF",
+      "saga": {
+        "reflexo": 16,
+        "pontos_de_vida": 180,
+        "reducao_de_dano": 15,
+        "valor_de_escudo": null,
+        "deslocamento": "6 quadrados (velocidade max. 55 km/h)"
+      }
+    },
+    {
+      "id": "airspeeder_t47",
+      "nome": "Airspeeder Modificado T-47 Incom",
+      "tipo": "Veículo aéreo",
+      "tamanho": "Enorme",
+      "tamanho_saga": "Enorme",
+      "forca": 8,
+      "velocidade": {
+        "atmosfera": 8,
+        "espaco": 14
+      },
+      "movimento": "Voo",
+      "defesa": 7,
+      "resistencia": 9,
+      "escudos": 0,
+      "impenetravel": false,
+      "armas": [
+        {
+          "nome": "Canhão laser duplo",
+          "dano": 7,
+          "modificadores": [
+            "À Distância",
+            "Multiataque"
+          ],
+          "ion": false,
+          "operador": "piloto",
+          "texto": "Dano 7, À Distância, Multiataque",
+          "custo": 21,
+          "saga": "5d10"
+        },
+        {
+          "nome": "Canhão blaster",
+          "dano": 6,
+          "modificadores": [
+            "À Distância",
+            "Multiataque"
+          ],
+          "ion": false,
+          "operador": "artilheiro",
+          "texto": "Dano 6, À Distância, Multiataque",
+          "custo": 18,
+          "saga": "3d10"
+        }
+      ],
+      "caracteristicas": [
+        {
+          "nome": "Sensores e comunicador",
+          "texto": "Sentidos 2 (detecção à distância) e comunicação com outras naves.",
+          "custo": 2
+        }
+      ],
+      "tripulacao": "2 (habilidosos)",
+      "passageiros": "nenhum",
+      "carga": "50 kg",
+      "preco": null,
+      "preco_usado": 50000,
+      "custo": 72,
+      "disponibilidade": "Militar",
+      "descricao": "Airspeeder de ataque terrestre fortemente modificado, preferido da Aliança Rebelde (Batalha de Hoth); leva um arpão contra walkers.",
+      "notas": [],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga (cap. 10) com as regras de veículo do livro básico (cap. 7); Saga p. 178 do PDF",
+      "saga": {
+        "reflexo": 16,
+        "pontos_de_vida": 60,
+        "reducao_de_dano": 10,
+        "valor_de_escudo": null,
+        "deslocamento": "vôo 16 quadrados (velocidade max. 1.100 km/h); vôo 4 quadrados (escala de nave interestelar)"
+      }
+    },
+    {
+      "id": "laat_i",
+      "nome": "Nave de Apoio LAAT/i",
+      "tipo": "Veículo aéreo",
+      "tamanho": "Colossal",
+      "tamanho_saga": "Colossal",
+      "forca": 16,
+      "velocidade": {
+        "atmosfera": 7,
+        "espaco": 13
+      },
+      "movimento": "Voo",
+      "defesa": 2,
+      "resistencia": 15,
+      "escudos": 1,
+      "impenetravel": false,
+      "armas": [
+        {
+          "nome": "Lança mísseis condutor de massa",
+          "dano": 10,
+          "modificadores": [
+            "À Distância",
+            "Área (Explosão)"
+          ],
+          "ion": false,
+          "operador": "piloto",
+          "texto": "Dano 10, À Distância, Área (Explosão)",
+          "custo": 30,
+          "saga": "6d10×2"
+        },
+        {
+          "nome": "Lança foguetes",
+          "dano": 9,
+          "modificadores": [
+            "À Distância",
+            "Área (Explosão)"
+          ],
+          "ion": false,
+          "operador": "piloto",
+          "texto": "Dano 9, À Distância, Área (Explosão)",
+          "custo": 27,
+          "saga": "5d10×2"
+        },
+        {
+          "nome": "Canhões laser anti pessoais",
+          "dano": 7,
+          "modificadores": [
+            "À Distância",
+            "Multiataque"
+          ],
+          "ion": false,
+          "operador": "co-piloto",
+          "texto": "Dano 7, À Distância, Multiataque",
+          "custo": 21,
+          "saga": "4d10"
+        },
+        {
+          "nome": "Laser de raio composto",
+          "dano": 6,
+          "modificadores": [
+            "À Distância"
+          ],
+          "ion": false,
+          "operador": "artilheiro",
+          "texto": "Dano 6, À Distância",
+          "custo": 12,
+          "saga": "3d10"
+        }
+      ],
+      "caracteristicas": [
+        {
+          "nome": "Sensores e comunicador",
+          "texto": "Sentidos 2 (detecção à distância) e comunicação com outras naves.",
+          "custo": 2
+        }
+      ],
+      "tripulacao": "6 (especialistas)",
+      "passageiros": "30",
+      "carga": "2 tons",
+      "preco": 65000,
+      "preco_usado": 40000,
+      "custo": 98,
+      "disponibilidade": "Militar",
+      "descricao": "Transporte de combate de tropas (estreia em Geonosis) que limpa a zona de aterrissagem e dá fogo de apoio.",
+      "notas": [],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga (cap. 10) com as regras de veículo do livro básico (cap. 7); Saga p. 178 do PDF",
+      "saga": {
+        "reflexo": 15,
+        "pontos_de_vida": 160,
+        "reducao_de_dano": 15,
+        "valor_de_escudo": 15,
+        "deslocamento": "vôo 12 quadrados (velocidade max. 620 km/h); vôo 3 quadrados (escala de nave interestelar)"
+      }
+    },
+    {
+      "id": "x_wing_t65b",
+      "nome": "Caça Estelar X-wing T-65B Incom",
+      "tipo": "Caça estelar",
+      "tamanho": "Descomunal",
+      "tamanho_saga": "Imenso",
+      "forca": 12,
+      "velocidade": {
+        "atmosfera": 8,
+        "espaco": 14
+      },
+      "movimento": "Voo",
+      "defesa": 6,
+      "resistencia": 12,
+      "escudos": 1,
+      "impenetravel": false,
+      "armas": [
+        {
+          "nome": "Canhões laser",
+          "dano": 10,
+          "modificadores": [
+            "À Distância",
+            "Multiataque"
+          ],
+          "ion": false,
+          "operador": "piloto",
+          "texto": "Dano 10, À Distância, Multiataque",
+          "custo": 30,
+          "saga": "6d10×2"
+        },
+        {
+          "nome": "Torpedos de próton",
+          "dano": 11,
+          "modificadores": [
+            "À Distância",
+            "Área (Explosão)"
+          ],
+          "ion": false,
+          "operador": "piloto",
+          "texto": "Dano 11, À Distância, Área (Explosão)",
+          "custo": 33,
+          "saga": "9d10×2"
+        }
+      ],
+      "caracteristicas": [
+        {
+          "nome": "Hiperpropulsor",
+          "texto": "Movimento 2 (Viagem Espacial 2). Hiperdrive ×1, memória de salto-10 (dróide astromecânico).",
+          "custo": 4
+        },
+        {
+          "nome": "Sensores e comunicador",
+          "texto": "Sentidos 2 (detecção à distância) e comunicação com outras naves.",
+          "custo": 2
+        }
+      ],
+      "tripulacao": "1 mais dróide astromecânico (habilidoso)",
+      "passageiros": "nenhum",
+      "carga": "110 kg",
+      "preco": 150000,
+      "preco_usado": 65000,
+      "custo": 74,
+      "disponibilidade": "Militar",
+      "descricao": "Caça estelar rebelde com bom poder de fogo, escudos e hiperdrive, com baia para dróide R2.",
+      "notas": [],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga (cap. 10) com as regras de veículo do livro básico (cap. 7); Saga p. 179 do PDF",
+      "saga": {
+        "reflexo": 18,
+        "pontos_de_vida": 120,
+        "reducao_de_dano": 10,
+        "valor_de_escudo": 15,
+        "deslocamento": "vôo 16 quadrados (velocidade max. 1.050 km/h); vôo 4 quadrados (escala de nave interestelar)"
+      }
+    },
+    {
+      "id": "y_wing",
+      "nome": "Caça Estelar Y-wing Koensayr",
+      "tipo": "Caça estelar",
+      "tamanho": "Descomunal",
+      "tamanho_saga": "Imenso",
+      "forca": 12,
+      "velocidade": {
+        "atmosfera": 8,
+        "espaco": 14
+      },
+      "movimento": "Voo",
+      "defesa": 5,
+      "resistencia": 13,
+      "escudos": 2,
+      "impenetravel": false,
+      "armas": [
+        {
+          "nome": "Canhões laser",
+          "dano": 9,
+          "modificadores": [
+            "À Distância"
+          ],
+          "ion": false,
+          "operador": "piloto",
+          "texto": "Dano 9, À Distância",
+          "custo": 18,
+          "saga": "4d10×2"
+        },
+        {
+          "nome": "Canhões de íon",
+          "dano": 9,
+          "modificadores": [
+            "À Distância"
+          ],
+          "ion": true,
+          "operador": "artilheiro",
+          "texto": "Dano 9, À Distância (íon: só afeta máquinas, dróides e eletrônicos)",
+          "custo": 18,
+          "saga": "4d10×2 íon"
+        },
+        {
+          "nome": "Torpedos de próton",
+          "dano": 11,
+          "modificadores": [
+            "À Distância",
+            "Área (Explosão)"
+          ],
+          "ion": false,
+          "operador": "artilheiro",
+          "texto": "Dano 11, À Distância, Área (Explosão)",
+          "custo": 33,
+          "saga": "9d10×2"
+        }
+      ],
+      "caracteristicas": [
+        {
+          "nome": "Hiperpropulsor",
+          "texto": "Movimento 2 (Viagem Espacial 2). Hiperdrive ×1, memória de salto-10 (dróide astromecânico).",
+          "custo": 4
+        },
+        {
+          "nome": "Sensores e comunicador",
+          "texto": "Sentidos 2 (detecção à distância) e comunicação com outras naves.",
+          "custo": 2
+        }
+      ],
+      "tripulacao": "2 mais dróide astromecânico (habilidosos)",
+      "passageiros": "nenhum",
+      "carga": "110 kg",
+      "preco": 135000,
+      "preco_usado": 60000,
+      "custo": 92,
+      "disponibilidade": "Militar",
+      "descricao": "Caça tipo 'pau pra toda obra' da Aliança Rebelde: lento, mas com escudos e armamento impressionantes e baia para astromecânico.",
+      "notas": [],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga (cap. 10) com as regras de veículo do livro básico (cap. 7); Saga p. 179 do PDF",
+      "saga": {
+        "reflexo": 16,
+        "pontos_de_vida": 120,
+        "reducao_de_dano": 10,
+        "valor_de_escudo": 25,
+        "deslocamento": "vôo 16 quadrados (velocidade max. 1.000 km/h); vôo 4 quadrados (escala de nave interestelar)"
+      }
+    },
+    {
+      "id": "tie",
+      "nome": "Caça TIE",
+      "tipo": "Caça estelar",
+      "tamanho": "Descomunal",
+      "tamanho_saga": "Imenso",
+      "forca": 12,
+      "velocidade": {
+        "atmosfera": 8,
+        "espaco": 15
+      },
+      "movimento": "Voo",
+      "defesa": 4,
+      "resistencia": 11,
+      "escudos": 0,
+      "impenetravel": false,
+      "armas": [
+        {
+          "nome": "Canhões laser",
+          "dano": 9,
+          "modificadores": [
+            "À Distância",
+            "Multiataque"
+          ],
+          "ion": false,
+          "operador": "piloto",
+          "texto": "Dano 9, À Distância, Multiataque",
+          "custo": 27,
+          "saga": "4d10×2"
+        }
+      ],
+      "caracteristicas": [
+        {
+          "nome": "Sensores e comunicador",
+          "texto": "Sentidos 2 (detecção à distância) e comunicação com outras naves.",
+          "custo": 2
+        }
+      ],
+      "tripulacao": "1 (habilidoso)",
+      "passageiros": "nenhum",
+      "carga": "65 kg",
+      "preco": 60000,
+      "preco_usado": 25000,
+      "custo": 62,
+      "disponibilidade": "Militar",
+      "descricao": "Caça imperial barato, produzido em massa, sem hiperdrive nem suporte de vida (a descrição diz que não tem escudos).",
+      "notas": [
+        "Sem escudos: o Saga diz que o TIE não tem escudos, apesar do valor de escudo impresso."
+      ],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga (cap. 10) com as regras de veículo do livro básico (cap. 7); Saga p. 180 do PDF",
+      "saga": {
+        "reflexo": 15,
+        "pontos_de_vida": 60,
+        "reducao_de_dano": 10,
+        "valor_de_escudo": 25,
+        "deslocamento": "vôo 16 quadrados (velocidade max. 1.200 km/h); vôo 5 quadrados (escala de nave interestelar)"
+      }
+    },
+    {
+      "id": "interceptador_tie",
+      "nome": "Interceptador TIE",
+      "tipo": "Caça estelar",
+      "tamanho": "Enorme",
+      "tamanho_saga": "Enorme",
+      "forca": 8,
+      "velocidade": {
+        "atmosfera": 8,
+        "espaco": 15
+      },
+      "movimento": "Voo",
+      "defesa": 8,
+      "resistencia": 9,
+      "escudos": 0,
+      "impenetravel": false,
+      "armas": [
+        {
+          "nome": "Canhões laser",
+          "dano": 10,
+          "modificadores": [
+            "À Distância"
+          ],
+          "ion": false,
+          "operador": "piloto",
+          "texto": "Dano 10, À Distância",
+          "custo": 20,
+          "saga": "6d10×2"
+        }
+      ],
+      "caracteristicas": [
+        {
+          "nome": "Sensores e comunicador",
+          "texto": "Sentidos 2 (detecção à distância) e comunicação com outras naves.",
+          "custo": 2
+        }
+      ],
+      "tripulacao": "1 (habilidoso)",
+      "passageiros": "nenhum",
+      "carga": "75 kg",
+      "preco": 120000,
+      "preco_usado": 50000,
+      "custo": 56,
+      "disponibilidade": "Militar",
+      "descricao": "Caça da Sienar feito para contra-atacar o X-wing, com motores maiores e quatro canhões laser de fogo conjunto.",
+      "notas": [],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga (cap. 10) com as regras de veículo do livro básico (cap. 7); Saga p. 181 do PDF",
+      "saga": {
+        "reflexo": 18,
+        "pontos_de_vida": 90,
+        "reducao_de_dano": 10,
+        "valor_de_escudo": null,
+        "deslocamento": "vôo 16 quadrados (velocidade max. 1.250 km/h); vôo 5 quadrados (escala de nave interestelar)"
+      }
+    },
+    {
+      "id": "interceptador_actis_eta2",
+      "nome": "Interceptador Actis Eta-2",
+      "tipo": "Caça estelar",
+      "tamanho": "Enorme",
+      "tamanho_saga": "Enorme",
+      "forca": 8,
+      "velocidade": {
+        "atmosfera": 9,
+        "espaco": 16
+      },
+      "movimento": "Voo",
+      "defesa": 8,
+      "resistencia": 9,
+      "escudos": 0,
+      "impenetravel": false,
+      "armas": [
+        {
+          "nome": "Canhões laser",
+          "dano": 9,
+          "modificadores": [
+            "À Distância",
+            "Multiataque"
+          ],
+          "ion": false,
+          "operador": "piloto",
+          "texto": "Dano 9, À Distância, Multiataque",
+          "custo": 27,
+          "saga": "4d10×2"
+        },
+        {
+          "nome": "Canhões de íon",
+          "dano": 9,
+          "modificadores": [
+            "À Distância",
+            "Multiataque"
+          ],
+          "ion": true,
+          "operador": "piloto",
+          "texto": "Dano 9, À Distância, Multiataque (íon: só afeta máquinas, dróides e eletrônicos)",
+          "custo": 27,
+          "saga": "4d10×2 íon"
+        }
+      ],
+      "caracteristicas": [
+        {
+          "nome": "Hiperpropulsor",
+          "texto": "Movimento 2 (Viagem Espacial 2). Hiperdrive ×1 (com anel de booster), memória de salto-10 (dróide astromecânico).",
+          "custo": 4
+        },
+        {
+          "nome": "Sensores e comunicador",
+          "texto": "Sentidos 2 (detecção à distância) e comunicação com outras naves.",
+          "custo": 2
+        }
+      ],
+      "tripulacao": "1 mais dróide astromecânico (ás)",
+      "passageiros": "nenhum",
+      "carga": "60 kg",
+      "preco": null,
+      "preco_usado": 140000,
+      "custo": 70,
+      "disponibilidade": "Militar",
+      "descricao": "Caça sem escudos desenhado para os reflexos dos Jedi, o mais famoso deles nas Guerras Clônicas.",
+      "notas": [],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga (cap. 10) com as regras de veículo do livro básico (cap. 7); Saga p. 181 do PDF",
+      "saga": {
+        "reflexo": 19,
+        "pontos_de_vida": 70,
+        "reducao_de_dano": 10,
+        "valor_de_escudo": null,
+        "deslocamento": "vôo 16 quadrados (velocidade max. 1.500 km/h); vôo 6 quadrados (escala de nave interestelar)"
+      }
+    },
+    {
+      "id": "arc_170",
+      "nome": "Caça Estelar ARC-170",
+      "tipo": "Caça estelar",
+      "tamanho": "Enorme",
+      "tamanho_saga": "Enorme",
+      "forca": 8,
+      "velocidade": {
+        "atmosfera": 8,
+        "espaco": 14
+      },
+      "movimento": "Voo",
+      "defesa": 7,
+      "resistencia": 11,
+      "escudos": 2,
+      "impenetravel": false,
+      "armas": [
+        {
+          "nome": "Canhões laser pesados",
+          "dano": 10,
+          "modificadores": [
+            "À Distância",
+            "Multiataque"
+          ],
+          "ion": false,
+          "operador": "piloto",
+          "texto": "Dano 10, À Distância, Multiataque",
+          "custo": 30,
+          "saga": "6d10×2"
+        },
+        {
+          "nome": "Torpedos de próton",
+          "dano": 11,
+          "modificadores": [
+            "À Distância",
+            "Área (Explosão)"
+          ],
+          "ion": false,
+          "operador": "co-piloto",
+          "texto": "Dano 11, À Distância, Área (Explosão)",
+          "custo": 33,
+          "saga": "9d10×2"
+        },
+        {
+          "nome": "Canhões laser",
+          "dano": 9,
+          "modificadores": [
+            "À Distância",
+            "Multiataque"
+          ],
+          "ion": false,
+          "operador": "artilheiro",
+          "texto": "Dano 9, À Distância, Multiataque",
+          "custo": 27,
+          "saga": "4d10×2"
+        }
+      ],
+      "caracteristicas": [
+        {
+          "nome": "Hiperpropulsor",
+          "texto": "Movimento 2 (Viagem Espacial 2). Hiperdrive ×1.5, memória de salto-10 (dróide astromecânico).",
+          "custo": 4
+        },
+        {
+          "nome": "Sensores e comunicador",
+          "texto": "Sentidos 2 (detecção à distância) e comunicação com outras naves.",
+          "custo": 2
+        }
+      ],
+      "tripulacao": "3 mais dróide astromecânico (especialista)",
+      "passageiros": "nenhum",
+      "carga": "110 kg",
+      "preco": 155000,
+      "preco_usado": 70000,
+      "custo": 129,
+      "disponibilidade": "Militar",
+      "descricao": "Caça de ataque robusto, com escudos fortes e um artilheiro traseiro, capaz de ataques independentes e de assaltar naves capitais.",
+      "notas": [],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga (cap. 10) com as regras de veículo do livro básico (cap. 7); Saga p. 181 do PDF",
+      "saga": {
+        "reflexo": 16,
+        "pontos_de_vida": 150,
+        "reducao_de_dano": 10,
+        "valor_de_escudo": 25,
+        "deslocamento": "vôo 16 quadrados (velocidade max. 1.050 km/h); vôo 4 quadrados (escala de nave interestelar)"
+      }
+    },
+    {
+      "id": "caca_droide_abutre",
+      "nome": "Caça Estelar Dróide \"Abutre\"",
+      "tipo": "Caça estelar / veículo terrestre",
+      "tamanho": "Enorme",
+      "tamanho_saga": "Enorme",
+      "forca": 8,
+      "velocidade": {
+        "atmosfera": 8,
+        "espaco": 14
+      },
+      "movimento": "Voo",
+      "defesa": 6,
+      "resistencia": 9,
+      "escudos": 0,
+      "impenetravel": false,
+      "armas": [
+        {
+          "nome": "Canhões laser",
+          "dano": 9,
+          "modificadores": [
+            "À Distância",
+            "Multiataque"
+          ],
+          "ion": false,
+          "operador": null,
+          "texto": "Dano 9, À Distância, Multiataque",
+          "custo": 27,
+          "saga": "4d10×2"
+        },
+        {
+          "nome": "Mísseis de concussão",
+          "dano": 11,
+          "modificadores": [
+            "À Distância",
+            "Área (Explosão)"
+          ],
+          "ion": false,
+          "operador": null,
+          "texto": "Dano 11, À Distância, Área (Explosão)",
+          "custo": 33,
+          "saga": "8d10×2"
+        }
+      ],
+      "caracteristicas": [
+        {
+          "nome": "Sensores e comunicador",
+          "texto": "Sentidos 2 (detecção à distância) e comunicação com outras naves.",
+          "custo": 2
+        }
+      ],
+      "tripulacao": "0 (especialista)",
+      "passageiros": "nenhum",
+      "carga": "nenhuma",
+      "preco": 19000,
+      "preco_usado": null,
+      "custo": 66,
+      "disponibilidade": "Restrita",
+      "descricao": "Caça totalmente mecanizado, 'tripulado' por um cérebro dróide controlado por processador remoto, que também anda em modo de passeio.",
+      "notas": [],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga (cap. 10) com as regras de veículo do livro básico (cap. 7); Saga p. 182 do PDF",
+      "saga": {
+        "reflexo": 14,
+        "pontos_de_vida": 60,
+        "reducao_de_dano": 10,
+        "valor_de_escudo": null,
+        "deslocamento": "6 quadrados, vôo 16 quadrados (velocidade max. 1.180 km/h); vôo 4 quadrados (escala de nave interestelar)"
+      }
+    },
+    {
+      "id": "tri_caca_droide",
+      "nome": "Tri-Caça Dróide",
+      "tipo": "Caça estelar",
+      "tamanho": "Enorme",
+      "tamanho_saga": "Enorme",
+      "forca": 8,
+      "velocidade": {
+        "atmosfera": 8,
+        "espaco": 14
+      },
+      "movimento": "Voo",
+      "defesa": 7,
+      "resistencia": 9,
+      "escudos": 0,
+      "impenetravel": false,
+      "armas": [
+        {
+          "nome": "Canhões laser",
+          "dano": 9,
+          "modificadores": [
+            "À Distância",
+            "Multiataque"
+          ],
+          "ion": false,
+          "operador": null,
+          "texto": "Dano 9, À Distância, Multiataque",
+          "custo": 27,
+          "saga": "4d10×2"
+        },
+        {
+          "nome": "Canhões laser leves",
+          "dano": 8,
+          "modificadores": [
+            "À Distância",
+            "Multiataque"
+          ],
+          "ion": false,
+          "operador": null,
+          "texto": "Dano 8, À Distância, Multiataque",
+          "custo": 24,
+          "saga": "3d10×2"
+        },
+        {
+          "nome": "Mísseis de concussão",
+          "dano": 11,
+          "modificadores": [
+            "À Distância",
+            "Área (Explosão)"
+          ],
+          "ion": false,
+          "operador": null,
+          "texto": "Dano 11, À Distância, Área (Explosão)",
+          "custo": 33,
+          "saga": "8d10×2"
+        }
+      ],
+      "caracteristicas": [
+        {
+          "nome": "Sensores e comunicador",
+          "texto": "Sentidos 2 (detecção à distância) e comunicação com outras naves.",
+          "custo": 2
+        }
+      ],
+      "tripulacao": "0 (especialista)",
+      "passageiros": "nenhum",
+      "carga": "nenhuma",
+      "preco": 40000,
+      "preco_usado": null,
+      "custo": 68,
+      "disponibilidade": "Restrita",
+      "descricao": "Caça dróide mais avançado que o Abutre, da esquadra Separatista, cujas armas podem atirar no mesmo alvo ou em alvos diferentes.",
+      "notas": [],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga (cap. 10) com as regras de veículo do livro básico (cap. 7); Saga p. 182 do PDF",
+      "saga": {
+        "reflexo": 16,
+        "pontos_de_vida": 100,
+        "reducao_de_dano": 10,
+        "valor_de_escudo": null,
+        "deslocamento": "vôo 16 quadrados (velocidade max. 1.050 km/h); vôo 4 quadrados (escala de nave interestelar)"
+      }
+    },
+    {
+      "id": "yt_1300",
+      "nome": "Transportador YT-1300 Corelliano",
+      "tipo": "Transportador espacial",
+      "tamanho": "Colossal",
+      "tamanho_saga": "Colossal",
+      "forca": 16,
+      "velocidade": {
+        "atmosfera": 8,
+        "espaco": 12
+      },
+      "movimento": "Voo",
+      "defesa": 2,
+      "resistencia": 14,
+      "escudos": 0,
+      "impenetravel": false,
+      "armas": [
+        {
+          "nome": "Canhão laser",
+          "dano": 9,
+          "modificadores": [
+            "À Distância"
+          ],
+          "ion": false,
+          "operador": "artilheiro",
+          "texto": "Dano 9, À Distância",
+          "custo": 18,
+          "saga": "4d10×2"
+        }
+      ],
+      "caracteristicas": [
+        {
+          "nome": "Hiperpropulsor",
+          "texto": "Movimento 2 (Viagem Espacial 2). Hiperdrive ×2 (apoio ×12).",
+          "custo": 4
+        },
+        {
+          "nome": "Sensores e comunicador",
+          "texto": "Sentidos 2 (detecção à distância) e comunicação com outras naves.",
+          "custo": 2
+        }
+      ],
+      "tripulacao": "2 (normal)",
+      "passageiros": "6",
+      "carga": "100 tons",
+      "preco": 100000,
+      "preco_usado": 25000,
+      "custo": 53,
+      "disponibilidade": "Licenciada",
+      "descricao": "Cargueiro leve corelliano para todos os propósitos, adaptável e muito modificado (o Millennium Falcon é um YT-1300).",
+      "notas": [],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga (cap. 10) com as regras de veículo do livro básico (cap. 7); Saga p. 183 do PDF",
+      "saga": {
+        "reflexo": 12,
+        "pontos_de_vida": 120,
+        "reducao_de_dano": 15,
+        "valor_de_escudo": null,
+        "deslocamento": "vôo 12 quadrados (velocidade max. 800 km/h); vôo 2 quadrados (escala de nave interestelar)"
+      }
+    },
+    {
+      "id": "corveta_corelliana",
+      "nome": "Corveta Corelliana",
+      "tipo": "Nave capital",
+      "tamanho": "Incrível",
+      "tamanho_saga": "Colossal (fragata)",
+      "forca": 20,
+      "velocidade": {
+        "espaco": 13
+      },
+      "movimento": "Voo",
+      "defesa": 1,
+      "resistencia": 20,
+      "escudos": 4,
+      "impenetravel": false,
+      "armas": [
+        {
+          "nome": "Bateria de turbolaser (4 artilheiros)",
+          "dano": 12,
+          "modificadores": [
+            "À Distância"
+          ],
+          "ion": false,
+          "operador": "4 artilheiros",
+          "texto": "Dano 12, À Distância",
+          "custo": 24,
+          "saga": "5d10×5"
+        }
+      ],
+      "caracteristicas": [
+        {
+          "nome": "Hiperpropulsor",
+          "texto": "Movimento 2 (Viagem Espacial 2). Hiperdrive ×2.",
+          "custo": 4
+        },
+        {
+          "nome": "Sensores e comunicador",
+          "texto": "Sentidos 2 (detecção à distância) e comunicação com outras naves.",
+          "custo": 2
+        }
+      ],
+      "tripulacao": "30 a 165 (habilidosos)",
+      "passageiros": "600",
+      "carga": "3.000 tons",
+      "preco": 3500000,
+      "preco_usado": 1500000,
+      "custo": 67,
+      "disponibilidade": "Licenciada",
+      "descricao": "Nave configurável maior que o YT-1300: cargueiro, transporte de passageiros, nave de tropas ou escolta (a Tantive IV é uma corveta).",
+      "notas": [
+        "Escala de nave capital: armas de caças e de personagens não a ferem, a não ser num ponto fraco (o Mestre decide), e as armas dela não conseguem mirar caças com precisão (–5 no ataque)."
+      ],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga (cap. 10) com as regras de veículo do livro básico (cap. 7); Saga p. 184 do PDF",
+      "saga": {
+        "reflexo": 16,
+        "pontos_de_vida": 1200,
+        "reducao_de_dano": 15,
+        "valor_de_escudo": 100,
+        "deslocamento": "vôo 3 quadrados (escala de nave interestelar)"
+      }
+    },
+    {
+      "id": "destroier_estelar_imperial_i",
+      "nome": "Destróier Estelar classe-Imperial I",
+      "tipo": "Nave capital",
+      "tamanho": "Incrível",
+      "tamanho_saga": "Colossal (cruzador)",
+      "forca": 20,
+      "velocidade": {
+        "espaco": 13
+      },
+      "movimento": "Voo",
+      "defesa": 2,
+      "resistencia": 21,
+      "escudos": 4,
+      "impenetravel": true,
+      "armas": [
+        {
+          "nome": "Bateria de turbolaser (6 artilheiros)",
+          "dano": 12,
+          "modificadores": [
+            "À Distância"
+          ],
+          "ion": false,
+          "operador": "6 artilheiros",
+          "texto": "Dano 12, À Distância",
+          "custo": 24,
+          "saga": "5d10×5"
+        },
+        {
+          "nome": "Bateria de canhão de íon (6 artilheiros)",
+          "dano": 11,
+          "modificadores": [
+            "À Distância"
+          ],
+          "ion": true,
+          "operador": "6 artilheiros",
+          "texto": "Dano 11, À Distância (íon: só afeta máquinas, dróides e eletrônicos)",
+          "custo": 22,
+          "saga": "3d10×5 íon"
+        },
+        {
+          "nome": "Bateria de laser point-defense (4 artilheiros)",
+          "dano": 7,
+          "modificadores": [
+            "À Distância"
+          ],
+          "ion": false,
+          "operador": "4 artilheiros",
+          "texto": "Dano 7, À Distância",
+          "custo": 14,
+          "saga": "2d10×2"
+        }
+      ],
+      "caracteristicas": [
+        {
+          "nome": "Hiperpropulsor",
+          "texto": "Movimento 2 (Viagem Espacial 2). Hiperdrive ×2 (apoio ×8).",
+          "custo": 4
+        },
+        {
+          "nome": "Sensores e comunicador",
+          "texto": "Sentidos 2 (detecção à distância) e comunicação com outras naves.",
+          "custo": 2
+        }
+      ],
+      "tripulacao": "37.085 (habilidosos)",
+      "passageiros": "9.700 (tropas)",
+      "carga": "36.000 tons",
+      "preco": null,
+      "preco_usado": null,
+      "custo": 105,
+      "disponibilidade": "Militar",
+      "descricao": "Símbolo do poderio militar do Império: rápido, resistente e armado até os dentes, capaz de reduzir esquadras a escombros.",
+      "notas": [
+        "Escala de nave capital: armas de caças e de personagens não a ferem, a não ser num ponto fraco (o Mestre decide), e as armas dela não conseguem mirar caças com precisão (–5 no ataque)."
+      ],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga (cap. 10) com as regras de veículo do livro básico (cap. 7); Saga p. 184 do PDF",
+      "saga": {
+        "reflexo": 18,
+        "pontos_de_vida": 2100,
+        "reducao_de_dano": 20,
+        "valor_de_escudo": 150,
+        "deslocamento": "vôo 3 quadrados (escala de nave interestelar)"
+      }
+    }
+  ]
+}
