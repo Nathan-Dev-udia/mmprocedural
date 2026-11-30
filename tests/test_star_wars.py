@@ -172,6 +172,60 @@ def test_speeders_do_equipamento_usam_a_ficha_da_tabela_de_naves(dados):
         assert f"Resistência {naves[speeder]['resistencia']}" in item["descricao"]
 
 
+def _escudo(dados, letalidade=None):
+    from nucleo import escudo
+    return escudo.montar("star_wars", dados, letalidade)
+
+
+def _bloco_do_escudo(montado, titulo):
+    return next(b for aba in montado["abas"] for b in aba["blocos"] if b.get("titulo") == titulo)
+
+
+def test_escudo_tem_as_abas_e_a_letalidade_equilibrada(dados):
+    from nucleo import escudo
+    montado = _escudo(dados)
+    assert escudo.conferir(montado) == []
+    assert montado["letalidade_atual"] == "equilibrada"
+    assert [a["id"] for a in montado["abas"]] == ["testes", "combate", "armas", "condicoes", "forca", "naves",
+                                                  "viagem", "galaxia"]
+    texto = json.dumps(montado, ensure_ascii=False)
+    for proibido in ("Transpassado", "Tiro Preciso", "Ataque Total", "Desprevenido"):
+        assert proibido not in texto, proibido
+
+
+def test_escudo_mostra_todas_as_naves_e_armas_do_gerador(dados):
+    montado = _escudo(dados)
+    nomes_das_naves = {linha[0] for titulo in ("Caças e transportes", "Naves capitais", "Veículos terrestres e speeders")
+                       for linha in _bloco_do_escudo(montado, titulo)["linhas"]}
+    assert nomes_das_naves == {n["nome"] for n in _naves()["naves"]}
+    x_wing = next(l for l in _bloco_do_escudo(montado, "Caças e transportes")["linhas"] if "X-wing" in l[0])
+    assert "espaço 14" in x_wing[2] and "Dano 10" in x_wing[5]
+    armas_do_escudo = {linha[0] for titulo in ("Blasters e armas à distância", "Armas corpo a corpo",
+                                               "Granadas e explosivos")
+                       for linha in _bloco_do_escudo(montado, titulo)["linhas"]}
+    assert armas_do_escudo == {i["nome"] for i in dados["equipamentos"].values() if i.get("ataque")}
+
+
+def test_escudo_traz_a_trilha_do_lado_sombrio_do_saga(dados):
+    montado = _escudo(dados)
+    pontuacao = _bloco_do_escudo(montado, "Pontuação do Lado Sombrio (Saga, cap. 6)")
+    assert [l[1] for l in pontuacao["linhas"]] == ["Na luz", "Manchado", "Sombrio"]
+    assert "10 + 2 × Prontidão" in pontuacao["nota"]
+    transgressoes = _bloco_do_escudo(montado, "Transgressões")["linhas"]
+    assert ["Maior", "Usar um poder do Lado Sombrio", "+1"] in transgressoes
+    lado_sombrio = {l[0] for l in _bloco_do_escudo(montado, "Poderes do Lado Sombrio")["linhas"]}
+    assert lado_sombrio == {"Relâmpago da Força", "Aperto da Força", "Fúria Sombria"}
+
+
+def test_escudo_aparece_no_site_e_baixa(dados):
+    cliente = app.app.test_client()
+    pagina = cliente.get("/?genero=star_wars").get_data(as_text=True)
+    assert 'id="aba-escudo"' in pagina and "Escudo do Mestre — Star Wars" in pagina
+    assert "Pontuação do Lado Sombrio" in pagina and "Caça Estelar X-wing" in pagina
+    assert cliente.get("/escudo/star_wars.pdf").data.startswith(b"%PDF")
+    assert cliente.get("/escudo/star_wars.xlsx").data.startswith(b"PK")
+
+
 def test_pagina_do_genero_abre():
     resposta = app.app.test_client().get("/?genero=star_wars")
     assert resposta.status_code == 200

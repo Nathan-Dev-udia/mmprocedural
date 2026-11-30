@@ -3,7 +3,8 @@
 **Estado (30/11/2026):** o **gerador está implementado**. A extração do Saga está em `fonte/saga/`, e
 `ferramentas/criar_star_wars_base.py` grava os JSON do gênero (edite o script, não os JSON). Os testes ficam em
 `tests/test_star_wars.py`. A tabela de naves está em `naves.json` (`ferramentas/criar_star_wars_naves.py`). Faltam o
-Escudo do Mestre, o bestiário e os livros (veja `PENDENCIAS.md`).
+bestiário e os livros (veja `PENDENCIAS.md`). O Escudo do Mestre está em `dados/escudo/star_wars.json`
+(`ferramentas/criar_star_wars_escudo.py`).
 
 ## Premissa
 
@@ -39,8 +40,9 @@ Toda conversão é **[Casa]**: não há livro de M&M para Star Wars. As regras d
 3. **A Força:** os 16 poderes do Saga viram efeitos do catálogo (Perfis de Poder), num arranjo "A Força" (o mais caro
    paga cheio, cada outro custa 1 PP), dentro do teto de 35% do orçamento que vale para todos os gêneros. Só o Jedi tem
    poderes da Força entre os PJs. *Sentir o perigo* e *Sentir a Força* ficam fora do arranjo. O Lado Sombrio
-   (*Relâmpago*, *Aperto*, *Fúria Sombria*) é só de NPC (`so_npc`). A trilha do Lado Sombrio, no molde da Humanidade do
-   cyberpunk, fica para o escudo e os livros.
+   (*Relâmpago*, *Aperto*, *Fúria Sombria*) é só de NPC (`so_npc`). A trilha é a Pontuação do Lado Sombrio do Saga
+   (transgressões, penitência e heroísmo dramático), com limite [Casa] de 10 + 2 × Prontidão (no Saga, o valor de
+   Sabedoria). Os Pontos de Força do Saga viram pontos heroicos.
 4. **Sabre de luz:** item raro (3.000 cr), Dano 4 + Força, crítico 19–20. Vem do Mestre (`de_origem`: o Jedi paga só
    parte do preço). Cortar portas e blindagem fica como nota para o Mestre: o equipamento não aceita o extra Penetrante.
 5. **Espécies:** as 17 do Saga mais o Dróide, como pacotes pelo custo. Os modificadores viram graduações (+2 → +1,

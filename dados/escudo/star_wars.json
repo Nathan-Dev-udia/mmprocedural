@@ -1,0 +1,1680 @@
+{
+  "genero": "star_wars",
+  "titulo": "Escudo do Mestre — Star Wars",
+  "subtitulo": "Mutantes & Malfeitores 3ª edição · Era da Rebelião · convertido do Star Wars Edição Saga [Casa]",
+  "letalidade": {
+    "padrao": "equilibrada",
+    "ataques_padrao": "socos, coronhadas e blasters no modo atordoar",
+    "ataques_letais": "blasters, sabres de luz, vibroarmas, explosivos e armas de nave",
+    "aflicao_exemplos": {
+      "1": "Atordoamento da Força (tonto), Truque Mental (tonto)",
+      "2": "Blaster no modo atordoar (atordoado), Aperto da Força (exausto)",
+      "3": "Granada de atordoamento (incapacitado), Truque Mental (controlado)"
+    },
+    "recuperacao_extras": [
+      "**Bacta:** um tanque de bacta recupera 1 condição de dano por hora em qualquer letalidade (300 cr por hora)."
+    ]
+  },
+  "abas": [
+    {
+      "id": "testes",
+      "nome": "Testes",
+      "blocos": [
+        {
+          "tipo": "formulas",
+          "titulo": "Fórmulas",
+          "itens": [
+            "**Teste** = d20 + graduação + modificadores, contra a CD",
+            "**Rotina** = 10 + graduação (sem pressão; só com treino na perícia)",
+            "**Ataque com blaster** = d20 + Combate à Distância: Blasters, contra Esquiva + 10",
+            "**Ataque com sabre de luz** = d20 + Combate Corpo-a-Corpo: Sabres de Luz, contra Aparar + 10",
+            "**Poder da Força** = d20 + Combate à Distância: A Força (ataques) ou salvamento contra 10 + graduação",
+            "**Salvamento contra dano** = d20 + Resistência, contra 15 + Dano"
+          ]
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Classes de dificuldade",
+          "colunas": [
+            "CD",
+            "Dificuldade",
+            "Exemplo na galáxia"
+          ],
+          "linhas": [
+            [
+              "0",
+              "Muito fácil",
+              "Ligar um comlink ou achar a cantina mais próxima do porto espacial"
+            ],
+            [
+              "5",
+              "Fácil",
+              "Pilotar um landspeeder numa estrada aberta"
+            ],
+            [
+              "10",
+              "Médio",
+              "Consertar um dróide com o kit de ferramentas"
+            ],
+            [
+              "15",
+              "Difícil",
+              "Saltar para o hiperespaço com o computador de navegação"
+            ],
+            [
+              "20",
+              "Desafiador",
+              "Fatiar a segurança de um posto imperial"
+            ],
+            [
+              "25",
+              "Formidável",
+              "Atravessar um campo de asteroides a toda velocidade"
+            ],
+            [
+              "30",
+              "Heroico",
+              "Acertar o duto de exaustão de uma estação de batalha"
+            ],
+            [
+              "35",
+              "Super-heroico",
+              "Erguer um X-wing do pântano com a Força"
+            ]
+          ]
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Graus de sucesso e de falha",
+          "colunas": [
+            "Resultado",
+            "Grau"
+          ],
+          "linhas": [
+            [
+              "CD + 15 ou mais",
+              "4 graus de sucesso"
+            ],
+            [
+              "CD + 10 a + 14",
+              "3 graus de sucesso"
+            ],
+            [
+              "CD + 5 a + 9",
+              "2 graus de sucesso"
+            ],
+            [
+              "CD a CD + 4",
+              "1 grau de sucesso"
+            ],
+            [
+              "CD – 1 a CD – 5",
+              "1 grau de falha"
+            ],
+            [
+              "CD – 6 a CD – 10",
+              "2 graus de falha"
+            ],
+            [
+              "CD – 11 a CD – 15",
+              "3 graus de falha"
+            ],
+            [
+              "CD – 16 ou menos",
+              "4 graus de falha"
+            ]
+          ],
+          "nota": "20 natural: o resultado sobe um grau. Em ataques, 20 sempre acerta e 1 sempre erra."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Perícias do Saga no M&M [Casa]",
+          "itens": [
+            "**Pilotar** → Veículos. **Mecânica** e **Usar Computador** → Tecnologia.",
+            "**Reunir Informação** → Investigação. **Tratar Ferimento** → Tratamento.",
+            "**Enganar** → Enganação. **Persuasão** (intimidar) → Intimidação.",
+            "**Escalar, Saltar, Nadar** → Atletismo. **Tolerância** → Fortitude. **Iniciativa** → Iniciativa Aprimorada.",
+            "**Usar a Força** → Especialidade: A Força (conhecimento) e Combate à Distância: A Força (ataques).",
+            "**Sobrevivência, Conhecimento** → Especialidade (Sobrevivência, Política, Táticas, Astronavegação, Submundo)."
+          ]
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Testes opostos",
+          "colunas": [
+            "Situação",
+            "Quem age",
+            "Quem resiste"
+          ],
+          "linhas": [
+            [
+              "Passar pela patrulha de stormtroopers",
+              "Furtividade",
+              "Percepção"
+            ],
+            [
+              "\"Estes não são os dróides que você procura\"",
+              "Truque Mental",
+              "Vontade"
+            ],
+            [
+              "Blefar para o oficial da alfândega",
+              "Enganação",
+              "Intuição"
+            ],
+            [
+              "Fatiar o computador contra o técnico do sistema",
+              "Tecnologia",
+              "Tecnologia"
+            ],
+            [
+              "Perseguição de speeders ou de naves",
+              "Veículos",
+              "Veículos"
+            ]
+          ],
+          "nota": "Os dois lados rolam e vence o maior total. Empate: vence quem tem o maior bônus."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Esforço extra",
+          "itens": [
+            "Uma vez por turno, ação livre. Escolha: **ação** padrão extra; **+2** num teste (ou +2 vira +5); **salvamento** extra contra efeito em andamento; **+1 Velocidade ou Força** até o próximo turno.",
+            "**Custo:** fatigado no início do próximo turno (fatigado vira exausto; exausto vira incapacitado). Um ponto heroico anula a fadiga.",
+            "Equipamento não aceita esforço extra: para forçar um blaster, um poder da Força ou uma nave além do limite, gaste um ponto heroico."
+          ]
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Pontos heroicos",
+          "itens": [
+            "Cada jogador começa a sessão com **1 ponto heroico**; os não gastos não passam para a próxima aventura.",
+            "**Melhorar uma rolagem:** rerrole o d20; de 1 a 10 no novo dado, some 10 (fica entre 11 e 20).",
+            "**Feito heroico:** uma graduação de vantagem (que não seja de sorte) até o fim do próximo turno.",
+            "**Recuperar-se:** remove tonto, atordoado ou fatigado sem gastar ação, ou converte exausto em fatigado.",
+            "**Editar a cena**, **Inspiração** (uma pista do mestre) ou **repelir** um efeito como reação."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "combate",
+      "nome": "Combate",
+      "blocos": [
+        {
+          "tipo": "lista",
+          "titulo": "Turno de combate",
+          "itens": [
+            "**Iniciativa:** d20 + Agilidade + 4 por graduação de Iniciativa Aprimorada.",
+            "**Modo atordoar:** pistolas e rifles blaster com esse modo trocam de Dano para Aflição (Fortitude: tonto, atordoado, incapacitado) com uma ação livre; o alcance fica curto.",
+            "**Sabre de luz:** acender ou apagar é ação livre. Defletir disparos usa o poder da Força do Jedi.",
+            "**Dróides:** comandar um dróide é ação de movimento. Armas de íon desligam dróides e eletrônicos."
+          ]
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Ações",
+          "colunas": [
+            "Ação",
+            "Tipo",
+            "Efeito"
+          ],
+          "linhas": [
+            [
+              "Atacar",
+              "Padrão",
+              "Um teste de ataque contra um alvo ao alcance."
+            ],
+            [
+              "Mirar",
+              "Padrão",
+              "+5 no próximo ataque corpo a corpo ou à queima-roupa; +2 à distância. Fica vulnerável enquanto mira, e a próxima ação tem de ser o ataque."
+            ],
+            [
+              "Agarrar",
+              "Padrão",
+              "Ataque; o alvo resiste com Força ou Esquiva. 1 grau: restrito; 2 ou mais: amarrado."
+            ],
+            [
+              "Ajudar",
+              "Padrão",
+              "Ataque contra CD 10; o aliado ganha +2 no ataque ou na defesa (+5 com três graus)."
+            ],
+            [
+              "Carga",
+              "Padrão",
+              "Move-se a toda velocidade em linha reta e ataca corpo a corpo com –2."
+            ],
+            [
+              "Defender-se",
+              "Padrão",
+              "Até o próximo turno, a defesa ativa vira teste oposto; 10 ou menos no dado vale +10."
+            ],
+            [
+              "Derrubar",
+              "Padrão",
+              "Ataque corpo a corpo com –2; depois, teste oposto de Acrobacia ou Atletismo."
+            ],
+            [
+              "Desarmar",
+              "Padrão",
+              "Ataque com –2 (–5 à distância), depois dano contra a Força do alvo."
+            ],
+            [
+              "Quebrar",
+              "Padrão",
+              "Ataque com –5 contra um objeto segurado."
+            ],
+            [
+              "Recuperar-se",
+              "Padrão",
+              "Uma vez por conflito: remove a pior condição de dano ou fadiga (ou dá um salvamento extra) e +2 nas defesas ativas até o próximo turno."
+            ],
+            [
+              "Preparar",
+              "Padrão",
+              "Define uma ação e o gatilho; age como reação quando ele acontecer."
+            ],
+            [
+              "Trocar o modo do blaster",
+              "Livre",
+              "Entre letal e atordoar (uma vez por turno)."
+            ],
+            [
+              "Trocar de poder da Força",
+              "Livre",
+              "Muda o poder ativo do arranjo A Força (uma vez por turno)."
+            ],
+            [
+              "Pilotar",
+              "Movimento",
+              "Move o veículo até a Velocidade dele; manobras arriscadas pedem Veículos."
+            ],
+            [
+              "Mover-se",
+              "Movimento",
+              "Até a sua velocidade. Atletismo CD 15 (livre) dá +1 de velocidade por uma rodada."
+            ],
+            [
+              "Sacar ou guardar arma",
+              "Movimento",
+              "Livre com a vantagem Saque Rápido."
+            ],
+            [
+              "Levantar-se",
+              "Movimento",
+              "Livre com Acrobacia CD 20 ou com a vantagem De Pé."
+            ],
+            [
+              "Escapar",
+              "Movimento",
+              "Acrobacia ou Atletismo contra a Força de quem agarra."
+            ],
+            [
+              "Comandar",
+              "Movimento",
+              "Dá uma ordem a um dróide ou um capanga."
+            ],
+            [
+              "Jogar-se no chão",
+              "Livre",
+              "Fica caído (–5 para quem atira em você de longe)."
+            ],
+            [
+              "Atrasar",
+              "Nenhuma",
+              "Age mais tarde na ordem de iniciativa."
+            ]
+          ]
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Manobras",
+          "colunas": [
+            "Manobra",
+            "Efeito"
+          ],
+          "linhas": [
+            [
+              "Ataque Acurado",
+              "Até –2 no efeito para +2 no ataque."
+            ],
+            [
+              "Ataque Poderoso",
+              "Até –2 no ataque para +2 no efeito."
+            ],
+            [
+              "Ataque Defensivo",
+              "Até –2 no ataque para +2 em Esquiva e Aparar."
+            ],
+            [
+              "Ataque Imprudente",
+              "Até –2 em Esquiva e Aparar para +2 no ataque."
+            ],
+            [
+              "Ataque de Equipe",
+              "Atacantes atrasam para o mesmo ponto da iniciativa; cada acerto extra soma +2 (+5 com três graus) ao efeito principal."
+            ],
+            [
+              "Ataque Surpresa",
+              "Alvo pego de surpresa fica vulnerável."
+            ],
+            [
+              "Ataque Final",
+              "Contra alvo indefeso ao alcance perto: ataque de rotina, ou rolado e todo acerto é crítico."
+            ],
+            [
+              "Desmoralizar",
+              "Intimidação contra Intuição ou Vontade: alvo prejudicado (desabilitado com quatro graus) até o fim do próximo turno dele."
+            ],
+            [
+              "Fintar",
+              "Enganação contra Enganação ou Intuição: alvo vulnerável contra o seu próximo ataque."
+            ],
+            [
+              "Encontrão",
+              "Durante uma carga (de speeder, por exemplo), o dano usa a velocidade +1; você sofre metade do impacto."
+            ]
+          ],
+          "nota": "Os ajustes valem até o início do próximo turno. Com a vantagem de mesmo nome, a troca vai até 5 pontos."
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Camuflagem e cobertura",
+          "colunas": [
+            "Situação",
+            "Ataque",
+            "Exemplos"
+          ],
+          "linhas": [
+            [
+              "Camuflagem parcial",
+              "–2",
+              "Fumaça de granada, tempestade de areia, cantina mal iluminada"
+            ],
+            [
+              "Camuflagem total",
+              "–5",
+              "Escuridão total, campo de força de camuflagem"
+            ],
+            [
+              "Cobertura parcial",
+              "–2",
+              "Caixotes de carga, painel de controle, porta meio aberta"
+            ],
+            [
+              "Cobertura total",
+              "–5",
+              "Antepara blindada, casco de nave"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "armas",
+      "nome": "Armas",
+      "blocos": [
+        {
+          "tipo": "tabela",
+          "titulo": "Blasters e armas à distância",
+          "colunas": [
+            "Arma",
+            "Efeito",
+            "Preço",
+            "Restrição"
+          ],
+          "linhas": [
+            [
+              "Pistola blaster compacta",
+              "Dano 3",
+              "300 cr",
+              "Ilegal"
+            ],
+            [
+              "Pistola blaster esportiva",
+              "Dano 3",
+              "300 cr",
+              "Licenciada"
+            ],
+            [
+              "Pistola blaster",
+              "Dano 4",
+              "500 cr",
+              "Restrita"
+            ],
+            [
+              "Pistola blaster pesada",
+              "Dano 5",
+              "750 cr",
+              "Militar"
+            ],
+            [
+              "Pistola de íon",
+              "Dano 4",
+              "250 cr",
+              "Licenciada"
+            ],
+            [
+              "Pistola lança-lesma",
+              "Dano 3",
+              "250 cr",
+              "Licenciada"
+            ],
+            [
+              "Carabina blaster",
+              "Dano 5 (Multiataque)",
+              "900 cr",
+              "Restrita"
+            ],
+            [
+              "Rifle blaster",
+              "Dano 5 (Multiataque)",
+              "1.000 cr",
+              "Restrita"
+            ],
+            [
+              "Rifle blaster esportivo",
+              "Dano 4",
+              "800 cr",
+              "Licenciada"
+            ],
+            [
+              "Rifle blaster pesado",
+              "Dano 6 (Multiataque)",
+              "2.000 cr",
+              "Militar"
+            ],
+            [
+              "Rifle de íon",
+              "Dano 5",
+              "800 cr",
+              "Restrita"
+            ],
+            [
+              "Rifle lança-lesma",
+              "Dano 4 (Multiataque)",
+              "300 cr",
+              "Restrita"
+            ],
+            [
+              "Bowcaster",
+              "Dano 6",
+              "1.500 cr",
+              "Licenciada, Rara"
+            ],
+            [
+              "Blaster repetidora leve",
+              "Dano 5 (Multiataque)",
+              "1.200 cr",
+              "Militar"
+            ],
+            [
+              "Blaster repetidora pesada",
+              "Dano 6 (Multiataque)",
+              "4.000 cr",
+              "Militar"
+            ],
+            [
+              "Blaster repetidora E-Web",
+              "Dano 7 (Multiataque)",
+              "8.000 cr",
+              "Militar"
+            ],
+            [
+              "Canhão blaster",
+              "Dano 7",
+              "3.000 cr",
+              "Militar"
+            ],
+            [
+              "Lança-chamas",
+              "Dano 4 (Área)",
+              "1.000 cr",
+              "Militar"
+            ],
+            [
+              "Lança-granadas",
+              "Dano 5 (Área)",
+              "500 cr",
+              "Militar"
+            ],
+            [
+              "Lança-mísseis",
+              "Dano 7 (Área)",
+              "1.500 cr",
+              "Militar"
+            ],
+            [
+              "Arco",
+              "Dano 2",
+              "300 cr",
+              "—"
+            ],
+            [
+              "Funda",
+              "Dano 1",
+              "35 cr",
+              "—"
+            ]
+          ],
+          "nota": "Dano pela média dos dados do Saga: 3d6 → 4, 3d8 → 5, 3d10 → 6, 3d12 → 7 [Casa]. Íon só afeta máquinas, dróides e eletrônicos."
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Armas corpo a corpo",
+          "colunas": [
+            "Arma",
+            "Efeito",
+            "Preço",
+            "Restrição"
+          ],
+          "linhas": [
+            [
+              "Faca",
+              "Dano 1 + Força (crítico 19–20)",
+              "25 cr",
+              "—"
+            ],
+            [
+              "Clava ou bastão",
+              "Dano 2 + Força",
+              "15 cr",
+              "—"
+            ],
+            [
+              "Bastão de atordoamento",
+              "Aflição 4",
+              "15 cr",
+              "—"
+            ],
+            [
+              "Lança",
+              "Dano 3 + Força",
+              "60 cr",
+              "—"
+            ],
+            [
+              "Bordão",
+              "Dano 2 + Força",
+              "65 cr",
+              "—"
+            ],
+            [
+              "Luvas de combate",
+              "Dano 1 + Força",
+              "250 cr",
+              "—"
+            ],
+            [
+              "Vibroadaga",
+              "Dano 2 + Força (crítico 19–20)",
+              "200 cr",
+              "—"
+            ],
+            [
+              "Vibrolâmina",
+              "Dano 3 + Força (crítico 19–20)",
+              "250 cr",
+              "Licenciada"
+            ],
+            [
+              "Vibrobaioneta",
+              "Dano 3 + Força",
+              "350 cr",
+              "Licenciada"
+            ],
+            [
+              "Vibromachado",
+              "Dano 4 + Força (crítico 19–20)",
+              "500 cr",
+              "Restrita"
+            ],
+            [
+              "Haste de força",
+              "Dano 3 + Força",
+              "500 cr",
+              "Restrita"
+            ],
+            [
+              "Eletrocajado",
+              "Dano 3 + Força",
+              "3.000 cr",
+              "Restrita"
+            ],
+            [
+              "Sabre de luz",
+              "Dano 4 + Força (crítico 19–20)",
+              "3.000 cr",
+              "Rara"
+            ],
+            [
+              "Sabre de luz curto (shoto)",
+              "Dano 3 + Força (crítico 19–20)",
+              "2.500 cr",
+              "Rara"
+            ],
+            [
+              "Sabre de luz duplo",
+              "Dano 4 + Força (crítico 19–20)",
+              "7.000 cr",
+              "Rara"
+            ]
+          ],
+          "nota": "O sabre de luz corta portas, blindagem e quase qualquer objeto comum (o Mestre decide)."
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Granadas e explosivos",
+          "colunas": [
+            "Arma",
+            "Efeito",
+            "Preço",
+            "Restrição"
+          ],
+          "linhas": [
+            [
+              "Granada de fragmento",
+              "Dano 5 (Área)",
+              "200 cr",
+              "Militar"
+            ],
+            [
+              "Granada de atordoamento",
+              "Aflição 5 (Área)",
+              "250 cr",
+              "Restrita"
+            ],
+            [
+              "Granada de íon",
+              "Dano 5 (Área)",
+              "250 cr",
+              "Restrita"
+            ],
+            [
+              "Detonador termal",
+              "Dano 9 (Área)",
+              "2.000 cr",
+              "Ilegal"
+            ],
+            [
+              "Detonita (carga)",
+              "Dano 6 (Área)",
+              "500 cr",
+              "Restrita"
+            ],
+            [
+              "Carga explosiva",
+              "Dano 10 (Área)",
+              "1.500 cr",
+              "Restrita"
+            ]
+          ],
+          "nota": "Área: quem está na área faz Esquiva (CD 10 + graduação) para sofrer só metade do efeito."
+        }
+      ]
+    },
+    {
+      "id": "condicoes",
+      "nome": "Condições e graus",
+      "blocos": [
+        {
+          "tipo": "gerado",
+          "fonte": "aflicao"
+        },
+        {
+          "tipo": "gerado",
+          "fonte": "dano"
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Condições básicas",
+          "colunas": [
+            "Condição",
+            "Efeito"
+          ],
+          "linhas": [
+            [
+              "Prejudicado",
+              "–2 em todos os testes (ou nos indicados)."
+            ],
+            [
+              "Desabilitado",
+              "–5 em todos os testes (ou nos indicados). Sobrepõe prejudicado."
+            ],
+            [
+              "Tonto",
+              "Só ações livres e uma ação padrão por turno."
+            ],
+            [
+              "Atordoado",
+              "Não pode fazer nenhuma ação, nem livre. Sobrepõe tonto."
+            ],
+            [
+              "Impedido",
+              "Move-se à metade (–1 graduação de velocidade)."
+            ],
+            [
+              "Imóvel",
+              "Não se move do lugar. Sobrepõe impedido."
+            ],
+            [
+              "Vulnerável",
+              "Esquiva e Aparar pela metade, arredondando para cima."
+            ],
+            [
+              "Indefeso",
+              "Esquiva e Aparar 0. Atacantes podem fazer ataques de rotina; um ataque rolado que acerte vira crítico. Sobrepõe vulnerável."
+            ],
+            [
+              "Desatento",
+              "Não percebe o ambiente nem age com base nele."
+            ],
+            [
+              "Fatigado",
+              "Impedido. Some com 1 hora de descanso."
+            ],
+            [
+              "Compelido / Controlado",
+              "Ações ditadas pela fonte (Truque Mental, bloqueador de restrição num dróide)."
+            ]
+          ]
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Condições combinadas",
+          "colunas": [
+            "Condição",
+            "Efeito"
+          ],
+          "linhas": [
+            [
+              "Abatido",
+              "Tonto e impedido."
+            ],
+            [
+              "Exausto",
+              "Prejudicado e impedido. Some com 1 hora de descanso em lugar confortável."
+            ],
+            [
+              "Caído",
+              "Impedido; –5 nos ataques corpo a corpo; atacantes têm +5 corpo a corpo e –5 à distância. Levantar-se: ação de movimento."
+            ],
+            [
+              "Restrito",
+              "Impedido e vulnerável (imóvel se preso a algo fixo)."
+            ],
+            [
+              "Amarrado",
+              "Indefeso, imóvel e prejudicado."
+            ],
+            [
+              "Surpreso",
+              "Atordoado e vulnerável."
+            ],
+            [
+              "Cego",
+              "Impedido, visualmente desatento e vulnerável; tudo tem camuflagem total contra ele."
+            ],
+            [
+              "Paralisado",
+              "Indefeso, imóvel e fisicamente atordoado; ainda percebe o que acontece."
+            ],
+            [
+              "Incapacitado",
+              "Indefeso, atordoado e desatento; normalmente caído."
+            ],
+            [
+              "Moribundo",
+              "Incapacitado; Fortitude CD 15 na hora e a cada rodada: dois graus de sucesso estabilizam, três graus de falha somados matam."
+            ]
+          ]
+        },
+        {
+          "tipo": "gerado",
+          "fonte": "recuperacao"
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Tratamento (só treinado; sem medpac, –5)",
+          "colunas": [
+            "Tarefa",
+            "CD",
+            "Efeito"
+          ],
+          "linhas": [
+            [
+              "Diagnosticar (1 minuto)",
+              "10",
+              "+2 nos testes seguintes de Tratamento."
+            ],
+            [
+              "Estabilizar (padrão)",
+              "15",
+              "Estanca o sangramento de um moribundo."
+            ],
+            [
+              "Reviver (padrão)",
+              "15",
+              "Remove tonto ou atordoado; não remove ferimentos."
+            ],
+            [
+              "Longo prazo (no descanso)",
+              "15",
+              "Reduz a recuperação em 1 graduação de tempo."
+            ],
+            [
+              "Doença ou veneno",
+              "15",
+              "+2 no salvamento do paciente (+5 com três graus de sucesso)."
+            ],
+            [
+              "Tanque de bacta",
+              "—",
+              "Recupera 1 condição de dano por hora (300 cr por hora, Saga)."
+            ],
+            [
+              "Consertar um dróide",
+              "20",
+              "Tecnologia com kit de ferramentas; mesmas condições de uma nave (aba Naves)."
+            ]
+          ],
+          "nota": "Tratar a si mesmo: só diagnosticar, longo prazo e doenças ou venenos, com –5."
+        }
+      ]
+    },
+    {
+      "id": "forca",
+      "nome": "A Força e o Lado Sombrio",
+      "blocos": [
+        {
+          "tipo": "lista",
+          "titulo": "O arranjo A Força [Casa]",
+          "itens": [
+            "**Um poder por vez:** os poderes da Força formam um arranjo. O mais caro paga o custo cheio e cada outro custa **1 PP**. Trocar o poder ativo é ação livre, uma vez por turno.",
+            "**Sempre ligados:** Sentir o perigo e Sentir a Força ficam fora do arranjo.",
+            "**Teto:** no máximo 35% do orçamento do personagem em poderes.",
+            "**Pontos de Força do Saga = Pontos heroicos:** gastar um para melhorar um teste, evitar a morte ou fazer penitência."
+          ]
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Poderes da Força",
+          "colunas": [
+            "Poder",
+            "Efeito no M&M",
+            "Descrição"
+          ],
+          "linhas": [
+            [
+              "Sentir o perigo",
+              "Sentidos 1 (Sentido de Perigo)",
+              "A Força avisa do perigo um instante antes: não é pego de surpresa com facilidade."
+            ],
+            [
+              "Sentir a Força",
+              "Sentidos 1 (consciência da Força)",
+              "Percebe perturbações na Força e a presença de outros sensitivos por perto."
+            ],
+            [
+              "Mover Objeto",
+              "Mover Objetos",
+              "Ergue e arremessa objetos e pessoas com a mente."
+            ],
+            [
+              "Empurrão da Força",
+              "Dano à Distância (cinético)",
+              "Uma onda invisível que arremessa o alvo para longe."
+            ],
+            [
+              "Pancada da Força",
+              "Dano em Área Explosão (cinético)",
+              "Derruba todos à volta com um golpe da Força."
+            ],
+            [
+              "Desarme da Força",
+              "Mover Objetos (para desarmar)",
+              "Arranca a arma da mão do inimigo e a puxa para si."
+            ],
+            [
+              "Atordoamento da Força",
+              "Aflição à Distância (Fortitude; tonto, atordoado, incapacitado)",
+              "Sobrecarrega os sentidos do alvo até ele cair."
+            ],
+            [
+              "Truque Mental",
+              "Aflição à Percepção (Vontade; tonto, compelido, controlado)",
+              "\"Estes não são os dróides que você procura.\" Planta uma ideia na mente de quem tem vontade fraca."
+            ],
+            [
+              "Negar Energia",
+              "Deflexão, limitada a armas de energia",
+              "Absorve com a mão um disparo de blaster ou o golpe de um sabre de luz."
+            ],
+            [
+              "Defletir disparos",
+              "Deflexão, Redirecionar, limitada a disparos (exige o sabre de luz)",
+              "Apara os tiros de blaster com o sabre de luz e os devolve ao atirador."
+            ],
+            [
+              "Repreender",
+              "Nulificar (Força), Amplo, Reação, limitado a si",
+              "Absorve um poder da Força usado contra si, e pode devolvê-lo ao criador."
+            ],
+            [
+              "Romper a Força",
+              "Nulificar (poderes da Força)",
+              "Bloqueia o acesso de outro usuário à Força."
+            ],
+            [
+              "Transferência Vital",
+              "Cura",
+              "Usa a própria energia vital para fechar os ferimentos de outro ser vivo."
+            ],
+            [
+              "Arremeter",
+              "Velocidade 2",
+              "A Força impulsiona saltos enormes e corridas rápidas."
+            ],
+            [
+              "Ver à Distância",
+              "Sentido Remoto (visual)",
+              "Uma visão vaga e momentânea do que acontece com alguém longe dali."
+            ]
+          ]
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Poderes do Lado Sombrio",
+          "colunas": [
+            "Poder",
+            "Efeito no M&M",
+            "Descrição"
+          ],
+          "linhas": [
+            [
+              "Relâmpago da Força",
+              "Dano à Distância (elétrico)",
+              "Arcos de energia sombria saem das mãos e fritam o alvo."
+            ],
+            [
+              "Aperto da Força",
+              "Aflição Progressiva à Distância (Fortitude; fatigado, exausto, incapacitado)",
+              "Esmaga a garganta do alvo à distância."
+            ],
+            [
+              "Fúria Sombria",
+              "Aumento de Força, Dissipação",
+              "O ódio corre pelas veias e dá força sobre-humana."
+            ]
+          ],
+          "nota": "Usar qualquer um deles sobe a Pontuação do Lado Sombrio em 1, sempre."
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Pontuação do Lado Sombrio (Saga, cap. 6)",
+          "colunas": [
+            "Pontuação",
+            "Estado",
+            "Efeito"
+          ],
+          "linhas": [
+            [
+              "0",
+              "Na luz",
+              "Nenhum."
+            ],
+            [
+              "1 ou mais",
+              "Manchado",
+              "Ainda pode voltar pela penitência. O Mestre pode usar a tentação como complicação (e dar o ponto heroico)."
+            ],
+            [
+              "Igual ao limite",
+              "Sombrio",
+              "Perdido no lado sombrio: vira personagem do Mestre, a menos que a mesa aceite um anti-herói. Só volta com heroísmo dramático."
+            ]
+          ],
+          "nota": "**Limite [Casa]:** 10 + 2 × Prontidão (no Saga, o valor de Sabedoria). Começa em 0."
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Transgressões",
+          "colunas": [
+            "Gravidade",
+            "Ato",
+            "Pontuação"
+          ],
+          "linhas": [
+            [
+              "Maior",
+              "Ato maligno óbvio: matar ou ferir quem não fez nada errado ou quem busca redenção",
+              "+1"
+            ],
+            [
+              "Maior",
+              "Usar um poder do Lado Sombrio",
+              "+1"
+            ],
+            [
+              "Maior",
+              "Usar a Força com medo, raiva, ódio, inveja ou vingança (quando o jogador declara)",
+              "+1"
+            ],
+            [
+              "Moderada",
+              "Usar a Força para causar dano indevido a seres vivos",
+              "+1, se o Mestre decidir"
+            ],
+            [
+              "Moderada",
+              "Ato questionavelmente maligno (matar um inimigo rendido e indefeso)",
+              "+1, se o Mestre decidir"
+            ],
+            [
+              "Menor",
+              "Ato duvidosamente maligno; só conta se virar um hábito",
+              "normalmente nada"
+            ]
+          ]
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Voltando para a luz",
+          "itens": [
+            "**Penitência:** gastar 1 ponto heroico (meditação e reflexão, entre aventuras) baixa a Pontuação em 1. Não funciona para quem já está Sombrio.",
+            "**Heroísmo dramático:** um ato heroico, altruísta e de grande custo pessoal, sem usar o lado sombrio, baixa a Pontuação em 1. Para quem está Sombrio, é o único caminho: a Pontuação cai para 1 e ele perde todos os pontos heroicos.",
+            "**Campanha:** o Mestre decide se a Pontuação sobe só com as transgressões maiores ou também com as menores."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "naves",
+      "nome": "Naves",
+      "blocos": [
+        {
+          "tipo": "tabela",
+          "titulo": "Caças e transportes",
+          "colunas": [
+            "Nave",
+            "Tamanho",
+            "Velocidade",
+            "Defesa",
+            "Resistência",
+            "Armas",
+            "Preço"
+          ],
+          "linhas": [
+            [
+              "Airspeeder Modificado T-47 Incom",
+              "Enorme",
+              "ar 8, espaço 14",
+              "7",
+              "9",
+              "Canhão laser duplo: Dano 7, Multiataque; Canhão blaster: Dano 6, Multiataque",
+              "—"
+            ],
+            [
+              "Nave de Apoio LAAT/i",
+              "Colossal",
+              "ar 7, espaço 13",
+              "2",
+              "15 (1 de escudos)",
+              "Lança mísseis condutor de massa: Dano 10, Área (Explosão); Lança foguetes: Dano 9, Área (Explosão); Canhões laser anti pessoais: Dano 7, Multiataque; Laser de raio composto: Dano 6",
+              "65.000 cr"
+            ],
+            [
+              "Caça Estelar X-wing T-65B Incom",
+              "Descomunal",
+              "ar 8, espaço 14",
+              "6",
+              "12 (1 de escudos)",
+              "Canhões laser: Dano 10, Multiataque; Torpedos de próton: Dano 11, Área (Explosão)",
+              "150.000 cr"
+            ],
+            [
+              "Caça Estelar Y-wing Koensayr",
+              "Descomunal",
+              "ar 8, espaço 14",
+              "5",
+              "13 (2 de escudos)",
+              "Canhões laser: Dano 9; Canhões de íon: Dano 9, íon; Torpedos de próton: Dano 11, Área (Explosão)",
+              "135.000 cr"
+            ],
+            [
+              "Caça TIE",
+              "Descomunal",
+              "ar 8, espaço 15",
+              "4",
+              "11",
+              "Canhões laser: Dano 9, Multiataque",
+              "60.000 cr"
+            ],
+            [
+              "Interceptador TIE",
+              "Enorme",
+              "ar 8, espaço 15",
+              "8",
+              "9",
+              "Canhões laser: Dano 10",
+              "120.000 cr"
+            ],
+            [
+              "Interceptador Actis Eta-2",
+              "Enorme",
+              "ar 9, espaço 16",
+              "8",
+              "9",
+              "Canhões laser: Dano 9, Multiataque; Canhões de íon: Dano 9, Multiataque, íon",
+              "—"
+            ],
+            [
+              "Caça Estelar ARC-170",
+              "Enorme",
+              "ar 8, espaço 14",
+              "7",
+              "11 (2 de escudos)",
+              "Canhões laser pesados: Dano 10, Multiataque; Torpedos de próton: Dano 11, Área (Explosão); Canhões laser: Dano 9, Multiataque",
+              "155.000 cr"
+            ],
+            [
+              "Caça Estelar Dróide \"Abutre\"",
+              "Enorme",
+              "ar 8, espaço 14",
+              "6",
+              "9",
+              "Canhões laser: Dano 9, Multiataque; Mísseis de concussão: Dano 11, Área (Explosão)",
+              "19.000 cr"
+            ],
+            [
+              "Tri-Caça Dróide",
+              "Enorme",
+              "ar 8, espaço 14",
+              "7",
+              "9",
+              "Canhões laser: Dano 9, Multiataque; Canhões laser leves: Dano 8, Multiataque; Mísseis de concussão: Dano 11, Área (Explosão)",
+              "40.000 cr"
+            ],
+            [
+              "Transportador YT-1300 Corelliano",
+              "Colossal",
+              "ar 8, espaço 12",
+              "2",
+              "14",
+              "Canhão laser: Dano 9",
+              "100.000 cr"
+            ]
+          ],
+          "nota": "Todas as armas de nave são À Distância; íon só afeta máquinas. Velocidade no espaço = 10 + o deslocamento em escala de nave do Saga; na atmosfera, pela velocidade máxima em km/h. Hiperpropulsor: Movimento 2 (Viagem Espacial 2) [Casa]."
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Naves capitais",
+          "colunas": [
+            "Nave",
+            "Tamanho",
+            "Velocidade",
+            "Defesa",
+            "Resistência",
+            "Armas",
+            "Preço"
+          ],
+          "linhas": [
+            [
+              "Corveta Corelliana",
+              "Incrível",
+              "espaço 13",
+              "1",
+              "20 (4 de escudos)",
+              "Bateria de turbolaser (4 artilheiros): Dano 12",
+              "3.500.000 cr"
+            ],
+            [
+              "Destróier Estelar classe-Imperial I",
+              "Incrível",
+              "espaço 13",
+              "2",
+              "21 (4 de escudos), Impenetrável",
+              "Bateria de turbolaser (6 artilheiros): Dano 12; Bateria de canhão de íon (6 artilheiros): Dano 11, íon; Bateria de laser point-defense (4 artilheiros): Dano 7",
+              "—"
+            ]
+          ],
+          "nota": "Escala de nave capital: armas de caças e de personagens não a ferem, a não ser num ponto fraco, e as armas dela miram caças com –5."
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Veículos terrestres e speeders",
+          "colunas": [
+            "Nave",
+            "Tamanho",
+            "Velocidade",
+            "Defesa",
+            "Resistência",
+            "Armas",
+            "Preço"
+          ],
+          "linhas": [
+            [
+              "Transporte Blindado de Todos os Terrenos (AT-AT)",
+              "Colossal",
+              "chão 4",
+              "3",
+              "15, Impenetrável",
+              "Canhões de laser pesados: Dano 10, Área (Explosão); Canhões blaster: Dano 8, Multiataque",
+              "—"
+            ],
+            [
+              "Transporte de Exploração de Todos os Terrenos (AT-ST)",
+              "Enorme",
+              "chão 5",
+              "6",
+              "9",
+              "Canhões blaster gêmeos: Dano 9; Canhão blaster leve gêmeo: Dano 8, Multiataque; Lança-granadas: Dano 6, Área (Explosão)",
+              "—"
+            ],
+            [
+              "Landspeeder X-34 SoroSuub",
+              "Grande",
+              "chão 6",
+              "8",
+              "6",
+              "—",
+              "10.550 cr"
+            ],
+            [
+              "Moto Speeder 74-Z Aratech",
+              "Grande",
+              "chão 7",
+              "9",
+              "6",
+              "Canhão laser: Dano 7, Multiataque",
+              "6.750 cr"
+            ],
+            [
+              "AAT-1",
+              "Enorme",
+              "chão 4",
+              "7",
+              "10",
+              "Canhão laser pesado: Dano 10, Área (Explosão); Canhões blaster leves: Dano 7; Canhões blaster de repetição: Dano 8, Multiataque; Lança míssil: Dano 7, Área (Explosão)",
+              "—"
+            ]
+          ]
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Testes de manobra (Veículos)",
+          "colunas": [
+            "Manobra",
+            "CD"
+          ],
+          "linhas": [
+            [
+              "Trivial",
+              "5"
+            ],
+            [
+              "Fácil",
+              "10"
+            ],
+            [
+              "Moderada",
+              "15"
+            ],
+            [
+              "Difícil",
+              "20"
+            ],
+            [
+              "Desafiadora",
+              "25"
+            ],
+            [
+              "Extrema",
+              "30"
+            ]
+          ],
+          "nota": "O piloto só faz teste de Veículos quando tenta algo arriscado. Falhar por menos de 5 perde a ação; falhar por 5 ou mais deixa a nave descontrolada. Em velocidade máxima, some à CD a graduação de Velocidade usada (+2 em ritmo acelerado, +3 em ritmo total). O piloto pode voar mais devagar para pagar menos."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Combate de naves (Mecha & Mangá, adaptado)",
+          "itens": [
+            "**Pilotagem:** O piloto usa a perícia Veículos para manobrar e Combate à Distância: Armas de Nave para atirar com as armas da nave. A Defesa da nave substitui a Esquiva do piloto contra ataques à nave.",
+            "**Manobra Superior:** Ação de movimento: teste de Veículos resistido pelo do piloto inimigo. Quem vence escolhe +2 no próximo ataque, +1 no Dano do próximo ataque ou +2 na Defesa até o seu próximo turno, só contra aquele inimigo.",
+            "**Evitar colisão:** Reação: teste de Veículos resistido por quem tenta abalroar; contra um obstáculo, CD 5 (menor que a nave) a 20 (duas categorias maior), mais o modificador de alta velocidade.",
+            "**Escapar da mira:** Ação livre: teste de Veículos resistido pela Percepção ou Tecnologia de quem travou a mira na nave.",
+            "**Espaço:** No espaço não há em cima nem embaixo. Com teste de Veículos CD 15 a nave ganha a vantagem Ação em Movimento naquele turno (sem teste, se o piloto já a tem).",
+            "**Esforço extra da nave:** Teste de Veículos CD 15 para usar esforço extra numa arma ou sistema. Depois disso a nave fica fatigada (superaquecida).",
+            "**Descontrolada:** A nave segue na mesma direção, na metade da velocidade, fica vulnerável e não evita colisões. O piloto recupera o controle com uma reação: Veículos CD 15.",
+            "**Escudos:** Os escudos são Proteção Sustentada: o piloto ou um tripulante pode redirecionar energia (ação de movimento) e um ataque de íon ou um crítico em Sistema pode desligá-los."
+          ]
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Acerto crítico numa nave (1d20)",
+          "colunas": [
+            "d20",
+            "Parte",
+            "Efeito"
+          ],
+          "linhas": [
+            [
+              "1–3",
+              "Motores",
+              "–4 nos testes de Veículos até o conserto."
+            ],
+            [
+              "4–6",
+              "Armas",
+              "Uma arma (escolha aleatória) para de funcionar."
+            ],
+            [
+              "7–10",
+              "Casco",
+              "Nave atordoada por uma rodada, depois tonta."
+            ],
+            [
+              "11–12",
+              "Sensores",
+              "–4 em Percepção e Tecnologia com os sensores."
+            ],
+            [
+              "13–15",
+              "Sistema (o Mestre escolhe)",
+              "Escudos, hiperpropulsor ou suporte de vida desligam."
+            ],
+            [
+              "16–18",
+              "Sistema (o atacante escolhe)",
+              "Como acima, à escolha de quem acertou."
+            ],
+            [
+              "19–20",
+              "Cabine",
+              "O piloto sofre a mesma condição de dano que a nave."
+            ]
+          ],
+          "nota": "Num acerto crítico contra uma nave, o atacante escolhe +5 no Dano ou dano normal e desabilitar uma parte (role 1d20). Tiro mirado numa parte: Defesa da nave +5 (+10 na cabine)."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Dano, conserto e hiperespaço",
+          "itens": [
+            "**Ferida:** Arranhões e amassados; –1 em testes de Resistência como num personagem.",
+            "**Desabilitada:** A nave desliga os sistemas. Ações simples pedem Veículos CD 10; ações de esforço, CD 20. Falhar deixa a nave fatigada ou exausta.",
+            "**Destruída (moribunda):** A nave quebra e não funciona até ser consertada. Se sofrer qualquer dano nessa condição, é destruída de vez.",
+            "**Conserto:** Tecnologia CD 20. Ferida: 1 hora por condição; desabilitada: 1 dia; destruída: 1 semana. Conserto improvisado durante o combate: ação completa, Tecnologia CD 10 + condições de ferida, e as condições voltam no fim do encontro.",
+            "**Hiperespaço:** Saltar para o hiperespaço pede um curso: Tecnologia ou Especialidade: Astronavegação CD 15 com o computador de navegação ou um dróide astromecânico (CD 25 sem). O tempo de viagem depende da classe do hiperpropulsor (×1 é o dobro da velocidade de ×2) e fica a critério do Mestre."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "viagem",
+      "nome": "Viagem",
+      "blocos": [
+        {
+          "tipo": "gerado",
+          "fonte": "tempo_de_viagem"
+        },
+        {
+          "tipo": "gerado",
+          "fonte": "montarias"
+        },
+        {
+          "tipo": "gerado",
+          "fonte": "carga"
+        },
+        {
+          "tipo": "gerado",
+          "fonte": "queda"
+        },
+        {
+          "tipo": "gerado",
+          "fonte": "medidas"
+        }
+      ]
+    },
+    {
+      "id": "galaxia",
+      "nome": "Galáxia e créditos",
+      "blocos": [
+        {
+          "tipo": "tabela",
+          "titulo": "Objetos restritos (Saga, Tabela 8-2)",
+          "colunas": [
+            "Restrição",
+            "Licença",
+            "Mercado negro",
+            "CD",
+            "Tempo"
+          ],
+          "linhas": [
+            [
+              "Licenciada",
+              "5% do preço",
+              "preço × 2",
+              "10",
+              "1 dia"
+            ],
+            [
+              "Restrita",
+              "10% do preço",
+              "preço × 3",
+              "15",
+              "2 dias"
+            ],
+            [
+              "Militar",
+              "20% do preço",
+              "preço × 4",
+              "20",
+              "5 dias"
+            ],
+            [
+              "Ilegal",
+              "50% do preço",
+              "preço × 5",
+              "25",
+              "10 dias"
+            ]
+          ],
+          "nota": "Licença: Especialidade: Política (burocracia) contra a CD. Suborno: Persuasão; identidade falsa: Enganação (falhar por 5 ou mais alerta as autoridades). Achar um vendedor no mercado negro: Investigação contra a mesma CD."
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Serviços e despesas (Saga, Tabela 8-9)",
+          "colunas": [
+            "Serviço",
+            "Opção",
+            "Preço"
+          ],
+          "linhas": [
+            [
+              "Jantar (por refeição)",
+              "Luxuoso",
+              "150 cr"
+            ],
+            [
+              "Jantar (por refeição)",
+              "Alta classe",
+              "50 cr"
+            ],
+            [
+              "Jantar (por refeição)",
+              "Médio",
+              "10 cr"
+            ],
+            [
+              "Jantar (por refeição)",
+              "No orçamento",
+              "2 cr"
+            ],
+            [
+              "Alojamento (por dia)",
+              "Luxuoso",
+              "200 cr"
+            ],
+            [
+              "Alojamento (por dia)",
+              "Alta classe",
+              "100 cr"
+            ],
+            [
+              "Alojamento (por dia)",
+              "Médio",
+              "50 cr"
+            ],
+            [
+              "Alojamento (por dia)",
+              "No orçamento",
+              "20 cr"
+            ],
+            [
+              "Cuidados médicos",
+              "Tratamento em tanque de bacta (por hora)",
+              "300 cr"
+            ],
+            [
+              "Cuidados médicos",
+              "Tratamento à longo prazo (por dia)",
+              "300 cr"
+            ],
+            [
+              "Cuidados médicos",
+              "Tratamento por Medpac",
+              "300 cr"
+            ],
+            [
+              "Cuidados médicos",
+              "Cirurgia (por hora)",
+              "500 cr"
+            ],
+            [
+              "Cuidados médicos",
+              "Tratar doença (por dia)",
+              "500 cr"
+            ],
+            [
+              "Cuidados médicos",
+              "Tratar venenos (por hora)",
+              "100 cr"
+            ],
+            [
+              "Cuidados médicos",
+              "Tratar radiação (por dia)",
+              "1.000 cr"
+            ],
+            [
+              "Transporte",
+              "Táxi local",
+              "10 cr"
+            ],
+            [
+              "Transporte",
+              "Passagem de terceira classe (por até 5 dias)",
+              "500 cr"
+            ],
+            [
+              "Transporte",
+              "Passagem de segunda classe (por até 5 dias)",
+              "1.000 cr"
+            ],
+            [
+              "Transporte",
+              "Passagem de primeira classe (por até 5 dias)",
+              "2.000 cr"
+            ],
+            [
+              "Transporte",
+              "Passagem luxuosa (por até 5 dias)",
+              "5.000 cr"
+            ],
+            [
+              "Transporte",
+              "Transporte espacial fretado (por até 5 dias)",
+              "10.000 cr"
+            ],
+            [
+              "Manutenção (por mês)",
+              "Luxuoso",
+              "10.000 cr"
+            ],
+            [
+              "Manutenção (por mês)",
+              "Rico",
+              "5.000 cr"
+            ],
+            [
+              "Manutenção (por mês)",
+              "Confortável",
+              "2.000 cr"
+            ],
+            [
+              "Manutenção (por mês)",
+              "Médio",
+              "1.000 cr"
+            ],
+            [
+              "Manutenção (por mês)",
+              "Esforçado",
+              "500 cr"
+            ],
+            [
+              "Manutenção (por mês)",
+              "Empobrecido",
+              "200 cr"
+            ],
+            [
+              "Manutenção (por mês)",
+              "Auto-suficiente",
+              "100 cr"
+            ],
+            [
+              "Aluguel de veículos (por dia)",
+              "Moto Speeder",
+              "20 cr"
+            ],
+            [
+              "Aluguel de veículos (por dia)",
+              "Landspeeder médio",
+              "50 cr"
+            ],
+            [
+              "Aluguel de veículos (por dia)",
+              "Landspeeder luxuoso",
+              "100 cr"
+            ],
+            [
+              "Aluguel de veículos (por dia)",
+              "Airspeeder",
+              "500 cr"
+            ],
+            [
+              "Aluguel de veículos (por dia)",
+              "Ônibus interplanetário",
+              "1.000 cr"
+            ],
+            [
+              "Aluguel de veículos (por dia)",
+              "Ônibus interestelar",
+              "2.000 cr"
+            ]
+          ]
+        },
+        {
+          "tipo": "lista",
+          "titulo": "A Era da Rebelião",
+          "itens": [
+            "**O Império** governa pelo medo: stormtroopers nos portos, oficiais em cada mundo e a frota de Destróieres Estelares. Os Jedi foram caçados quase até o fim.",
+            "**A Aliança Rebelde** luta escondida, com pouca gente, naves velhas e muita coragem.",
+            "**O submundo:** Hutts, sindicatos do crime e caçadores de recompensas lucram com os dois lados.",
+            "**Mundos:** Coruscant (capital imperial), Tatooine e o Anel Exterior (sem lei), Hoth, Endor, Bespin."
+          ]
+        }
+      ]
+    }
+  ]
+}

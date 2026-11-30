@@ -119,7 +119,8 @@ Convertido do *Star Wars Roleplaying Game: Edição Saga* (d20). O livro foi ext
 - **Equipamento:** armas, armaduras e itens do Saga com os preços em créditos. O Dano segue a média dos dados (3d6 → 4, 3d8 → 5, 3d10 → 6, 3d12 → 7). O sabre de luz do Jedi vem do Mestre e é pago só em parte. Speeders entram como veículos.
 - **Naves** (`naves.json`, gerado por `ferramentas/criar_star_wars_naves.py`): os 18 veículos e naves do Saga convertidos para fichas de veículo do livro básico, mais as regras de combate de naves do *Mecha & Mangá* com os nomes da 3e.
 - **NPCs:** stormtrooper, oficial imperial, soldado rebelde, capanga do submundo, caçador de recompensas e agente do lado sombrio, mais 6 módulos.
-- **Ainda não tem:** Escudo do Mestre (que vai mostrar a tabela de naves), bestiário (dróides como Construto) e livros (veja `PENDENCIAS.md`).
+- **Escudo do Mestre** (`dados/escudo/star_wars.json`, gerado por `ferramentas/criar_star_wars_escudo.py`): 8 abas, letalidade padrão Equilibrada. Inclui as tabelas de armas e de naves, lidas do `equipment.json` e do `naves.json`, e a aba **A Força e o Lado Sombrio**, com os poderes, a Pontuação do Lado Sombrio do Saga (limite 10 + 2 × Prontidão), as transgressões e a penitência. A aba Galáxia traz os objetos restritos e os serviços do Saga.
+- **Ainda não tem:** bestiário (dróides como Construto) e livros (veja `PENDENCIAS.md`).
 
 ### Cyberpunk
 
@@ -176,7 +177,7 @@ A fantasia tem ainda o **Livro das Classes e Subclasses** (`dados/livros/fantasi
 
 ## Escudo do Mestre
 
-A aba **Escudo do Mestre** mostra as tabelas de mesa do gênero (testes, combate, condições, perigos, objetos e as do gênero, como Sanidade no Cthulhu e NET no cyberpunk), com botões para imprimir e baixar em PDF (uma página por aba) e em planilha. Existe para fantasia, faroeste, Cthulhu e cyberpunk; um gênero ganha a aba quando tem `dados/escudo/<gênero>.json`.
+A aba **Escudo do Mestre** mostra as tabelas de mesa do gênero (testes, combate, condições, perigos, objetos e as do gênero, como Sanidade no Cthulhu e NET no cyberpunk), com botões para imprimir e baixar em PDF (uma página por aba) e em planilha. Existe para fantasia, faroeste, Cthulhu, cyberpunk, Escola de Magia e Star Wars; um gênero ganha a aba quando tem `dados/escudo/<gênero>.json`.
 
 - **Letalidade:** um seletor na aba escolhe **Heroica** (livro básico: o 4º grau só incapacita), **Equilibrada** [Casa] (tiros deixam o –1 de ferido até a cura, mas só morre quem já está caído e é atingido de novo) ou **Mortal** (dano letal do Guia do Mestre: o 4º grau deixa moribundo). Mudam as tabelas de Dano, Aflição (o 4º grau [Casa] só no Mortal) e Moribundo e recuperação; a ficha não muda. A escolha vale para o PDF e a planilha (`/escudo/<gênero>.pdf?letalidade=heroica`). Padrão: Mortal no faroeste, Equilibrada nos outros (`"letalidade"` no JSON do escudo, com o que muda por gênero: quais ataques são letais, velocidade de cura, lesões críticas).
 - Blocos `{"tipo": "gerado"}` (queda, tempo de viagem, montarias, carga e a Tabela de Medidas) são calculados por `nucleo/escudo.py` a partir dos dados, para baterem com o gerador.

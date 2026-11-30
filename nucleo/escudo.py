@@ -32,12 +32,13 @@ MEIOS_DE_VIAGEM_POR_GENERO = {
                   ("Carro esportivo ou AV-4", 6), ("Superbike ou supercarro", 7)],
     "escola_de_magia": [("A pé", None), ("Vassoura escolar", "vassoura_escolar"),
                         ("Vassoura de passeio", "vassoura_passeio"), ("Vassoura de corrida", "vassoura_corrida")],
+    "star_wars": [("A pé", None), ("Landspeeder X-34", "landspeeder_x34"), ("Moto speeder 74-Z", "moto_speeder_74z")],
 }
 KM_POR_DIA_EM_RITMO_NORMAL = 38
 KM_POR_HORA_EM_RITMO_NORMAL = 5
 ALTURAS_DE_QUEDA = [2, 4, 8, 15, 30, 60, 120, 250, 500]
 FORCAS_DA_CARGA = range(-1, 6)
-CATEGORIAS_DE_MONTARIA = {"Montaria", "Veículos", "Transporte", "Vassouras"}
+CATEGORIAS_DE_MONTARIA = {"Montaria", "Veículos", "Veículo", "Transporte", "Vassouras"}
 # Notas que mudam com o gênero (sem cavalos nem sela nos anos 1920).
 NOTA_DO_TEMPO_DE_VIAGEM = {
     "cthulhu": "Tempo = distância – velocidade. A velocidade máxima não se sustenta: para viagens longas de "
@@ -46,14 +47,18 @@ NOTA_DO_TEMPO_DE_VIAGEM = {
                  "estradas da Zona de Combate, o mestre decide se dá para andar na velocidade máxima.",
     "escola_de_magia": "Tempo = distância – velocidade. Em vassouras, o vento, a chuva e a altitude podem impor "
                        "testes de Veículos (Voo); Aresto Momentum anula dano de queda.",
+    "star_wars": "Tempo = distância – velocidade. Entre planetas, use o hiperpropulsor (aba Naves); speeders não "
+                 "sustentam a velocidade máxima em cânions, florestas ou cidades.",
 }
 NOTA_DAS_MONTARIAS = {
     "cthulhu": "O porta-malas e o banco de trás levam a bagagem, que não conta na carga de quem dirige.",
     "escola_de_magia": "A vassoura carrega o bruxo e sua mochila escolar; carga pesada reduz a manobrabilidade em voo.",
+    "star_wars": "Speeders pessoais. As naves e os veículos militares estão na aba Naves.",
 }
-TITULO_DAS_MONTARIAS = {"cthulhu": "Veículos", "escola_de_magia": "Vassouras"}
+TITULO_DAS_MONTARIAS = {"cthulhu": "Veículos", "escola_de_magia": "Vassouras", "star_wars": "Veículos"}
 LOCAL_DA_QUEDA = {"cthulhu": "de um prédio urbano", "faroeste": "do saloon",
-                  "cyberpunk": "do bloco de contêineres", "escola_de_magia": "da torre de astronomia"}
+                  "cyberpunk": "do bloco de contêineres", "escola_de_magia": "da torre de astronomia",
+                  "star_wars": "da cantina do porto espacial"}
 
 
 def generos_com_escudo():
