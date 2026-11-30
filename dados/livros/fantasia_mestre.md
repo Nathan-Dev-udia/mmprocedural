@@ -928,13 +928,13 @@ Muitas ameaças da fantasia medieval não causam apenas dano físico direto, mas
 | **1º Grau** | **1 a 5 pontos abaixo da CD** | **Leve:** *Tonto* **OU** *Impedido* **OU** *Prejudicado* **OU** *Vulnerável* **OU** *Fatigado* | O veneno/efeito começa a pesar. O alvo sofre um incômodo inicial (ex: perde metade do movimento ou sofre -2 nos testes). |
 | **2º Grau** | **6 a 10 pontos abaixo da CD** | **Moderada:** *Atordoado* **OU** *Imóvel* **OU** *Desabilitado* **OU** *Exausto* **OU** *Caído* | O efeito trava o monstro/personagem! Ele fica sem agir, preso ao chão ou com **-5 em todos os testes**. |
 | **3º Grau** | **11 a 15 pontos abaixo da CD** | **Grave:** *Incapacitado* **OU** *Paralisado* **OU** *Adormecido* **OU** *Transformado* **OU** *Controlado* | O alvo cai indefeso, entra em rigidez total de paralisia, desmaia ou é dominado. |
-| **4º Grau** | **16 ou mais pontos abaixo da CD** | **Crítica / Colapso:** *Incapacitado + Coma / Toxidade Extrema / Mutação Definitiva* | O corpo ou mente do alvo entra em colapso total (ex: veneno mortal que exige estabilização para não matar). |
+| **4º Grau** *(só na letalidade Mortal, seção 10.9)* | **16 ou mais pontos abaixo da CD** | **Crítica / Colapso:** *Incapacitado + Coma / Toxidade Extrema / Mutação Definitiva* | O corpo ou mente do alvo entra em colapso total (ex: veneno mortal que exige estabilização para não matar). |
 
 ### 10.2 Dano Padrão ou Letal? [Básico + Guia do Mestre]
 
 O M&M foi feito para super-heróis: por padrão, quem cai está nocauteado, e morrer exige ser moribundo e falhar de novo. Isso combina com fantasia heroica, em que o vilão "deixa o herói para morrer" e ele acorda na cela.
 
-Para uma campanha **"pé no chão"** (NP 5, masmorras perigosas, estilo Witcher ou D&D brutal), use a regra de **Dano Letal** do Guia do Mestre para lâminas, flechas, garras e magias de dano (contra CD 15 + Dano):
+Para uma campanha **"pé no chão"** (NP 5, masmorras perigosas, estilo Witcher ou D&D brutal), use a regra de **Dano Letal** do Guia do Mestre para lâminas, flechas, garras e magias de dano (contra CD 15 + Dano). Esta tabela é o nível **Mortal**; o padrão do gerador é a **Equilibrada**, mais branda, e a **Heroica** é o livro básico puro (os três estão na seção 10.9):
 
 | **Grau de Falha** | **Margem no d20** | **Condição Aplicada** | **O que acontece na prática?** |
 | --- | --- | --- | --- |
@@ -974,7 +974,7 @@ Outra pessoa pode estabilizá-lo com **Tratamento CD 15** (ação padrão, com k
 
 **Regra do livro:** o personagem recupera **uma condição de dano por minuto** de descanso, da pior para a melhor. Fatigado e exausto somem com uma hora de descanso. É rápido, como os descansos curtos do D&D com muitos dados de vida.
 
-**Para a fantasia "pé no chão" [Casa]:** use a escala do D&D:
+**Para a fantasia "pé no chão" [Casa]:** use a escala do D&D (é a recuperação do nível **Equilibrada**, seção 10.9):
 
 - **Descanso curto (1 hora):** remove tonto, atordoado, fatigado e **uma** condição de dano ou um –1 na Resistência.
 - **Descanso longo (8 horas, uma vez por dia):** remove todas as condições de dano, menos as lesões duradouras, e um passo de fadiga por fome ou sede (se houver comida e água).
@@ -1004,6 +1004,67 @@ Tratamento é baseada em Intelecto, só pode ser usada treinada e **exige ferram
 ### 10.8 Morte e ressurreição [Casa]
 
 O efeito Cura tem um extra, **Ressurreição**, que traz de volta quem morreu há pouco tempo. Na fantasia, trate a ressurreição como **ritual** (seção 7.6) de custo alto, com componentes caros (o diamante do Livro do Jogador) e um preço na história: o deus pede um serviço, a alma volta marcada, o morto ganha uma complicação nova. Mortes de personagens devem pesar; se a ressurreição for fácil, o dano letal perde o sentido.
+
+### 10.9 Níveis de letalidade [Básico + Guia do Mestre + Casa]
+
+Quão fácil é morrer é uma escolha da mesa, não da ficha: o personagem é o mesmo nos três níveis. O que muda são a **tabela de Dano**, a **Aflição** (o 4º grau), o **moribundo** e a **recuperação**. O **Escudo do Mestre** do site tem um seletor de letalidade (Heroica, Equilibrada ou Mortal) que troca essas tabelas na tela, no PDF e na planilha. Sem escolha, o padrão da fantasia é **Equilibrada**.
+
+| | **Heroica** | **Equilibrada** (padrão) | **Mortal** |
+|----|----|----|----|
+| **Origem** | Livro básico, sem mudanças | [Casa] | Dano Letal do Guia do Mestre |
+| **Ideia** | Ninguém morre de um golpe só; o vilão deixa o herói para morrer e ele acorda na cela. | Lâminas e garras deixam marca, mas só morre quem já está caído e é atingido de novo. | O 4º grau já deixa moribundo; ferimento grave pode ser o fim. |
+| **Dano padrão** (socos e golpes sem arma) | Tabela do livro básico para todos os ataques | Tabela do livro básico | Tabela do livro básico |
+| **Dano letal** (lâminas, flechas, garras e magias de dano) | Igual ao padrão | Ferido; o –1 não some sozinho | Ferido, com 3º grau desabilitado e 4º grau moribundo |
+| **Moribundo** | Só quem já está incapacitado e falha de novo | Só quem já está incapacitado e falha de novo | O 4º grau de dano letal já deixa moribundo |
+| **Aflição** | Três graus | Três graus | Três graus mais o 4º grau [Casa] (veja a seção 10.1) |
+| **Recuperação** | Uma condição de dano por minuto | Descanso curto de 1 hora e descanso longo de 8 horas | Só o descanso longo, uma condição por vez |
+| **Combina com** | Alta fantasia, heróis lendários, campanhas curtas | Aventura clássica de masmorra e estrada | Fantasia sombria, estilo Witcher, campanhas de sobrevivência |
+
+Em todos os níveis, o salvamento é **d20 + Resistência contra CD 15 + Dano**, o moribundo faz **Fortitude CD 15** a cada rodada (dois graus de sucesso estabilizam, três graus de falha somados matam), **Tratamento CD 15** estabiliza, **Duro de Matar** estabiliza sozinho e um **ponto heroico** remove tonto, atordoado ou fatigado na hora.
+
+#### Heroica: livro básico
+
+Uma só tabela para todos os ataques:
+
+| **Grau de falha** | **Efeito** |
+|----|----|
+| Sucesso | Sem efeito. |
+| 1º grau (1 a 5) | –1 nos próximos salvamentos de Resistência (cumulativo). |
+| 2º grau (6 a 10) | –1 e tonto até o fim do próximo turno. |
+| 3º grau (11 a 15) | –1 e abatido (tonto e impedido). Se já estava abatido, aplique o 4º grau. |
+| 4º grau (16 ou mais) | Incapacitado. |
+
+Incapacitado que falha de novo fica moribundo; moribundo que falha morre. Para matar de propósito, use a manobra **Ataque Final**. A recuperação é a do livro básico (seção 10.5): **uma condição de dano por minuto** de descanso, da pior para a melhor, e a fadiga some com uma hora.
+
+#### Equilibrada [Casa]
+
+Socos e golpes sem arma usam a tabela da Heroica. **Lâminas, flechas, garras e magias de dano** usam a tabela letal:
+
+| **Grau de falha** | **Efeito (dano letal)** |
+|----|----|
+| Sucesso | Sem efeito. |
+| 1º grau (1 a 5) | Ferido: –1 na Resistência (cumulativo). |
+| 2º grau (6 a 10) | Ferido e tonto até o fim do próximo turno. |
+| 3º grau (11 a 15) | Ferido e abatido (tonto e impedido). |
+| 4º grau (16 ou mais) | Incapacitado. |
+
+O –1 de ferido **não some sozinho**: só com descanso. Incapacitado que falha de novo fica moribundo. Na recuperação, o **descanso curto (1 hora)** remove tonto, atordoado, fatigado e **uma** condição de dano; o **descanso longo (8 horas, uma vez por dia)** remove todas, menos as lesões duradouras (seção 10.5). O Tratamento de longo prazo reduz o tempo em uma graduação. É a regra do "pé no chão" que as seções 10.2 e 10.5 comentam.
+
+#### Mortal: Guia do Mestre
+
+Socos e golpes sem arma continuam na tabela padrão. O dano letal usa:
+
+| **Grau de falha** | **Efeito (dano letal)** |
+|----|----|
+| Sucesso | Sem efeito. |
+| 1º grau (1 a 5) | Ferido: –1 na Resistência (cumulativo). |
+| 2º grau (6 a 10) | Ferido e tonto até o fim do próximo turno. |
+| 3º grau (11 a 15) | Ferido, abatido e desabilitado (–5 em todos os testes). |
+| 4º grau (16 ou mais) | Incapacitado e moribundo. |
+
+O 4º grau já deixa moribundo, sem esperar outro golpe. **Opcional:** cinco ou mais graus de falha contra dano letal matam na hora (reserve para dragões e gigantes). Na Aflição, vale o **4º grau [Casa]**: colapso, com coma, toxicidade extrema ou mutação definitiva. A recuperação é **lenta [Casa]**: só o descanso longo cura, e remove **uma condição de dano por vez**, da pior para a melhor. Com isso, magia de cura, poções e o Tratamento valem muito.
+
+**Como escolher.** Para o grupo que quer lutar contra dragões sem medo, use a Heroica. Para a maioria das aventuras de masmorra, a Equilibrada. Para uma campanha em que cada contrato de caça pode matar, a Mortal. A mesa pode mudar de nível no meio da campanha, porque nenhuma ficha precisa ser refeita.
 
 ---
 

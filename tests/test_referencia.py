@@ -61,6 +61,13 @@ def test_sinais_explicam_teste_custo_e_arranjo(fantasia, bruxo):
     assert "Imunidade" in metabolismo
 
 
+def test_aard_e_resistido_por_fortitude_e_o_igni_continua_na_resistencia(fantasia):
+    """A onda de força do Aard é resistida por Fortitude (o Grito de Kiai do catálogo seria Vontade)."""
+    aard = player.poder_do_genero(fantasia, "aard", 5)["ataque"]
+    assert aard["tipo"] == "area" and aard["resistido_por"] == "Fortitude"
+    assert player.poder_do_genero(fantasia, "igni", 5)["ataque"]["resistido_por"] == "Resistência"
+
+
 def test_itens_trazem_estatistica_e_descricao(fantasia, bruxo):
     equipamento = _secao(referencia.montar(bruxo, fantasia), "Equipamento")
     nomes = [i["nome"] for i in equipamento["itens"]]

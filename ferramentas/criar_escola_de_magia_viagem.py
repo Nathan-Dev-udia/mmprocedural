@@ -5,7 +5,7 @@ Usa os mesmos campos e as mesmas regras de dados de dados/viagem/fantasia.json (
 clima (d100 por estação), acontece algo (d20 contra o limiar da área), tipo (d100), qual evento (d6),
 criatura (d100 pesado por área, período e lugar) e intensidade (d6).
 
-Enquanto o Bestiário de Criaturas Mágicas não existe, as criaturas apontam para fichas equivalentes do
+Enquanto o Bestiário Harry Potter não existe, as criaturas apontam para fichas equivalentes do
 bestiário de fantasia (com a adaptação em "ficha_base") ou para os arquétipos de NPC do gênero.
 
 Uso: python ferramentas/criar_escola_de_magia_viagem.py  (edite este script, não o JSON)

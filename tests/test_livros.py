@@ -1,6 +1,7 @@
 """Livros do Jogador e do Mestre: texto de dados/livros + apêndice gerado dos dados."""
 
 import io
+import re
 
 import docx
 import openpyxl
@@ -58,6 +59,25 @@ def test_apendice_do_mestre_traz_as_fichas_e_as_regras():
         assert titulo in texto
     jogador = livros.apendice(dados, "jogador")
     assert "## Bestiário" not in jogador and "## Regras de poder" not in jogador
+
+
+def test_livro_do_mestre_da_fantasia_explica_os_tres_niveis_de_letalidade():
+    """A seção 10.9 repete as tabelas de Dano que o Escudo do Mestre monta, e nenhum número de seção se repete."""
+    from nucleo import escudo
+    dados = data_loader.carregar_genero("fantasia")
+    texto = livros.caminho_do_texto("fantasia", "mestre").read_text(encoding="utf-8")
+    secao = texto[texto.index("### 10.9 Níveis de letalidade"):texto.index("## 11. Equipamento e tesouro")]
+    assert escudo.letalidade_padrao(escudo.montar("fantasia", dados)) == "equilibrada"
+    assert "**Equilibrada** (padrão)" in secao
+    config = escudo.montar("fantasia", dados)["letalidade"]
+    for modo in escudo.LETALIDADES:
+        assert f"#### {escudo.LETALIDADES[modo]}" in secao
+        tabela = escudo._dano(config, modo)
+        coluna = -1 if modo != "heroica" else 1                         # a coluna letal (na heroica, a única)
+        for linha in tabela["linhas"][1:]:
+            assert linha[coluna].rstrip(".") in secao, (modo, linha[coluna])
+    titulos = re.findall(r"^### (\d+\.\d+) ", texto, re.M)
+    assert len(titulos) == len(set(titulos))
 
 
 def test_livros_disponiveis_e_download():

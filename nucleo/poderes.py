@@ -120,7 +120,10 @@ def graduacao_padrao(item):
 
 
 def resolver(entrada, catalogo):
-    """{"catalogo": id, "graduacao": n, "nome": opcional, "descricao": opcional} -> poder da ficha."""
+    """{"catalogo": id, "graduacao": n, "nome": opcional, "descricao": opcional, "resistido_por": opcional} -> poder da ficha.
+
+    "resistido_por" na entrada vale mais que o do catálogo (o Aard usa o Grito de Kiai, que o catálogo resiste com
+    Vontade, mas a onda de força é resistida com Fortitude)."""
     item = catalogo.get(entrada["catalogo"])
     if item is None:
         raise PoderInvalido(f"Poder '{entrada['catalogo']}' não está no catálogo deste gênero.")
@@ -173,7 +176,8 @@ def resolver(entrada, catalogo):
         else:
             tipo = "corpo"
         ataque = {"tipo": tipo, "efeito": graduacao, "efeito_nome": base,
-                  "resistido_por": efeito.get("resistido_por") or EFEITOS_DE_ATAQUE[base], "critico": 20}
+                  "resistido_por": entrada.get("resistido_por") or efeito.get("resistido_por") or EFEITOS_DE_ATAQUE[base],
+                  "critico": 20}
         if tipo in ("distancia", "corpo"):
             combate = "Combate à Distância" if tipo == "distancia" else "Combate Corpo-a-Corpo"
             # "pericia" na entrada: várias magias podem usar a mesma perícia (ex.: Combate à Distância: Magia).
