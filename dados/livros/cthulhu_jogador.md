@@ -203,7 +203,7 @@ As vantagens listadas abaixo correspondem exatamente às disponíveis na geraç�
 |----------|--------|--------------|
 | **Assustar** | Use Intimidação para fintar em combate. | Recomendada |
 | **Atraente** | Bônus de circunstância em perícias de interação baseado em sua aparência. | Recomendada |
-| **Bem Informado** | Teste imediato de Investigação ou Percepção para saber alguma coisa. | Recomendada |
+| **Bem Informado** | Teste imediato de Investigação ou Persuasão para saber alguma coisa. | Recomendada |
 | **Bem Relacionado** | Chame ajuda ou consiga favores com um teste de Persuasão. | Recomendada |
 | **Contatos** | Faça um teste inicial de Investigação em um minuto. | Recomendada |
 | **Empatia com Animais** | Use perícias de interação com animais. | Recomendada |

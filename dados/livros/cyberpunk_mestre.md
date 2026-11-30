@@ -1638,7 +1638,7 @@ Classificação das vantagens do livro básico para o gênero. As **recomendadas
 | **Saque Rápido** | Combate | Saque como ação livre. | Também torna a recarga ação livre (seção 5.7). |
 | **Assustar** | Perícia | Use Intimidação para fintar em combate. | Encarada (seção 14.3). |
 | **Atraente** | Perícia | Bônus em perícias de interação pela aparência. | Rockerboy, celebridade dos feeds. |
-| **Bem Informado** | Perícia | Teste imediato de Investigação ou Percepção para saber algo. | Media, Fixer, Netrunner. |
+| **Bem Informado** | Perícia | Teste imediato de Investigação ou Persuasão para saber algo. | Media, Fixer, Netrunner. |
 | **Bem Relacionado** | Perícia | Chame ajuda ou consiga favores com Persuasão. | Reforço do Policial; Operador do Fixer; acesso a itens Caros (seção 12.3). |
 | **Contatos** | Perícia | Teste inicial de Investigação em um minuto. | Credibilidade do Media; Fixer. |
 | **Faz Tudo** | Perícia | Use qualquer perícia sem treinamento. | Tech improvisador. |

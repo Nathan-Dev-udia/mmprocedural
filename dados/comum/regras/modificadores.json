@@ -1,0 +1,608 @@
+{
+  "_fonte": "Mutantes & Malfeitores 3ª edição, cap. 6 (Modificadores), págs. 129–145",
+  "aplicando": [
+    "Modificadores ampliam ou limitam efeitos. Os que ampliam são extras; os que limitam ou enfraquecem são falhas.",
+    "A menos que a descrição diga o contrário, um modificador é uma alteração permanente na forma como o efeito funciona: você não escolhe usá-lo ou não, ele se aplica sempre. Para ter versões diferentes de um efeito com modificadores diferentes (por exemplo, um Dano normal e um Dano com Área), use o modificador Efeito Alternativo.",
+    "Um extra aumenta o custo por graduação do efeito em certa quantia (normalmente 1 ponto); uma falha diminui o custo por graduação em certa quantia (normalmente também 1 ponto). Custo modificado = custo básico do efeito + extras – falhas.",
+    "Custos em frações: se as falhas reduzirem o custo por graduação para menos de 1 ponto de poder, cada –1 adicional passa a somar ao número de graduações que 1 ponto de poder compra, na razão de 1 para 1. Expresso como razão PP:G, um efeito de 3 pontos por graduação é 3:1; com –2 em modificadores fica 1:1; mais um –1 vira 1:2 (1 ponto para cada duas graduações); mais um, 1:3, e assim por diante.",
+    "O mestre pode limitar a razão mínima do custo modificado (1:1, 1:2, 1:4 ou o que achar apropriado). Como regra geral, 1:5 (cinco graduações por ponto de poder) deveria ser o custo modificado mais baixo para um efeito, mas o mestre define o limite (se houver).",
+    "Exemplo: Proteção (1 por graduação) com Impenetrável (+1) e Limitado a Ataques Físicos de Esmagamento (–3) tem modificador total –2; o custo final é 1 ponto de poder por 3 graduações.",
+    "Modificadores parciais: você pode aplicar um modificador a apenas parte das graduações de um efeito. O modificador deve se aplicar a pelo menos uma graduação e pode se aplicar a até todas. A mudança de custo e de efeito vale só para as graduações modificadas; as demais têm custo e efeito normais. Exemplo: Dano 7 em que só 4 graduações têm Área de Explosão custa 4 × 3 + 3 × 2 PP; quem é atingido pelo ataque resiste a Dano 7, e todos na área resistem a Dano 4 (mesmo se o ataque errar, o alvo principal resiste ao Dano de Área 4).",
+    "Modificadores de valor fixo: alguns modificadores, em vez de alterar o custo por graduação, têm um valor fixo em pontos de poder, indicado como fixo no cabeçalho. Eles são aplicados ao custo final do efeito, depois de determinado o custo por graduação. Custo final = (custo modificado × graduações) + extras fixos – falhas fixas. Exemplo: efeito de 3 por graduação com +1 de extras e –2 de falhas custa 2 por graduação; com 8 graduações, 16 PP; com um extra fixo de 2 e uma falha fixa de –1, o total é 15 PP.",
+    "Uma falha de valor fixo não pode reduzir o custo final de um efeito ou poder para menos de 1 ponto.",
+    "Uma falha de valor fixo não pode ter mais graduações do que o próprio efeito.",
+    "Modificadores marcados como “fixo • N ponto(s) por graduação” têm graduações próprias: cada graduação do modificador custa (ou reduz) N pontos no total, sem relação com a graduação do efeito."
+  ],
+  "extras": [
+    {
+      "nome": "Acurado",
+      "custo": "1 fixo por graduação",
+      "descricao": [
+        "Um efeito com este extra é especialmente acurado: você ganha +2 por graduação de Acurado nos testes de ataque feitos com ele.",
+        "O nível de poder limita o bônus de ataque máximo obtido com qualquer efeito."
+      ]
+    },
+    {
+      "nome": "Afeta Corpóreo",
+      "custo": "1 fixo por graduação",
+      "descricao": [
+        "Um ser intangível pode usar um efeito com este extra no mundo corpóreo (veja o efeito Intangível).",
+        "Quando o efeito é usado contra um alvo corpóreo, a graduação do efeito é igual à graduação deste extra, até o máximo igual à graduação total do efeito.",
+        "Personagens com graduações baixas de Intangível (1 a 3) não precisam deste extra para que seus efeitos funcionem no mundo físico, mas podem aplicá-lo à graduação de Força para poder exercer Força quando intangíveis."
+      ]
+    },
+    {
+      "nome": "Afeta Intangível",
+      "custo": "1 ou 2 pontos fixo",
+      "descricao": [
+        "O efeito funciona contra alvos intangíveis, além de ter seus efeitos normais contra alvos corpóreos.",
+        "Com 1 graduação, o efeito funciona com metade da graduação normal contra alvos intangíveis (arredondado para baixo); com 2 graduações, funciona com a graduação total contra eles."
+      ]
+    },
+    {
+      "nome": "Afeta Objetos",
+      "custo": "+0 ou +1 por graduação",
+      "descricao": [
+        "Permite que efeitos normalmente resistidos por Fortitude funcionem em objetos não vivos (sem Vigor). Em geral se aplica a efeitos como Cura ou Enfraquecer, permitindo que afetem objetos da mesma forma que afetam criaturas vivas. Custo +1 por graduação.",
+        "Se o efeito Afeta Apenas Objetos (funciona em objetos, mas não em criaturas vivas), o modificador é +0.",
+        "Objetos não fazem testes de salvamento: o efeito funciona no objeto com seu grau máximo de sucesso. A critério do mestre, quem segura, carrega ou veste o objeto pode fazer um teste de salvamento de Esquiva contra o efeito, representando tirar o objeto da linha de efeito no último momento."
+      ]
+    },
+    {
+      "nome": "Afeta Outros",
+      "custo": "+0 ou +1 por graduação",
+      "descricao": [
+        "Permite conceder a outra pessoa o uso de um efeito pessoal. Custo +1 por graduação.",
+        "Você deve tocar o alvo com uma ação padrão; ele passa a controlar o uso do efeito, mas você pode tomá-lo de volta quando quiser, com uma ação livre.",
+        "Se você ficar incapaz de manter o efeito, ele deixa de funcionar, mesmo que outra pessoa o esteja usando.",
+        "Você e seu(s) alvo(s) podem usar o efeito ao mesmo tempo.",
+        "Se o efeito Afeta Apenas Outros (e não você), o modificador é +0."
+      ]
+    },
+    {
+      "nome": "Alcance",
+      "custo": "1 fixo por graduação",
+      "descricao": [
+        "Cada graduação aplicada a um efeito de alcance perto estende seu alcance em 1,5 metro.",
+        "Pode representar um efeito de curto alcance, como um chicote, lança ou arma semelhante."
+      ]
+    },
+    {
+      "nome": "Alcance Estendido",
+      "custo": "1 fixo por graduação",
+      "descricao": [
+        "Estende a distância de um efeito à distância. Cada graduação dobra todas as categorias de alcance do efeito.",
+        "Com 1 graduação, o alcance curto é graduação × 15 metros, o médio é graduação × 30 metros e o longo é graduação × 60 metros. Cada graduação adicional dobra o alcance mais uma vez.",
+        "O mestre define o limite máximo de Alcance Estendido. Como regra geral, efeitos usados na superfície do planeta estão limitados pela distância do horizonte (além dela a curvatura do planeta impede ver o alvo); na Terra, ao nível do mar, isso é cerca de 6 km (graduação de distância 10)."
+      ]
+    },
+    {
+      "nome": "Área",
+      "custo": "+1 por graduação",
+      "descricao": [
+        "Permite que um efeito que normalmente funciona em um único alvo afete uma área. Não há teste de ataque: o efeito simplesmente preenche a área designada, conforme a forma escolhida.",
+        "Alvos em potencial na área podem fazer um teste de salvamento de Esquiva (CD 10 + graduação do efeito) para evitar parte do efeito (abaixar-se, buscar cobertura, sair do caminho). Sucesso reduz o efeito de Área à metade da graduação normal contra aquele alvo (arredondado para baixo, mínimo 1 graduação).",
+        "Forma — escolha uma:",
+        "• Cone: preenche um cone com comprimento, largura e altura de 15 metros (graduação de distância 1), espalhando-se a partir do ponto inicial do efeito. Cones no nível da superfície têm a altura final reduzida à metade.",
+        "• Cilindro: preenche um cilindro de 8 metros de raio e de altura (graduação de distância 0).",
+        "• Explosão: preenche uma esfera de 8 metros de raio (graduação de distância 0). Explosões na superfície (como no chão) criam hemisférios de 8 metros de raio e de altura.",
+        "• Linha: preenche uma trilha de 1,5 metro de largura e 8 metros de comprimento (graduação de distância 0) em linha reta.",
+        "• Moldável: preenche um volume de 1.000 litros, ou 1 m³ (graduação de volume 5), e você pode moldar o volume como quiser, desde que ele permaneça contíguo.",
+        "• Nuvem: preenche uma esfera de 4 metros de raio (graduação de distância –1) que permanece na área por uma rodada depois de a duração do efeito expirar, afetando normalmente todos os alvos na área durante essa rodada adicional. Nuvens na superfície criam hemisférios de 4 metros de raio e de altura.",
+        "• Percepção: o efeito funciona sobre qualquer um capaz de perceber o alvo com um sentido específico, escolhido ao aplicar o extra, como um efeito Dependente de Sentido. Os alvos podem fazer o teste de Esquiva, mas, se forem bem-sucedidos, não sofrem efeito nenhum (em vez de metade). Camuflagem que impeça o alvo de perceber o efeito também o bloqueia. Este modificador já inclui a falha Dependente de Sentido, que não pode ser aplicada de novo; se for aplicado a um efeito já Dependente de Sentido, custa +2 por graduação em vez de +1.",
+        "Tamanho: cada +1 adicional no custo por graduação aumenta em 1 a graduação de distância da área. Assim, Área de Explosão com custo +2 por graduação tem raio de 15 metros (graduação de distância 1); com +3 por graduação, raio de 30 metros (graduação de distância 2), e assim por diante.",
+        "Alcance — a Área interage com os alcances assim:",
+        "• À Distância: um efeito de Área à distância pode ser colocado em qualquer lugar dentro do alcance do efeito, estendendo-se a partir do ponto de origem para preencher o volume da área.",
+        "• Perto: o efeito precisa ter alcance pelo menos perto para receber Área (efeitos de alcance pessoal só funcionam no próprio usuário). Um efeito de Área perto se origina no usuário e se expande para preencher a área; o usuário não é afetado (ex.: Dano de Área de Explosão perto não fere o usuário no centro). Essa imunidade não se aplica a outros efeitos nem se estende a outras pessoas (para isso, use o extra Seletivo). Se o usuário quiser ser afetado (ex.: Cura de Área de Explosão perto que inclui o usuário), aumente o custo em +1 por graduação, o equivalente ao modificador Afeta Outros de +1.",
+        "• Percepção: um efeito de Área de percepção pode ser colocado em qualquer lugar que o usuário consiga perceber de maneira acurada. Não exige teste de ataque nem permite teste de Esquiva, mas os alvos ainda fazem o teste de salvamento normal contra o efeito. Efeitos de área de percepção são bloqueados por camuflagem ou por cobertura — escolha um ao adquirir o efeito. Bloqueado por camuflagem: se o atacante não percebe de maneira acurada um alvo na área, esse alvo não é afetado (fumaça ou trevas densas podem bloquear o efeito). Bloqueado por cobertura: funciona como áreas convencionais — barreiras sólidas interferem, mesmo transparentes, mas o efeito ignora camuflagem como escuridão, sombras ou fumaça; só alvos atrás de cobertura total não são afetados."
+      ]
+    },
+    {
+      "nome": "Ataque",
+      "custo": "+0 por graduação",
+      "descricao": [
+        "Aplica-se a efeitos de alcance pessoal, transformando-os em efeitos de ataque (ex.: Encolhimento, Teleporte). O custo não muda, mas o funcionamento sim.",
+        "O efeito não funciona mais em você (um Ataque de Teleporte não teleporta você mesmo). Ele afeta uma criatura de qualquer tamanho ou 25 kg de massa inanimada.",
+        "O efeito tem alcance perto e exige uma ação padrão e um teste de ataque para tocar o alvo. O alcance pode ser melhorado com o extra À Distância (Distância Aumentada) e a ação exigida, com o extra Ação (assim no livro).",
+        "O alvo tem direito a um teste de salvamento, definido quando o efeito é transformado em ataque; em geral Esquiva ou Vontade são os mais apropriados. Sucesso nega o efeito.",
+        "Defina também uma circunstância relativamente comum que nega por completo o efeito de Ataque (por exemplo, campos de força, ou a capacidade de bloquear teleportes contra um Ataque de Teleporte).",
+        "Você controla o efeito e o mantém, se a duração for maior que instantânea.",
+        "Para ter as duas versões (ex.: teleportar a si mesmo e teleportar outros como ataque), compre-as como Efeitos Alternativos. Para usá-las simultaneamente (teleportar o alvo e a si mesmo ao mesmo tempo), compre-as como poderes separados."
+      ]
+    },
+    {
+      "nome": "Aumentar Massa",
+      "custo": "1 fixo por graduação",
+      "descricao": [
+        "Aplica-se a um efeito que permite carregar ou afetar certa quantidade de massa, normalmente um efeito de movimento como Teleporte ou Viagem Dimensional.",
+        "Cada graduação aumenta em 1 a graduação de massa que você pode carregar ou mover com o efeito. Ex.: Aumentar Massa 3 em Teleporte permite levar até 250 kg de massa extra."
+      ]
+    },
+    {
+      "nome": "Característica",
+      "custo": "1 fixo por graduação",
+      "descricao": [
+        "O efeito Característica (pág. 97) também serve como modificador, adicionando habilidades ou benefícios menores a um efeito básico.",
+        "Embora listado como extra, é em essência o mesmo que ter Característica Ligada ao efeito básico (veja Ligado); a Característica é parte intrínseca do poder, não algo separado.",
+        "Como o efeito Característica, o extra deve ser significante o bastante para valer pelo menos 1 ponto de poder e não ser apenas parte do descritor do poder. Ex.: Dano à Distância de fogo não precisa de Característica para atear fogo (isso é o descritor “fogo”), mas um Dano que deixa no alvo uma marca visível, duradoura e rastreável tem uma Característica."
+      ]
+    },
+    {
+      "nome": "Contagioso",
+      "custo": "+1 por graduação",
+      "descricao": [
+        "O efeito funciona no alvo e em qualquer um que entre em contato com o alvo. Os novos alvos resistem normalmente e também podem se tornar contagiosos.",
+        "O efeito dura até que todos os seus traços tenham sido eliminados; também é eliminado se sua duração expirar.",
+        "Exemplos: Aflições “pegajosas” que prendem quem as toca, Enfraquecer baseado em toxinas ou doenças, ou um Nulificar que se espalha de uma vítima para outra."
+      ]
+    },
+    {
+      "nome": "Descritor Variável",
+      "custo": "1 ou 2 pontos fixo",
+      "descricao": [
+        "Você pode mudar os descritores do efeito como uma ação livre, uma vez por rodada.",
+        "Com 1 graduação, pode aplicar qualquer descritor de um grupo pequeno de descritores relacionados (clima, eletromagnético, temperatura etc.). Com 2 graduações, qualquer descritor de um grupo amplo (qualquer descritor de metal, magia ou tecnológico, por exemplo).",
+        "O mestre decide se determinado descritor é apropriado para o efeito com este modificador."
+      ]
+    },
+    {
+      "nome": "Dimensional",
+      "custo": "1 a 3 pontos fixo",
+      "descricao": [
+        "Permite que o efeito funcione em alvos em outras dimensões (se houver no cenário). Você afeta a localização aproximada do alvo na outra dimensão como se estivesse lá, calculando os modificadores de alcance a partir desse ponto.",
+        "Para muitos efeitos, você pode precisar de Sentido Remoto Dimensional para mirar. Alvos em outras dimensões que você não consegue perceber têm camuflagem total contra você.",
+        "1 graduação: uma única outra dimensão. 2 graduações: qualquer dimensão de um grupo relacionado (dimensões místicas, planos demoníacos etc.). 3 graduações: qualquer dimensão do cenário."
+      ]
+    },
+    {
+      "nome": "Distância Aumentada",
+      "custo": "+1 por graduação",
+      "descricao": [
+        "Aumenta o alcance padrão do efeito (pessoal, perto, à distância ou percepção). Escolha uma opção por aplicação:",
+        "• À Distância: aplicado a um efeito perto, torna-o à distância.",
+        "• Percepção: aplicado a um efeito à distância, aumenta o alcance para percepção.",
+        "Passar um efeito de pessoal para perto exige o extra Afeta Outros ou o extra Ataque (não este extra).",
+        "Transformar um efeito perto em efeito de percepção exige duas aplicações deste extra, total +2 por graduação."
+      ]
+    },
+    {
+      "nome": "Dividido",
+      "custo": "1 fixo por graduação",
+      "descricao": [
+        "Um efeito resistível que funciona em um alvo pode ser dividido entre dois. O atacante escolhe quantas graduações se aplicam a cada alvo (um efeito de 10 graduações pode ser dividido em 5/5, 7/3 ou qualquer combinação que some 10).",
+        "Se for necessário ataque, o atacante faz um único teste e compara o resultado com cada alvo.",
+        "Cada graduação adicional permite dividir mais uma vez (2 graduações = três alvos).",
+        "O efeito não pode ser dividido em menos de 1 graduação por alvo, e não se pode aplicar mais de uma divisão contra o mesmo alvo."
+      ]
+    },
+    {
+      "nome": "Duração Aumentada",
+      "custo": "+1 por graduação",
+      "descricao": [
+        "Aumenta a duração padrão do efeito (instantâneo, sustentado, contínuo ou permanente). Escolha uma opção:",
+        "• Concentração: aplicado a um efeito instantâneo, permite mantê-lo por concentração, usando uma ação padrão por turno. Se o efeito exige ataque inicial, não são necessários novos ataques para mantê-lo sobre o alvo, mas as rodadas seguintes não se beneficiam de acertos críticos. O alvo é afetado em cada turno do usuário e faz o salvamento normal (se houver). Quando o usuário para de se concentrar, o efeito termina e o alvo se recupera normalmente, incluindo testes de salvamento para remover efeitos em andamento.",
+        "• Contínuo: aplicado a um efeito sustentado, torna-o contínuo."
+      ]
+    },
+    {
+      "nome": "Efeito Alternativo",
+      "custo": "1 fixo por efeito alternativo (2 fixo se dinâmico)",
+      "descricao": [
+        "Permite “trocar” um efeito por outro, alternativo, mas não usá-los ao mesmo tempo (ex.: um Dano “laser” com Pasmar visual como Efeito Alternativo: o raio fere ou cega, não as duas coisas juntas). Um conjunto de Efeitos Alternativos é chamado de arranjo. Para efeitos que funcionam simultaneamente, use Ligado.",
+        "Um Efeito Alternativo pode ter qualquer graduação ou combinação de modificadores. Também tem descritores, normalmente ligados por um tema, dentro do bom senso (ex.: Dano como jato de chamas e Dano como jato de gelo).",
+        "Efeitos permanentes não podem ter nem ser Efeitos Alternativos, pois não podem ser ligados e desligados.",
+        "Limite de custo: um Efeito Alternativo não pode custar mais pontos de poder que o efeito primário. Ex.: efeito primário de graduação 10 a 2 por graduação (20 PP) admite qualquer Efeito Alternativo de 20 PP ou menos.",
+        "Esse limite não inclui o custo do próprio modificador Efeito Alternativo: um poder de 20 PP com 5 Efeitos Alternativos custa 25 PP no total, mas cada alternativo continua limitado a 20 PP.",
+        "Como qualquer poder, um Efeito Alternativo pode ser composto de dois ou mais efeitos, desde que o custo total não exceda o custo do efeito primário.",
+        "Os Efeitos Alternativos de um arranjo são mutuamente excludentes: não podem ser usados nem mantidos ao mesmo tempo que os outros do arranjo.",
+        "Alternar entre Efeitos Alternativos exige uma ação livre e pode ser feito uma vez por turno.",
+        "Se algo desabilitar, nulificar ou drenar qualquer poder ou o arranjo, todos os efeitos do arranjo são afetados da mesma forma.",
+        "Efeito Alternativo Dinâmico: por 2 pontos de poder (em vez de 1), um Efeito Alternativo se torna dinâmico e pode compartilhar pontos de poder com outros Efeitos Alternativos Dinâmicos, permitindo que todos operem ao mesmo tempo, mas com eficiência reduzida (é preciso ter pelo menos dois Efeitos Alternativos Dinâmicos para que isso seja útil). Você decide quantos pontos de poder vão para cada efeito uma vez por turno, como ação livre. Tornar Dinâmico o efeito básico (primário) do arranjo custa 1 ponto de poder.",
+        "Exemplo de custo dinâmico: efeito básico Criar com +1 PP para ser Dinâmico; cada alternativo adicionado ao arranjo custa 2 PP (1 pelo Efeito Alternativo, 1 por ser Dinâmico). O personagem pode pôr alguns pontos no construto e outros no raio ao mesmo tempo.",
+        "Orientação ao mestre (Por trás da máscara): arranjos dão flexibilidade dentro de um número finito de pontos, partindo da ideia de que muitos poderes têm retorno decrescente, já que só se usa certo número de efeitos ao mesmo tempo. Podem ser “apelões”, então o mestre deve ficar atento à criação e ao uso de arranjos.",
+        "Antes de comprar, pergunte se o conceito precisa mesmo de arranjo: variedade de ataques claramente pede; um poder com poucas façanhas raramente usadas fica melhor com façanhas de poder via esforço extra e pontos heroicos.",
+        "Um arranjo deve ter um tema e descritores que o unifiquem (ex.: “arranjo de armas” de um traje de batalha, formas de um metamorfo), não apenas “todos os poderes que quero”. O mestre pode vetar arranjos inapropriados que não tenham um tema forte."
+      ]
+    },
+    {
+      "nome": "Efeito Secundário",
+      "custo": "+1 por graduação",
+      "descricao": [
+        "Um efeito de duração instantânea com este extra afeta o alvo uma vez de imediato (quando usado) e de novo na rodada seguinte, no final do turno do atacante. O alvo faz testes de salvamento normais contra o efeito secundário.",
+        "Efeitos Secundários não se somam: se você atinge o alvo de novo com o mesmo Efeito Secundário na rodada seguinte a um acerto, ele não afeta o alvo duas vezes; apenas atrasa o segundo efeito em mais uma rodada.",
+        "Você pode atingir o alvo com um efeito diferente: quem foi atingido por Dano Secundário e, na rodada seguinte, por uma Aflição sofre tanto a Aflição quanto o Dano Secundário."
+      ]
+    },
+    {
+      "nome": "Engatilhado",
+      "custo": "1 fixo por graduação",
+      "descricao": [
+        "Na tabela de extras e no corpo da descrição o livro também chama este extra de Condicional.",
+        "Você pode definir que um efeito de duração instantânea seja ativado sob circunstâncias específicas (em resposta a um evento ou perigo, depois de certo tempo etc.), escolhidas ao aplicar o modificador. Uma vez escolhida, a circunstância não pode ser alterada.",
+        "As circunstâncias devem ser detectáveis pelos seus sentidos. Você pode adquirir Sentidos Limitados e Ligados a efeitos Condicionais, se quiser.",
+        "Preparar o efeito exige a mesma ação usada normalmente para usá-lo.",
+        "Um efeito Condicional em espera pode ser detectado com um teste de Percepção (CD 10 + graduação do efeito) e, em alguns casos, desarmado com um teste bem-sucedido de perícia ou de poder (Prestidigitação, Tecnologia, Nulificar ou outro efeito de contra-ataque) com CD 10 + graduação do efeito.",
+        "Funciona para um uso por graduação neste modificador; depois disso, deixa de funcionar.",
+        "Uma graduação adicional dá Condicional Variável: você pode alterar a condição a cada vez que preparar o efeito."
+      ]
+    },
+    {
+      "nome": "Impenetrável",
+      "custo": "+1 por graduação",
+      "descricao": [
+        "Uma defesa com este extra é altamente resistente: qualquer efeito com modificador de dificuldade de salvamento igual ou menor que a metade da graduação de Impenetrável (arredondada para cima) não tem efeito. Ex.: Resistência Impenetrável 9 ignora Dano 5 ou menor.",
+        "Efeitos Penetrantes podem atravessar Resistência Impenetrável (veja Penetrante).",
+        "Foi pensado principalmente para Resistência (personagens imunes a certas quantidades de dano), mas pode ser aplicado a outras defesas com permissão do mestre, para refletir defesas confiáveis contra perigos específicos."
+      ]
+    },
+    {
+      "nome": "Inato",
+      "custo": "1 fixo",
+      "descricao": [
+        "O efeito é parte inata da natureza do personagem e não pode ser afetado por Nulificar.",
+        "O mestre deve ter cuidado ao permitir Inato: o efeito deve ser uma característica essencial ou de nascença (o tamanho de um elefante, a natureza intangível de um fantasma). Se o efeito não é normal para a espécie ou tipo do personagem, provavelmente não é inato."
+      ]
+    },
+    {
+      "nome": "Incurável",
+      "custo": "1 fixo",
+      "descricao": [
+        "Efeitos como Cura e Regeneração não curam o dano causado por um efeito com este extra; o alvo se recupera à razão normal.",
+        "Efeitos com o extra Persistente (de Cura) podem curar dano Incurável."
+      ]
+    },
+    {
+      "nome": "Indireto",
+      "custo": "1 a 4 pontos fixo",
+      "descricao": [
+        "Um efeito à distância com este extra pode se originar de um ponto que não seja o usuário, ignorando cobertura entre o usuário e o alvo (paredes, barreiras), desde que o obstáculo não dê cobertura entre o ponto de origem e o alvo. Em alguns casos pode contar como ataque surpresa.",
+        "• Indireto 1: o efeito se origina em um ponto fixo longe de você.",
+        "• Indireto 2: o efeito pode vir de qualquer ponto longe de você, ou de um ponto fixo em uma direção fixa (não longe de você).",
+        "• Indireto 3: o efeito pode vir de qualquer ponto em uma direção fixa (não longe de você), ou de um ponto fixo em qualquer direção.",
+        "• Indireto 4: o efeito pode se originar de qualquer ponto e mirar em qualquer direção, inclusive na sua (atingir pelas costas um alvo à sua frente, por exemplo)."
+      ]
+    },
+    {
+      "nome": "Ligado",
+      "custo": "0 fixo",
+      "descricao": [
+        "Aplica-se a dois ou mais efeitos, ligando-os para que funcionem em conjunto, como se fossem um só.",
+        "Os efeitos Ligados devem operar no mesmo alcance.",
+        "A ação exigida para usar o efeito combinado é a mais longa entre os componentes.",
+        "Usam um único teste de ataque (se necessário) e um único teste de salvamento, se ambos usam o mesmo tipo de teste. Se os salvamentos forem diferentes, o alvo testa contra cada efeito separadamente.",
+        "Efeitos Alternativos diferentes não podem ser Ligados, pois por definição não podem ser usados ao mesmo tempo.",
+        "Em geral, o mesmo efeito não pode ser Ligado a si mesmo para “multiplicar” o resultado de um salvamento falho (ex.: dois Danos Ligados causando “o dobro do dano”).",
+        "Não muda o custo dos componentes: o custo do efeito combinado é a soma dos custos deles.",
+        "Os efeitos Ligados sempre funcionam juntos: não é possível usar um componente sem o outro. Exemplo: Dano à Distância (2/grad.) Ligado a Aflição à Distância (2/grad.) custa 4 por graduação, usa uma ação padrão e um único ataque à distância; o alvo faz Resistência contra o Dano e o salvamento da Aflição separadamente. Para usar só uma das partes, o personagem teria de atacar com esses efeitos sozinhos (o livro acrescenta: “não com Efeitos Alternativos”)."
+      ]
+    },
+    {
+      "nome": "Multiataque",
+      "custo": "+1 por graduação",
+      "descricao": [
+        "Permite atingir múltiplos alvos, ou um único alvo várias vezes, com a mesma ação padrão. Aplica-se a qualquer efeito que exija teste de ataque. Há três formas de uso.",
+        "Único alvo: faça o teste de ataque normalmente; se acertar, aumente a CD do salvamento em +2 com dois graus de sucesso e +5 com três graus ou mais. Esse bônus de circunstância não conta para os limites de nível de poder. Se uma Resistência Impenetrável puder ignorar o ataque antes de qualquer aumento na CD, o ataque não tem efeito.",
+        "Alvos múltiplos: atinge vários alvos com uma rajada em arco. Role um teste de ataque por alvo, cada um com penalidade igual ao número total de alvos (cinco alvos = –5 em cada teste). Errar um alvo não impede tentar os outros.",
+        "Ataque de cobertura: com uma ação padrão, escolha um aliado na sua linha de visão; ele recebe os benefícios de cobertura contra inimigos na sua linha de visão e ao alcance do seu Multiataque (você precisa poder disparar neles). Não funciona para aliado em combate corpo a corpo. Um oponente pode ignorar essa cobertura ao custo de ser automaticamente atacado: faça um teste de ataque normal contra ele."
+      ]
+    },
+    {
+      "nome": "Penetrante",
+      "custo": "1 fixo por graduação",
+      "descricao": [
+        "O efeito ignora Resistência Impenetrável até certo grau: o alvo faz o teste de salvamento contra uma graduação de efeito igual à graduação de Penetrante.",
+        "Ex.: efeito de graduação 4 com Penetrante 2 contra Impenetrável 9: o alvo resiste a um efeito de graduação 2. Se o efeito fosse de graduação 6, o alvo resistiria ao efeito total de qualquer forma, por ser maior que metade da graduação de Impenetrável.",
+        "A graduação de Penetrante não pode ser maior que a graduação do próprio efeito."
+      ]
+    },
+    {
+      "nome": "Preciso",
+      "custo": "1 fixo",
+      "descricao": [
+        "Permite usar o efeito em tarefas que exigem delicadeza e controle fino (Dano Preciso para soldar ou gravar iniciais, Mover Objeto Preciso para digitar ou arrombar uma fechadura, Ambiente Preciso para igualar uma temperatura exata etc.).",
+        "O mestre tem a palavra final sobre quais tarefas são possíveis e pode exigir testes de habilidade, perícia ou poder para determinar o grau de precisão."
+      ]
+    },
+    {
+      "nome": "Reação",
+      "custo": "+1 ou +3 por graduação",
+      "descricao": [
+        "Altera a ação exigida pelo efeito de padrão ou livre para reação: o efeito ocorre automaticamente quando acontece um evento-gatilho específico.",
+        "Custo: +1 por graduação para efeitos que usam ação livre; +3 por graduação para efeitos que usam ação padrão.",
+        "É semelhante a Engatilhado (Condicional), mas efeitos de reação não exigem preparo, se originam do usuário e podem funcionar repetidamente, enquanto as condições de disparo forem cumpridas.",
+        "Especifique a circunstância-gatilho (alguém tocar ou atacar o usuário, um efeito ou poder específico ser ativado na presença dele etc.). O mestre é o árbitro final da adequação do gatilho; deve-se evitar abusos.",
+        "Quando o gatilho ocorre, o efeito se ativa automaticamente, mesmo fora do turno do personagem. O usuário só evita a reação desativando o efeito por completo (ação livre), e então nenhum gatilho o dispara. Para escolher quais gatilhos ativam o efeito, aplique também Seletivo.",
+        "Ex.: aura elétrica (Dano por Reação ao ser tocado) atinge qualquer um que toque o usuário, inclusive aliados, a menos que tenha Seletivo."
+      ]
+    },
+    {
+      "nome": "Resistência Alternativa",
+      "custo": "+0 ou +1 por graduação",
+      "descricao": [
+        "O efeito usa um teste de salvamento diferente do normal. A dificuldade continua a mesma; só muda a defesa usada.",
+        "Se a nova defesa for em geral mais baixa (e, portanto, mais vantajosa para o atacante), o custo é +1 por graduação. Se, na opinião do mestre, não houver aumento real de eficácia, apenas mudança de defesa, o modificador é +0."
+      ]
+    },
+    {
+      "nome": "Reversível",
+      "custo": "1 fixo",
+      "descricao": [
+        "Você pode remover as condições causadas por um efeito Reversível à vontade, com uma ação livre, desde que o alvo esteja dentro do alcance do efeito (ex.: remover as condições de dano de um Dano, ou desfazer uma Aflição instantaneamente).",
+        "Normalmente você não tem esse controle sobre os resultados desses efeitos."
+      ]
+    },
+    {
+      "nome": "Ricochetear",
+      "custo": "1 fixo por graduação",
+      "descricao": [
+        "Você pode ricochetear ou desviar um efeito de ataque em uma superfície sólida para mudar sua direção, atacando dobrando esquinas, superando cobertura e possivelmente fazendo ataques surpresa.",
+        "Não permite afetar múltiplos alvos; o desvio só muda a direção do ataque.",
+        "Você precisa definir uma trilha clara, em linha reta entre cada ricochete. Cada graduação permite desviar o ataque uma vez antes de acertar.",
+        "A critério do mestre, pode dar bônus para acertar devido à surpresa."
+      ]
+    },
+    {
+      "nome": "Seletivo",
+      "custo": "+1 por graduação",
+      "descricao": [
+        "Um efeito resistível com este extra é discriminante: você decide quem é ou não afetado. É muito útil para efeitos de Área.",
+        "Você deve perceber de maneira acurada um alvo para decidir se ele será afetado.",
+        "Para seletividade com efeitos não resistíveis, use o extra Preciso."
+      ]
+    },
+    {
+      "nome": "Sonífero",
+      "custo": "+0 por graduação",
+      "descricao": [
+        "Aplicado a um efeito que causa a condição incapacitado, faz o alvo ficar adormecido sempre que normalmente ficaria incapacitado (veja adormecido em Condições)."
+      ]
+    },
+    {
+      "nome": "Sustentado",
+      "custo": "+0 por graduação",
+      "descricao": [
+        "Aplicado a um efeito de duração permanente, torna a duração sustentada, exigindo uma ação livre para ser usado (em vez de nenhuma).",
+        "Vantagem: o efeito pode ser melhorado com esforço extra, inclusive para façanhas de poder, e pode ser ligado e desligado.",
+        "Desvantagem: exige uma ação livre todo turno para ser mantido; se você ficar incapaz disso, o efeito se desliga.",
+        "Ex.: Proteção Sustentada pode representar um campo de força ou densidade ampliada."
+      ]
+    },
+    {
+      "nome": "Sutil",
+      "custo": "1 ou 2 pontos fixo",
+      "descricao": [
+        "Efeitos sutis não são perceptíveis. Podem pegar um alvo desatento e, em alguns casos, qualificam-se para ataque surpresa.",
+        "1 graduação: o efeito é difícil de perceber; exige teste de Percepção CD 20, ou só é perceptível por certos sentidos exóticos (a critério do mestre).",
+        "2 graduações: o efeito é completamente indetectável."
+      ]
+    },
+    {
+      "nome": "Teleguiado",
+      "custo": "1 fixo por graduação",
+      "descricao": [
+        "Dá a um efeito de ataque à distância chances adicionais de acertar. Se o teste de ataque falhar, o efeito tenta acertar de novo no início do seu próximo turno; mantê-lo exige só uma ação livre, e você pode fazer outras ações, inclusive outro ataque.",
+        "Cada graduação concede um teste de ataque adicional, mas no máximo um teste por rodada.",
+        "Usa o mesmo sentido acurado do ataque original para rastrear o alvo; camuflagem eficaz contra esse sentido pode fazê-lo errar. Se errar por camuflagem, perde a “trava” e não tem novas tentativas.",
+        "Você pode comprar Sentidos Ligados ao efeito Teleguiado (mísseis guiados por calor ou radar, por exemplo).",
+        "Se for contra-atacado antes de acertar, perde as chances restantes. O mesmo vale se acertar um alvo diferente."
+      ]
+    },
+    {
+      "nome": "Traiçoeiro",
+      "custo": "1 fixo",
+      "descricao": [
+        "Torna o resultado do efeito mais difícil de detectar (em vez do próprio efeito, como Sutil). Ex.: o alvo de Dano Traiçoeiro nem sabe que foi ferido; quem sofre Enfraquecer Traiçoeiro se sente bem até que alguma deficiência torne óbvio que está mais fraco.",
+        "O resultado é detectável por um teste de perícia CD 20 (normalmente Percepção; Especialidade, Intuição e Tratamento também podem servir) ou por um sentido especialmente incomum (ex.: um efeito mágico Traiçoeiro percebido por Detectar Magia).",
+        "Traiçoeiro não torna o efeito em si mais difícil de notar (para isso, use Sutil): o alvo pode perceber o uso do efeito, mas não seus resultados, e o efeito parece inofensivo ou parece “não fazer nada”."
+      ]
+    }
+  ],
+  "falhas": [
+    {
+      "nome": "Ação Aumentada",
+      "custo": "–1 a –3 por graduação",
+      "descricao": [
+        "Usar um efeito exige um destes tipos de ação: padrão, movimento, livre ou reação.",
+        "Cada passo de aumento na ação exigida em relação à ação básica do efeito (de livre para movimento, por exemplo) vale –1 por graduação."
+      ]
+    },
+    {
+      "nome": "Alcance Diminuído",
+      "custo": "–1 fixo por graduação",
+      "descricao": [
+        "Cada graduação diminui os alcances curto, médio e longo de um efeito à distância.",
+        "1 graduação: curto 3 m × graduação, médio 7,5 m × graduação, longo 15 m × graduação.",
+        "2 graduações: multiplicadores de 1,5 m, 3 m e 7,5 m.",
+        "3 graduações: multiplicadores de 60 cm, 1,5 m e 3 m.",
+        "Três graduações é o máximo nesta falha."
+      ]
+    },
+    {
+      "nome": "Alcance Reduzido",
+      "custo": "–1 ou –2 por graduação",
+      "descricao": [
+        "Efeitos têm alcance perto, à distância ou percepção. Diminuir o alcance em um passo (de à distância para perto, por exemplo) vale –1 por graduação (o cabeçalho indica –1 ou –2, ou seja, até dois passos).",
+        "Alguns efeitos têm o alcance determinado pela graduação; para alterá-lo, aumente ou diminua a graduação — esta falha não se aplica.",
+        "Efeitos que já têm alcance perto como padrão não podem ter o alcance reduzido ainda mais."
+      ]
+    },
+    {
+      "nome": "Ativação",
+      "custo": "–1 ou –2 pontos fixo",
+      "descricao": [
+        "O poder exige uma ação para ser preparado ou ativado antes que seus efeitos possam ser usados: ação de movimento, –1 ponto; ação padrão, –2 pontos. Uma ativação que leve menos que uma ação de movimento não é falha, embora possa ser uma complicação (veja Perda de Poder).",
+        "Ativação só torna disponíveis os efeitos do poder; os efeitos ainda exigem suas ações normais para serem usados. Você pode usar os efeitos no mesmo turno em que ativa o poder, se tiver ações suficientes.",
+        "Se o poder for desativado (voluntariamente ou por efeitos como Nulificar), é preciso ativá-lo de novo para usar qualquer de seus efeitos.",
+        "Aplica-se ao poder inteiro e a todos os seus efeitos. Se efeitos diferentes precisam ser ativados separadamente, aplique a falha a cada um, com ações separadas para cada.",
+        "Se a ativação não for automática, aplique também Exige Teste ao poder inteiro; se o teste falhar, o poder não é ativado e o personagem precisa usar a ação de ativação de novo.",
+        "Ativação e efeitos permanentes: Ativação permite que efeitos permanentes do poder sejam desligados, mas só quando o poder como um todo é desativado. Não muda outros aspectos da duração permanente, nem permite melhorá-los com esforço extra. O mestre decide se é apropriado um efeito permanente ter Ativação.",
+        "Ex.: forma rochosa (Força Aumentada, Proteção Impenetrável e Poder de Carga) com Ativação por ação padrão: reduz o custo total em 2 PP, e sem ativar o personagem não usa nenhum dos efeitos, nem os permanentes como Proteção."
+      ]
+    },
+    {
+      "nome": "Baseado em Agarrar",
+      "custo": "–1 por graduação",
+      "descricao": [
+        "Um efeito de ataque com esta falha exige que você agarre o alvo com sucesso antes de usá-lo (veja Agarrar, pág. 187).",
+        "Normalmente se aplica a efeitos de alcance perto, já que é preciso estar em corpo a corpo para agarrar. Se o alcance padrão do efeito não for perto, aplique também o modificador para reduzir o alcance a perto.",
+        "Se falhar em agarrar, não pode usar o efeito. Se agarrar com sucesso, o efeito ocorre automaticamente como uma reação.",
+        "Em essência é uma forma de Resistível, com o teste de agarrar no lugar de um teste de salvamento adicional."
+      ]
+    },
+    {
+      "nome": "Cansativo",
+      "custo": "–1 por graduação",
+      "descricao": [
+        "Usar o efeito causa um nível de fadiga. Você se recupera normalmente dessa fadiga e pode usar um ponto heroico para superá-la, gastando-o no início da rodada seguinte ao uso.",
+        "Em essência, o poder exige esforço extra para ser usado, o que torna Cansativo útil para efeitos que só podem ser usados com esforço extra.",
+        "Normalmente se aplica a apenas algumas graduações, representando um nível mais alto do efeito disponível só com esforço extra (ex.: Dano 12 em que 4 graduações são Cansativas; normalmente usa 8).",
+        "Pode ser combinado com esforço extra, mas a fadiga se soma, causando no mínimo dois níveis de fadiga por uso."
+      ]
+    },
+    {
+      "nome": "Concentração",
+      "custo": "–1 por graduação",
+      "descricao": [
+        "Aplicada a um efeito de duração sustentada, transforma a duração em concentração: é preciso uma ação padrão, em vez de uma ação livre, a cada turno para manter o efeito."
+      ]
+    },
+    {
+      "nome": "Dependente de Sentido",
+      "custo": "–1 por graduação",
+      "descricao": [
+        "O alvo precisa ser capaz de perceber o efeito para que ele funcione. O alvo ganha um teste de salvamento de Esquiva; sucesso significa que ele desvia o olhar, cobre os ouvidos etc., e o efeito não funciona. Se falhar, o efeito funciona normalmente e o alvo faz o salvamento usual contra ele (se houver).",
+        "Oponentes conscientes do efeito podem bloquear o sentido deliberadamente (olhar para o lado, cobrir os ouvidos): ganham +10 nos testes de salvamento contra o efeito, mas sofrem camuflagem parcial em relação ao sentido em questão.",
+        "Um oponente incapaz de usar o sentido (cego, surdo etc.) é imune a todos os efeitos dependentes dele. Fechar os olhos, usar tampões nos ouvidos ou nariz, ou usar outro efeito como Camuflagem conta como camuflagem total contra o sentido.",
+        "Efeitos sensoriais já são Dependentes de Sentido por definição e não podem receber esta falha. Para dar a um alvo um salvamento adicional contra um efeito sensorial, use Resistível."
+      ]
+    },
+    {
+      "nome": "Dissipação",
+      "custo": "–1 por graduação",
+      "descricao": [
+        "Cada vez que você usa o efeito, ele perde 1 graduação de eficiência. Para efeitos com duração maior que instantânea, cada rodada conta como um uso. Ao chegar a 0 graduações, deixa de funcionar.",
+        "O efeito dissipado pode ser recuperado (recarga, descanso, reparos etc.). O mestre decide quando e como, mas em geral deve ocorrer fora de combate e levar pelo menos uma hora.",
+        "O mestre deve permitir recuperar um efeito dissipado imediata e completamente com o gasto de um ponto heroico."
+      ]
+    },
+    {
+      "nome": "Distração",
+      "custo": "–1 por graduação",
+      "descricao": [
+        "Usar o efeito exige mais concentração que o normal: você fica vulnerável ao usá-lo, até o início do seu próximo turno."
+      ]
+    },
+    {
+      "nome": "Efeito Colateral",
+      "custo": "–1 ou –2 por graduação",
+      "descricao": [
+        "Falhar no uso do efeito causa um efeito colateral problemático. Falhar inclui errar um efeito de ataque ou o alvo resistir com sucesso. Custo –1 por graduação; se o efeito colateral ocorrer sempre que você usar o efeito, com sucesso ou não, vale –2 por graduação.",
+        "A natureza do efeito colateral é definida por você e pelo mestre. Como regra geral, deve ter mais ou menos o mesmo valor do efeito com a falha (efeito de 20 PP, efeito colateral de 20 PP). Típicos: Aflição, Dano, Enfraquecer, ou o próprio efeito voltando contra você.",
+        "O Efeito Colateral não exige teste de ataque e afeta só você, embora o mestre possa permitir alguns com Área, caso a caso. Você faz um salvamento normal contra ele. Ser imune aos próprios poderes não torna você imune aos seus efeitos colaterais.",
+        "O mestre também pode permitir uma Complicação de Efeito Colateral, que impõe uma complicação sem conceder ponto heroico (veja Complicações, pág. 10)."
+      ]
+    },
+    {
+      "nome": "Exige Teste",
+      "custo": "–1 fixo por graduação",
+      "descricao": [
+        "O efeito exige um teste de algum tipo (normalmente de perícia) com CD 10 + graduações em Exige Teste. Se falhar, o efeito não funciona, mas a ação exigida para usá-lo é gasta.",
+        "Com sucesso, o personagem pode usar 1 graduação do efeito por ponto que o teste supere a CD; o exemplo do livro diz que um resultado 14 permite usar até 4 graduações do efeito (o que só fecha contando a partir de 10, não da CD — texto ambíguo no livro). Se uma graduação menor não fizer nada, é como se o teste tivesse falhado.",
+        "O teste faz parte da ação de usar o efeito e não dá outro benefício além de ativá-lo. Modificadores normais se aplicam; se você não puder fazer o teste por algum motivo, o efeito não funciona.",
+        "Um 1 natural no teste é falha automática, qualquer que seja o resultado.",
+        "O teste é adicional a qualquer teste normalmente exigido pelo efeito (o teste de Percepção de um efeito sensorial não conta como esta falha; aplicá-la exige um teste extra antes dos normais).",
+        "Perícias adequadas: Acrobacia (coordenação, manobras complexas); Enganação (efeitos de engano, sensoriais como Camuflagem ou Ilusão, disfarce e alteração de forma como Morfar); Especialidade (saber algo sobre o alvo ou o efeito); Furtividade (efeitos sensoriais, especialmente Camuflagem); Intimidação (causar medo, efeitos ofensivos como Aflição); Tecnologia (operar um dispositivo complexo)."
+      ]
+    },
+    {
+      "nome": "Inconstante",
+      "custo": "–1 por graduação",
+      "descricao": [
+        "O efeito não funciona o tempo todo. Role um dado a cada rodada antes de usar ou manter o efeito: com 10 ou menos, ele não funciona nesta rodada, mas a ação exigida é gasta. Você pode rolar de novo na rodada seguinte, gastando de novo a ação normal para ativá-lo.",
+        "Gastar um ponto heroico no teste de constância garante sucesso automático (o resultado será no mínimo 11).",
+        "Alternativa: em vez do teste, o efeito tem cinco usos em que funciona normalmente e depois para por completo até você se recuperar de alguma forma (como em Dissipação). O mestre pode permitir gastar um ponto heroico para recuperar automaticamente um poder Inconstante esgotado.",
+        "Poderes inconstantes só ocasionalmente (menos de 50% do tempo) são mais bem tratados como complicações.",
+        "Munição, emperrar ou travar só se qualificam se acontecerem com essa frequência; munição ou combustível que só às vezes acabam são descritores e complicações ocasionais."
+      ]
+    },
+    {
+      "nome": "Incontrolável",
+      "custo": "–1 por graduação",
+      "descricao": [
+        "Você não controla o efeito: o mestre decide quando e como ele funciona, tornando-o em essência uma ferramenta de trama.",
+        "Adequado a poderes misteriosos fora do controle do jogador ou a efeitos que o mestre prefira ter sob seu controle direto."
+      ]
+    },
+    {
+      "nome": "Impreciso",
+      "custo": "–1 fixo por graduação",
+      "descricao": [
+        "O efeito é difícil de controlar ou completamente impreciso. Cada graduação impõe –2 nos testes de ataque com o efeito."
+      ]
+    },
+    {
+      "nome": "Limitado",
+      "custo": "–1 por graduação",
+      "descricao": [
+        "O efeito não é eficaz o tempo todo. Há dois tipos: utilizável apenas em certas situações e utilizável apenas em certas coisas (ex.: Apenas Quando Cantando Alto, Apenas Quando Voando, Apenas em Homens ou Mulheres, Apenas contra Fogo, Não Funciona em Coisas Amarelas).",
+        "Como regra geral, o efeito deve perder mais ou menos metade de sua utilidade para se qualificar. Algo menos limitante é mais bem tratado como complicação ocasional.",
+        "Parcialmente Limitado: se o efeito for apenas menos eficiente em certas circunstâncias, aplique a falha só a parte das graduações (ex.: ataque que causa menos dano contra alvos com Proteção recebe Limitado só nas graduações ineficazes)."
+      ]
+    },
+    {
+      "nome": "Peculiaridade",
+      "custo": "–1 fixo por graduação",
+      "descricao": [
+        "Um incômodo menor ligado ao efeito; o reverso de uma Característica. Em geral vale 2 ou 3 pontos de poder e pode ser tão simples quanto uma falha de 1 ponto.",
+        "O mestre deve garantir que a Peculiaridade seja realmente uma falha (ainda que menor) e não apenas parte dos descritores do poder (um ataque “sônico” que não atravessa o vácuo é descritor; um metamorfo incapaz de mudar de cor, ou um telepata incapaz de mentir ao usar Comunicação Mental, têm Peculiaridades).",
+        "O mestre define a graduação (e o valor) da Peculiaridade conforme quão problemática ela é, de modo semelhante às graduações da vantagem Benefício e do efeito Característica."
+      ]
+    },
+    {
+      "nome": "Perceptível",
+      "custo": "–1 fixo",
+      "descricao": [
+        "Um efeito contínuo ou permanente com esta falha é perceptível de alguma forma (veja Percebendo Efeitos de Poder). Escolha uma forma de exibição (ex.: Proteção Perceptível como placas de armadura ou couro grosso)."
+      ]
+    },
+    {
+      "nome": "Permanente",
+      "custo": "–1 fixo por graduação",
+      "descricao": [
+        "A duração de um efeito contínuo se torna permanente: ele não pode ser desligado e está sempre ligado. Se uma força externa (normalmente Nulificar) o desligar, ele volta a ser ativado na próxima oportunidade.",
+        "Você não pode melhorar um efeito permanente com esforço extra.",
+        "Inconvenientes de estar sempre ativo (ficar permanentemente intangível, com 8 metros de altura etc.) já estão incluídos no valor da falha."
+      ]
+    },
+    {
+      "nome": "Removível",
+      "custo": "–1 fixo a cada 5 pontos (–2 a cada 5 se Facilmente Removível)",
+      "descricao": [
+        "Os efeitos podem ser “tirados” de você, impedindo o acesso até que você os recupere; em geral é um poder em um objeto (dispositivo) que outra pessoa pode pegar. Há duas versões: Removível e Facilmente Removível.",
+        "Removível: só pode ser retirado quando você está atordoado e indefeso (em essência, incapaz de resistir), e não durante o tempo de ação. Na prática, só depois de você ser derrotado (incapacitado) ou por algum plano fora do conflito (invadir o QG e roubar o dispositivo).",
+        "Facilmente Removível: pode ser roubado com uma ação de desarmar ou agarrar (Capítulo 8). Normalmente representa um dispositivo carregado nas mãos (arma, varinha, controle remoto) ou vestido (chapéu, capa).",
+        "Valor: aplica-se a poderes como um todo (pode ser um poder de um só efeito). Vale –1 ponto (–2 para Facilmente Removível) para cada 5 pontos de poder do custo final do poder, depois de aplicados todos os extras e falhas dos efeitos. Ex. do livro: armadura de 98 PP; dividindo por 5, o livro chega a 20, e o custo final cai para 78 PP. O jogador não recebe pontos heroicos quando o dispositivo é roubado ou desabilitado.",
+        "Removível e dano: dispositivos removíveis podem ser danificados e até destruídos (veja Dano). Enquanto houver pontos de poder investidos, o dispositivo pode ser consertado, em geral entre aventuras.",
+        "Indestrutível: por uma redução permanente de 1 ponto no valor da falha, o dispositivo pode ser Indestrutível — ainda pode ser roubado, mas não danificado nem destruído, exceto como complicação imposta pelo mestre (com ponto heroico). Essa redução pode zerar a falha, e então o personagem não ganha pontos pelo dispositivo.",
+        "Removível e complicações: a perda temporária de um poder removível não é complicação, como o resultado de qualquer outra falha. Você pode ter um dispositivo como descritor sem esta falha; nesse caso ele só é retirado por complicação do mestre (com ponto heroico) ou por um efeito como Nulificar.",
+        "Equipamento: itens da vantagem Equipamento são, na prática, efeitos com Facilmente Removível e outras limitações (Capítulo 7), resultando em –4 pontos a cada 5 PP; por isso a vantagem dá 5 pontos de equipamento por graduação (1 PP)."
+      ]
+    },
+    {
+      "nome": "Resistível",
+      "custo": "–1 por graduação",
+      "descricao": [
+        "Aplicada a um efeito que normalmente não permite teste de salvamento, concede um; escolha a defesa ao aplicar a falha. Como efeitos que atuam sobre outros já permitem salvamento, quase sempre se aplica a efeitos pessoais, permitindo que quem interage com eles evite o efeito com um teste bem-sucedido (ex.: Aparar Aumentado por leitura de mente, Vontade nega o bônus contra aquele oponente; Camuflagem ilusória, Vontade para ver através; Proteção sustentada como campo cinético, Fortitude para sobrepujá-lo).",
+        "Aplicada a um efeito que já permite salvamento, concede um salvamento adicional, igual ou diferente. O alvo faz os dois testes e usa o melhor resultado (ex.: Dano de lâminas giratórias com Esquiva para evitar o teste de Resistência; Enfraquecer por dardo envenenado com Resistência para ver se o dardo penetra, além da Fortitude normal)."
+      ]
+    },
+    {
+      "nome": "Retroalimentação",
+      "custo": "–1 por graduação",
+      "descricao": [
+        "Você sofre dano quando uma manifestação do seu efeito sofre dano. Só se aplica a efeitos com manifestações físicas (ou aparentemente físicas), como Criar, Ilusão ou Invocar.",
+        "Se a manifestação sofrer dano, faça um teste de salvamento contra a graduação de dano do ataque, usando a graduação do efeito como bônus no lugar da sua Resistência. Ex.: manifestação de efeito de graduação 10 atingida por Dano 12: você resiste a Dano 12 com bônus +10."
+      ]
+    }
+  ]
+}

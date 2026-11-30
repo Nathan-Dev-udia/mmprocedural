@@ -1364,7 +1364,7 @@ Classificação das vantagens do livro básico para o gênero. As **recomendadas
 | **Saque Rápido** | Combate | Saque uma arma como uma ação livre. | Pistoleiro e duelos. |
 | **Assustar** | Perícia | Use Intimidação para fintar em combate. | Xerife e bandidos. |
 | **Atraente** | Perícia | Bônus de circunstância em perícias de interação baseado em sua aparência. | Jogador/carteador. |
-| **Bem Informado** | Perícia | Teste imediato de Investigação ou Percepção para saber alguma coisa. | Rumores de cidade e cartazes. |
+| **Bem Informado** | Perícia | Teste imediato de Investigação ou Persuasão para saber alguma coisa. | Rumores de cidade e cartazes. |
 | **Bem Relacionado** | Perícia | Chame ajuda ou consiga favores com um teste de Persuasão. | Contatos na cidade. |
 | **Contatos** | Perícia | Faça um teste inicial de Investigação em um minuto. | Informantes. |
 | **Empatia com Animais** | Perícia | Use perícias de interação com animais. | Cavalos e mulas. |

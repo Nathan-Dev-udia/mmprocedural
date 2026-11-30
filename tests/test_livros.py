@@ -39,6 +39,27 @@ def test_apendice_traz_os_catalogos_do_genero(genero):
     assert "NPCs e criaturas" not in livros.apendice(dados, "jogador")
 
 
+def test_apendice_do_mestre_traz_as_fichas_e_as_regras():
+    from nucleo import bestiario
+    dados = data_loader.carregar_genero("fantasia")
+    texto = livros.apendice(dados, "mestre")
+    # Uma ficha completa por faixa de cada arquétipo de NPC.
+    faixas = [f for arq in dados["arquetipos"].values() for f in arq["faixas"]]
+    assert texto.count("\n#### NP ") == len(faixas)
+    assert "#### NP 9 · Dragão" in texto and "Sopro de fogo 12 +6 (Dano 12 à distância)" in texto
+    # Todas as criaturas do bestiário do gênero.
+    for criatura in bestiario.lista("fantasia"):
+        assert f"### {criatura['nome']} · NP {criatura['np']}" in texto
+    # As regras de consulta: vantagens, efeitos e modificadores do livro básico.
+    for vantagem in dados["vantagens_detalhes"]:
+        assert f"### {vantagem['nome']}\n" in texto
+    for titulo in ("## Regras de poder: efeitos", "### Aflição", "## Regras de poder: modificadores",
+                   "#### Área (", "#### Ativação ("):
+        assert titulo in texto
+    jogador = livros.apendice(dados, "jogador")
+    assert "## Bestiário" not in jogador and "## Regras de poder" not in jogador
+
+
 def test_livros_disponiveis_e_download():
     cliente = app.app.test_client()
     for genero in data_loader.generos_disponiveis():

@@ -5,445 +5,845 @@
       "nome": "Ação em Movimento",
       "tipo": "Combate",
       "efeito": "Mova-se tanto antes quanto depois de sua ação padrão.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": false,
+      "descricao": [
+        "Quando faz uma ação padrão e uma ação de movimento, você pode se mover tanto antes quanto depois da ação padrão, desde que a distância total não exceda a sua velocidade normal."
+      ]
     },
     {
       "nome": "Agarrar Aprimorado",
       "tipo": "Combate",
       "efeito": "Faça ataques de agarrar com apenas uma mão.",
-      "faroeste": "Opcional"
+      "faroeste": "Opcional",
+      "graduada": false,
+      "descricao": [
+        "Você pode agarrar com apenas um braço, deixando o outro livre para realizar outras ações.",
+        "Você não fica vulnerável enquanto agarrando (veja Agarrar no Capítulo 8: Ação & Aventura)."
+      ]
     },
     {
       "nome": "Agarrar Preciso",
       "tipo": "Combate",
       "efeito": "Substitui Des por For em ataques para agarrar.",
-      "faroeste": "Opcional"
+      "faroeste": "Opcional",
+      "graduada": false,
+      "descricao": [
+        "Você pode usar seu bônus de Destreza, em vez do seu bônus de Força, para agarrar seus oponentes.",
+        "Você não fica vulnerável enquanto agarrando (veja Agarrar no Capítulo 8: Ação & Aventura)."
+      ]
     },
     {
       "nome": "Agarrar Rápido",
       "tipo": "Combate",
       "efeito": "Quando acerta um ataque desarmado, pode fazer um teste de agarrar como ação livre.",
-      "faroeste": "Opcional"
+      "faroeste": "Opcional",
+      "graduada": false,
+      "descricao": [
+        "Quando acerta um ataque desarmado, você pode fazer um teste de agarrar imediatamente contra o alvo como uma ação livre.",
+        "Seu ataque desarmado causa dano normal e conta como o teste de ataque inicial exigido para agarrar seu oponente."
+      ]
     },
     {
       "nome": "Ambiente Favorito",
       "tipo": "Combate",
       "efeito": "Bônus de circunstância (+2) no ataque ou na defesa em determinado ambiente.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": false,
+      "descricao": [
+        "Você é especialmente adaptado a lutar em determinado ambiente. Exemplos incluem debaixo d'água, no espaço, no calor ou frio extremos, na floresta e assim por diante.",
+        "Quando estiver no seu ambiente favorito, você ganha um bônus de circunstância de +2 em testes de ataque ou nas defesas ativas. Escolha no começo de cada um de seus turnos onde o bônus se aplica (ataque ou defesas ativas).",
+        "Este bônus de circunstância não é afetado pelo nível de poder."
+      ]
     },
     {
       "nome": "Arma Improvisada",
       "tipo": "Combate",
       "efeito": "Use a perícia Combate Desarmado com armas improvisadas, com bônus de dano de +1.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": "Sim",
+      "descricao": [
+        "Quando usa uma arma de combate corpo-a-corpo improvisada — de uma cadeira a um poste de luz —, você usa seu bônus da perícia Combate Corpo-a-Corpo: Desarmado para testes de ataque com a \"arma\", em vez do bônus geral de Combate Corpo-a-Corpo.",
+        "Graduações adicionais nesta vantagem concedem um bônus de +1 no Dano com armas improvisadas por graduação. Seu bônus máximo de Dano continua limitado pelo nível de poder."
+      ]
     },
     {
       "nome": "Armação",
       "tipo": "Combate",
       "efeito": "Transfira o benefício de uma perícia de interação para um aliado.",
-      "faroeste": "Opcional"
+      "faroeste": "Opcional",
+      "graduada": "Sim",
+      "descricao": [
+        "Você pode transferir os benefícios do uso de uma perícia de interação em combate para um de seus companheiros. Por exemplo, você pode fintar e deixar seu alvo vulnerável contra um ou mais aliados em seu(s) próximo(s) ataque(s), em vez de deixá-lo vulnerável contra você.",
+        "Cada graduação nesta vantagem permite que você transfira o benefício para mais um aliado.",
+        "O teste da perícia de interação exige sua ação normal, e os aliados afetados devem ser capazes de interagir com você (ou de pelo menos ver a armação) para se beneficiar dela."
+      ]
     },
     {
       "nome": "Ataque à Distância",
       "tipo": "Combate",
       "efeito": "Bônus de +1 em testes de ataque à distância por graduação.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": "Sim",
+      "descricao": [
+        "Você tem um bônus de +1 em testes de ataque à distância por graduação nesta vantagem.",
+        "Seu bônus de ataque total continua limitado pelo nível de poder."
+      ]
     },
     {
       "nome": "Ataque Acurado",
       "tipo": "Combate",
       "efeito": "Troque a CD do efeito por um bônus de ataque.",
-      "faroeste": "Opcional"
+      "faroeste": "Opcional",
+      "graduada": false,
+      "descricao": [
+        "Quando faz um ataque acurado (veja Manobras, página 191), você pode aceitar uma penalidade de até –5 no modificador de efeito do ataque e somar o mesmo número (até +5) no bônus de ataque."
+      ]
     },
     {
       "nome": "Ataque Corpo-a-Corpo",
       "tipo": "Combate",
       "efeito": "Bônus de +1 em testes de ataque corpo-a-corpo por graduação.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": "Sim",
+      "descricao": [
+        "Você ganha um bônus de +1 em testes de ataque corpo-a-corpo por graduação nesta vantagem.",
+        "Seu bônus de ataque total continua limitado pelo nível de poder.",
+        "Esta vantagem é melhor para personagens hábeis em todos os tipos de combate corpo-a-corpo. Para um personagem competente com um tipo específico de ataque, use a perícia Combate Corpo-a-Corpo."
+      ]
     },
     {
       "nome": "Ataque Defensivo",
       "tipo": "Combate",
       "efeito": "Troque um bônus de ataque por um bônus de defesa ativa.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": false,
+      "descricao": [
+        "Quando faz um ataque defensivo (veja Manobras, página 191), você pode aceitar uma penalidade de até –5 no bônus de ataque e somar o mesmo número (até +5) em suas duas defesas ativas (Esquiva e Aparar)."
+      ]
     },
     {
       "nome": "Ataque Dominó",
       "tipo": "Combate",
       "efeito": "Ganhe um ataque extra quando incapacitar um capanga.",
-      "faroeste": "Opcional"
+      "faroeste": "Opcional",
+      "graduada": "Sim (2 graduações)",
+      "descricao": [
+        "Se incapacitar um capanga com um ataque, você pode fazer um ataque extra imediato, como uma ação livre, contra outro capanga que esteja a seu alcance e adjacente ao alvo anterior. O ataque extra é feito com os mesmos valores do primeiro.",
+        "Você pode continuar usando esta vantagem até que falhe ou até que não haja mais capangas dentro do alcance do seu ataque ou adjacentes ao seu último alvo.",
+        "Uma segunda graduação nesta vantagem permite que você ataque capangas que não estejam adjacentes, movendo-se entre os ataques se necessário. Você não pode se mover mais do que sua velocidade total na rodada, independentemente da quantidade de ataques que faça. Você para de atacar uma vez que falhe, percorra todo seu movimento ou não haja mais capangas dentro do seu alcance."
+      ]
     },
     {
       "nome": "Ataque Imprudente",
       "tipo": "Combate",
       "efeito": "Troque defesa ativa por um bônus de ataque.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": false,
+      "descricao": [
+        "Quando faz um ataque imprudente (veja Manobras, página 191), você pode aceitar uma penalidade de até –5 em suas defesas ativas (Esquiva e Aparar) e somar o mesmo número (até +5) no bônus de ataque."
+      ]
     },
     {
       "nome": "Ataque Poderoso",
       "tipo": "Combate",
       "efeito": "Troque bônus de ataque por bônus de efeito.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": false,
+      "descricao": [
+        "Quando faz um ataque poderoso (veja Manobras, página 191), você pode aceitar uma penalidade de até –5 no bônus de ataque e somar o mesmo número (até +5) no modificador de efeito do ataque."
+      ]
     },
     {
       "nome": "Ataque Preciso",
       "tipo": "Combate",
       "efeito": "Ignore penalidades em testes de ataque devido a cobertura ou camuflagem.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": "Sim, até 4",
+      "descricao": [
+        "Quando faz ataques corpo-a-corpo ou à distância (escolha um), você ignora as penalidades no teste de ataque devido a cobertura ou camuflagem (escolha um), embora cobertura total ainda o impeça de realizar ataques.",
+        "Cada graduação adicional nesta vantagem permite que você escolha uma opção adicional (outra combinação de tipo de ataque e cobertura/camuflagem). Assim, com Ataque Preciso 4, todos os seus ataques (corpo-a-corpo e à distância) ignoram as penalidades por cobertura e por camuflagem."
+      ]
     },
     {
       "nome": "Crítico Aprimorado",
       "tipo": "Combate",
       "efeito": "+1 na ameaça de crítico com um ataque específico por graduação.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": "Sim (até 4 no mesmo ataque)",
+      "descricao": [
+        "Aumente sua ameaça de crítico com um ataque específico (escolhido quando você adquire esta vantagem) em 1, permitindo que você tire um acerto crítico com um 19 ou 20 naturais.",
+        "Cada graduação adicional se aplica a um ataque diferente ou aumenta sua ameaça de crítico com um mesmo ataque em mais 1, até um máximo de ameaça de 16–20 com 4 graduações.",
+        "Apenas um 20 natural é um acerto automático, e um ataque que erre não é um crítico."
+      ]
     },
     {
       "nome": "Defesa Aprimorada",
       "tipo": "Combate",
       "efeito": "Bônus de +2 em uma defesa ativa quando você usa a ação defender-se.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": false,
+      "descricao": [
+        "Quando usa a ação defender-se (veja Defender-se no Capítulo 8: Ação & Aventura), você ganha um bônus de circunstância de +2 em testes de suas defesas ativas por toda a rodada."
+      ]
     },
     {
       "nome": "Derrubar Aprimorado",
       "tipo": "Combate",
       "efeito": "Sem penalidade para usar a ação derrubar.",
-      "faroeste": "Opcional"
+      "faroeste": "Opcional",
+      "graduada": false,
+      "descricao": [
+        "Você não sofre penalidades em seu teste de ataque para derrubar um oponente, e ele não ganha a oportunidade de derrubá-lo.",
+        "Ao realizar um ataque para derrubar, faça um teste oposto entre a sua Acrobacia ou Atletismo contra a Acrobacia ou Atletismo do seu oponente; você escolhe o que seu oponente vai usar para se defender, em vez de ele escolher (veja Derrubar no Capítulo 8: Ação & Aventura)."
+      ]
     },
     {
       "nome": "Desarmar Aprimorado",
       "tipo": "Combate",
       "efeito": "Sem penalidade para usar a ação desarmar.",
-      "faroeste": "Opcional"
+      "faroeste": "Opcional",
+      "graduada": false,
+      "descricao": [
+        "Você não sofre penalidades em seu teste de ataque para desarmar um oponente, e ele não ganha a oportunidade de desarmá-lo (veja Desarmar no Capítulo 8: Ação & Aventura)."
+      ]
     },
     {
       "nome": "Esquiva Fabulosa",
       "tipo": "Combate",
       "efeito": "Você não fica vulnerável quando surpreso ou desatento.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": false,
+      "descricao": [
+        "Você é especialmente ligado ao perigo. Você não fica vulnerável quando surpreso ou de outra maneira pego desatento.",
+        "Você ainda fica vulnerável devido a efeitos que limitam sua mobilidade."
+      ]
     },
     {
       "nome": "Estrangular",
       "tipo": "Combate",
       "efeito": "Sufoca um oponente que você tenha agarrado.",
-      "faroeste": "Opcional"
+      "faroeste": "Opcional",
+      "graduada": false,
+      "descricao": [
+        "Se você for bem-sucedido em agarrar e imobilizar um oponente (veja Agarrar, página 187), você pode estrangulá-lo, fazendo seu oponente começar a sufocar enquanto você o imobiliza (veja Sufocamento, página 180)."
+      ]
     },
     {
       "nome": "Evasão",
       "tipo": "Combate",
       "efeito": "Bônus de circunstância para evitar ataques de área.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": "Sim, até 2",
+      "descricao": [
+        "Você tem um bônus de circunstância de +2 em testes de salvamento de Esquiva para evitar efeitos de área (veja o extra Área no Capítulo 6: Poderes).",
+        "Se tiver 2 graduações nesta vantagem, seu bônus de circunstância aumenta para +5."
+      ]
     },
     {
       "nome": "Imobilizar Aprimorado",
       "tipo": "Combate",
       "efeito": "Penalidade de circunstância de –5 para escapar de você.",
-      "faroeste": "Opcional"
+      "faroeste": "Opcional",
+      "graduada": false,
+      "descricao": [
+        "Quando você agarra, é difícil escapar: oponentes agarrados por você sofrem uma penalidade de circunstância de –5 em testes para escapar."
+      ]
     },
     {
       "nome": "Iniciativa Aprimorada",
       "tipo": "Combate",
       "efeito": "Bônus de +4 por graduação em testes de iniciativa.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": "Sim",
+      "descricao": [
+        "Você ganha um bônus de +4 em testes de iniciativa por graduação nesta vantagem."
+      ]
     },
     {
       "nome": "Luta no Chão",
       "tipo": "Combate",
       "efeito": "Sem penalidade por lutar caído.",
-      "faroeste": "Opcional"
+      "faroeste": "Opcional",
+      "graduada": false,
+      "descricao": [
+        "Você não sofre penalidade de circunstância em testes de ataque por estar caído, e oponentes adjacentes não ganham o bônus de circunstância de costume para ataques corpo-a-corpo contra você."
+      ]
     },
     {
       "nome": "Maestria em Arremesso",
       "tipo": "Combate",
       "efeito": "Bônus de dano de +1 com armas arremessadas por graduação.",
-      "faroeste": "Opcional"
+      "faroeste": "Opcional",
+      "graduada": "Sim",
+      "descricao": [
+        "Você tem um bônus de dano de +1 com armas arremessadas por graduação nesta vantagem.",
+        "Você também pode arremessar objetos normalmente inofensivos — cartas de baralho, canetas, clipes de papel etc. — como armas, com um bônus de dano igual à sua graduação nesta vantagem e distância baseada na graduação mais alta entre sua graduação nesta vantagem e sua Força (veja À Distância no Capítulo 6: Poderes).",
+        "Seu bônus de dano máximo com qualquer ataque continua limitado pelo nível de poder."
+      ]
     },
     {
       "nome": "Mira Aprimorada",
       "tipo": "Combate",
       "efeito": "Dobra os bônus de circunstância por mirar.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": false,
+      "descricao": [
+        "Você tem um olho mais aguçado no que tange combate à distância. Quando usa uma ação padrão para mirar, você ganha o dobro do bônus de circunstância normal: +10 para um ataque corpo-a-corpo ou para um ataque à distância contra um oponente adjacente, +5 para um ataque à distância contra alvos mais longe que isso.",
+        "Veja Mirar, página 189, para detalhes."
+      ]
     },
     {
       "nome": "Prender Arma",
       "tipo": "Combate",
       "efeito": "Tentativa livre de desarme quando você se defende.",
-      "faroeste": "Opcional"
+      "faroeste": "Opcional",
+      "graduada": false,
+      "descricao": [
+        "Quando usa a ação defender-se (veja Defender-se no Capítulo 8: Ação & Aventura) e se defende com sucesso de um ataque corpo-a-corpo com arma, você pode tentar desarmar seu oponente de imediato, como uma reação.",
+        "A tentativa de desarme é feita normalmente, incluindo a oportunidade que o atacante ganha para desarmar você."
+      ]
     },
     {
       "nome": "Quebrar Aprimorado",
       "tipo": "Combate",
       "efeito": "Sem penalidade para usar a ação quebrar.",
-      "faroeste": "Opcional"
+      "faroeste": "Opcional",
+      "graduada": false,
+      "descricao": [
+        "Você não sofre penalidades em testes de ataque para acertar um objeto segurado por outro personagem (veja Quebrar no Capítulo 8: Ação & Aventura)."
+      ]
     },
     {
       "nome": "Quebrar Arma",
       "tipo": "Combate",
       "efeito": "Tentativa livre de quebrar quando você se defende.",
-      "faroeste": "Opcional"
+      "faroeste": "Opcional",
+      "graduada": false,
+      "descricao": [
+        "Quando usa a ação defender-se (veja Defender-se no Capítulo 8: Ação & Aventura) e se defende com sucesso de um ataque corpo-a-corpo com arma, você pode fazer um ataque contra a arma do atacante de imediato, como uma reação.",
+        "Isso exige um teste de ataque e causa dano normal à arma, caso acerte (veja Quebrar no Capítulo 8: Ação & Aventura)."
+      ]
     },
     {
       "nome": "Redirecionar",
       "tipo": "Combate",
       "efeito": "Use Enganação para redirecionar um ataque que falhe para outro alvo.",
-      "faroeste": "Opcional"
+      "faroeste": "Opcional",
+      "graduada": false,
+      "descricao": [
+        "Se você for bem-sucedido em ludibriar um oponente (veja Ludibriar, na descrição de Enganação, no Capítulo 4: Perícias), pode redirecionar um ataque contra você que tenha falhado para outro alvo, como uma reação.",
+        "O novo alvo deve estar adjacente a você e dentro do alcance do ataque. O atacante faz um novo teste de ataque, com os mesmos modificadores do primeiro, contra o novo alvo."
+      ]
     },
     {
       "nome": "Rolamento Defensivo",
       "tipo": "Combate",
       "efeito": "Bônus de defesa ativa de +1 em Resistência por graduação.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": "Sim",
+      "descricao": [
+        "Você pode evitar dano através da agilidade e \"rolando\" com um ataque. Você recebe um bônus em sua Resistência igual à sua graduação nesta vantagem.",
+        "Esse bônus é considerado uma defesa ativa, similar a Esquiva e Aparar (veja Defesas Ativas no capítulo Habilidades), então você perde este bônus sempre que estiver vulnerável ou indefeso.",
+        "O total da sua Resistência, incluindo esta vantagem, continua limitado pelo nível de poder.",
+        "Esta vantagem é comum para heróis que não tenham velocidade ou resistência super-humanas, dependendo de sua agilidade e treinamento para evitar dano."
+      ]
     },
     {
       "nome": "Saque Rápido",
       "tipo": "Combate",
       "efeito": "Saque uma arma como uma ação livre.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": false,
+      "descricao": [
+        "Você pode sacar uma arma de um coldre ou bainha como uma ação livre, em vez de uma ação de movimento."
+      ]
     },
     {
       "nome": "Artífice",
       "tipo": "Perícia",
       "efeito": "Use Especialidade: Magia para criar dispositivos mágicos temporários.",
-      "faroeste": "Não combina"
+      "faroeste": "Não combina",
+      "graduada": false,
+      "descricao": [
+        "Você pode usar a perícia Especialidade: Magia para criar dispositivos mágicos temporários. Veja Invenções Mágicas, na página 154, para detalhes."
+      ]
     },
     {
       "nome": "Assustar",
       "tipo": "Perícia",
       "efeito": "Use Intimidação para fintar em combate.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": false,
+      "descricao": [
+        "Você pode usar Intimidação no lugar de Enganação para fintar em combate (veja Fintar, na perícia Enganação).",
+        "Os alvos resistem com Intuição, Intimidação ou Vontade."
+      ]
     },
     {
       "nome": "Atraente",
       "tipo": "Perícia",
       "efeito": "Bônus de circunstância em perícias de interação baseado em sua aparência.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": "Sim, até 2",
+      "descricao": [
+        "Você é bonito, o que concede um bônus de circunstância de +2 em testes de Enganação e de Persuasão para enganar, seduzir ou mudar a atitude de qualquer um que possa ser atraído por você.",
+        "Com 2 graduações, você é realmente lindo, o que aumenta o bônus para +5.",
+        "Este bônus não conta como parte de seu bônus de perícia em termos de nível de poder, mas também não se aplica a pessoas que sua aparência não poderia influenciar (à escolha do mestre).",
+        "Embora super-heróis tendam a ter boa aparência, esta vantagem é reservada para personagens com aparência especialmente impressionante."
+      ]
     },
     {
       "nome": "Bem Informado",
       "tipo": "Perícia",
-      "efeito": "Teste imediato de Investigação ou Percepção para saber alguma coisa.",
-      "faroeste": "Recomendada"
+      "efeito": "Teste imediato de Investigação ou Persuasão para saber alguma coisa.",
+      "faroeste": "Recomendada",
+      "graduada": false,
+      "descricao": [
+        "Você é excepcionalmente bem informado. Quando encontrar um indivíduo ou organização pela primeira vez, você pode fazer um teste de Investigação ou Persuasão para ver se seu personagem já ouviu alguma coisa sobre o alvo.",
+        "Use as diretrizes de Obter Informação, na descrição da perícia Investigação, para determinar o nível de informação que você obtém (um grau de sucesso: geral; dois: específica; três: restrita; quatro: protegida).",
+        "Você recebe apenas um teste por alvo, na primeira vez que o encontra, embora o mestre possa permitir outro quando você encontrar o alvo de novo, depois de algum tempo."
+      ]
     },
     {
       "nome": "Bem Relacionado",
       "tipo": "Perícia",
       "efeito": "Chame ajuda ou consiga favores com um teste de Persuasão.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": false,
+      "descricao": [
+        "Você conhece pessoas que podem ajudá-lo eventualmente, seja com conselhos, informações, ajuda jurídica ou acesso a recursos. Você pode pedir esses favores com um teste de Persuasão.",
+        "O mestre determina a CD do teste, baseado na ajuda exigida. Um favor simples tem CD 10, que pode aumentar até CD 25 ou mais para favores especialmente difíceis, perigosos ou caros.",
+        "Você pode gastar um ponto heroico para garantir o favor automaticamente, caso o mestre permita.",
+        "Favores devem ajudar a resolver a trama, não resolvê-la por si só, e o mestre pode vetar qualquer pedido que possa estragar a aventura.",
+        "Usar esta vantagem sempre exige pelo menos alguns minutos (mas normalmente muito mais) e os meios de entrar em contato com seus aliados para pedir ajuda."
+      ]
     },
     {
       "nome": "Contatos",
       "tipo": "Perícia",
       "efeito": "Faça um teste inicial de Investigação em um minuto.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": false,
+      "descricao": [
+        "Você tem um grande número de contatos, e eles são tão bem informados que você pode fazer um teste de Investigação para obter informações em apenas um minuto (presumindo-se que tenha os meios para se comunicar com seus contatos).",
+        "Mais testes de Investigação para obter mais informação sobre o mesmo assunto exigem a quantidade normal de tempo, uma vez que você precisa ir além de sua rede imediata de contatos."
+      ]
     },
     {
       "nome": "Empatia com Animais",
       "tipo": "Perícia",
       "efeito": "Use perícias de interação com animais.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": false,
+      "descricao": [
+        "Você tem uma conexão especial com os animais e pode usar perícias de interação neles normalmente, sem precisar falar um idioma que o animal compreenda (você se comunica através de gestos e linguagem corporal).",
+        "Normalmente, os personagens sofrem uma penalidade de circunstância de –10 para usar perícias de interação em animais, devido a seu Intelecto reduzido e à falta de idioma."
+      ]
     },
     {
       "nome": "Esconder-se à Plena Vista",
       "tipo": "Perícia",
       "efeito": "Esconda-se quando observado sem precisar de uma distração.",
-      "faroeste": "Opcional"
+      "faroeste": "Opcional",
+      "graduada": false,
+      "descricao": [
+        "Você pode se esconder (veja Esconder-se, em Furtividade, no Capítulo 4: Perícias) sem necessidade de um teste de Enganação ou de Intimidação e sem qualquer tipo de distração, e sem penalidade no seu teste de Furtividade. Em um momento você está ali, e no momento seguinte... se foi!",
+        "Você ainda assim precisa ter algum tipo de cobertura ou camuflagem ao alcance de sua velocidade normal para se esconder."
+      ]
     },
     {
       "nome": "Fascinar",
       "tipo": "Perícia",
       "efeito": "Use uma perícia de interação para prender a atenção dos outros.",
-      "faroeste": "Opcional"
+      "faroeste": "Opcional",
+      "graduada": "Sim (uma por perícia)",
+      "descricao": [
+        "Uma de suas perícias de interação é tão eficaz que você pode capturar e prender a atenção de outras pessoas com ela. Escolha Enganação, Intimidação ou Persuasão ao adquirir esta vantagem. Você também pode fascinar com a perícia Especialidade apropriada, como um músico ou cantor, de acordo com o mestre.",
+        "Você está sujeito às diretrizes normais das perícias de interação, e combate ou outros perigos imediatos tornam esta vantagem inútil.",
+        "Use uma ação padrão e faça um teste da perícia de interação contra um teste oposto de seu alvo (Intuição ou a defesa Vontade). Caso seja bem-sucedido, o alvo fica em transe. Você pode manter o efeito com uma ação padrão por rodada, concedendo ao alvo um novo teste de salvamento a cada rodada.",
+        "O efeito termina quando você para de atuar, quando o alvo resiste com sucesso ou caso qualquer outro perigo imediato se apresente.",
+        "Como todas as perícias de interação, você pode usar Fascinar em um grupo, mas deve afetar todos no grupo da mesma forma.",
+        "Você pode comprar esta vantagem mais de uma vez. A cada nova compra, ela se aplica a uma perícia diferente."
+      ]
     },
     {
       "nome": "Faz Tudo",
       "tipo": "Perícia",
       "efeito": "Use qualquer perícia sem treinamento.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": false,
+      "descricao": [
+        "Você pode usar qualquer perícia sem treinamento, mesmo perícias ou aspectos de perícias que normalmente não podem ser usados sem treinamento.",
+        "Você ainda precisa das ferramentas apropriadas caso a perícia assim o exija."
+      ]
     },
     {
       "nome": "Ferramentas Aprimoradas",
       "tipo": "Perícia",
       "efeito": "Sem penalidade por usar perícias sem as ferramentas apropriadas.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": false,
+      "descricao": [
+        "Você ignora penalidades de circunstância por estar sem as ferramentas apropriadas, uma vez que pode improvisar ferramentas suficientes com o que quer que tenha à mão.",
+        "Se forçado a trabalhar sem quaisquer ferramentas, você sofre apenas –2 de penalidade."
+      ]
     },
     {
       "nome": "Finta Ágil",
       "tipo": "Perícia",
       "efeito": "Finte usando a perícia Acrobacia ou sua velocidade.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": false,
+      "descricao": [
+        "Você pode usar seu bônus de Acrobacia ou suas graduações de movimento (velocidade) no lugar de Enganação para fintar e realizar truques em combate, como se o seu bônus de Acrobacia ou suas graduações de velocidade fossem o seu bônus de Enganação (veja a descrição da perícia Enganação, no Capítulo 4: Perícias).",
+        "Seu adversário se opõe a essa tentativa com Acrobacia ou Intuição (o que for melhor)."
+      ]
     },
     {
       "nome": "Idiomas",
       "tipo": "Perícia",
       "efeito": "Fale e compreenda idiomas adicionais.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": "Sim",
+      "descricao": [
+        "Você sabe falar idiomas adicionais. Com uma graduação nesta vantagem, você sabe um idioma adicional. Para cada graduação adicional, você dobra o número de idiomas adicionais: dois com 2 graduações, quatro com 3, oito com 4 e assim por diante. Assim, um personagem com Idiomas 7 é fluente em 64 idiomas.",
+        "Você é fluente e alfabetizado em todos os idiomas que conhece.",
+        "Alfabetização: presume-se que os personagens sejam alfabetizados em sua língua materna e em quaisquer idiomas que conheçam. De acordo com o mestre, os personagens podem ter de gastar graduações adicionais em Idiomas para serem alfabetizados em um idioma com um estilo de escrita ou alfabeto diferente da língua materna (como árabe, kanji japonês ou cirílico russo para um falante de português). Personagens completamente analfabetos têm que lidar com uma possível complicação Deficiência durante o jogo.",
+        "Para a capacidade de compreender qualquer idioma, veja o efeito Compreender no Capítulo 6: Poderes."
+      ]
     },
     {
       "nome": "Inimigo Favorito",
       "tipo": "Perícia",
       "efeito": "Bônus de circunstância em testes contra um tipo de oponente.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": false,
+      "descricao": [
+        "Você tem um tipo especial de oponente que estudou ou contra o qual é especialmente eficaz. Pode ser um tipo de criatura (alienígenas, animais, robôs, mutantes, mortos-vivos etc.), uma profissão (soldados, oficiais de polícia, membros da yakuza etc.) ou qualquer outra categoria que o mestre aprove. Categorias especialmente amplas, como \"humanos\" ou \"vilões\", não são permitidas.",
+        "Você ganha um bônus de circunstância de +2 em testes de Enganação, Intimidação, Intuição e Percepção ao lidar com seu Inimigo Favorito.",
+        "Este bônus de circunstância não está limitado pelo nível de poder."
+      ]
     },
     {
       "nome": "Inventor",
       "tipo": "Perícia",
       "efeito": "Use Tecnologia para criar dispositivos temporários.",
-      "faroeste": "Opcional"
+      "faroeste": "Opcional",
+      "graduada": false,
+      "descricao": [
+        "Você pode usar a perícia Tecnologia para criar invenções (mecanismos temporários). Veja Inventando, página 153, para detalhes."
+      ]
     },
     {
       "nome": "Maestria em Perícia",
       "tipo": "Perícia",
       "efeito": "Realize testes de rotina com uma perícia sob quaisquer circunstâncias.",
-      "faroeste": "Opcional"
+      "faroeste": "Opcional",
+      "graduada": false,
+      "descricao": [
+        "Escolha uma perícia. Você pode fazer testes de rotina com ela mesmo sob pressão (veja Testes de Rotina no Capítulo 1: O Básico).",
+        "Esta vantagem não permite que você faça testes de rotina com perícias que normalmente não os permitem.",
+        "Você pode pegar esta vantagem múltiplas vezes, para perícias diferentes."
+      ]
     },
     {
       "nome": "Rastrear",
       "tipo": "Perícia",
       "efeito": "Use Percepção para seguir rastros.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": false,
+      "descricao": [
+        "Você pode usar a perícia Percepção para seguir rastros visualmente, como no efeito Sentidos de Rastreio (veja o Capítulo 6: Poderes)."
+      ]
     },
     {
       "nome": "Ritualista",
       "tipo": "Perícia",
       "efeito": "Use Especialidade: Magia para criar e realizar rituais.",
-      "faroeste": "Não combina"
+      "faroeste": "Não combina",
+      "graduada": false,
+      "descricao": [
+        "Você pode usar a perícia Especialidade: Magia para criar e realizar rituais mágicos (veja página 154).",
+        "Esta vantagem normalmente é um poder mágico secundário ou apoio para feiticeiros super-humanos, e pode ser a única forma de magia disponível para alguns tipos \"amadores\"."
+      ]
     },
     {
       "nome": "Tontear",
       "tipo": "Perícia",
       "efeito": "Use Enganação ou Intimidação para deixar um oponente tonto.",
-      "faroeste": "Opcional"
+      "faroeste": "Opcional",
+      "graduada": "Sim, até 2",
+      "descricao": [
+        "Você pode fazer um teste de Enganação ou de Intimidação (escolha qual perícia ao comprar esta vantagem) para fazer com que seu oponente hesite em combate.",
+        "Faça um teste de perícia como uma ação padrão contra o teste de salvamento do alvo (a mesma perícia, Intuição ou a defesa Vontade, o que tiver o bônus mais alto). Se você vencer, seu alvo fica tonto (capaz de realizar apenas uma ação padrão) até o fim da sua próxima rodada.",
+        "Deixar alguém tonto com Enganação e com Intimidação são habilidades diferentes. Compre duas graduações desta vantagem para ser capaz de fazer as duas coisas."
+      ]
     },
     {
       "nome": "Zombar",
       "tipo": "Perícia",
       "efeito": "Use Enganação para desmoralizar em combate.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": false,
+      "descricao": [
+        "Você pode desmoralizar um oponente com Enganação em vez de Intimidação (veja Desmoralizar, na descrição de Intimidação, no Capítulo 4: Perícias), menosprezando e minando a confiança dele em vez de fazer ameaças.",
+        "Os alvos resistem usando Enganação, Intuição ou a defesa Vontade."
+      ]
     },
     {
       "nome": "Esforço Supremo",
       "tipo": "Sorte",
       "efeito": "Gaste um ponto heróico para ganhar um 20 efetivo em um teste específico.",
-      "faroeste": "Opcional"
+      "faroeste": "Opcional",
+      "graduada": false,
+      "descricao": [
+        "Você pode gastar um ponto heroico em um teste específico para tratar a rolagem como um 20 (em outras palavras, você não precisa rolar o dado, apenas somar 20 ao seu modificador). Isso não é um 20 natural (não conta como acerto automático nem como acerto crítico).",
+        "Você escolhe o teste específico a que esta vantagem se aplica quando a adquire, mas o mestre deve aprová-lo. Você deve escolher usar esta vantagem antes de rolar o dado.",
+        "Você pode comprar Esforço Supremo múltiplas vezes; a cada nova compra, ele se aplica a um teste diferente.",
+        "Exemplos — Mira Suprema: quando usa uma ação padrão para mirar um ataque (veja Mirar, página 189), você pode gastar um ponto heroico para aplicar um resultado 20 ao teste de ataque na rodada seguinte; como não é um 20 natural, não se qualifica como acerto automático ou crítico. Perícia Suprema: gaste um ponto heroico para aplicar um resultado 20 a testes de uma perícia específica. Salvamento Supremo: gaste um ponto heroico para aplicar um resultado 20 em um teste de salvamento específico, determinado quando você adquire esta vantagem. O mestre pode adicionar outros, adequados à série."
+      ]
     },
     {
       "nome": "Inspirar",
       "tipo": "Sorte",
       "efeito": "Gaste um ponto heróico para conceder a seus aliados um bônus de circunstância de +1 por graduação.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": "Sim (bônus máximo +5)",
+      "descricao": [
+        "Você pode inspirar seus aliados a feitos grandiosos. Uma vez por cena, usando uma ação padrão e gastando um ponto heroico, seus aliados capazes de interagir com você ganham um bônus de circunstância de +1 por graduação de Inspirar em todos os testes até o início da sua próxima rodada, com um limite máximo de +5.",
+        "Você não ganha esse bônus, apenas seus aliados.",
+        "O bônus de inspiração ignora limites de nível de poder, como outros usos de pontos heroicos.",
+        "Múltiplos usos de Inspirar não se somam; apenas o bônus mais alto se aplica."
+      ]
     },
     {
       "nome": "Liderança",
       "tipo": "Sorte",
       "efeito": "Gaste um ponto heróico para remover uma condição de um aliado.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": false,
+      "descricao": [
+        "Sua presença devolve a segurança e empresta coragem a seus aliados. Como uma ação padrão, você pode gastar um ponto heroico para remover uma das seguintes condições de um aliado com quem possa interagir: tonto, fatigado ou atordoado."
+      ]
     },
     {
       "nome": "Sorte de Principiante",
       "tipo": "Sorte",
       "efeito": "Gaste um ponto heróico para ganhar 5 graduações temporárias em uma perícia.",
-      "faroeste": "Opcional"
+      "faroeste": "Opcional",
+      "graduada": false,
+      "descricao": [
+        "Gastando um ponto heroico, você ganha 5 graduações em uma perícia à sua escolha em que tenha 4 ou menos graduações, incluindo perícias em que não tenha nenhuma graduação e mesmo que elas não possam ser usadas sem treinamento.",
+        "Essas graduações temporárias duram toda a cena e concedem seus benefícios de sempre."
+      ]
     },
     {
       "nome": "Sorte",
       "tipo": "Sorte",
       "efeito": "Rerole uma rolagem uma vez por graduação.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": "Sim, até metade do NP",
+      "descricao": [
+        "Uma vez por rodada, você pode escolher rerolar uma rolagem do dado, da mesma forma que gastando pontos heroicos (veja Pontos Heroicos, página 20), incluindo somar 10 a rerolagens de 10 ou menos.",
+        "Você pode fazer isso uma quantidade de vezes por sessão de jogo igual à sua graduação de Sorte.",
+        "Sua graduação máxima nesta vantagem é igual à metade do nível de poder da série (arredondada para baixo). O mestre pode escolher um limite diferente, dependendo da série.",
+        "Seus usos de Sorte se renovam quando seus pontos heroicos se renovam, no começo de uma aventura."
+      ]
     },
     {
       "nome": "Tomar a Iniciativa",
       "tipo": "Sorte",
       "efeito": "Gaste um ponto heróico para agir primeiro na ordem de iniciativa.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": false,
+      "descricao": [
+        "Você pode gastar um ponto heroico para agir primeiro na ordem de iniciativa. Você só pode fazer isso no início do combate, quando normalmente faria seu teste de iniciativa.",
+        "Caso mais de um personagem use esta vantagem, todos eles fazem testes de iniciativa entre si e agem na ordem de seu resultado, seguidos então pelos personagens que não usaram esta vantagem."
+      ]
     },
     {
       "nome": "Avaliação",
       "tipo": "Geral",
       "efeito": "Use Intuição para descobrir as habilidades de combate do oponente.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": false,
+      "descricao": [
+        "Você é capaz de avaliar as habilidades de combate de um oponente. Escolha um alvo que possa perceber e faça um teste de Intuição como uma ação livre, oposto pelo teste de Enganação do alvo.",
+        "Se você vencer, o mestre compara os bônus de ataque e de defesa do alvo com os seus e diz se eles são melhores, piores ou iguais aos seus. A cada grau de sucesso adicional, você descobre um dos bônus do alvo com exatidão.",
+        "Se perder o teste oposto, você não descobre nada. Com mais de um grau de falha, o mestre pode mentir ou de alguma outra forma exagerar os bônus do alvo."
+      ]
     },
     {
       "nome": "Benefício",
       "tipo": "Geral",
       "efeito": "Ganhe uma gratificação ou benefício adicional.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": "Sim",
+      "descricao": [
+        "Você tem alguma gratificação ou benefício adicional significativo. A natureza exata do benefício fica a seu cargo e do mestre. Como regra geral, o benefício não deve exceder os de qualquer outra vantagem ou de um efeito de poder que custe 1 ponto (veja Característica no Capítulo 6: Poderes).",
+        "Uma licença para praticar direito ou medicina, por exemplo, não deveria ser considerada um benefício; é simplesmente parte de ter treinamento na perícia Especialidade apropriada e tem pouco efeito significativo em jogo.",
+        "Os benefícios podem vir em graduações, para níveis mais altos do mesmo benefício. O mestre é o árbitro final do que constitui ou não um Benefício no cenário; algumas qualidades podem ser Benefícios em uma série, mas não em outras, dependendo de terem ou não impacto real no jogo.",
+        "Ambidestria: você é igualmente apto com as duas mãos e não sofre penalidades de circunstância por usar a mão inepta (pois não tem uma).",
+        "Autorização de segurança: você tem acesso a informações, instalações e possivelmente até a equipamento e pessoal governamental secreto.",
+        "Identidade alternativa: você tem uma identidade alternativa, completa com toda a papelada legal (certidão de nascimento, carteira de motorista etc.). Isso é diferente de uma identidade de uniforme, que não necessariamente tem status legal (mas pode ter em alguns cenários).",
+        "Imunidade diplomática: devido a seu status diplomático, você não pode ser processado por crimes em nações que não sejam a sua; tudo o que as outras nações podem fazer é deportá-lo para seu país de origem.",
+        "Riqueza: você tem mais dinheiro ou recursos materiais que a média — bem de vida (1 graduação), rico (2), milionário (3), multimilionário (4) ou bilionário (5).",
+        "Status: por virtude de seus feitos ou nascimento, você tem um status especial, como nobreza, fidalguia (você é um cavaleiro), aristocracia e assim por diante.",
+        "Zerado: sua verdadeira história está bem escondida, tornando difícil encontrar informação a seu respeito. Testes de Investigação a seu respeito sofrem uma penalidade de circunstância de –5 por graduação neste benefício.",
+        "O mestre pode escolher outros Benefícios adequados à série."
+      ]
     },
     {
       "nome": "Capanga",
       "tipo": "Geral",
       "efeito": "Ganhe um seguidor ou capanga com (15 x graduação) pontos de poder.",
-      "faroeste": "Opcional"
+      "faroeste": "Opcional",
+      "graduada": "Sim",
+      "descricao": [
+        "Você tem um seguidor ou capanga. Este capanga é um personagem independente, com pontos de poder iguais a (graduação da vantagem × 15).",
+        "Capangas estão sujeitos aos limites de nível de poder e às regras para capangas (veja página 186) e não podem ter seus próprios capangas. Seus capangas (caso sejam capazes de pensar) têm atitude prestativa com relação a você.",
+        "Capangas não ganham pontos de poder: você precisa gastar seus próprios pontos de poder para aumentar sua graduação nesta vantagem e melhorar as características do capanga. Capangas também não têm pontos heroicos.",
+        "Capangas perdidos são substituídos entre as aventuras."
+      ]
     },
     {
       "nome": "De Pé",
       "tipo": "Geral",
       "efeito": "Passe de caído para em pé como uma ação livre.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": false,
+      "descricao": [
+        "Você passa de caído para de pé como uma ação livre, sem a necessidade de um teste da perícia Acrobacia."
+      ]
     },
     {
       "nome": "Destemido",
       "tipo": "Geral",
       "efeito": "Imune a efeitos de medo.",
-      "faroeste": "Opcional"
+      "faroeste": "Opcional",
+      "graduada": false,
+      "descricao": [
+        "Você é imune a todos os efeitos de medo. Na prática, isto é o efeito Imunidade a Medo (veja o Capítulo 6: Poderes)."
+      ]
     },
     {
       "nome": "Duro de Matar",
       "tipo": "Geral",
       "efeito": "Estabilize automaticamente quando moribundo.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": false,
+      "descricao": [
+        "Quando sua condição se torna moribundo (veja Condições no Capítulo 8: Ação & Aventura), você estabiliza automaticamente na rodada seguinte, sem precisar de um teste de Vigor.",
+        "Um dano futuro ainda pode matá-lo."
+      ]
     },
     {
       "nome": "Equipamento",
       "tipo": "Geral",
       "efeito": "5 pontos de equipamento por graduação.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": "Sim",
+      "descricao": [
+        "Você tem 5 pontos por graduação nesta vantagem para gastar em equipamento. Isso inclui veículos e quartéis-generais.",
+        "Veja o Capítulo 7: Apetrechos & Equipamento para detalhes sobre equipamento e seu custo. Muitos heróis dependem quase que unicamente de Equipamento, em conjunto com suas perícias e outras vantagens."
+      ]
     },
     {
       "nome": "Esforço Extraordinário",
       "tipo": "Geral",
       "efeito": "Ganhe dois benefícios quando usando esforço extra.",
-      "faroeste": "Opcional"
+      "faroeste": "Opcional",
+      "graduada": false,
+      "descricao": [
+        "Ao usar esforço extra (veja Esforço Extra no Capítulo 1: O Básico), você pode ganhar dois dos benefícios listados, e até mesmo somar dois do mesmo tipo de benefício.",
+        "No entanto, você também dobra o custo do esforço: você fica exausto no começo do turno seguinte ao seu esforço extraordinário. Caso já esteja fatigado, fica incapacitado. Caso já esteja exausto, não pode usar esforço extraordinário.",
+        "Gastar um ponto heroico no começo do seu próximo turno reduz o custo do seu esforço extraordinário para fatigado (o mesmo que o esforço extra de sempre)."
+      ]
     },
     {
       "nome": "Interpor-se",
       "tipo": "Geral",
       "efeito": "Sofra um ataque mirado contra um aliado.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": false,
+      "descricao": [
+        "Uma vez por rodada, quando um aliado dentro do alcance de sua velocidade normal for acertado por um ataque, você pode escolher se colocar entre o atacante e seu aliado como uma reação, tornando-se o alvo do ataque no lugar dele. O ataque acerta você em vez do seu aliado, e você sofre os efeitos normalmente.",
+        "Você não pode usar esta vantagem contra efeitos de área ou contra ataques de percepção à distância, apenas contra aqueles que exigem um teste de ataque."
+      ]
     },
     {
       "nome": "Memória Eidética",
       "tipo": "Geral",
       "efeito": "Você se lembra de tudo, bônus de circunstância de +5 para se lembrar das coisas.",
-      "faroeste": "Opcional"
+      "faroeste": "Opcional",
+      "graduada": false,
+      "descricao": [
+        "Você tem uma lembrança perfeita de tudo que já experienciou. Você ganha um bônus de circunstância de +5 em testes para se lembrar das coisas, incluindo testes de salvamento contra efeitos que alterem ou apaguem memórias.",
+        "Você também pode fazer testes da perícia Especialidade para responder a questões e dar informação como se fosse treinado, o que significa que pode responder perguntas envolvendo conhecimentos difíceis ou obscuros mesmo sem graduações naquela perícia, simplesmente por causa da quantidade de coisas que já memorizou."
+      ]
     },
     {
       "nome": "Parceiro",
       "tipo": "Geral",
       "efeito": "Ganhe um parceiro com (5 x graduação) pontos de poder.",
-      "faroeste": "Opcional"
+      "faroeste": "Opcional",
+      "graduada": "Sim",
+      "descricao": [
+        "Você tem outro personagem que atua como seu parceiro e ajudante. Crie o parceiro como um personagem independente com (graduações na vantagem × 5) pontos de poder, limitado pelo nível de poder da série. O total de pontos de poder de um parceiro deve ser menor que o seu.",
+        "Seu parceiro é um personagem do mestre, mas é automaticamente prestativo e leal a você. O mestre normalmente deve permitir que você controle seu parceiro, embora parceiros permaneçam personagens do mestre e o mestre tenha a palavra final sobre as ações deles.",
+        "Parceiros não ganham pontos de poder. Você precisa gastar seus próprios pontos de poder para aumentar sua graduação nesta vantagem, aumentar o total de pontos de poder do parceiro e melhorar as características dele; cada ponto gasto para aumentar sua graduação em Parceiro aumenta em 5 os pontos de poder do parceiro.",
+        "Parceiros não têm pontos heroicos, mas você pode gastar seus próprios pontos heroicos em benefício do parceiro, com os efeitos de sempre.",
+        "Parceiros não são capangas, mas personagens completos em si mesmos, então não estão sujeitos às regras de capangas."
+      ]
     },
     {
       "nome": "Segunda Chance",
       "tipo": "Geral",
       "efeito": "Rerole um teste falho contra uma ameaça uma vez.",
-      "faroeste": "Opcional"
+      "faroeste": "Opcional",
+      "graduada": "Sim (uma por ameaça)",
+      "descricao": [
+        "Escolha um perigo específico, como queda, ser derrubado, disparar armadilhas, controle da mente (ou outro efeito de poder bastante comum, como Dano com o descritor fogo) ou uma perícia específica com consequência em caso de falha.",
+        "Caso falhe em um teste contra essa ameaça, você pode fazer outro teste imediatamente e usar o melhor entre os dois resultados. Você só ganha uma segunda chance para cada teste.",
+        "O mestre decide se uma ameaça ou perícia em especial é um foco apropriado para esta vantagem.",
+        "Você pode comprar esta vantagem múltiplas vezes, cada uma para uma ameaça diferente."
+      ]
     },
     {
       "nome": "Tolerância Maior",
       "tipo": "Geral",
       "efeito": "+5 em testes envolvendo tolerância.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": false,
+      "descricao": [
+        "Você tem um bônus de +5 em testes para evitar ficar fatigado e em testes para prender a respiração, para evitar dano devido à fome ou à sede, para evitar dano de ambientes quentes ou frios e para resistir à sufocação e ao afogamento."
+      ]
     },
     {
       "nome": "Trabalho em Equipe",
       "tipo": "Geral",
       "efeito": "+5 de bônus para ajudar em testes de equipe.",
-      "faroeste": "Recomendada"
+      "faroeste": "Recomendada",
+      "graduada": false,
+      "descricao": [
+        "Você é eficiente em ajudar seus amigos. Quando ajuda em um teste de equipe (veja Testes de Equipe no Capítulo 1: O Básico), você ganha um bônus de circunstância de +5 no seu teste.",
+        "Este bônus também se aplica à ação Auxílio e a Ataques em Equipe."
+      ]
     },
     {
       "nome": "Transe",
       "tipo": "Geral",
       "efeito": "Entre em um transe parecido com a morte que diminui as funções vitais.",
-      "faroeste": "Não combina"
+      "faroeste": "Não combina",
+      "graduada": false,
+      "descricao": [
+        "Através do controle da respiração e do corpo, você pode entrar em transe profundo. Isso leva um minuto de meditação ininterrupta e um teste de Prontidão (CD 15).",
+        "Durante o transe, você soma sua graduação de Prontidão à sua graduação de Vigor para determinar quanto tempo consegue prender o fôlego, e usa a mais alta entre suas defesas Fortitude e Vontade para testes de salvamento contra sufocamento (veja Sufocamento, página 180).",
+        "Efeitos de veneno e de doença ficam suspensos pela duração do transe.",
+        "Suas funções corporais se tornam mínimas: é necessário um teste de Percepção com CD igual ao resultado do seu teste de Prontidão para determinar que você não está morto.",
+        "Você fica consciente de seus arredores durante o transe e pode sair dele a qualquer momento, à sua vontade. Você não pode realizar ações durante o transe, mas o mestre pode permitir comunicação mental."
+      ]
     }
   ]
 }

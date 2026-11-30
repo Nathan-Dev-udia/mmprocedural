@@ -1,0 +1,1037 @@
+{
+  "_fonte": "Mutantes & Malfeitores 3ª edição, cap. 6 (Poderes), págs. 89–128",
+  "parametros": [
+    {
+      "nome": "Custo do poder",
+      "descricao": "Custo = ((custo básico do efeito + extras − falhas) × graduação) + modificadores fixos. Extras encarecem, falhas barateiam. Modificadores por graduação entram antes da multiplicação; modificadores fixos somam (ou subtraem) do total. Salvo indicação contrária, um modificador é permanente: vale sempre que o efeito é usado. Para ter versões diferentes do mesmo efeito, use Efeito Alternativo."
+    },
+    {
+      "nome": "Ação",
+      "descricao": "Tempo para usar ou ativar o efeito. Padrão: exige a ação padrão. Movimento: exige a ação de movimento. Livre: exige uma ação livre; ligado ou desligado, fica assim até o próximo turno, e o mestre pode limitar quantos efeitos são ativados por turno. Reação: não gasta ação; dispara automaticamente em resposta a algo (por exemplo, ser atacado). Nenhuma: não gasta ação; o efeito está sempre ativo. Modificadores podem mudar a ação."
+    },
+    {
+      "nome": "Alcance",
+      "descricao": "Pessoal: só afeta o usuário. Perto: afeta o que você toca; tocar um alvo que não quer exige teste de ataque desarmado contra o Aparar dele. À Distância: limitado por percepção e linha de visada; exige teste de ataque à distância contra a Esquiva do alvo. Curto = graduação × 7,5 m (sem penalidade); médio = graduação × 15 m (−2 de circunstância); longo = graduação × 30 m (−5 de circunstância). Percepção: afeta qualquer alvo que você perceba com um sentido acurado, sem teste de ataque; sem percepção acurada, não afeta. Graduação: o alcance ou a área é definido pela graduação, conforme a descrição do efeito."
+    },
+    {
+      "nome": "Duração",
+      "descricao": "Instantâneo: acontece e termina no mesmo turno, mas o resultado permanece. Concentração: mantido com uma ação padrão por turno; se não puder ou não quiser gastá-la, acaba. Sustentado: mantido com uma ação livre por turno; idem. Contínuo: dura o quanto você quiser sem gastar ações; desligar é ação livre. Permanente: sempre ativo, não pode ser desligado nem melhorado com esforço extra. Efeitos instantâneos, de concentração e sustentados são perceptíveis de alguma forma (feixe, som, brilho etc.); contínuos e permanentes são imperceptíveis por definição. Se a duração de um efeito perceptível for alterada, ele continua perceptível; um contínuo/permanente que vire instantâneo, concentração ou sustentado passa a ser perceptível. Os modificadores Sutil e Perceptível alteram isso."
+    },
+    {
+      "nome": "Tipos de efeito",
+      "descricao": "Ataque: usado ofensivamente; ação padrão, teste de ataque, duração normalmente instantânea (o resultado dura até o alvo se recuperar) e sempre permite teste de resistência. Controle: dá influência sobre algo (objetos, ambiente); ação padrão para ativar, depois pode ser sustentado; normalmente exige teste de ataque e permite resistência contra alvos que não cooperam. Defesa: bônus em testes de resistência ou imunidade a condições/efeitos; quase sempre pessoal, sutil e permanente, alguns ativados e sustentados. Geral: sem regras especiais além da descrição. Movimento: dá velocidade em um meio (terra, água, ar) ou modos especiais de locomoção; ativar costuma ser ação livre, mas deslocar-se ainda exige ação de movimento (Voo ativado dá velocidade de voo igual à graduação, mas voar consome a ação de movimento). Sensorial: amplia ou altera os sentidos; em geral ação livre para ativar e sustentar, ou permanente. Tipos de sentido (usados como descritores): Visão (normal, penumbra, escuro, infravisão, ultravisão, microscópica, raios-X); Audição (normal, ultrassônica, sonar = ultrassônico acurado); Olfato (olfato e paladar, faro); Tato (tato normal, sentido sísmico); Rádio (rádio, radar = rádio acurado); Mental (prontidão mental, leitura mental, precognição, poscognição); Especial (todo o resto: cósmico, gravitacional, mágico etc.)."
+    },
+    {
+      "nome": "Testes de efeito e resistência",
+      "descricao": "Teste de efeito = d20 + graduação do efeito + modificadores contra uma CD definida pelo mestre ou pela descrição do efeito. Muitos efeitos permitem testes de rotina; quando um efeito é usado contra outro efeito ou contra uma característica, faz-se um teste oposto. Efeitos que miram outros personagens permitem teste de resistência (salvamento); a defesa usada e a CD dependem do efeito e dos modificadores. Regra geral: CD = 10 + graduação do efeito (Aflição, Enfraquecer, Ilusão etc.); contra Dano a CD é 15 + graduação, resistida por Resistência. Personagens dispostos podem abrir mão do salvamento (inclusive quem acha que está recebendo algo benéfico), mas ninguém pode abrir mão de testes de Resistência; é possível desligar efeitos sustentados ou contínuos que dão bônus de Resistência para reduzir o próprio salvamento. Imunidade faz o personagem ignorar certos efeitos sem precisar de teste."
+    },
+    {
+      "nome": "Contra-atacando efeitos",
+      "descricao": "Dois efeitos podem se anular se tiverem descritores opostos (luz × trevas, calor × frio, água × fogo); em alguns casos (magia, efeitos mentais) o mesmo descritor também contra-ataca. O mestre decide. Para contra-atacar é preciso preparar a ação, com um efeito utilizável como ação padrão ou mais rápida; efeitos de reação contra-atacam a qualquer momento sem preparar; efeitos que exigem mais que uma ação padrão não contra-atacam em rodadas de ação. Os dois lados fazem teste de efeito (d20 + graduação): se você vencer, ambos se cancelam sem outras consequências; se perder, o efeito do oponente funciona normalmente. Também é possível contra-atacar um efeito em andamento (ou resultados persistentes de um instantâneo, como fogo aceso por Dano), com o mesmo teste oposto; vencendo, o efeito é cancelado, mas o oponente pode restabelecê-lo normalmente. Gastando um ponto heroico, você contra-ataca como reação sem ter preparado a ação. Nulificar contra-ataca qualquer efeito de um descritor específico."
+    },
+    {
+      "nome": "Descritores",
+      "descricao": "Descritores dizem o que o efeito é e como se parece (ex.: Dano com descritor fogo = Rajada de Fogo). Têm peso mecânico: imunidades, absorções, Nulificar, contra-ataques e alguns efeitos só funcionam com descritores específicos. Mestre e jogadores definem os descritores e o mestre arbitra suas interações com consistência (relâmpago conta como eletricidade, por exemplo). O mestre pode exigir descritores para todos os poderes do cenário (todos mutantes, por exemplo); quem foge da regra pode ter o Benefício origem incomum e/ou complicações. Exemplos — Elementos: água, ar, clima, fogo, terra, planta. Energias: ácido, calor, cinético, cósmico, eletricidade, frio, gravidade, luz, magnético, químico, radiação, sônico, trevas, vibração. Fenômenos: cores, dimensões, entropia, espaço, forças quânticas, ideias, loucura, sonhos, sorte, memes, mente, pensamento, tempo. Fontes: alienígena, biológica, chi, divina, mágica, mística, mutante, primal, psiônica, psíquica, perícia, sobrenatural, tecnologia, treinamento. Tendências: anarquia, bem, caos, equilíbrio, justiça, lei, liberdade, mal, tirania."
+    }
+  ],
+  "efeitos": [
+    {
+      "nome": "Aflição",
+      "tipo": "Ataque",
+      "acao": "Padrão",
+      "alcance": "Perto",
+      "duracao": "Instantâneo",
+      "resistencia": "Fortitude ou Vontade",
+      "custo": "1 ponto por graduação",
+      "descricao": [
+        "Impõe condições debilitantes com um ataque corpo a corpo. Ao comprar o efeito, você define a condição de cada grau e a defesa de resistência (Fortitude ou Vontade). Condições não se acumulam; a de grau mais alto substitui a de grau mais baixo.",
+        "Resistência: Fortitude ou Vontade contra CD 10 + graduação. Sucesso: sem efeito. Um grau de falha: tonto, em transe, fatigado, impedido, prejudicado ou vulnerável (escolha uma). Dois graus: desabilitado, exausto, imóvel, caído, atordoado, vulnerável ou compelido (escolha uma). Três graus: adormecido, controlado, incapacitado, paralisado, transformado ou desatento (escolha uma).",
+        "Recuperação: no fim de cada turno o alvo faz novo teste para remover condições de 1º e 2º grau. Condições de 3º grau exigem um minuto de recuperação ou ajuda externa (perícia Tratamento ou efeito Cura contra CD 10 + graduação).",
+        "Descritores sugeridos: tosse, sonolência, euforia, medo, náusea, dor, embriaguez (1º grau); dor agonizante, confusão, paralisia, ataque epilético, terror, vômito (2º grau)."
+      ],
+      "extras": [
+        {"nome": "Concentração", "custo": "+1 por graduação", "descricao": "Depois de acertar, enquanto você gastar uma ação padrão por turno, o alvo precisa resistir de novo a cada turno, sem novo teste de ataque."},
+        {"nome": "Condição Extra", "custo": "+1 por graduação", "descricao": "Cada aplicação adiciona mais uma condição por grau (duas condições com uma aplicação, três com duas). Como condições incompatíveis são desperdício, costuma vir com Grau Limitado."},
+        {"nome": "Cumulativo", "custo": "+1 por graduação", "descricao": "Graus novos se somam aos já presentes no alvo: dois resultados de um grau viram uma condição de segundo grau."},
+        {"nome": "Progressiva", "custo": "+2 por graduação", "descricao": "Se o alvo falhar no teste para encerrar a Aflição, ela não só continua como sobe um grau (no início do próximo turno dele). Sucesso ainda encerra o efeito."},
+        {"nome": "Resistência Alternativa", "custo": "+0 por graduação", "descricao": "O teste inicial é de Esquiva (reflexos para evitar), mas os testes para remover as condições continuam sendo de Fortitude ou Vontade."}
+      ],
+      "falhas": [
+        {"nome": "Grau Limitado", "custo": "−1 por graduação", "descricao": "Limitada a dois graus de efeito; com duas aplicações, a um grau."},
+        {"nome": "Recuperação Instantânea", "custo": "−1 por graduação", "descricao": "O alvo se recupera sozinho, sem teste, no fim da rodada em que a duração acaba (Aflição instantânea dura uma rodada; sustentada dura enquanto for mantida)."}
+      ]
+    },
+    {
+      "nome": "Alongamento",
+      "tipo": "Geral",
+      "acao": "Livre",
+      "alcance": "Pessoal",
+      "duracao": "Sustentado",
+      "resistencia": null,
+      "custo": "1 ponto por graduação",
+      "descricao": [
+        "Você estica corpo e/ou membros. Some a graduação ao seu tamanho para achar a graduação de distância alcançada: para um humano (tamanho −2), 4,5 m com 1 graduação, 9 m com 2, e assim por diante; 20 graduações = 1.600 km.",
+        "Esticado, você ataca corpo a corpo com o novo alcance como ação padrão. Sem perceber o alvo com precisão (por exemplo, dobrando uma esquina), aplique as regras de camuflagem.",
+        "Você pode se enrolar no oponente: +1 por graduação em testes de agarrar (limitado pelo NP). Voltar à forma normal é ação livre."
+      ],
+      "extras": [],
+      "falhas": []
+    },
+    {
+      "nome": "Ambiente",
+      "tipo": "Controle",
+      "acao": "Padrão",
+      "alcance": "Graduação",
+      "duracao": "Sustentado",
+      "resistencia": null,
+      "custo": "1 ou 2 pontos por graduação (conforme a opção)",
+      "descricao": [
+        "Altera o ambiente (temperatura, luz, chuva etc.; ver O Ambiente, cap. 8). Raio de 8 m com 1 graduação; cada graduação adicional aumenta o raio em uma graduação de distância (cerca de 4.000 km com 20 graduações).",
+        "Cada opção abaixo é um efeito Ambiente separado; as outras podem ser compradas como Efeitos Alternativos (uma de cada vez). Para manter várias ao mesmo tempo, some os custos por graduação ou use Seletivo.",
+        "Calor ou Frio (escolha um): 1 ponto/grad. = calor ou frio intenso; 2 pontos/grad. = calor ou frio extremo.",
+        "Impedir Movimento (vento, superfície molhada, gelo etc.): 1 ponto/grad. reduz em 1 a graduação de velocidade de quem se move na área; 2 pontos/grad. reduz em 2. Conforme os descritores, pode dar modificadores de circunstância em Acrobacia ou Atletismo.",
+        "Luz: contra-ataca camuflagem por escuridão (não outros tipos). 1 ponto/grad. reduz camuflagem total para parcial e parcial para nenhuma; 2 pontos/grad. equivale a dia claro e elimina toda camuflagem por escuridão. Pode contra-atacar efeitos com descritor trevas.",
+        "Visibilidade: 1 ponto/grad. impõe −2 em testes de Percepção; 2 pontos/grad. impõe −5. Para obscurecimento maior, use um Ataque de Camuflagem de Área."
+      ],
+      "extras": [
+        {"nome": "Seletivo", "custo": "+1 por graduação", "descricao": "Varia o ambiente dentro da área: afeta uns e não outros, ou mistura ambientes (parte quente, parte fria)."}
+      ],
+      "falhas": []
+    },
+    {
+      "nome": "Camuflagem",
+      "tipo": "Sensorial",
+      "acao": "Livre",
+      "alcance": "Pessoal",
+      "duracao": "Sustentado",
+      "resistencia": null,
+      "custo": "2 pontos por graduação",
+      "descricao": [
+        "Concede camuflagem total contra um sentido específico; outros sentidos (inclusive outros do mesmo tipo) ainda o detectam. Cada graduação adicional cobre mais um sentido; 2 graduações cobrem um tipo inteiro de sentido.",
+        "Sentidos visuais custam o dobro: 2 graduações para um sentido visual, 4 para todos os visuais. Ex.: Camuflagem 5 = todos os visuais (4) + audição normal (1). Não existe camuflagem contra tato; para isso é preciso Intangibilidade.",
+        "Camuflagem e efeitos de percepção: efeitos de alcance Percepção precisam perceber o alvo de forma acurada, então normalmente não miram quem tem camuflagem total contra seus sentidos (por isso Camuflagem visual custa mais). A critério do mestre, um teste de Percepção bem-sucedido com um sentido acurado permite mirar o alvo, mas ele recebe +5 de circunstância para resistir."
+      ],
+      "extras": [
+        {"nome": "Afeta Outros", "custo": "+1 por graduação", "descricao": "Concede Camuflagem a outros pelo toque (ou à distância, com o modificador À Distância)."},
+        {"nome": "Área", "custo": "+1 por graduação", "descricao": "Camuflagem com Afeta Outros ou Ataque afeta tudo na área; acrescente Seletivo para escolher quem."},
+        {"nome": "Ataque", "custo": "+0 por graduação", "descricao": "Camuflagem imposta a outros, querendo ou não (ex.: campo de trevas = Ataque de Camuflagem Visual com área de explosão)."},
+        {"nome": "Preciso", "custo": "+1 fixo", "descricao": "Permite graduar entre total, parcial e nenhuma, esconder só partes do corpo e, se cobrir vários sentidos, escolher quais (normalmente é tudo ou nada)."}
+      ],
+      "falhas": [
+        {"nome": "Limitada", "custo": "−1 por graduação", "descricao": "Só funciona em certas circunstâncias (névoa, sombras, área urbana) ou contra certos sentidos (ex.: Limitada a Máquinas, só engana sentidos tecnológicos)."},
+        {"nome": "Mesclar", "custo": "−1 por graduação", "descricao": "Você se mistura ao cenário: não funciona se você se mover mais rápido que sua velocidade terrestre −1."},
+        {"nome": "Parcial", "custo": "−1 por graduação", "descricao": "Concede só camuflagem parcial."},
+        {"nome": "Passiva", "custo": "−1 por graduação", "descricao": "Para de funcionar quando você faz algo que exija teste de ataque ou de efeito; pode ser reativada na rodada seguinte."},
+        {"nome": "Resistível", "custo": "−1 por graduação", "descricao": "Quem procura ativamente por você faz um teste de resistência (defesa escolhida na compra). Resistível por Vontade representa uma ilusão mental."}
+      ]
+    },
+    {
+      "nome": "Característica",
+      "tipo": "Geral",
+      "acao": "Nenhuma",
+      "alcance": "Pessoal",
+      "duracao": "Permanente",
+      "resistencia": null,
+      "custo": "1 ponto por graduação",
+      "descricao": [
+        "Cada graduação concede uma característica menor: uma capacidade útil de vez em quando. É a versão em poder da vantagem Benefício. O mestre decide o que se qualifica; se não tem efeito de jogo, é só descritor e não custa pontos. Algumas Características podem ser sustentadas em vez de permanentes, sem mudar o custo. Coisas que só aparecem raramente ficam melhor pagas com ponto heroico (inspiração) quando surgem.",
+        "Exemplos: Compartimento Interno (guarda objetos até 3 graduações de tamanho menores que você; tamanho −5 para um humano); Efeito Especial (vento, iluminação ou música-tema dramáticos; o mestre pode dar +2 quando isso impressionar ou ajudar); Estômago de Ferro (come qualquer coisa não tóxica sem passar mal); Imitar (reproduz sons ouvidos, +10 em Enganação para fazê-los passar por reais); Inércia Temporal (imune a mudanças na história, lembra da versão verdadeira); Mudança Rápida (troca de roupa/uniforme como ação livre); Pelagem Isolante (imunidade a calor e frio intensos do ambiente)."
+      ],
+      "extras": [],
+      "falhas": []
+    },
+    {
+      "nome": "Característica Aumentada",
+      "tipo": "Geral",
+      "acao": "Livre",
+      "alcance": "Pessoal",
+      "duracao": "Sustentado",
+      "resistencia": null,
+      "custo": "Igual ao custo por graduação da característica aumentada",
+      "descricao": [
+        "Aumenta uma característica escolhida na compra (habilidade, defesa, perícia, vantagem ou efeito) em +1 por graduação enquanto ativo. Ex.: Força Aumentada 5 = +5 de Força. Continua sujeita aos limites de nível de poder.",
+        "O custo por graduação é o da característica base: habilidades 2 pontos/grad. (Força Aumentada, Agilidade Aumentada etc.); defesas 1 ponto/grad. (Esquiva Aumentada, Aparar Aumentado, Fortitude Aumentada, Vontade Aumentada — a Resistência se aumenta com Proteção); perícias 1 ponto a cada 2 graduações; vantagens 1 ponto por graduação (ex.: Iniciativa Aprimorada Aumentada); efeitos de poder, o custo do efeito. Esses são os nomes como 'Defesa Aumentada', 'Esquiva Aumentada', 'Vantagem Aumentada' etc.: todos são este efeito.",
+        "Diferença para a característica natural: por ser um efeito de poder, pode receber modificadores, ser combinado com esforço extra e outros efeitos, ser nulificado etc."
+      ],
+      "extras": [],
+      "falhas": [
+        {"nome": "Característica Diminuída", "custo": "Fixo: pontos iguais ao valor da característica diminuída", "descricao": "Uma ou mais características caem enquanto outras sobem (ex.: perde Intelecto ao ganhar Força). A falha vale os pontos da redução. O efeito ainda custa no mínimo 1 ponto."},
+        {"nome": "Limitada", "custo": "−1 por graduação", "descricao": "Funciona só em certas condições: Apenas à Noite/de Dia, Enquanto Irritado (ou outra emoção), Submarina etc. Limitação muito rara (só na lua nova) é complicação, não falha."}
+      ]
+    },
+    {
+      "nome": "Compreender",
+      "tipo": "Sensorial",
+      "acao": "Nenhuma",
+      "alcance": "Pessoal",
+      "duracao": "Permanente",
+      "resistencia": null,
+      "custo": "2 pontos por graduação",
+      "descricao": [
+        "Cada graduação compra uma das opções abaixo (algumas exigem mais de uma graduação).",
+        "Animais: você fala com ou compreende animais, pode perguntar e receber respostas. Eles não ficam mais amistosos ou cooperativos que o normal (desconfiados são evasivos, burros respondem bobagens); um animal amistoso pode fazer um favor. Com 2 graduações você fala e compreende a 'língua' dos animais.",
+        "Espíritos: 1 graduação = você percebe espíritos incorpóreos (fantasmas, entidades extradimensionais) e relata o que vê e ouve, como médium; 2 graduações = eles também o compreendem. A critério do mestre, inclui mortos-vivos, demônios etc.",
+        "Idiomas: você fala ou compreende o idioma de qualquer criatura inteligente (não serve para criaturas sem idioma). 2 graduações = fala e compreende todos os idiomas; 3 graduações = qualquer um que o ouça entende você, independente do idioma. Ler os idiomas que compreende custa +1 graduação.",
+        "Máquinas (2 graduações): você se comunica com dispositivos eletrônicos, faz perguntas e entende as respostas, limitadas pela programação e periféricos ('desconhecido', 'não encontrado'). A critério do mestre, Tecnologia funciona como perícia de interação com máquinas.",
+        "Objetos (2 graduações): você se comunica com objetos inanimados ou lê impressões deles. Só 'sabem' de eventos que os afetaram ou ocorreram ao redor; o mestre pode usar as diretrizes de Pós-cognição.",
+        "Plantas (2 graduações): você se comunica com plantas comuns e criaturas-planta; a consciência delas é limitada às proximidades."
+      ],
+      "extras": [],
+      "falhas": [
+        {"nome": "Tipo", "custo": "−1 por graduação (tipo amplo) ou −2 por graduação (tipo limitado)", "descricao": "Só compreende um tipo amplo de alvo (elfos, caninos, aves, criaturas marinhas) ou, com a falha maior, um tipo limitado (cães, falcões, golfinhos)."}
+      ]
+    },
+    {
+      "nome": "Comunicação",
+      "tipo": "Sensorial",
+      "acao": "Livre",
+      "alcance": "Graduação",
+      "duracao": "Sustentado",
+      "resistencia": null,
+      "custo": "4 pontos por graduação",
+      "descricao": [
+        "Você se comunica por um meio diferente da voz. Escolha um tipo de sentido como meio: auditivo (feixe ultrassônico, 'ventriloquismo'), olfativo (feromônios), mental (telepatia, mensagem mística), rádio (AM, FM, ondas curtas, micro-ondas), tátil (onda vibratória), visual (laser, fibra ótica). Também pode ser um meio especial (neutrinos, grávitons, magia), perceptível só por uma Detecção adequada (ver Sentidos), a critério do mestre.",
+        "Alcance por graduação: 1 = Perto (até 30 m); 2 = Próximo (até 1,5 km); 3 = Longo (mesmo estado ou país pequeno); 4 = Mundial (qualquer ponto da Terra ou planeta similar); 5 = Ilimitado (praticamente qualquer lugar).",
+        "A transmissão é instantânea e vai para um único receptor no alcance, que precisa ter meio de recebê-la (supersentido ou receptor; para Comunicação mental basta estar consciente). Você recebe Comunicação do mesmo tipo. O receptor pode ignorá-la. Depende de idioma comum (veja Compreender para contornar).",
+        "Ativar é ação livre; comunicar-se leva o tempo normal da conversa (use Rápida para acelerar, se o receptor aguentar a velocidade).",
+        "Interceptação: quem tem sentido aguçado capaz de detectar o meio e está dentro do seu alcance sensorial ou do receptor pode perceber a transmissão com Percepção CD 10 + graduação; com dois graus de sucesso, entende o conteúdo. Camuflagem contra o meio pode bloquear a transmissão."
+      ],
+      "extras": [
+        {"nome": "Área", "custo": "+1 por graduação", "descricao": "Transmite para todos os receptores no alcance de uma vez. Para falar com alguns aliados, o mestre pode deixar você abrir vários contatos na mesma rodada, já que usar e manter são ações livres."},
+        {"nome": "Dimensional", "custo": "+1 fixo", "descricao": "Atravessa barreiras dimensionais, ainda limitada pelo alcance; o mestre pode considerar alguns alvos fora de alcance."},
+        {"nome": "Rápida", "custo": "+1 fixo por graduação", "descricao": "Comunicação 10 vezes mais rápida que a fala; cada graduação adicional multiplica por mais 10."},
+        {"nome": "Seletiva", "custo": "+1 por graduação", "descricao": "Com Área, escolhe quais receptores no alcance recebem a mensagem."},
+        {"nome": "Sutil", "custo": "+1 ou +2 fixo", "descricao": "1: não pode ser interceptada (criptografada). 2: nem sequer pode ser detectada."}
+      ],
+      "falhas": [
+        {"nome": "Dependente de Sentido", "custo": "−1 por graduação (aplicado a outro efeito)", "descricao": "Comunicação já depende de sentido e não pode ter esta falha. Mas outros efeitos de percepção podem ser Dependentes de Comunicação: só funcionam se você estiver em comunicação com o alvo; bloqueada a Comunicação, o outro efeito falha."},
+        {"nome": "Limitada", "custo": "−1 por graduação", "descricao": "Só alcança membros de um grupo (espécie, família, organização), além das limitações do meio."}
+      ]
+    },
+    {
+      "nome": "Controle da Sorte",
+      "tipo": "Controle",
+      "acao": "Reação",
+      "alcance": "Percepção",
+      "duracao": "Instantâneo",
+      "resistencia": null,
+      "custo": "3 pontos por graduação",
+      "descricao": [
+        "Usa pontos heroicos ou usos da vantagem Sorte para afetar outros. Cada graduação compra uma das habilidades:",
+        "1) Gastar seus pontos heroicos/usos de Sorte em benefício de outro personagem, com os efeitos normais.",
+        "2) Dar seu ponto heroico/uso de Sorte a outro personagem (no máximo uma vez por rodada por alvo); o alvo usa normalmente.",
+        "3) Gastar um ponto heroico/uso de Sorte para cancelar o ponto heroico ou uso de Sorte de outro, ou para cancelar uma complicação do mestre (neste caso, ninguém ganha ponto heroico por ela).",
+        "4) Gastar um ponto heroico/uso de Sorte para obrigar alguém a rolar de novo e ficar com o pior resultado; o alvo pode gastar um ponto heroico/uso de Sorte para evitar."
+      ],
+      "extras": [
+        {"nome": "Área", "custo": "+1 por graduação", "descricao": "Afeta todos na área gastando um só ponto heroico; o mesmo efeito em todos, ao mesmo tempo, mas cada alvo é afetado individualmente."},
+        {"nome": "Seletivo", "custo": "+1 por graduação", "descricao": "Com Área, escolhe quem na área é afetado."},
+        {"nome": "Sorte", "custo": "+1 fixo por graduação de Sorte", "descricao": "Cada aplicação dá uma graduação da vantagem Sorte, sujeita aos mesmos limites definidos pelo mestre."}
+      ],
+      "falhas": [
+        {"nome": "Ação", "custo": "−1 por graduação", "descricao": "Se a ação for maior que reação, só pode ser usado no seu turno."},
+        {"nome": "À Distância", "custo": "−1 por graduação", "descricao": "Passa a exigir teste de ataque."},
+        {"nome": "Efeito Colateral", "custo": "−1 ou −2 por graduação", "descricao": "Se a tentativa falhar, você sofre um revés sem ganhar ponto heroico (o mestre ganha uma complicação 'de graça')."},
+        {"nome": "Resistível", "custo": "−1 por graduação", "descricao": "Os alvos podem resistir, normalmente com Esquiva ou Vontade."}
+      ]
+    },
+    {
+      "nome": "Crescimento",
+      "tipo": "Geral",
+      "acao": "Livre",
+      "alcance": "Pessoal",
+      "duracao": "Sustentado",
+      "resistencia": null,
+      "custo": "2 pontos por graduação",
+      "descricao": [
+        "Você aumenta de tamanho: fica mais forte e resistente, mas vira alvo maior e menos ágil e não passa por espaços pequenos. Os modificadores são limitados pelo nível de poder.",
+        "Por graduação: +1 em Força, +1 em Vigor e +1 graduação de massa (construtos sem Vigor somam à Resistência); −1 em Furtividade. A cada 2 graduações: +1 em Intimidação e −1 em Esquiva e Aparar (arredonde para cima). A cada 4 graduações: +1 graduação de tamanho (humano normal = tamanho −2). A cada 8 graduações: +1 em Velocidade.",
+        "Ex.: Crescimento 8 = +8 Força e Vigor, +4 Intimidação, +1 Velocidade, −8 Furtividade, −4 Esquiva e Aparar, tamanho 0 (cerca de 8 m). O aumento de Força e Vigor melhora Dano de Força, Fortitude e Resistência."
+      ],
+      "extras": [
+        {"nome": "Permanente", "custo": "+0 por graduação", "descricao": "Crescimento sempre ativo, geralmente com Inato: personagens e criaturas naturalmente gigantes."}
+      ],
+      "falhas": []
+    },
+    {
+      "nome": "Criar",
+      "tipo": "Controle",
+      "acao": "Padrão",
+      "alcance": "À Distância",
+      "duracao": "Sustentado",
+      "resistencia": null,
+      "custo": "2 pontos por graduação",
+      "descricao": [
+        "Forma objetos sólidos do nada (pedra, gelo, energia sólida etc., conforme descritores). Formas geométricas simples e objetos comuns (cubo, esfera, domo, martelo, lente, disco); nada com partes móveis mais complexas que uma dobradiça (o mestre decide). Ocos ou maciços, opacos ou transparentes, à sua escolha.",
+        "Graduação máxima de volume = graduação do efeito; Resistência do objeto = graduação; graduação de massa = graduação de volume. Os objetos podem ser danificados como objetos comuns, somem se você deixar de manter o efeito e podem ser reparados à vontade usando o efeito de novo. São estacionários depois de criados (outros efeitos podem movê-los).",
+        "Cobertura e camuflagem: um objeto criado dá cobertura (e camuflagem, se opaco) como um objeto comum; bloqueia ataques de fora e de dentro. Ataques que acertam a cobertura danificam o objeto. Efeitos Indiretos contornam a cobertura normalmente. Seletivo permite mudar isso.",
+        "Prender: pode prender um alvo em um objeto oco grande o bastante (gaiola, bolha). Exige teste de ataque contra a Esquiva do alvo e o alvo faz teste de Esquiva contra a graduação do efeito. O preso pode escapar normalmente (quebrando o objeto). Outras condições exigem efeitos à parte (ex.: Aflição como Efeito Alternativo).",
+        "Derrubar objetos: soltar um objeto criado sobre alvos é um ataque de Área conforme o tamanho do objeto; causa dano igual à Resistência do objeto; os alvos fazem teste de Esquiva e, se passarem, não sofrem dano (em vez de metade). O efeito em si não cria ataques; compre-os à parte.",
+        "Sustentar peso: um objeto que suporta carga (ponte, escora) tem Força efetiva igual à graduação. Usando ação padrão para se concentrar, você aumenta essa Força em +1 até o início da próxima rodada; esforço extra também aumenta por uma rodada (cumulativos)."
+      ],
+      "extras": [
+        {"nome": "Amarrar", "custo": "+1 fixo", "descricao": "Você tem ligação com seus objetos e pode movê-los com sua própria Força (se for forte o bastante)."},
+        {"nome": "Contínuo", "custo": "+1 por graduação", "descricao": "Os objetos existem até serem destruídos, nulificados ou dispensados por você."},
+        {"nome": "Estacionário", "custo": "+0 por graduação", "descricao": "Os objetos ficam imóveis no ar e resistem a ser movidos com Força igual à graduação; sem Amarrar ou Móvel, nem você consegue movê-los depois de posicionados."},
+        {"nome": "Impenetrável", "custo": "+1 por graduação", "descricao": "A Resistência dos objetos é Impenetrável."},
+        {"nome": "Inato", "custo": "+1 fixo", "descricao": "Em Criar Contínuo ou Permanente: os objetos não podem ser nulificados, são 'reais' para todos os fins (ainda podem ser desfeitos por você, salvo se Permanente)."},
+        {"nome": "Móvel", "custo": "+1 por graduação", "descricao": "Você move os objetos criados como um Mover Objeto com a graduação de Criar."},
+        {"nome": "Preciso", "custo": "+1 fixo", "descricao": "Objetos mais detalhados, inclusive com partes móveis; parâmetros a critério do mestre."},
+        {"nome": "Seletivo", "custo": "+1 por graduação", "descricao": "Objetos seletivamente transparentes a ataques (deixam passar os seus e dos aliados) ou sólidos para uns e intangíveis para outros. Mudar a seletividade é ação livre; objetos permanentes não mudam depois de criados."},
+        {"nome": "Sutil", "custo": "+1 ou +2 fixo", "descricao": "1: os objetos parecem objetos reais, não construtos. 2: totalmente imperceptíveis (força invisível)."}
+      ],
+      "falhas": [
+        {"nome": "Permanente", "custo": "+0 por graduação (em relação a Sustentado)", "descricao": "Os objetos duram até serem destruídos ou nulificados; você não pode dispensá-los, repará-los nem alterá-los depois de criados."},
+        {"nome": "Proporcional", "custo": "−1 por graduação", "descricao": "Volume + Resistência somados não podem passar da graduação de Criar (em vez de cada um até a graduação)."},
+        {"nome": "Retroalimentação", "custo": "−1 por graduação", "descricao": "Você sofre dano quando seus objetos criados são danificados (ver a falha Retroalimentação)."}
+      ]
+    },
+    {
+      "nome": "Cura",
+      "tipo": "Geral",
+      "acao": "Padrão",
+      "alcance": "Perto",
+      "duracao": "Instantâneo",
+      "resistencia": null,
+      "custo": "2 pontos por graduação",
+      "descricao": [
+        "Toque o alvo e, com uma ação padrão, faça um teste de Cura (d20 + graduação) contra CD 10. Cada grau de sucesso remove uma condição de dano, começando pela pior. Se o alvo estiver morrendo, o primeiro sucesso o estabiliza (remove moribundo). Se falhar, só pode tentar de novo após um minuto ou com esforço extra.",
+        "Também pode dar ao alvo um bônus igual à graduação de Cura no próximo teste de resistência contra efeitos com descritor doença ou veneno.",
+        "Pode ser usada em si mesmo, se você puder gastar a ação padrão. Não funciona em quem não se recupera sozinho (sem Vigor) nem em objetos inanimados."
+      ],
+      "extras": [
+        {"nome": "Ação", "custo": "+1 por graduação (por passo)", "descricao": "Reduz a ação exigida, mas ainda só uma Cura por turno; para vários alvos de uma vez, use Área."},
+        {"nome": "À Distância", "custo": "+1 por graduação", "descricao": "Exige teste de ataque à distância para 'tocar' o alvo. O mestre pode dispensar o teste para alvo cooperativo e parado, mas esse alvo fica indefeso na rodada."},
+        {"nome": "Afeta Objetos", "custo": "+1 por graduação", "descricao": "Cura dano de alvos não vivos, testando contra a pior condição de dano."},
+        {"nome": "Área", "custo": "+1 por graduação", "descricao": "Mesmo benefício para todos na área. Área + Empático faz o curador receber todas as condições de uma vez."},
+        {"nome": "Energizante", "custo": "+1 por graduação", "descricao": "Também remove fatigado (1 grau de sucesso, CD 10) e exausto (2 graus). Você recebe as condições removidas e não pode usar Cura na própria fadiga (pontos heroicos ainda servem)."},
+        {"nome": "Estabilizar", "custo": "+1 fixo", "descricao": "Sucesso automático para estabilizar um moribundo."},
+        {"nome": "Percepção", "custo": "+1 por graduação", "descricao": "Aplicado à Cura À Distância: dispensa o teste de ataque."},
+        {"nome": "Persistente", "custo": "+1 fixo", "descricao": "Remove até efeitos Incuráveis."},
+        {"nome": "Restaurador", "custo": "+1 por graduação", "descricao": "Restaura pontos removidos por Enfraquecer com descritores apropriados (ferimento, doença, veneno): recupera uma quantidade igual à sua graduação na(s) característica(s) afetada(s)."},
+        {"nome": "Ressurreição", "custo": "+1 por graduação", "descricao": "Se o alvo morreu há menos minutos que sua graduação de Cura, teste de Cura CD 20: sucesso o deixa incapacitado, como recém-estabilizado. Falhando, só pode tentar de novo com esforço extra."},
+        {"nome": "Seletivo", "custo": "+1 por graduação", "descricao": "Com Área, escolhe quem recebe o benefício."}
+      ],
+      "falhas": [
+        {"nome": "Empático", "custo": "−1 por graduação", "descricao": "Você recebe a condição que cura e se recupera dela normalmente (pode usar Cura e Regeneração em si). Com Ressurreição bem-sucedida, você morre (Imortalidade ajuda)."},
+        {"nome": "Limitado", "custo": "−1 por graduação", "descricao": "Ex.: Um Tipo de Dano (energia, esmagamento), Só Objetos (com Afeta Objetos), Só Outros (não cura a si) ou Só em Si Mesmo."},
+        {"nome": "Temporário", "custo": "−1 por graduação", "descricao": "A cura dura uma hora; depois o alvo volta a sofrer todas as condições curadas, o que pode piorar o dano ou matar."}
+      ]
+    },
+    {
+      "nome": "Dano",
+      "tipo": "Ataque",
+      "acao": "Padrão",
+      "alcance": "Perto",
+      "duracao": "Instantâneo",
+      "resistencia": "Resistência",
+      "custo": "1 ponto por graduação",
+      "descricao": [
+        "Causa dano com ataque corpo a corpo (soco, garras, campo de energia etc., aprovado pelo mestre). O alvo resiste com Resistência contra CD 15 + graduação.",
+        "Sucesso: sem efeito. Um grau de falha: −1 de circunstância nos próximos testes contra dano. Dois graus: tonto até o fim do próximo turno do alvo e −1. Três graus: abatido e −1; se ficar abatido de novo, aplica-se o 4º grau; abatido dura até a recuperação. Quatro graus: incapacitado. As penalidades de −1 se acumulam (três falhas = −3). Incapacitado que falha em teste contra Dano fica moribundo; moribundo que falha morre.",
+        "Força e Dano: Força é um efeito de Dano embutido (perto, instantâneo) e aceita modificadores (Penetrante, Área) e Efeitos Alternativos. Um Dano pode ser baseado em Força (como uma arma corpo a corpo): some Força + Dano para a graduação do ataque; os modificadores do Dano precisam estar também na Força para o bônus de Força se beneficiar deles. Redução de Força reduz o total e Força negativa diminui o Dano. Se você não puder exercer sua Força, não usa Dano baseado em Força (uma lâmina laser, não baseada em Força, causa o mesmo dano).",
+        "Danificando objetos: objetos (sem Vigor) sofrem dano como os demais, mas tonto e abatido não têm efeito prático (construtos que agem são afetados normalmente). Objetos inanimados são indefesos: o atacante escolhe teste de rotina ou teste de ataque normal com acerto crítico (+5 no efeito) se acertar. Atacar objeto segurado ou vestido é a ação quebrar. Se a intenção é quebrar, 2 graus de falha = entortado/quebrado (furo), 3 ou mais = destruído.",
+        "Resistência de materiais (espessura de poucos centímetros, distância −7; +1 por graduação de distância a mais de espessura, −1 por graduação a menos): papel, solo 0; corda, gelo, vidro 1; madeira 3; pedra 5; ferro 7; concreto reforçado 8; aço 9; titânio 15; superligas 20+. Ex.: 50 cm de pedra (distância −4) = Resistência 8. Equipamento usa o material; dispositivos têm Resistência = pontos do dispositivo ÷ 5 (arred. para baixo, mínimo 1).",
+        "Recuperação: seres vivos removem uma condição de dano por minuto de descanso, da pior para a mais leve (incapacitado → abatido → tonto → penalidade −1). Cura e Regeneração aceleram isso. Objetos não se recuperam: precisam de conserto (Tecnologia) ou de um efeito como Regeneração."
+      ],
+      "extras": [],
+      "falhas": []
+    },
+    {
+      "nome": "Deflexão",
+      "tipo": "Defesa",
+      "acao": "Padrão",
+      "alcance": "À Distância",
+      "duracao": "Instantâneo",
+      "resistencia": null,
+      "custo": "1 ponto por graduação",
+      "descricao": [
+        "Defende ativamente outros (e possivelmente você mesmo, melhor que o normal) desviando ataques. Funciona como a ação defender (cap. 8), usando a graduação de Deflexão no lugar da defesa ativa; some 10 a rolagens de 10 ou menos (resultado mínimo 11).",
+        "Os modificadores de Deflexão são limitados pelo nível de poder. Penalidades de alcance como ataque à distância: −2 em alcance médio, −5 em longo, medido de você até o alvo do ataque defletido.",
+        "Não funciona contra efeitos de área, ataques de alcance Percepção nem ataques contra defesas que não sejam Esquiva ou Aparar."
+      ],
+      "extras": [
+        {"nome": "Ação", "custo": "—", "descricao": "Não pode ser reduzida abaixo de ação padrão, pois exige a ação defender. Para um 'campo de deflexão' automático, use Esquiva/Aparar Aumentados com Área ou Seletivo."},
+        {"nome": "Redirecionar", "custo": "+1 por graduação", "descricao": "Redireciona ataques defletidos para qualquer alvo no alcance normal do ataque. Exige Reflexão."},
+        {"nome": "Reflexão", "custo": "+1 por graduação", "descricao": "Depois de defletir com sucesso, devolve o ataque ao atacante como ação livre, com teste de ataque normal seu; se acertar, tem o efeito normal."}
+      ],
+      "falhas": []
+    },
+    {
+      "nome": "Encolhimento",
+      "tipo": "Geral",
+      "acao": "Livre",
+      "alcance": "Pessoal",
+      "duracao": "Sustentado",
+      "resistencia": null,
+      "custo": "2 pontos por graduação",
+      "descricao": [
+        "Você diminui de tamanho: mais difícil de ver e acertar, ao custo de Força e velocidade. Modificadores limitados pelo nível de poder.",
+        "A cada 4 graduações: −1 graduação de tamanho (humano = −2). Cada redução de tamanho: −1 Força. A cada duas reduções de tamanho: −1 na velocidade terrestre. Bônus em Furtividade = graduação; bônus nas defesas ativas = metade da graduação (arred. para baixo), que também é a penalidade em Intimidação.",
+        "Ex.: Encolhimento 12 = tamanho −5 (25 cm), +6 defesas ativas, +12 Furtividade, −3 Força, −1 velocidade, −6 Intimidação."
+      ],
+      "extras": [
+        {"nome": "Atômico", "custo": "+1 fixo", "descricao": "Com Encolhimento 20 (tamanho −7), você desce ao nível molecular/atômico e atravessa objetos sólidos (pelo menos um turno inteiro, mais para objetos grandes). Nessa escala é praticamente imune a dano e a muitos efeitos (o mestre decide o que o alcança). Permite comprar Movimento Dimensional para um 'universo subatômico'."},
+        {"nome": "Força Normal", "custo": "+1 por graduação", "descricao": "Mantém Força, Velocidade e Intimidação totais ao encolher."}
+      ],
+      "falhas": []
+    },
+    {
+      "nome": "Enfraquecer",
+      "tipo": "Ataque",
+      "acao": "Padrão",
+      "alcance": "Perto",
+      "duracao": "Instantâneo",
+      "resistencia": "Fortitude ou Vontade",
+      "custo": "1 ponto por graduação",
+      "descricao": [
+        "Reduz temporariamente uma característica do alvo, escolhida na compra. Exige ataque corpo a corpo.",
+        "Resistência: Fortitude ou Vontade contra CD 10 + graduação. Sucesso: sem efeito. Falha: o alvo perde pontos de poder da característica iguais à diferença entre a CD e o resultado, até no máximo a graduação de Enfraquecer. Falhas seguidas se acumulam, até o máximo da graduação.",
+        "Os pontos voltam à razão de 1 por rodada, no fim de cada turno do alvo. Objetos inanimados não recuperam Resistência enfraquecida (precisam de conserto); outras características, a critério do mestre e conforme descritores.",
+        "Habilidades reduzidas abaixo de −5 ficam debilitadas; não dá para reduzir além disso.",
+        "Dispositivos: com Afeta Objetos e o descritor certo, Enfraquecer reduz características concedidas por dispositivos e equipamento (ex.: Enfraquecer Magia em itens mágicos, Enfraquecer Eletricidade em aparelhos elétricos). O mestre pode proibir usos sem sentido (Enfraquecer Dano não deve reduzir o dano de armas de fogo)."
+      ],
+      "extras": [
+        {"nome": "Afeta Objetos", "custo": "+1 por graduação (+0 para Afeta Apenas Objetos)", "descricao": "Funciona em objetos inanimados, apenas nas características que eles têm (geralmente Enfraquecer Resistência para criaturas e objetos)."},
+        {"nome": "Amplo", "custo": "+1 por graduação", "descricao": "Enfraquece um conjunto amplo de características (Habilidades, Efeitos Mentais etc.), uma por vez, à sua escolha no uso."},
+        {"nome": "Concentração", "custo": "+1 por graduação", "descricao": "Depois de acertar, enquanto você gastar uma ação padrão por turno, o alvo resiste de novo a cada turno, sem novo ataque."},
+        {"nome": "Incurável", "custo": "+1 fixo", "descricao": "Os efeitos não podem ser contra-atacados por outro poder (ex.: Cura Restauradora) sem Persistente; o alvo se recupera normalmente."},
+        {"nome": "Preciso", "custo": "+1 fixo", "descricao": "Se o Enfraquecer atinge várias características, você escolhe quais afetar."},
+        {"nome": "Progressivo", "custo": "+2 por graduação", "descricao": "O alvo faz novo teste no fim de cada turno: falha reduz mais; sucesso encerra a progressão, mas os pontos perdidos voltam só à razão de 1 por turno."},
+        {"nome": "Seletivo", "custo": "+1 por graduação", "descricao": "Enfraquecer de Área afeta só alguns alvos; com Preciso, só certas características de certos alvos."},
+        {"nome": "Simultâneo", "custo": "+1 por graduação", "descricao": "Exige Amplo. Afeta todas as características do conjunto ao mesmo tempo; cada uma perde a diferença entre CD e resultado (ex.: Enfraquecer Fogo Simultâneo atinge todos os efeitos de fogo do alvo)."}
+      ],
+      "falhas": []
+    },
+    {
+      "nome": "Escavação",
+      "tipo": "Movimento",
+      "acao": "Livre",
+      "alcance": "Pessoal",
+      "duracao": "Sustentado",
+      "resistencia": null,
+      "custo": "1 ponto por graduação",
+      "descricao": [
+        "Você escava através do solo com graduação de velocidade = graduação de Escavação − 5 em terra e areia (Escavação 8 = velocidade 3, cerca de 30 km/h). Barro duro ou terra compacta: −1 graduação de velocidade; rocha sólida: −2.",
+        "Ao iniciar um túnel, escolha se ele fica permanente ou desaba logo atrás de você.",
+        "Diferente de Movimento (Permear), que atravessa obstáculos sem perturbá-los."
+      ],
+      "extras": [
+        {"nome": "À Distância", "custo": "+1 ou +2 por graduação", "descricao": "Uma aplicação: cria túneis à distância (sem estar na ponta do túnel) ou, com Afeta Outros, concede Escavação à distância. As duas coisas exigem duas aplicações."},
+        {"nome": "Penetrante", "custo": "+1 por graduação", "descricao": "A dureza do solo normalmente só afeta a velocidade; se o mestre declarar um material superduro Impenetrável à Escavação, este extra permite cavá-lo."}
+      ],
+      "falhas": [
+        {"nome": "Limitado", "custo": "−1 por graduação", "descricao": "Só em certos materiais ou circunstâncias (só areia e terra solta, só neve e gelo etc.)."}
+      ]
+    },
+    {
+      "nome": "Ilusão",
+      "tipo": "Controle",
+      "acao": "Padrão",
+      "alcance": "Percepção",
+      "duracao": "Sustentado",
+      "resistencia": "Intuição (para desacreditar)",
+      "custo": "1 a 5 pontos por graduação",
+      "descricao": [
+        "Cria impressões falsas nos sentidos (imagens, sons, cheiros, impressões mentais ou de radar). Tipos de sentido afetados = custo por graduação: 1 tipo por 1 ponto/grad., 2 tipos por 2 etc.; 5 pontos/grad. afeta todos. Sentidos visuais contam como dois tipos. A graduação define o quão convincente é, incluindo a CD do teste de Intuição (10 + graduação).",
+        "Tamanho: a ilusão ocupa até uma graduação de volume igual à graduação do efeito; cada aplicação do extra Área aumenta essa área em 1 graduação.",
+        "Ilusões não têm substância: não iluminam, aquecem nem alimentam (só passam a sensação). Uma parede ilusória só detém quem acredita nela; uma ponte ilusória falha quando pisada.",
+        "Sobrepujar: só se testa depois de interagir com a ilusão. Intuição CD 10 + graduação revela a ilusão; falha = nada parece estranho. Prova clara dispensa teste. Sentidos com Contra-Ataca Ilusão percebem na hora. Quem descobre e avisa os outros dá a eles novo teste com +5 de circunstância; outras circunstâncias podem dar modificadores.",
+        "Manutenção: ilusão estática = ação livre por rodada; ilusão ativa (ex.: criatura lutando) = ação padrão por rodada.",
+        "Notas do livro: para ilusões que causam dano, acrescente Dano À Distância por Percepção Ligado à Ilusão (ou um Arranjo Ligado de ataques de percepção). Para só mudar a própria aparência, Morfar é mais eficiente. Ilusões mentais (só na mente dos alvos) = Resistível por Vontade + Seletivo, modificador líquido +0. Trocar a aparência de aliado e inimigo para enganar um ataque: teste oposto de Ilusão × Intuição. Alvos só testam quando têm motivo para duvidar."
+      ],
+      "extras": [
+        {"nome": "Área", "custo": "+1 por graduação", "descricao": "Cada aplicação aumenta em 1 a graduação de volume coberta pela ilusão."},
+        {"nome": "Independente", "custo": "+1 por graduação", "descricao": "Ilusões ativas exigem só ação livre para serem mantidas."},
+        {"nome": "Seletiva", "custo": "+1 por graduação", "descricao": "Você escolhe quem percebe a ilusão."}
+      ],
+      "falhas": [
+        {"nome": "À Distância", "custo": "−1 por graduação", "descricao": "Reduz o alcance para À Distância; o mestre decide se é permitido, já que perceber a área importa."},
+        {"nome": "Limitada a Um Alvo", "custo": "−1 por graduação", "descricao": "Só um alvo por vez percebe a ilusão."},
+        {"nome": "Resistível", "custo": "−1 por graduação", "descricao": "Por Vontade = alucinação mental (costuma vir com Seletiva); por Fortitude = droga alucinógena ou efeito bioquímico. Alvos imunes à defesa não são afetados (ex.: não vivos). O salvamento é adicional ao teste de Intuição: um resiste ao efeito, o outro revela a ilusão."},
+        {"nome": "Retroalimentação", "custo": "−1 por graduação", "descricao": "Ataques que danificam suas ilusões causam dano a você (ver falha Retroalimentação)."}
+      ]
+    },
+    {
+      "nome": "Imortalidade",
+      "tipo": "Defesa",
+      "acao": "Nenhuma",
+      "alcance": "Pessoal",
+      "duracao": "Permanente",
+      "resistencia": null,
+      "custo": "2 pontos por graduação",
+      "descricao": [
+        "Você volta da morte. Subtraia a graduação de Imortalidade da graduação de tempo 19 (um mês) para saber quanto demora. Ex.: Imortalidade 11 → graduação de tempo 8 (30 minutos). Com 20 graduações, você volta no início de cada rodada de ação.",
+        "Ao retornar, todas as condições de dano são removidas, mas você perde todos os pontos heroicos acumulados."
+      ],
+      "extras": [],
+      "falhas": [
+        {"nome": "Limitada", "custo": "−1 por graduação", "descricao": "Um efeito comum (ou conjunto de efeitos incomuns) impede o retorno: decapitação, cremação, estaca no coração etc. Se a causa for removida ou revertida, você ainda pode voltar."}
+      ]
+    },
+    {
+      "nome": "Imunidade",
+      "tipo": "Defesa",
+      "acao": "Nenhuma",
+      "alcance": "Pessoal",
+      "duracao": "Permanente",
+      "resistencia": null,
+      "custo": "1 ponto por graduação",
+      "descricao": [
+        "Você é imune a certos efeitos: passa automaticamente nos testes de resistência contra eles. Distribua graduações entre imunidades; as escolhas são permanentes.",
+        "1 graduação: envelhecimento; doença; veneno; uma condição ambiental (frio, calor, alta pressão, radiação ou vácuo); um tipo de sufocamento (respirar debaixo d'água ou em atmosfera alienígena); fome e sede; necessidade de dormir; um descritor raro de poder.",
+        "2 graduações: acertos críticos; sufocamento (nunca precisa respirar); um descritor incomum de poder (químico, gravidade, necromântico etc.).",
+        "5 graduações: efeitos de alteração; Aflições sensoriais; efeitos de emoção; aprisionamento (agarrar, cordas); efeitos de fadiga; perícias de interação; Dano de um descritor específico (munição, fogo, frio, eletricidade, queda, magia, radiação, sônico etc.).",
+        "10 graduações: um descritor comum de poder (fogo, frio, eletricidade, radiação, clima); suporte vital (doença, veneno, todas as condições ambientais, sufocamento, fome e sede).",
+        "20 graduações: um descritor muito comum de poder (esmagamento, energia).",
+        "30 graduações: todos os efeitos resistidos por Fortitude, ou todos os resistidos por Vontade.",
+        "80 graduações: todos os efeitos resistidos por Resistência (equivale a 40 graduações de Resistência Impenetrável).",
+        "Graus de imunidade: 'imunidade ao frio' pode ser 1 graduação (frio ambiental, sem proteção contra outros efeitos de frio), 5 (só Dano de frio) ou 10 (tudo com descritor frio).",
+        "O livro sugere que o mestre restrinja (ex.: máximo de 10 graduações) ou substitua imunidades amplas por Proteção e bônus de defesa se virarem problema; para imunidade a Dano, veja também o extra Impenetrável."
+      ],
+      "extras": [
+        {"nome": "À Distância", "custo": "+1 por graduação", "descricao": "Com Afeta Outros, concede a imunidade à distância."},
+        {"nome": "Afeta Outros", "custo": "+1 por graduação", "descricao": "Concede a imunidade a outros pelo toque (ex.: 'bolha' de suporte vital)."},
+        {"nome": "Redirecionar", "custo": "+1 por graduação", "descricao": "Redireciona ataques aos quais é imune para qualquer alvo no alcance normal do ataque. Exige Reflexão."},
+        {"nome": "Reflexão", "custo": "+1 por graduação", "descricao": "Devolve ao atacante, como ação livre, ataques aos quais é imune, com teste de ataque normal seu."},
+        {"nome": "Sustentado", "custo": "+0 por graduação", "descricao": "Imunidade sustentada em vez de permanente (ex.: campo de força que exige concentração)."}
+      ],
+      "falhas": [
+        {"nome": "Limitado à Metade do Efeito", "custo": "−1 por graduação", "descricao": "Você sofre metade do efeito: contra ambientes, testa só na metade das vezes; contra outros efeitos, divida a graduação do efeito por 2 (arred. para baixo) antes de calcular a CD."}
+      ]
+    },
+    {
+      "nome": "Intangibilidade",
+      "tipo": "Geral",
+      "acao": "Livre",
+      "alcance": "Pessoal",
+      "duracao": "Sustentado",
+      "resistencia": null,
+      "custo": "5 pontos por graduação",
+      "descricao": [
+        "Você assume uma forma menos sólida, alternando entre forma normal e intangível uma vez por rodada como ação livre. Por padrão a forma tangível é a 'normal'; o mestre pode inverter (aí ficar sólido é que é sustentado). Há quatro graus. Graduações altas não dão acesso automático às formas inferiores; compre-as como Efeitos Alternativos.",
+        "1 — Fluida: você vira massa fluida; passa por qualquer abertura (debaixo de portas, canos, fechaduras), mas não pelo que é impermeável ou hermético. Escapa automaticamente de aprisionamentos e agarrões que não sejam herméticos (não de uma bolha fechada). Mantém Força normal e pode empurrar e carregar, com destreza manual possivelmente limitada. Pode amortecer alguém (ou algo) em queda com uma ação de movimento: reduz o dano pelo seu bônus de Resistência e ambos resistem ao restante (formas superiores, sem Força, não podem).",
+        "2 — Gasosa: nuvem de gás ou partículas finas. Sem Força efetiva; Imunidade a Dano físico, mas ataques de energia e de área o afetam. Passa por qualquer abertura não hermética.",
+        "3 — Energética: energia coesa. Sem Força efetiva; Imunidade a Dano físico; ataques de energia o afetam (exceto da energia que forma seu corpo, à qual é imune). Atravessa sólidos permeáveis ao seu tipo de energia; barreiras de energia (escudos, campos de força) o bloqueiam.",
+        "4 — Intangível: fantasma. Atravessa matéria sólida à velocidade normal; Imunidade a Dano físico e de energia. Ainda o afetam: efeitos sensoriais (não táteis), efeitos contra Vontade, efeitos com Afeta Intangível e mais um efeito ou descritor razoavelmente comum escolhido por você. Sem Força efetiva; não afeta o mundo físico exceto com Afeta Intangível. Seus efeitos sensoriais funcionam normalmente.",
+        "Dentro de sólidos: sem Imunidade a Sufocamento, você prende a respiração e pode sufocar. Se voltar à forma sólida dentro de um objeto, sofre dano igual à Resistência do objeto, resistido por Fortitude; se não ficar incapacitado, é ejetado para o espaço aberto mais próximo; se ficar, fica preso e passa a moribundo na rodada seguinte.",
+        "Os nomes dos graus são descritores: Intangibilidade 1 pode ser borracha em vez de líquido; 2 pode ser nuvem de insetos etc."
+      ],
+      "extras": [
+        {"nome": "Afeta Outros", "custo": "+1 por graduação", "descricao": "Torna outros intangíveis pelo toque junto com você. Desligar com alguém dentro de um sólido tem os resultados descritos acima."},
+        {"nome": "Afeta Tangível", "custo": "Ver o extra geral Afeta Tangível", "descricao": "Necessário para qualquer efeito seu funcionar em alvos tangíveis enquanto você está intangível."},
+        {"nome": "Ataque", "custo": "+0 por graduação (só ataque) ou +1 por graduação (ficar intangível e também atacar)", "descricao": "Torna alvos intangíveis com um toque (alcance perto; se você estiver intangível, precisa de Afeta Tangível). Mais útil entre 2 e 4 graduações. Resistência padrão Esquiva (ou Fortitude/Vontade, conforme descritores). Para arrastar o alvo para dentro de um sólido, agarre-o (salvo se indefeso). Você e o alvo não são intangíveis um para o outro."},
+        {"nome": "Contínuo", "custo": "+1 por graduação", "descricao": "Fica intangível até escolher voltar."},
+        {"nome": "Inato", "custo": "+1 fixo", "descricao": "Sua forma é naturalmente intangível."},
+        {"nome": "Preciso", "custo": "+1 fixo", "descricao": "Torna só partes do corpo intangíveis (atravessar a parede com o braço, solidificar a mão para pegar algo ou socar)."},
+        {"nome": "Progressivo", "custo": "+0 por graduação", "descricao": "Acessa todas as formas inferiores, mas precisa passar por elas em sequência; como só ativa uma vez por turno, chegar ao grau 3 leva três turnos."},
+        {"nome": "Reação", "custo": "+1 por graduação", "descricao": "A critério do mestre, o extra Ação permite mudar de forma como reação, mesmo surpreendido ou fora do turno."},
+        {"nome": "Sutil", "custo": "+1 ou +2 fixo", "descricao": "1: Percepção CD 20 para notar que você está intangível. 2: você parece completamente normal."}
+      ],
+      "falhas": [
+        {"nome": "Força Ausente", "custo": "−1 fixo", "descricao": "Só para Intangibilidade 1: sem Força efetiva na forma fluida."},
+        {"nome": "Permanente", "custo": "+0 por graduação", "descricao": "Sempre intangível, sem forma sólida. Ainda pode ser nulificado, salvo se também Inato."}
+      ]
+    },
+    {
+      "nome": "Invocar",
+      "tipo": "Controle",
+      "acao": "Padrão",
+      "alcance": "Perto",
+      "duracao": "Sustentado",
+      "resistencia": null,
+      "custo": "2 pontos por graduação",
+      "descricao": [
+        "Chama um capanga, construído como personagem independente com graduação × 15 pontos de poder e NP igual à graduação; ele não pode ter capangas próprios.",
+        "Invocar é ação padrão; o capanga aparece no espaço livre mais próximo e age na sua iniciativa a partir da rodada seguinte. Capangas invocados ficam tontos (só uma ação padrão por rodada). Dar uma ordem é ação de movimento (uma por capanga se forem ordens diferentes); ele cumpre a tarefa até terminar. Tem atitude prestativa e obedece.",
+        "Sempre o mesmo capanga, salvo com Tipo Variável. Capanga incapacitado desaparece, se recupera normalmente e só pode ser chamado de novo depois de recuperado. Somem também se o efeito não for mantido, for contra-atacado ou nulificado. Regras de capangas: pág. 186.",
+        "Notas do livro: capangas de PJs respeitam limites de NP; o mestre pode resolver grupos com testes de equipe (ex.: sete ajudam o oitavo, +5). Criar faz objetos; Invocar, criaturas que agem. Se o 'capanga' só produz um efeito e não pode ser atacado nem interagir, é apenas descritor de outro efeito."
+      ],
+      "extras": [
+        {"nome": "Ativo", "custo": "+1 por graduação", "descricao": "Os capangas não ficam tontos e usam todas as ações normais."},
+        {"nome": "Capangas Múltiplos", "custo": "+2 por graduação", "descricao": "Cada aplicação dobra a quantidade (1 → 2, 4, 8...). Cada invocação ainda custa uma ação padrão, salvo com Horda."},
+        {"nome": "Controlado", "custo": "+1 por graduação", "descricao": "Os capangas têm a condição controlado: sem vontade própria."},
+        {"nome": "Elo Mental", "custo": "+1 fixo", "descricao": "Comunicação telepática com os capangas, como Elo de Comunicação (Sentidos)."},
+        {"nome": "Heróico", "custo": "+2 por graduação", "descricao": "As criaturas não seguem as regras de capangas: são personagens normais e não ficam tontas. O mestre deve ter cautela (ou vetar) para PJs."},
+        {"nome": "Horda", "custo": "+1 por graduação", "descricao": "Com Capangas Múltiplos, uma ação padrão invoca qualquer quantidade até o máximo; você fica vulnerável até o início do próximo turno."},
+        {"nome": "Sacrifício", "custo": "+1 fixo", "descricao": "Ao ser atingido por efeito que exija resistência, gaste um ponto heroico para transferir o teste a um capanga no alcance que seja alvo válido. O mestre pode restringir a vilões (o herói ganha ponto heroico quando o vilão usa)."},
+        {"nome": "Tipo Variável", "custo": "+1 por graduação (tipo geral) ou +2 por graduação (tipo amplo)", "descricao": "Invoca capangas diferentes de um tipo geral (elementais, pássaros, peixes) ou amplo (animais, demônios, humanoides). Sem isso, são sempre idênticos em características. (No livro aparece sob Falhas, mas é um extra.)"}
+      ],
+      "falhas": [
+        {"nome": "Atitude", "custo": "−1 por graduação (indiferente) ou −2 por graduação (inamistoso)", "descricao": "Os capangas não cooperam de boa vontade; perícias de interação e outros efeitos podem convencê-los, sem garantia."},
+        {"nome": "Resistível", "custo": "−1 por graduação", "descricao": "Os capangas resistem (normalmente Vontade, CD 10 + graduação) a serem invocados; se passarem, só podem ser chamados de novo na cena com esforço extra."}
+      ]
+    },
+    {
+      "nome": "Leitura Mental",
+      "tipo": "Sensorial",
+      "acao": "Padrão",
+      "alcance": "Percepção",
+      "duracao": "Sustentado",
+      "resistencia": "Vontade",
+      "custo": "2 pontos por graduação",
+      "descricao": [
+        "Teste de efeito oposto pela Vontade do alvo; o grau de sucesso define o grau de contato. Perdendo, não lê a mente; com dois ou mais graus de falha, novas tentativas na mesma cena exigem esforço extra. Para aprofundar o contato, gaste outra ação padrão e faça novo teste oposto.",
+        "1 grau — Pensamentos superficiais: o que o alvo pensa agora; transcende idiomas.",
+        "2 graus — Pensamentos pessoais: você faz uma pergunta e obtém a resposta da mente do alvo (ou descobre que ele não sabe).",
+        "3 graus — Memória: lê as lembranças do alvo exatamente como ele as recorda, uma por rodada.",
+        "4 graus — Subconsciente: memórias reprimidas, traumas profundos, até outras personalidades.",
+        "No fim de cada turno o alvo pode fazer novo teste de Vontade (CD 10 + graduação); sucesso o expulsa e encerra o efeito.",
+        "Enganação: se puder interagir, um teste de Enganação vencendo a Intuição do alvo o faz pensar conscientemente na informação desejada (senha, nome), que você então capta nos pensamentos superficiais.",
+        "É um efeito sensorial mental: perceptível só para o alvo ou para quem tem sentido mental adequado (Prontidão Mental)."
+      ],
+      "extras": [
+        {"nome": "Cumulativo", "custo": "+1 por graduação", "descricao": "Graus de sucesso novos se somam ao contato existente em vez de substituí-lo."},
+        {"nome": "Ligação Sensorial", "custo": "+1 por graduação", "descricao": "Com pelo menos um grau de contato, você percebe pelos sentidos do alvo, como Sentido Remoto; seus próprios sentidos ficam inativos; um alvo por vez."},
+        {"nome": "Sem Esforço", "custo": "+1 por graduação", "descricao": "Repetir após dois ou mais graus de falha não exige esforço extra; tentativas ilimitadas."},
+        {"nome": "Sutil", "custo": "+1 ou +2 fixo", "descricao": "1: exige Percepção CD 20 para notar. 2: completamente indetectável."}
+      ],
+      "falhas": [
+        {"nome": "À Distância", "custo": "−1 por graduação", "descricao": "Exige teste de ataque à distância além do teste oposto."},
+        {"nome": "Dependente de Sentido", "custo": "−1 por graduação", "descricao": "Depende de um sentido específico (ver expressões, ouvir a fala, cheirar mudanças químicas) ou de estar em Comunicação Mental com o alvo."},
+        {"nome": "Limitado pelo Idioma", "custo": "−1 por graduação", "descricao": "Só compreende pensamentos ou memórias se vocês compartilharem um idioma."},
+        {"nome": "Limitado pelas Emoções", "custo": "−1 por graduação", "descricao": "Só lê emoções e associações emocionais, não pensamentos ou lembranças coerentes."},
+        {"nome": "Limitado pela Ligação Sensorial", "custo": "−1 por graduação", "descricao": "Com Ligação Sensorial: só acessa os sentidos, não pensamentos nem memórias."},
+        {"nome": "Limitado a Pensamentos Superficiais", "custo": "−1 por graduação", "descricao": "Não passa do primeiro grau de contato."},
+        {"nome": "Perto", "custo": "−1 por graduação", "descricao": "Aplicado à versão À Distância: exige ataque corpo a corpo e contato físico mantido; quebrar o contato encerra o efeito."},
+        {"nome": "Retroalimentação", "custo": "−1 por graduação", "descricao": "Você sofre retroalimentação se o alvo lido for ferido (usa a graduação de Leitura Mental como bônus no salvamento) e, a critério do mestre, ao ver memórias traumáticas."}
+      ]
+    },
+    {
+      "nome": "Membros Extras",
+      "tipo": "Geral",
+      "acao": "Nenhuma",
+      "alcance": "Pessoal",
+      "duracao": "Permanente",
+      "resistencia": null,
+      "custo": "1 ponto por graduação",
+      "descricao": [
+        "Cada graduação dá um membro manipulador extra (braço, tentáculo, cabelo ou cauda preênsil).",
+        "Não dão ações extras por rodada, mas podem conceder o benefício de Agarrar Aprimorado (agarrar com um membro e manter os outros livres). Os membros adicionais são 'inábeis'; com Benefício (Ambidestria), nenhum sofre penalidade.",
+        "Usando todos os membros em um agarrão (sem deixar nenhum livre), você ganha +1 por graduação, até +5, como num teste de equipe.",
+        "Modificadores de ataque (Afeta Intangível, Área, Penetrante etc.) devem ser aplicados à Força do personagem, não a Membros Extras; assim afetam todos os membros."
+      ],
+      "extras": [
+        {"nome": "Contínuo", "custo": "+1 por graduação", "descricao": "Os membros podem ser ligados e desligados à vontade, mas ficam ativos até você desativá-los, mesmo atordoado ou incapacitado."},
+        {"nome": "Projeção", "custo": "+1 por graduação", "descricao": "Os membros são projeção de poder, não parte do corpo: dano dirigido especificamente a eles não o afeta (pode enfiá-los em ácido ou fornalha). O mestre pode exigir duração contínua ou sustentada; pode ser incompatível com Inato."},
+        {"nome": "Sustentado", "custo": "+0 por graduação", "descricao": "Os membros surgem e somem à vontade, mas desaparecem se você não puder manter o efeito."}
+      ],
+      "falhas": [
+        {"nome": "Distração", "custo": "−1 por graduação", "descricao": "Coordenar os membros é difícil: você fica vulnerável ao usar qualquer membro extra. Não deve ser aplicada a criaturas com membros Inatos naturais."}
+      ]
+    },
+    {
+      "nome": "Morfar",
+      "tipo": "Geral",
+      "acao": "Livre",
+      "alcance": "Pessoal",
+      "duracao": "Sustentado",
+      "resistencia": null,
+      "custo": "5 pontos por graduação",
+      "descricao": [
+        "Altera sua aparência; mudança puramente cosmética, as características não mudam. Dá +20 em Enganação para se disfarçar na forma assumida (ver Disfarçar-se em Enganação).",
+        "1 graduação: uma única outra aparência. 2: qualquer forma de um grupo restrito (pessoas de tamanho e sexo parecidos, um tipo de animal como pássaros ou répteis). 3: qualquer forma de um grupo amplo (humanoides, animais, máquinas). 4: qualquer forma com a mesma massa que a sua.",
+        "Para mudar de tamanho, use Crescimento ou Encolhimento; para ganhar características das formas, use o extra Metamorfo ou o efeito Variável."
+      ],
+      "extras": [
+        {"nome": "Ataque", "custo": "+1 por graduação", "descricao": "Impõe outra aparência a uma criatura alvo; puramente cosmético (diferente da condição transformado da Aflição)."},
+        {"nome": "Metamorfo", "custo": "+1 fixo por graduação de Metamorfo", "descricao": "Cada graduação dá um conjunto alternativo completo de características (um 'personagem alternativo'). Troca uma vez por rodada como ação livre. Todas as formas têm o mesmo total de pontos, os mesmos limites de NP, características compatíveis com o Morfar (ex.: só humanoides) e o efeito Morfar completo (esses pontos não podem ser realocados). O mestre pode exigir traços comuns (habilidades e perícias mentais). Para formas ilimitadas, use Variável."}
+      ],
+      "falhas": [
+        {"nome": "Resistível", "custo": "−1 por graduação", "descricao": "Por Vontade (ilusão mental): quem passa no teste vê sua forma real, além do teste normal de Percepção contra o disfarce. Com Metamorfo, quem resiste o trata como se tivesse suas características normais."}
+      ]
+    },
+    {
+      "nome": "Mover Objeto",
+      "tipo": "Controle",
+      "acao": "Padrão",
+      "alcance": "À Distância",
+      "duracao": "Sustentado",
+      "resistencia": "Força (quando usado contra alvos)",
+      "custo": "2 pontos por graduação",
+      "descricao": [
+        "Move objetos sem tocá-los. Não há ação e reação (o objeto não arrasta quem o move) e não conta como contato físico ou toque.",
+        "Força efetiva para erguer e mover = graduação. Gastando uma ação de movimento para se concentrar, +1 (a duração passa a Concentração), cumulativo com esforço extra.",
+        "Não faz manipulação fina (desatar nós, escrever, operar controles).",
+        "Não causa dano diretamente (não 'soca' nem esmaga). Pode arremessar objetos (dano baseado na graduação, como se fosse Força) e agarrar, derrubar e desarmar."
+      ],
+      "extras": [
+        {"nome": "Arma Improvisada ou Maestria em Arremesso", "custo": "+1 fixo por graduação da vantagem", "descricao": "Cada graduação aumenta em 1 o dano de objetos brandidos ou arremessados com o efeito."},
+        {"nome": "Contínuo", "custo": "+1 por graduação (após torná-lo Sustentado)", "descricao": "Normalmente não permitido (exige atenção). O mestre pode permitir uma versão que não cai se você não puder mantê-la, mas que ainda exige atenção para fazer qualquer coisa além de manter o objeto suspenso."},
+        {"nome": "Dano", "custo": "+1 por graduação", "descricao": "Causa dano como aplicação normal de Força, igual à graduação, inclusive em alvos agarrados e com 'golpes' à distância."},
+        {"nome": "Percepção", "custo": "+1 por graduação", "descricao": "Afeta qualquer objeto percebido com precisão, sem teste de ataque."},
+        {"nome": "Preciso", "custo": "+1 fixo", "descricao": "Permite manipulação fina."},
+        {"nome": "Sutil", "custo": "+1 por graduação", "descricao": "Remove a manifestação visível padrão (raio trator, brilho, garras de energia, laço); ex.: psicocinese invisível (geralmente também à Percepção)."}
+      ],
+      "falhas": [
+        {"nome": "Concentração", "custo": "−1 por graduação", "descricao": "Exige concentração para manter; não pode se concentrar para aumentar a Força nem segurar um segundo objeto enquanto mantém o primeiro."},
+        {"nome": "Direção Limitada", "custo": "−1 por graduação", "descricao": "Move só numa direção ou caminho (só para cima/baixo, só atração/repulsão) — típico de versões gravitacionais ou magnéticas."},
+        {"nome": "Limitação Material", "custo": "−1 por graduação", "descricao": "Move só um tipo de material (metal, plantas, rochas, água etc.)."},
+        {"nome": "Perto", "custo": "−1 por graduação", "descricao": "Normalmente não permitido; o mestre pode aceitar como 'telecinésia tátil', mas em geral isso é Força Aumentada."}
+      ]
+    },
+    {
+      "nome": "Movimento",
+      "tipo": "Movimento",
+      "acao": "Livre",
+      "alcance": "Pessoal",
+      "duracao": "Sustentado",
+      "resistencia": null,
+      "custo": "2 pontos por graduação",
+      "descricao": [
+        "Cada graduação compra uma forma especial de movimento (algumas opções têm mais graduações):",
+        "Adaptação ao Ambiente (1): adaptado a um ambiente (subaquático, gravidade zero etc.); sem circunstâncias desfavoráveis ou penalidades de movimento nele. Ainda sofre ameaças como sufocamento e exposição (exige Imunidade).",
+        "Andar na Água (1–2): fica de pé e se move à velocidade terrestre sobre água, areia movediça e outros líquidos; se cair, afunda. Com 2, também pode ficar caído sobre o líquido e só afunda se quiser.",
+        "Balançar-se (1): balança-se pelo ar à velocidade terrestre usando uma linha própria ou disponível (galhos, cipós, fios).",
+        "Deslizar (1): move-se caído à velocidade terrestre normal, sem penalidade de circunstância para atacar caído.",
+        "Escalar Paredes (1–2): escala paredes e tetos à velocidade terrestre −1, sem teste de Atletismo, mas fica vulnerável. Com 2, velocidade total e sem ficar vulnerável.",
+        "Estabilidade (1+): reduz em 1 por graduação a penalidade de velocidade por obstáculos.",
+        "Movimento Dimensional (1–3): ação de movimento para mudar de dimensão. 1: sua dimensão e uma outra; 2: qualquer uma de um grupo relacionado (místicas, alienígenas); 3: qualquer dimensão. Leva até 30 kg (massa 0); com Massa Aumentada, mais.",
+        "Permear (1–3): atravessa objetos sólidos à velocidade −2 (1), −1 (2) ou normal (3). Não respira dentro do sólido (prenda o fôlego ou tenha Imunidade a Sufocamento) nem enxerga lá dentro (precisa de Sentidos que Penetram Camuflagem). Costuma ser Limitado a uma substância (terra, gelo, metal). Não protege de ataques, mas pode dar cobertura; para deixar ataques passarem por você, use Intangibilidade.",
+        "Queda Segura (1): cai de qualquer altura sem se ferir, se puder agir, e pode parar a queda se houver onde se segurar (com Escalar Paredes, qualquer superfície escalável serve). Pode ser Limitada a quando perto de uma superfície.",
+        "Sem Rastros (1+): não deixa rastros visuais (anda em areia e neve sem pegadas) e tem camuflagem total contra sentido sísmico; ainda pode ser rastreado por faro e outros meios. Cada graduação extra o torna imune a rastreamento por mais um tipo de sentido.",
+        "Viagem Espacial (1–3): viaja mais rápido que a luz no vácuo (não na atmosfera). 1: outros planetas do sistema solar; 2: outros sistemas estelares; 3: sistemas distantes, talvez outras galáxias. Não protege contra o espaço (use Imunidade).",
+        "Viagem Temporal (1–3): 1: entre o presente e um ponto fixo no tempo; 2: qualquer ponto do passado ou do futuro (um dos dois); 3: qualquer ponto no tempo. Linhas temporais alternativas exigem pelo menos 2 graduações de Movimento Dimensional. Leva até 30 kg (massa 0); com Massa Aumentada, mais.",
+        "Viagens temporal, espacial e dimensional dependem muito do cenário e do mestre, que pode exigir Limitado, Incontrolável ou Inconstante, ou tratá-las só como recurso de trama."
+      ],
+      "extras": [],
+      "falhas": []
+    },
+    {
+      "nome": "Natação",
+      "tipo": "Movimento",
+      "acao": "Livre",
+      "alcance": "Pessoal",
+      "duracao": "Sustentado",
+      "resistencia": null,
+      "custo": "1 ponto por graduação",
+      "descricao": [
+        "Velocidade aquática = graduação − 2, seguindo as regras normais de natação (perícia Atletismo). Testes de Atletismo para nadar são feitos como testes de rotina.",
+        "Não permite respirar debaixo d'água (use Imunidade)."
+      ],
+      "extras": [],
+      "falhas": []
+    },
+    {
+      "nome": "Nulificar",
+      "tipo": "Ataque",
+      "acao": "Padrão",
+      "alcance": "À Distância",
+      "duracao": "Instantâneo",
+      "resistencia": "Graduação do efeito ou Vontade (o maior)",
+      "custo": "1 ponto por graduação",
+      "descricao": [
+        "Contra-ataca efeitos de um descritor específico (fogo, magia, mental etc.), um efeito por uso. Não afeta efeitos Inatos.",
+        "Faça um ataque à distância; se acertar, teste de Nulificar oposto pela graduação do efeito alvo ou pela Vontade do alvo, o que for maior. Mirando um efeito em outro alvo (não no usuário do efeito), o teste é só contra a graduação do efeito.",
+        "Vencendo, o efeito é desligado (o usuário pode reativá-lo normalmente). Perdendo, nada acontece; com dois ou mais graus de falha, tentar de novo contra o mesmo alvo na cena exige esforço extra.",
+        "Não precisa de Afeta Intangível para afetar alvos intangíveis ou o próprio efeito Intangibilidade."
+      ],
+      "extras": [
+        {"nome": "Aleatório", "custo": "+0 por graduação", "descricao": "Em vez de desligar, os efeitos atingidos ganham a falha Incontrolável e saem de controle (a critério do mestre)."},
+        {"nome": "Amplo", "custo": "+1 por graduação", "descricao": "Contra-ataca um descritor amplo (magia, mutante, tecnologia). Só com permissão do mestre."},
+        {"nome": "Área", "custo": "+1 por graduação", "descricao": "Um único teste comparado ao de cada alvo na área. Com duração maior que instantânea, escolha se o efeito fica na área (afeta quem entra e sai) ou acompanha os alvos atingidos; para ter as duas coisas, use Efeito Alternativo."},
+        {"nome": "Concentração", "custo": "+1 por graduação", "descricao": "Os efeitos anulados não podem ser reativados enquanto você se concentrar; o usuário pode usar esforço extra para outro teste oposto."},
+        {"nome": "Preciso", "custo": "+1 fixo", "descricao": "Se pode anular vários efeitos, escolhe quais."},
+        {"nome": "Resistência Alternativa", "custo": "+0 por graduação", "descricao": "Usa Fortitude em vez de Vontade."},
+        {"nome": "Seletivo", "custo": "+1 por graduação", "descricao": "Com Área, escolhe quem é afetado."},
+        {"nome": "Sem Esforço", "custo": "+1 por graduação", "descricao": "Repetir após dois ou mais graus de falha não exige esforço extra."},
+        {"nome": "Simultâneo", "custo": "+1 por graduação", "descricao": "Anula todos os efeitos do descritor de uma vez."},
+        {"nome": "Sustentado", "custo": "+1 por graduação", "descricao": "Aplicado a Nulificar com Concentração: manter os efeitos suprimidos é só ação livre."}
+      ],
+      "falhas": [
+        {"nome": "Efeito Colateral", "custo": "−1 por graduação", "descricao": "Se falhar em nulificar, você sofre algum revés ou efeito colateral."}
+      ]
+    },
+    {
+      "nome": "Proteção",
+      "tipo": "Defesa",
+      "acao": "Nenhuma",
+      "alcance": "Pessoal",
+      "duracao": "Permanente",
+      "resistencia": null,
+      "custo": "1 ponto por graduação",
+      "descricao": [
+        "+1 de Resistência por graduação (Proteção 4 = +4 Resistência).",
+        "Para ignorar dano baixo, aplique o extra geral Impenetrável."
+      ],
+      "extras": [],
+      "falhas": [
+        {"nome": "Sustentado", "custo": "+0 por graduação", "descricao": "Proteção sustentada em vez de permanente: pode ser ligada/desligada e melhorada com esforço extra (campo de força pessoal, pele que endurece)."}
+      ]
+    },
+    {
+      "nome": "Rapidez",
+      "tipo": "Geral",
+      "acao": "Livre",
+      "alcance": "Pessoal",
+      "duracao": "Sustentado",
+      "resistencia": null,
+      "custo": "1 ponto por graduação",
+      "descricao": [
+        "Executa rapidamente tarefas que possam ser feitas como teste de rotina: subtraia a graduação da graduação de tempo normal da tarefa. Ex.: Rapidez 7 numa tarefa de uma hora (tempo 9) → tempo 2 (30 segundos).",
+        "Não afeta testes que não sejam de rotina nem a velocidade de movimento.",
+        "Se a tarefa cair para menos de um segundo (tempo −2), o mestre pode tratá-la como ação livre (ainda pode limitar o número de ações livres por turno)."
+      ],
+      "extras": [],
+      "falhas": [
+        {"nome": "Limitado a Uma Tarefa", "custo": "−2 por graduação", "descricao": "Só uma tarefa específica (ler, calcular etc.)."},
+        {"nome": "Limitado a Um Tipo", "custo": "−1 por graduação", "descricao": "Só tarefas físicas ou só mentais."}
+      ]
+    },
+    {
+      "nome": "Regeneração",
+      "tipo": "Defesa",
+      "acao": "Nenhuma",
+      "alcance": "Pessoal",
+      "duracao": "Permanente",
+      "resistencia": null,
+      "custo": "1 ponto por graduação",
+      "descricao": [
+        "A cada minuto, remove uma quantidade de penalidades de Resistência por dano igual à graduação, distribuídas pelas 10 rodadas do minuto (Regeneração 5 = uma penalidade a cada duas rodadas; 10 = uma por rodada). Depois recupera as outras condições de dano no mesmo ritmo (graduação por minuto), da mais grave para a mais leve.",
+        "Personagens sem Vigor não se recuperam normalmente; com Regeneração 1 passam a se recuperar no ritmo normal, e graduações extras aceleram."
+      ],
+      "extras": [
+        {"nome": "Persistente", "custo": "+1 por graduação", "descricao": "Regenera também dano Incurável."}
+      ],
+      "falhas": [
+        {"nome": "Fonte", "custo": "−1 por graduação", "descricao": "Só funciona com acesso a uma fonte (sangue, eletricidade, areia, sucata, luz do sol etc.)."}
+      ]
+    },
+    {
+      "nome": "Salto",
+      "tipo": "Movimento",
+      "acao": "Livre",
+      "alcance": "Pessoal",
+      "duracao": "Instantâneo",
+      "resistencia": null,
+      "custo": "1 ponto por graduação",
+      "descricao": [
+        "Graduação de distância de um salto parado = graduação − 2: 4 m com 1, 8 m com 2, até 2.000 km com 20. Não sofre dano ao aterrissar dentro da distância máxima.",
+        "A velocidade máxima do salto é graduação 7 (cerca de 500 km/h): um salto de 1.000 km (distância 17) leva tempo 10 (duas horas) no ar. Para controlar a direção, faça saltos menores de alguns quilômetros (cerca de um minuto no ar)."
+      ],
+      "extras": [
+        {"nome": "Afeta Outros", "custo": "+0 ou +1 por graduação", "descricao": "Concede o salto a quem você toca enquanto durar. Carregar alguém no salto não exige o extra (vale sua capacidade de carga)."}
+      ],
+      "falhas": [
+        {"nome": "Exige Teste de Acrobacia", "custo": "−1 por graduação", "descricao": "Teste de Acrobacia CD 10; cada ponto acima da CD libera 1 graduação de Salto, até o total."},
+        {"nome": "Poder Total", "custo": "−1 fixo", "descricao": "Só salta a distância máxima; saltos menores só sem o efeito (saltos normais pela Força)."}
+      ]
+    },
+    {
+      "nome": "Sentidos",
+      "tipo": "Sensorial",
+      "acao": "Nenhuma",
+      "alcance": "Pessoal",
+      "duracao": "Permanente",
+      "resistencia": null,
+      "custo": "1 ponto por graduação",
+      "descricao": [
+        "Distribua graduações entre os benefícios abaixo (custo em graduações). Ex.: Sentidos 5 = visão no escuro (2) + sentido de direção (1) + sentido de distância (1) + ultra-audição (1). Os tipos de sentido servem como descritores.",
+        "Sentidos humanos normais: Visão = à distância (−1 por 3 m), aguçada e acurada. Audição = à distância (−1 por 3 m), aguçada e radial, não acurada. Olfato (olfato e paladar) = nem aguçado nem acurado, radial, alcance praticamente perto (exceto cheiros fortes). Tato = perto, acurado e radial. Mental = rudimentar: alcance perto, sem qualidades, limitado à Intuição e a perceber efeitos mentais usados diretamente em você.",
+        "Acurado (2 por sentido, 4 por tipo): localiza com exatidão; permite mirar ataques. Visão e tato já são acurados em humanos.",
+        "À Distância (1): um sentido sem alcance (paladar, tato) funciona à distância com −1 por 3 m; pode ser Estendido.",
+        "Aguçado (1 por sentido, 2 por tipo): distingue detalhes e identifica alvos. Visão e audição já são aguçadas em humanos.",
+        "Analítico (1 por sentido, 2 por tipo): detalhes específicos (composição química, massa, dimensões exatas, frequência, comprimento de onda). Só em sentido aguçado.",
+        "Contra-Ataca Camuflagem (2; 5 para todos os descritores): o tipo de sentido ignora Camuflagem de um descritor (ex.: invisibilidade). Alvos com cobertura parecem levemente deslocados. Não atravessa objetos opacos (ver Penetra Camuflagem).",
+        "Contra-Ataca Ilusão (2): o tipo de sentido passa automaticamente no teste contra Ilusões que o afetem.",
+        "Detecção (1 ou 2): sente a presença ou ausência de um item ou efeito específico com Percepção; com 1 graduação só ao toque, com 2 à distância (−1 por 3 m). Não é aguçado nem acurado. Escolha o tipo (normalmente mental).",
+        "Elo de Comunicação (1): comunicação a qualquer distância com um indivíduo específico que também tenha a opção, como o efeito Comunicação; escolha o tipo de sentido (mental é comum). Com Dimensional, alcança outras dimensões.",
+        "Estendido (1 por aplicação): multiplica por 10 o alcance do sentido a cada aplicação (−1 por 30 m com 1, −1 por 300 m com 2...). Horizonte e barreiras ainda limitam, salvo com Penetra Camuflagem.",
+        "Infravisão (1): vê padrões de calor; escuridão não dá camuflagem a objetos com temperatura diferente do ambiente. Com Rastrear, segue trilhas de calor (duração a critério do mestre).",
+        "Penetra Camuflagem (4): o sentido não é bloqueado por obstáculos (visão através de objetos opacos, audição através de isolamento acústico).",
+        "Percepção (1 ou 2): sente o uso de um descritor específico com Percepção CD 10 (−1 por 3 m): cósmica, mental, divina, magnética etc. Normalmente mental. Aceita outros benefícios de Sentidos. Conta como sentido exótico para notar efeitos com Sutil 1.",
+        "Pós-cognição (4; 2 se limitada a vidas passadas/ancestrais): testes de Percepção para captar informações passadas de uma área ou alvo, CD 15 (visão vaga) a 30 (conhecimento quase completo de um evento). Seus sentidos presentes não funcionam durante o uso; dura enquanto você se concentra. Não se aplica a Leitura Mental nem a habilidades que exijam interação.",
+        "Precognição (4): vê futuros possíveis, que mudam se as circunstâncias mudarem. O mestre escolhe a informação, que pode ser críptica; pode exigir Percepção CD 15 a 30+ e pode ativá-la como gancho de aventura. Sentidos presentes não funcionam durante o uso; dura enquanto você se concentra; não se aplica a Leitura Mental. O mestre pode exigir esforço extra, pontos heroicos ou Incontrolável.",
+        "Rádio (1): 'ouve' rádio (AM, FM, TV, celular), capta Comunicação por rádio. À distância, radial e acurado.",
+        "Radial (1 por sentido, 2 por tipo): percebe em todas as direções; quem está atrás de você não usa Furtividade sem outra camuflagem. Audição, olfato e tato já são radiais.",
+        "Rápido (1 por sentido; dobro por tipo): cada graduação multiplica por 10 a velocidade de percepção (leitura dinâmica, ver quadros de filme).",
+        "Rastrear (1–2): segue rastros com um sentido; CD básica 10, modificada pelas circunstâncias. Move-se à velocidade −1 rastreando; com 2, à velocidade total.",
+        "Sentido de Direção (1): sempre sabe onde fica o norte e refaz qualquer caminho já percorrido.",
+        "Sentido de Distância (1): julga distâncias automaticamente e com precisão.",
+        "Sentido de Perigo (1): quando seria surpreendido, Percepção CD 10: 1 grau de sucesso = não fica surpreso mas não age na rodada surpresa; 2+ graus = não fica surpreso e pode agir nela; falha = surpreendido (sem ficar vulnerável se tiver Esquiva Fabulosa). O mestre pode elevar a CD. Escolha o tipo de sentido; efeitos contra esse sentido podem cegá-lo.",
+        "Sentido de Tempo (1): sempre sabe a hora e cronometra com precisão.",
+        "Ultra-audição (1): ouve frequências muito altas e muito baixas (apitos de cachorro, ultrassom de controles remotos).",
+        "Ultravisão (1): vê ultravioleta; enxerga normalmente à noite com luz das estrelas ou outra fonte UV.",
+        "Visão Microscópica (1–4): Percepção em coisas minúsculas próximas: 1 = poeira; 2 = células; 3 = DNA e moléculas complexas; 4 = átomos. O mestre pode exigir Especialidade para interpretar.",
+        "Visão na Penumbra (1): ignora penalidades de circunstância de Percepção por pouca luz, exceto escuridão total.",
+        "Visão no Escuro (2): vê na escuridão total como de dia; equivale a Contra-Ataca Camuflagem (escuridão)."
+      ],
+      "extras": [
+        {"nome": "À Distância", "custo": "+1 por graduação", "descricao": "Só para Sentidos que Afetam Outros: aumenta a distância para conceder os benefícios. Para o alcance do próprio sentido, use Estendido, Radial e À Distância."},
+        {"nome": "Afeta Outros", "custo": "+1 por graduação", "descricao": "Concede um ou mais Sentidos a outro personagem."},
+        {"nome": "Área", "custo": "+1 por graduação", "descricao": "Só para Sentidos que Afetam Outros: concede a todos na área."},
+        {"nome": "Dimensional", "custo": "+1 por graduação", "descricao": "Estende todos os seus sentidos a outras dimensões, percebendo sua localização aproximada nelas. Para alcance maior, use Sentido Remoto Dimensional."},
+        {"nome": "Inato", "custo": "+1 fixo", "descricao": "Sentidos inatos (alienígenas, robôs); ainda podem ser desabilitados por Camuflagem ou Pasmar."}
+      ],
+      "falhas": [
+        {"nome": "Inconstante", "custo": "−1 por graduação", "descricao": "Às vezes o sentido não funciona; ou, como opção, funciona com informação errada (o mestre rola em segredo)."},
+        {"nome": "Limitado", "custo": "−1 por graduação", "descricao": "Só percebe certas coisas ou funciona em certas circunstâncias; deve perder cerca de metade da utilidade, senão é descritor ou complicação."},
+        {"nome": "Perceptível", "custo": "−1 fixo", "descricao": "O sentido é notável (olhos brilham, emite som, vibração ou energia)."}
+      ]
+    },
+    {
+      "nome": "Sentido Remoto",
+      "tipo": "Sensorial",
+      "acao": "Livre",
+      "alcance": "Graduação",
+      "duracao": "Sustentado",
+      "resistencia": null,
+      "custo": "1 a 5 pontos por graduação",
+      "descricao": [
+        "Desloca um ou mais sentidos para um ponto distante, percebendo como se estivesse lá: até 16 m com 1 graduação; cada graduação a mais aumenta uma graduação de distância (30 m com 2, 60 m com 3...). Substitui seus sentidos normais enquanto usado.",
+        "Custo: 1 ponto/grad. por tipo de sentido (2 tipos = 2, 3 = 3, 4 = 4), 5 pontos/grad. para todos. Visão conta como dois tipos (Sentido Remoto visual = 2 pontos/grad.).",
+        "Alvos observados podem notar com Intuição CD 10 + graduação. Você faz testes de Percepção com os sentidos deslocados usando a ação normal; para vasculhar áreas grandes, use as regras de busca de Investigação.",
+        "Você pode usar efeitos de alcance Percepção através do Sentido Remoto se o efeito usa esses tipos de sentido e um sentido acurado (normalmente visão). Efeitos sensoriais mirados no ponto observado afetam você normalmente.",
+        "Enquanto usa, você fica vulnerável (metade das defesas ativas), por perder consciência dos arredores."
+      ],
+      "extras": [
+        {"nome": "Dimensional", "custo": "+1 fixo por graduação de Dimensional", "descricao": "1: uma outra dimensão; 2: um grupo relacionado; 3: qualquer dimensão do cenário compatível com os descritores. Útil para mirar outros efeitos Dimensionais."},
+        {"nome": "Não Condutor", "custo": "+1 por graduação", "descricao": "Efeitos sensoriais mirados no ponto observado não o afetam, mas você também não usa efeitos de percepção através dele."},
+        {"nome": "Simultânea", "custo": "+1 por graduação", "descricao": "Usa Sentido Remoto e os sentidos normais ao mesmo tempo (camadas sobrepostas); pode agir fisicamente e não fica vulnerável."},
+        {"nome": "Sutil", "custo": "+1 fixo por graduação de Sutil", "descricao": "1: CD para notar vira 20 + graduação, ou só um sentido incomum percebe. 2: totalmente imperceptível."}
+      ],
+      "falhas": [
+        {"nome": "Dependente de Sentido", "custo": "—", "descricao": "Sentido Remoto já é dependente de sentido e não pode ter esta falha; outros efeitos podem ser Dependentes de Sentido Remoto."},
+        {"nome": "Meio", "custo": "−1 por graduação", "descricao": "Exige um meio (sombras, chamas, espelhos, água, telas de TV); só percebe locais onde ele exista."},
+        {"nome": "Perceptível", "custo": "−1 fixo", "descricao": "Manifestação visível no local observado (olhos brilhantes, imagem fantasmagórica); não serve para comunicação."},
+        {"nome": "Retroalimentação", "custo": "−1 por graduação", "descricao": "Ataques que danificam o ponto observado podem afetá-lo; o ponto tem cobertura parcial e sua Resistência contra esses ataques é a graduação de Sentido Remoto. Efeitos sensoriais já o afetam e não entram nesta falha."}
+      ]
+    },
+    {
+      "nome": "Teleporte",
+      "tipo": "Movimento",
+      "acao": "Movimento",
+      "alcance": "Graduação",
+      "duracao": "Instantâneo",
+      "resistencia": null,
+      "custo": "2 pontos por graduação",
+      "descricao": [
+        "Como ação de movimento, você se transporta instantaneamente, com até 30 kg (massa 0) adicionais, a uma graduação de distância igual à graduação do efeito. Passageiros que não querem ir podem fazer teste de resistência para evitar.",
+        "Só vai para lugares que percebe com precisão ou conhece muito bem (a critério do mestre). Mantém posição e velocidade relativas (se estava caindo, continua caindo).",
+        "Pensado para uso no planeta; para viajar a outros planetas ou estrelas, use Movimento (Viagem Espacial)."
+      ],
+      "extras": [
+        {"nome": "Acurado", "custo": "+1 por graduação", "descricao": "Não precisa conhecer nem perceber o destino, só descrevê-lo em termos gerais; fora do alcance, nada acontece."},
+        {"nome": "Estendido", "custo": "+1 por graduação", "descricao": "Com duas ações de movimento, teleporta a graduação de distância = graduação + 8; você fica tonto e vulnerável na rodada seguinte."},
+        {"nome": "Fácil", "custo": "+1 por graduação", "descricao": "Não fica tonto nem vulnerável após teleportes estendidos."},
+        {"nome": "Giro", "custo": "+1 fixo", "descricao": "Teleporta, usa uma ação padrão e volta ao ponto de origem na mesma rodada, se a distância total couber no alcance."},
+        {"nome": "Massa Aumentada", "custo": "+1 fixo por graduação", "descricao": "Cada graduação aumenta em 1 a graduação de massa que você leva."},
+        {"nome": "Mudar a Direção", "custo": "+1 fixo", "descricao": "Muda direção ou orientação depois do teleporte."},
+        {"nome": "Mudar a Velocidade", "custo": "+1 fixo", "descricao": "Chega em repouso (ex.: sai de uma queda sem sofrer dano)."},
+        {"nome": "Portal", "custo": "+2 por graduação", "descricao": "Abre como ação livre um portal de 1,5 m entre dois pontos; quem o atravessa (ação de movimento) é transportado. Mantido com concentração (ação padrão por turno)."}
+      ],
+      "falhas": [
+        {"nome": "Limitado a Estendido", "custo": "−1 por graduação", "descricao": "Só faz teleportes estendidos; exige o extra Estendido."},
+        {"nome": "Médio", "custo": "−1 por graduação", "descricao": "Exige um meio (cabos, raízes, canais, sombras, chamas, espelhos) e só vai de um ponto a outro onde ele exista."}
+      ]
+    },
+    {
+      "nome": "Transformação",
+      "tipo": "Controle",
+      "acao": "Padrão",
+      "alcance": "Perto",
+      "duracao": "Sustentado",
+      "resistencia": null,
+      "custo": "2 a 5 pontos por graduação",
+      "descricao": [
+        "Transforma objetos em outros objetos, mudando forma ou material. Exige tocar o objeto (teste de ataque corpo a corpo se estiver segurado ou vestido por alguém).",
+        "Custo por graduação conforme o alcance da transformação: 2 = uma coisa/substância em outra específica (metal em madeira, ferro em vidro, quebrado em consertado); 3 = um grupo amplo em uma coisa (qualquer metal em ouro) ou uma coisa em qualquer item de um grupo amplo (chumbo em qualquer metal, água em outros líquidos); 4 = grupo amplo em grupo amplo (sólidos em outros sólidos); 5 = qualquer coisa em qualquer coisa.",
+        "Massa: afeta até graduação de massa = graduação − 6 (1 kg com 1, 2 kg com 2... 500 t com 20). Objetos inanimados não resistem e são transformados automaticamente se a massa total couber.",
+        "Dura como efeito sustentado; ao parar de manter, o alvo volta ao normal. Transformação Contínua é irreversível, exceto por outra Transformação.",
+        "Dispositivos e equipamentos alheios: mire-os primeiro; o portador faz teste de Esquiva, com +5 para itens portáteis (pistola) e sem bônus para itens grandes (armadura vestida).",
+        "Notas do livro: Transformação pode imitar outros efeitos (prender, sufocar) usando as regras deles e a graduação de Transformação para a CD, mas a duração sustentada vale. O mestre pode exigir que riqueza obtida assim seja paga com Benefício, ou ela não dura. Destruição real só com duração contínua; para apodrecer objetos, use Enfraquecer Resistência. Seres vivos não são alvo: use Morfar (Ataque) para aparência ou Aflição (transformado) para petrificar etc.; contra não vivos com Vontade, o mestre pode deixar Transformação funcionar como Aflição."
+      ],
+      "extras": [],
+      "falhas": []
+    },
+    {
+      "nome": "Variável",
+      "tipo": "Geral",
+      "acao": "Padrão",
+      "alcance": "Pessoal",
+      "duracao": "Sustentado",
+      "resistencia": null,
+      "custo": "7 pontos por graduação",
+      "descricao": [
+        "Dá graduação × 5 pontos de poder para alocar em efeitos do tipo e descritor apropriados. Gaste a ação do efeito no seu turno para definir a alocação (ter configurações prontas agiliza).",
+        "Os efeitos obtidos respeitam o NP e os limites da série; não serve para passar do NP via Característica Aumentada nem para obter efeitos banidos. O mestre pode vetar alocações.",
+        "Todo efeito Variável precisa de descritor que limite seu escopo (copiar características de outros, formas assumidas, adaptações a um estímulo etc.). Esse descritor não reduz o custo, salvo se for especialmente restritivo (aí cabe a falha Limitado).",
+        "A alocação é sustentada: se você deixar de manter, os pontos zeram e você precisa realocar com a ação necessária. Variável Contínuo mantém a configuração sem manutenção, salvo se for contra-atacado ou nulificado. Variável nunca pode ser permanente.",
+        "O livro trata Variável como último recurso: para capacidades realmente difíceis de definir de antemão (ex.: virar qualquer animal). Magia não é Variável porque façanhas de poder já dão versatilidade."
+      ],
+      "extras": [
+        {"nome": "Ação", "custo": "Movimento +1 por graduação; Livre +2 por graduação; Reação +3 por graduação", "descricao": "Reconfiguração mais rápida; só a versão Reação pode mudar mais de uma vez por turno, e só em resposta ao seu gatilho. O mestre deve ter cautela com livre e reação."},
+        {"nome": "À Distância", "custo": "+1 por graduação", "descricao": "Com Afeta Outros, concede o efeito à distância (não muda o alcance das configurações; para isso, aplique À Distância aos efeitos de cada configuração)."},
+        {"nome": "Afeta Outros", "custo": "+0 por graduação (só outros) ou +1 por graduação (outros ou você)", "descricao": "Concede os efeitos a outra pessoa, que controla a configuração se os descritores permitirem; você pode cancelar quando quiser."},
+        {"nome": "Percepção", "custo": "+1 por graduação", "descricao": "Com Afeta Outros À Distância, concede a qualquer alvo que você perceba claramente."}
+      ],
+      "falhas": [
+        {"nome": "Lento", "custo": "−1 por graduação", "descricao": "Só reconfigura fora do tempo de ação (laboratório, arsenal, grimório, ritual): de um minuto a uma hora ou mais, curto o bastante para trocar entre cenas. O mestre pode permitir reconfigurar em ação gastando ponto heroico (façanha de poder)."},
+        {"nome": "Limitado", "custo": "−1 (ou mais) por graduação", "descricao": "Só se o efeito for mais restrito que o descritor padrão (ex.: só concede Perícias Aumentadas, na maioria dos cenários). Decisão do mestre."}
+      ]
+    },
+    {
+      "nome": "Velocidade",
+      "tipo": "Movimento",
+      "acao": "Livre",
+      "alcance": "Pessoal",
+      "duracao": "Sustentado",
+      "resistencia": null,
+      "custo": "1 ponto por graduação",
+      "descricao": [
+        "Graduação de velocidade terrestre igual à graduação do efeito. Também melhora todas as formas de movimento baseadas na velocidade terrestre."
+      ],
+      "extras": [],
+      "falhas": []
+    },
+    {
+      "nome": "Voo",
+      "tipo": "Movimento",
+      "acao": "Livre",
+      "alcance": "Pessoal",
+      "duracao": "Sustentado",
+      "resistencia": null,
+      "custo": "2 pontos por graduação",
+      "descricao": [
+        "Você voa, inclusive pairando parado, com graduação de velocidade de voo igual à graduação do efeito. Mover-se ainda exige ação de movimento.",
+        "Por padrão é perceptível (vento, ronco de jatos, rastro de fumaça ou luz)."
+      ],
+      "extras": [
+        {"nome": "Aquático", "custo": "+1 fixo", "descricao": "Move-se debaixo d'água com velocidade aquática = graduação de Voo − 2, pelas regras de natação (Atletismo como teste de rotina). Não permite respirar debaixo d'água. É Natação como Efeito Alternativo."},
+        {"nome": "Contínuo", "custo": "+1 por graduação", "descricao": "Continua mesmo se você ficar incapacitado: fica parado no ar na mesma posição, ou desce flutuando em segurança (escolha ao comprar)."},
+        {"nome": "Sutil", "custo": "+1 ou +2 fixo", "descricao": "Reduz e depois elimina os sinais do voo; totalmente Sutil, você se move em silêncio automaticamente voando (ainda pode precisar de Furtividade para não ser visto)."}
+      ],
+      "falhas": [
+        {"nome": "Asas", "custo": "−1 por graduação", "descricao": "Imobilizado, amarrado ou preso, você não voa; reativa o Voo quando se livrar."},
+        {"nome": "Concentração", "custo": "−1 por graduação", "descricao": "Voar exige concentração (ação padrão por turno), limitando o que mais você faz."},
+        {"nome": "Distração", "custo": "−1 por graduação", "descricao": "Pouco manobrável: fica vulnerável enquanto voa."},
+        {"nome": "Levitação", "custo": "−1 por graduação", "descricao": "Só sobe e desce na vertical; na horizontal, só levado pelo vento."},
+        {"nome": "Planar", "custo": "−1 por graduação", "descricao": "Plana nas correntes de ar; distância máxima limitada pela graduação de distância da altura inicial somada à graduação de velocidade de voo. Pode ganhar altitude com térmicas a critério do mestre; senão, pousa ao fim da distância."},
+        {"nome": "Plataforma", "custo": "−1 por graduação", "descricao": "Depende de uma plataforma em que fica de pé ou sentado; se falhar num teste de resistência voando ou for agarrado por alguém no chão, cai dela e não voa; reativa no próximo turno."}
+      ]
+    }
+  ],
+  "poderes_exemplo": [
+    {"nome": "Absorção de Energia", "efeito": "Característica Aumentada, Reação", "custo": "conforme a característica", "descricao": "Ao ser alvo de um tipo de ataque escolhido, aumenta uma característica (geralmente Força ou Dano À Distância do mesmo tipo; também Rapidez, Regeneração, Velocidade) em valor igual à graduação do poder ou do ataque, o que for menor. O bônus some à razão de 1 por turno; novos ataques recarregam até a graduação. Não protege do ataque; costuma vir com Proteção Impenetrável (Limitada ao tipo absorvido) ou Imunidade."},
+    {"nome": "Armadilha", "efeito": "Aflição À Distância Cumulativa, Condição Extra, Resistida por Esquiva", "custo": "3 pontos por graduação", "descricao": "Prende o alvo (gelo, cola, teia, energia). Esquiva contra a CD: 1 grau de falha = impedido e vulnerável; 2+ graus = indefeso e imobilizado. Para se soltar, o teste é por Dano (inclusive Dano de Força) ou Prestidigitação, como Resistência Alternativa sem custo."},
+    {"nome": "Aura de Energia", "efeito": "Dano, Reação", "custo": "4 pontos por graduação", "descricao": "Quem toca você resiste com Resistência contra o Dano da aura. Liga e desliga como ação livre. Para afetar só alguns, use Seletivo ou Limitado."},
+    {"nome": "Campo de Força", "efeito": "Proteção Sustentada", "custo": "1 ponto por graduação", "descricao": "+graduação em Resistência; perceptível salvo com Sutil. Geralmente também Impenetrável."},
+    {"nome": "Controle de Elemento", "efeito": "Mover Objeto à Percepção, Limitado a um Elemento", "custo": "2 pontos por graduação", "descricao": "Move uma massa de um elemento (ar, terra, água) com Força efetiva e graduação de massa iguais à graduação (Controle de Terra 11 = 60 t). Ganha Efeitos Alternativos (Camuflagem de Área, Criar, Escavação, Voo com Plataforma etc.); os não comprados ficam como façanhas de poder."},
+    {"nome": "Controle de Energia", "efeito": "Dano À Distância", "custo": "2 pontos por graduação", "descricao": "Rajada de um tipo de energia (fogo, frio, eletricidade, magnetismo, cinética, radiação, cósmica), refinada com Efeitos Alternativos (Ambiente, Aflição tipo Armadilha, Mover Objeto Limitado, Nulificar Eletrônicos de Área etc.)."},
+    {"nome": "Controle Mental", "efeito": "Aflição Cumulativa à Percepção, Resistida por Vontade", "custo": "4 pontos por graduação", "descricao": "Vontade contra a CD: 1 grau = tonto, 2 = compelido, 3+ = controlado. (A tradução brasileira diz \"atordoado\" no 1º grau; o original em inglês diz dazed, que é tonto.) Graus de falha se acumulam; pode receber Progressivo."},
+    {"nome": "Duplicação", "efeito": "Invocar Duplicata, Ativação", "custo": "3 pontos por graduação", "descricao": "Cria uma cópia sua como capanga com suas características, sem este poder e sem pontos heroicos (você pode gastar os seus por ela). Graduação necessária = seus pontos de poder (sem a Duplicação) ÷ 15, arred. para cima; com menos, a cópia tem NP = graduação e graduação × 15 pontos. Você a controla; some se o poder for contra-atacado ou desligado. Aceita modificadores de Invocar (Capangas Múltiplos para várias cópias)."},
+    {"nome": "Forma Alternativa", "efeito": "Vários efeitos, Ativação", "custo": "total dos efeitos −1 (ação de movimento) ou −2 (ação padrão)", "descricao": "Pacote de efeitos ativado ao assumir a forma. Exemplos: Bidimensional (Camuflagem Visual Limitada a Um Lado, Dano Penetrante, Intangibilidade 1, Movimento Deslizar); Energia (Dano, Imunidade, Intangibilidade 3, Teleporte por meio de energia, Voo); Enxame (Imunidade, Intangibilidade 2, Deslizar, Escalar Paredes, Voo); Fantasma (Camuflagem Visual, Imunidade, Intangibilidade 4, Voo); Gasosa (Aflição de sufocamento, Ataque de Camuflagem Visual, Imunidade, Intangibilidade 2, Voo); Heróica (todos os poderes com Ativação); Líquida (Aflição de sufocamento, Alongamento, Camuflagem Visual Limitada à água, Imunidade, Intangibilidade 1, Natação); Partículas (Alongamento, Dano, Imunidade, Intangibilidade 1, Deslizar); Sólida (Força e Vigor Aumentados, Imunidade, Proteção); Sombra (Camuflagem Visual Limitada a sombras, Imunidade, Intangibilidade 4, Deslizar, Escalar Paredes)."},
+    {"nome": "Golpe", "efeito": "Dano", "custo": "1 ponto por graduação", "descricao": "Dano corpo a corpo adicional; substitui ou, se baseado em Força, soma-se ao Dano de Força. Armas corpo a corpo são equipamento ou este poder com Removível."},
+    {"nome": "Imitar", "efeito": "Variável (características de outro), Ação de Movimento", "custo": "8 pontos por graduação", "descricao": "Ação de movimento para avaliar alguém que você percebe; ganha graduação × 5 pontos nas características dele, até a graduação dele. Limitado se só copia algumas características; alguns exigem toque (ataque corpo a corpo) ou copiam animais."},
+    {"nome": "Invisibilidade", "efeito": "Camuflagem Visual", "custo": "4 ou 8 pontos", "descricao": "4 pontos: invisível à visão normal; 8 pontos: a todos os sentidos visuais (inclusive infravermelho e ultravioleta). Outros sentidos ainda o detectam."},
+    {"nome": "Magia", "efeito": "Dano À Distância", "custo": "2 pontos por graduação", "descricao": "Rajada mística básica com feitiços como Efeitos Alternativos (Aflição, Nulificar Magia, Camuflagem de Área, Sentido Remoto, Teleporte etc.). Todo efeito tem também o descritor magia. Costuma ter a complicação Perda de Poder (sem falar e gesticular, sem Magia)."},
+    {"nome": "Metamorfo", "efeito": "Variável (formas assumidas), Ação de Movimento", "custo": "8 pontos por graduação", "descricao": "Ganha características físicas (habilidades, perícias, vantagens, poderes) da forma assumida: graduação × 5 pontos, e pode redistribuir os pontos das próprias características físicas. Só características inerentes da forma; nada mental. Muitas vezes Limitado (só animais, só máquinas)."},
+    {"nome": "Pasmar", "efeito": "Aflição À Distância Cumulativa, Limitada a Um Sentido", "custo": "2 pontos por graduação", "descricao": "Sobrecarrega um sentido; Fortitude ou Vontade (escolha). 1 grau = prejudicado (−2); 2 = desabilitado (−5); 3 = desatento (falha automática em Percepção com o sentido, tudo tem camuflagem contra ele). Novo teste no fim de cada turno remove a condição. Cumulativo contra o mesmo sentido; Condição Extra para cada sentido adicional."},
+    {"nome": "Poder de Carga", "efeito": "Força Aumentada, Limitada à Carga", "custo": "1 ponto por graduação", "descricao": "+1 de Força por graduação só para erguer e carregar."},
+    {"nome": "Raio", "efeito": "Dano À Distância", "custo": "2 pontos por graduação", "descricao": "Ataque à distância contra a Esquiva; dano igual à graduação, resistido por Resistência."},
+    {"nome": "Rajada Mental", "efeito": "Dano à Percepção, Resistido por Vontade", "custo": "4 pontos por graduação", "descricao": "Dano mental sem teste de ataque, resistido por Vontade (quadro não presente no texto extraído; dados da tabela de efeitos e dos arquétipos)."},
+    {"nome": "Sono", "efeito": "Aflição À Distância, Resistida por Fortitude", "custo": "2 pontos por graduação", "descricao": "Fortitude: fatigado, depois exausto, depois adormecido. Não é cumulativo por padrão; aceita Cumulativo ou Progressivo."},
+    {"nome": "Sufocamento", "efeito": "Aflição À Distância Progressiva, Resistida por Fortitude", "custo": "4 pontos por graduação", "descricao": "Fortitude: tonto, atordoado, incapacitado. Cada falha para resistir ao efeito em andamento piora a condição em um grau."},
+    {"nome": "Supervelocidade", "efeito": "Iniciativa Aprimorada (Característica Aumentada), Rapidez, Velocidade", "custo": "3 pontos por graduação", "descricao": "Por graduação: +4 de iniciativa (Iniciativa Aprimorada), 1 graduação de Rapidez e 1 de Velocidade terrestre. Supervelocidade 10 = +40 iniciativa, tarefa de 2 horas em 6 segundos, 4.000 km/h."}
+  ]
+}

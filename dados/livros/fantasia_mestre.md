@@ -10,7 +10,7 @@ O Mutantes & Malfeitores (M&M) funciona como um núcleo simples de regras com um
 
 Ele foi escrito para o mestre que **já conhece o D&D 5e** e está aprendendo M&M. Por isso, além do resumo das regras centrais, há um capítulo inteiro sobre como traduzir o jeito de pensar do D&D (pontos de vida, classe de armadura, níveis, espaços de magia) para o jeito de pensar do M&M (salvamentos, condições, limites do nível de poder e arranjos).
 
-Ele **não substitui o livro básico** de M&M. O resumo das regras existe para a mesa não esquecer o essencial; em caso de dúvida, vale o texto do livro.
+O capítulo 2 resume as regras centrais para a mesa não esquecer o essencial. As regras de consulta que um livro de regras completo traz (o que faz cada vantagem, cada efeito de poder e cada extra e falha) estão no Apêndice, seguindo o livro básico de M&M; em caso de dúvida, vale o texto do livro.
 
 Os números de classes, magias, equipamento, dinheiro e NPCs são os mesmos do **gerador de fichas** (gênero Fantasia medieval). Uma ficha feita no gerador pode ir direto para a mesa com este guia.
 
@@ -23,7 +23,7 @@ Para saber de onde vem cada regra, as seções usam estas marcas:
 | **[D&D]** | Conceito, preço ou valor do *Livro do Jogador* de D&D 5e (ou do *Goblestiário*), convertido para o M&M. |
 | **[Casa]** | Regra da casa ou adaptação ao gênero, criada para este guia e para o gerador. |
 
-> **O Apêndice.** O livro baixado do site termina com um **Apêndice montado automaticamente a partir dos dados do gerador**: todas as classes e subclasses, raças, magias e dons, equipamento com preços, condições financeiras, complicações e todos os arquétipos de NPC com suas faixas de NP e seus tipos. Este texto explica as regras e dá exemplos; as listas completas estão lá. Quando aparecer "veja o Apêndice", é a ele que o guia se refere.
+> **O Apêndice.** O livro baixado do site termina com um **Apêndice montado automaticamente a partir dos dados do gerador**: todas as classes e subclasses, raças, magias e dons, equipamento com preços, condições financeiras e complicações; as regras completas das vantagens, dos efeitos de poder e dos modificadores (extras e falhas); todos os arquétipos de NPC com as fichas-base de cada faixa de NP e seus tipos; e as fichas do bestiário. Este texto explica as regras e dá exemplos; as listas completas estão lá. Quando aparecer "veja o Apêndice", é a ele que o guia se refere.
 
 ---
 
@@ -186,7 +186,7 @@ Os jogadores **ganham** pontos heroicos quando suas complicações atrapalham a 
 | **Paralisado** | Indefeso, imóvel e fisicamente atordoado; ainda percebe o que acontece. |
 | **Adormecido** | Indefeso, atordoado e desatento; um barulho alto ou um tapa acorda. É o terceiro grau do *Sono*. |
 | **Incapacitado** | Indefeso, atordoado e desatento; normalmente caído. |
-| **Moribundo** | Incapacitado e à beira da morte (veja a seção 10.3). |
+| **Moribundo** | Incapacitado e à beira da morte (veja a seção 10.4). |
 
 ---
 
@@ -211,7 +211,7 @@ Este é o capítulo mais importante para quem chega do D&D. A ficha de um guerre
 | Vantagem e desvantagem | **+2 ou +5 / –2 ou –5 de circunstância** | Use +2 para uma vantagem pequena e +5 para uma grande. |
 | Inspiração | **Pontos heroicos** | Mais comuns e mais poderosos (seção 2.7). |
 | Descanso curto e longo | **Recuperação de condições** | Uma condição de dano some a cada minuto de descanso; fadiga, com uma hora (capítulo 10). |
-| Testes contra a morte | **Moribundo** | Fortitude CD 15 a cada rodada; três graus de falha somados matam (seção 10.3). |
+| Testes contra a morte | **Moribundo** | Fortitude CD 15 a cada rodada; três graus de falha somados matam (seção 10.4). |
 | Experiência (XP) | **1 PP por aventura** | 15 PP acumulados sobem o NP em 1 (seção 4.8). |
 | Nível de desafio (ND) | **NP do NPC comparado ao dos PJs** | Um vilão 2 NP acima é cerca de duas vezes mais perigoso (seção 13.9). |
 | Sintonização de itens mágicos | **Itens pagos com PP** | Item mágico permanente é um poder com a falha Removível (seção 11.7). |
@@ -365,7 +365,7 @@ O gerador respeita ainda estes tetos: **Sorte** até metade do NP, **Crítico Ap
 | Persuasão | Pre | Não | Negociar com o rei, acalmar a multidão. |
 | Prestidigitação | Des | Sim | Bater carteiras, escapar de cordas, truques de mão. |
 | Tecnologia | Int | Sim | Fechaduras, armadilhas, máquinas de cerco, forja. |
-| Tratamento | Int | Sim | Medicina com ervas e bandagens (seção 10.5). |
+| Tratamento | Int | Sim | Medicina com ervas e bandagens (seção 10.6). |
 | Veículos | Des | Sim | Carroças, carruagens, barcos. Montarias usam Especialidade: Cavalgar. |
 
 **Especialidades comuns na fantasia:** Magia (conhecimento arcano e rituais), Religião, História, Natureza, Sobrevivência, Cavalgar (usa **Agilidade**), Runas, Alquimia, Manha (submundo das cidades), Táticas, Nobreza e Heráldica, Ofício (ferreiro, joalheiro), e a perícia única *Especialidade: Bruxo* do caçador de monstros (capítulo 8).
@@ -956,11 +956,11 @@ Socos, pancadas com o cabo da espada e ataques de quem quer capturar continuam u
 
 **Morte instantânea (opcional) [Guia do Mestre]:** cinco ou mais graus de falha contra dano letal matam na hora. Reserve para dragões e gigantes.
 
-### 10.2 Ferimentos duradouros [Básico]
+### 10.3 Ferimentos duradouros [Básico]
 
 Quando um personagem falha feio num salvamento de Resistência (3º grau ou pior), o mestre pode definir uma lesão narrativa: "a garra do urso rasgou seu ombro". A condição de jogo se recupera no tempo normal, mas a lesão vira uma complicação, e cada vez que atrapalhar rende **1 ponto heroico**.
 
-### 10.3 Moribundo [Básico]
+### 10.4 Moribundo [Básico]
 
 Ao ficar moribundo, o personagem faz na hora um **teste de Fortitude CD 15**, e repete a cada rodada:
 
@@ -970,7 +970,7 @@ Ao ficar moribundo, o personagem faz na hora um **teste de Fortitude CD 15**, e 
 
 Outra pessoa pode estabilizá-lo com **Tratamento CD 15** (ação padrão, com kit de primeiros-socorros) ou com qualquer efeito de **Cura** (o primeiro grau de sucesso estabiliza). A vantagem **Duro de Matar** (do meio-orc e do bárbaro) estabiliza automaticamente.
 
-### 10.4 Recuperação [Básico + Casa]
+### 10.5 Recuperação [Básico + Casa]
 
 **Regra do livro:** o personagem recupera **uma condição de dano por minuto** de descanso, da pior para a melhor. Fatigado e exausto somem com uma hora de descanso. É rápido, como os descansos curtos do D&D com muitos dados de vida.
 
@@ -982,7 +982,7 @@ Outra pessoa pode estabilizá-lo com **Tratamento CD 15** (ação padrão, com k
 
 Com essa regra, a magia de cura e as poções voltam a ser preciosas, como no D&D.
 
-### 10.5 A perícia Tratamento [Básico]
+### 10.6 A perícia Tratamento [Básico]
 
 Tratamento é baseada em Intelecto, só pode ser usada treinada e **exige ferramentas** (sem kit de primeiros-socorros ou de herbalismo, –5).
 
@@ -994,14 +994,14 @@ Tratamento é baseada em Intelecto, só pode ser usada treinada e **exige ferram
 | **Tratamento de longo prazo** | 15 | Durante o descanso | Reduz o tempo de recuperação em 1 graduação de tempo. |
 | **Tratar doença ou veneno** | 15 | A cada salvamento | +2 no salvamento do paciente (+5 com três graus de sucesso). |
 
-### 10.6 Cura mágica e poções [Básico + Casa]
+### 10.7 Cura mágica e poções [Básico + Casa]
 
 - **Magias de cura** usam o efeito Cura (seção 7.9): d20 + graduação contra CD 10, uma condição por grau de sucesso.
 - **Retomar o fôlego** do guerreiro é uma Cura 2 só em si mesmo, que dispara sozinha quando ele sofre dois graus de dano.
 - **Integridade corporal** do monge é Cura 2 por ki.
 - **Poção de cura:** custa 50 po e recupera um grau de dano por meio de um teste de recuperação imediato, conforme a descrição do item no catálogo. O gerador não implementa uma ação de beber ou um teste de Cura.
 
-### 10.7 Morte e ressurreição [Casa]
+### 10.8 Morte e ressurreição [Casa]
 
 O efeito Cura tem um extra, **Ressurreição**, que traz de volta quem morreu há pouco tempo. Na fantasia, trate a ressurreição como **ritual** (seção 7.6) de custo alto, com componentes caros (o diamante do Livro do Jogador) e um preço na história: o deus pede um serviço, a alma volta marcada, o morto ganha uma complicação nova. Mortes de personagens devem pesar; se a ressurreição for fácil, o dano letal perde o sentido.
 
@@ -1110,7 +1110,7 @@ No M&M, um item mágico que faz o que um item comum não faz é um **dispositivo
 | Bolsa devoradora | Característica (guarda muito mais do que deveria), 1 PP. |
 | Varinha de mísseis mágicos | Um efeito de magia com a falha Removível; ou um efeito alternativo no arranjo do mago, se ele já tiver o arranjo. |
 | Pergaminho de magia | Uma façanha de poder de uso único, sem fadiga; ou um ritual pronto, sem teste de projeto. |
-| Poção de cura | Consumível (seção 10.6). |
+| Poção de cura | Consumível (seção 10.7). |
 
 ### 11.8 Tesouro e recompensas [Casa]
 
@@ -1289,7 +1289,7 @@ Torres de mago, templos, casas de guilda e castelos usam as regras de **quartel-
 
 **Exemplo: A torre do mago (5 pontos = Equipamento 1).** Médio (1), Resistência 8 (1), Biblioteca (1), Laboratório (1), Sistema de segurança (1: runas de alarme e uma porta que só abre com a senha).
 
-### 12.6 Reputação [Guia do Mestre]
+### 12.7 Reputação [Guia do Mestre]
 
 - A reputação de um personagem é igual ao **NP da campanha**, mais 2 por graduação de **Benefício (Renome)** e mais um modificador pelos feitos (+1 por salvar uma aldeia, +4 ou mais por matar um dragão).
 - **Teste de reputação:** d20 + reputação + Intelecto do NPC, contra CD 20. Com sucesso, o NPC reconhece o personagem.
@@ -1337,7 +1337,9 @@ Cada arquétipo tem **faixas**: fichas reais em NPs diferentes. O gerador usa a 
 | Hobgoblin | 4 a 10 | Sim | A legião em formação. |
 | Bugbear | 3 a 8 | Sim | Emboscadores e brutamontes. |
 
-As fichas de cada faixa, com a fonte, e todos os tipos de cada arquétipo estão no Apêndice.
+As fichas de cada faixa, completas e com a fonte, e todos os tipos de cada arquétipo estão no Apêndice.
+
+Além dos arquétipos do gerador, a aba **Bestiário** do site tem fichas prontas de monstros (aberrações, construtos, dragões, feras, goblins, monstruosidades, mortos-vivos e criaturas sobrenaturais), cada uma com descrição, tática e fonte. Todas estão no Apêndice, no NP de cada ficha; na tela, o seletor de NP sobe ou desce a criatura.
 
 ### 13.2 O campo Tipo
 
@@ -1716,62 +1718,62 @@ Depois, ponha o id da magia em `magias_ess`/`magias_opc` da classe ou na lista d
 
 ## 16. Vantagens para a fantasia
 
-Classificação das vantagens do livro básico para o gênero. As **recomendadas** cabem em quase todo personagem; as **opcionais** dependem do estilo da mesa; as que **não combinam** pedem uma justificativa especial.
+Classificação das vantagens do livro básico para o gênero. As **recomendadas** cabem em quase todo personagem; as **opcionais** dependem do estilo da mesa; as que **não combinam** pedem uma justificativa especial. A regra completa de cada vantagem está no Apêndice (Vantagens).
 
 ### Recomendadas
 
-| Vantagem | Tipo | Na fantasia |
-|----|----|----|
-| **Ação em Movimento** | Combate | Escaramuças, cavaleiros, patrulheiros. |
-| **Ataque à Distância** / **Ataque Corpo-a-Corpo** | Combate | Arqueiros e guerreiros especializados. |
-| **Ataque Defensivo** / **Ataque Imprudente** | Combate | Espadachins, gladiadores, bárbaros. |
-| **Ataque Poderoso** / **Ataque Acurado** | Combate | Guerreiros, bárbaros, paladinos, caçadores de monstros. |
-| **Ataque Preciso** | Combate | Atirar através da fumaça ou entre as ameias. |
-| **Crítico Aprimorado** | Combate | O Campeão e a arma assinatura. |
-| **Derrubar Aprimorado** / **Desarmar Aprimorado** | Combate | Mestre de batalha, monge. |
-| **Esquiva Fabulosa** | Combate | Ladinos e caçadores de monstros. |
-| **Evasão** | Combate | Ladino e monge contra bolas de fogo e sopros. |
-| **Iniciativa Aprimorada** | Combate | Guerreiro e monge. |
-| **Mira Aprimorada** | Combate | Arqueiro de elite. |
-| **Rolamento Defensivo** | Combate | Quem não usa armadura pesada. |
-| **Saque Rápido** | Combate | Ladino, caçador de monstros. |
-| **Artífice** | Perícia | Poções, pergaminhos e itens mágicos temporários com Especialidade: Magia. |
-| **Ritualista** | Perícia | Magos, clérigos, druidas e caçadores de monstros (seção 7.6). |
-| **Assustar** / **Zombar** | Perícia | Bruxo, paladino da Conquista, bardo, gladiador. |
-| **Bem Informado** / **Contatos** / **Bem Relacionado** | Perícia | Bardos, sábios, mestres da intriga. |
-| **Empatia com Animais** | Perícia | Druida, patrulheiro, bárbaro totêmico. |
-| **Fascinar** | Perícia | Bardo, mago encantador. |
-| **Ferramentas Aprimoradas** | Perícia | Ladino. |
-| **Finta Ágil** | Perícia | Ladino, lâmina cantante, mestre bêbado. |
-| **Idiomas** | Perícia | Élfico, anão, dracônico, infernal, a língua dos goblins. |
-| **Inimigo Favorito** | Perícia | Patrulheiro, paladino da Vingança, caçador de monstros. |
-| **Rastrear** | Perícia | Patrulheiro, caçador de monstros. |
-| **Inspirar** / **Liderança** | Sorte | Bardo, clérigo, chefes. |
-| **Sorte** | Sorte | Halflings e o feiticeiro de magia selvagem. |
-| **Benefício** | Geral | Riqueza, Status (título de nobreza, cargo no templo), Renome. |
-| **Destemido** | Geral | Bárbaro, paladino, feiticeiro, caçador de monstros. |
-| **Duro de Matar** | Geral | Bárbaro e meio-orc. |
-| **Esforço Extraordinário** | Geral | Os conjuradores arcanos e o bruxo (seção 2.6). |
-| **Interpor-se** | Geral | Paladino, guardião ancestral. |
-| **Tolerância Maior** | Geral | Selvagem das montanhas, viajantes. |
-| **Trabalho em Equipe** | Geral | Grupos e legiões (o capitão hobgoblin). |
+| Vantagem | Tipo | O que faz | Na fantasia |
+|----|----|----|----|
+| **Ação em Movimento** | Combate | Mova-se tanto antes quanto depois de sua ação padrão. | Escaramuças, cavaleiros, patrulheiros. |
+| **Ataque à Distância** / **Ataque Corpo-a-Corpo** | Combate | **Ataque à Distância:** Bônus de +1 em testes de ataque à distância por graduação. **Ataque Corpo-a-Corpo:** Bônus de +1 em testes de ataque corpo-a-corpo por graduação. | Arqueiros e guerreiros especializados. |
+| **Ataque Defensivo** / **Ataque Imprudente** | Combate | **Ataque Defensivo:** Troque um bônus de ataque por um bônus de defesa ativa. **Ataque Imprudente:** Troque defesa ativa por um bônus de ataque. | Espadachins, gladiadores, bárbaros. |
+| **Ataque Poderoso** / **Ataque Acurado** | Combate | **Ataque Poderoso:** Troque bônus de ataque por bônus de efeito. **Ataque Acurado:** Troque a CD do efeito por um bônus de ataque. | Guerreiros, bárbaros, paladinos, caçadores de monstros. |
+| **Ataque Preciso** | Combate | Ignore penalidades em testes de ataque devido a cobertura ou camuflagem. | Atirar através da fumaça ou entre as ameias. |
+| **Crítico Aprimorado** | Combate | +1 na ameaça de crítico com um ataque específico por graduação. | O Campeão e a arma assinatura. |
+| **Derrubar Aprimorado** / **Desarmar Aprimorado** | Combate | **Derrubar Aprimorado:** Sem penalidade para usar a ação derrubar. **Desarmar Aprimorado:** Sem penalidade para usar a ação desarmar. | Mestre de batalha, monge. |
+| **Esquiva Fabulosa** | Combate | Você não fica vulnerável quando surpreso ou desatento. | Ladinos e caçadores de monstros. |
+| **Evasão** | Combate | Bônus de circunstância para evitar ataques de área. | Ladino e monge contra bolas de fogo e sopros. |
+| **Iniciativa Aprimorada** | Combate | Bônus de +4 por graduação em testes de iniciativa. | Guerreiro e monge. |
+| **Mira Aprimorada** | Combate | Dobra os bônus de circunstância por mirar. | Arqueiro de elite. |
+| **Rolamento Defensivo** | Combate | Bônus de defesa ativa de +1 em Resistência por graduação. | Quem não usa armadura pesada. |
+| **Saque Rápido** | Combate | Saque uma arma como uma ação livre. | Ladino, caçador de monstros. |
+| **Artífice** | Perícia | Use Especialidade: Magia para criar dispositivos mágicos temporários. | Poções, pergaminhos e itens mágicos temporários com Especialidade: Magia. |
+| **Ritualista** | Perícia | Use Especialidade: Magia para criar e realizar rituais. | Magos, clérigos, druidas e caçadores de monstros (seção 7.6). |
+| **Assustar** / **Zombar** | Perícia | **Assustar:** Use Intimidação para fintar em combate. **Zombar:** Use Enganação para desmoralizar em combate. | Bruxo, paladino da Conquista, bardo, gladiador. |
+| **Bem Informado** / **Contatos** / **Bem Relacionado** | Perícia | **Bem Informado:** Teste imediato de Investigação ou Persuasão para saber alguma coisa. **Contatos:** Faça um teste inicial de Investigação em um minuto. **Bem Relacionado:** Chame ajuda ou consiga favores com um teste de Persuasão. | Bardos, sábios, mestres da intriga. |
+| **Empatia com Animais** | Perícia | Use perícias de interação com animais. | Druida, patrulheiro, bárbaro totêmico. |
+| **Fascinar** | Perícia | Use uma perícia de interação para prender a atenção dos outros. | Bardo, mago encantador. |
+| **Ferramentas Aprimoradas** | Perícia | Sem penalidade por usar perícias sem as ferramentas apropriadas. | Ladino. |
+| **Finta Ágil** | Perícia | Finte usando a perícia Acrobacia ou sua velocidade. | Ladino, lâmina cantante, mestre bêbado. |
+| **Idiomas** | Perícia | Fale e compreenda idiomas adicionais. | Élfico, anão, dracônico, infernal, a língua dos goblins. |
+| **Inimigo Favorito** | Perícia | Bônus de circunstância em testes contra um tipo de oponente. | Patrulheiro, paladino da Vingança, caçador de monstros. |
+| **Rastrear** | Perícia | Use Percepção para seguir rastros. | Patrulheiro, caçador de monstros. |
+| **Inspirar** / **Liderança** | Sorte | **Inspirar:** Gaste um ponto heróico para conceder a seus aliados um bônus de circunstância de +1 por graduação. **Liderança:** Gaste um ponto heróico para remover uma condição de um aliado. | Bardo, clérigo, chefes. |
+| **Sorte** | Sorte | Rerole uma rolagem uma vez por graduação. | Halflings e o feiticeiro de magia selvagem. |
+| **Benefício** | Geral | Ganhe uma gratificação ou benefício adicional. | Riqueza, Status (título de nobreza, cargo no templo), Renome. |
+| **Destemido** | Geral | Imune a efeitos de medo. | Bárbaro, paladino, feiticeiro, caçador de monstros. |
+| **Duro de Matar** | Geral | Estabilize automaticamente quando moribundo. | Bárbaro e meio-orc. |
+| **Esforço Extraordinário** | Geral | Ganhe dois benefícios quando usando esforço extra. | Os conjuradores arcanos e o bruxo (seção 2.6). |
+| **Interpor-se** | Geral | Sofra um ataque mirado contra um aliado. | Paladino, guardião ancestral. |
+| **Tolerância Maior** | Geral | +5 em testes envolvendo tolerância. | Selvagem das montanhas, viajantes. |
+| **Trabalho em Equipe** | Geral | +5 de bônus para ajudar em testes de equipe. | Grupos e legiões (o capitão hobgoblin). |
 
 ### Opcionais
 
-| Vantagem | Tipo | Na fantasia |
-|----|----|----|
-| **Agarrar Aprimorado** / **Imobilizar Aprimorado** / **Estrangular** | Combate | Bárbaros coração de fera, bugbears. |
-| **Ataque Dominó** | Combate | Heróis que limpam salões de capangas (seção 13.5). |
-| **Maestria em Arremesso** | Combate | Machadinhas e azagaias. |
-| **Prender Arma** / **Quebrar Arma** / **Quebrar Aprimorado** | Combate | Duelos de espada; o goblin quebra-gelo. |
-| **Esconder-se à Plena Vista** | Perícia | Assassinos, perseguidores sombrios. |
-| **Maestria em Perícia** | Perícia | Especialistas cinematográficos. |
-| **Tontear** | Perícia | Bardos e trapaceiros. |
-| **Avaliação** | Geral | Mago adivinho, mestres de armas. |
-| **Capanga** / **Parceiro** | Geral | Escudeiro, familiar, companheiro animal, montaria leal. |
-| **Memória Eidética** | Geral | Magos e sábios. |
-| **Segunda Chance** | Geral | O *Augúrio* do clérigo já dá uma. |
-| **Esforço Supremo** / **Sorte de Principiante** / **Tomar a Iniciativa** | Sorte | Campanhas cinematográficas; assassinos. |
+| Vantagem | Tipo | O que faz | Na fantasia |
+|----|----|----|----|
+| **Agarrar Aprimorado** / **Imobilizar Aprimorado** / **Estrangular** | Combate | **Agarrar Aprimorado:** Faça ataques de agarrar com apenas uma mão. **Imobilizar Aprimorado:** Penalidade de circunstância de –5 para escapar de você. **Estrangular:** Sufoca um oponente que você tenha agarrado. | Bárbaros coração de fera, bugbears. |
+| **Ataque Dominó** | Combate | Ganhe um ataque extra quando incapacitar um capanga. | Heróis que limpam salões de capangas (seção 13.5). |
+| **Maestria em Arremesso** | Combate | Bônus de dano de +1 com armas arremessadas por graduação. | Machadinhas e azagaias. |
+| **Prender Arma** / **Quebrar Arma** / **Quebrar Aprimorado** | Combate | **Prender Arma:** Tentativa livre de desarme quando você se defende. **Quebrar Arma:** Tentativa livre de quebrar quando você se defende. **Quebrar Aprimorado:** Sem penalidade para usar a ação quebrar. | Duelos de espada; o goblin quebra-gelo. |
+| **Esconder-se à Plena Vista** | Perícia | Esconda-se quando observado sem precisar de uma distração. | Assassinos, perseguidores sombrios. |
+| **Maestria em Perícia** | Perícia | Realize testes de rotina com uma perícia sob quaisquer circunstâncias. | Especialistas cinematográficos. |
+| **Tontear** | Perícia | Use Enganação ou Intimidação para deixar um oponente tonto. | Bardos e trapaceiros. |
+| **Avaliação** | Geral | Use Intuição para descobrir as habilidades de combate do oponente. | Mago adivinho, mestres de armas. |
+| **Capanga** / **Parceiro** | Geral | **Capanga:** Ganhe um seguidor ou capanga com (15 x graduação) pontos de poder. **Parceiro:** Ganhe um parceiro com (5 x graduação) pontos de poder. | Escudeiro, familiar, companheiro animal, montaria leal. |
+| **Memória Eidética** | Geral | Você se lembra de tudo, bônus de circunstância de +5 para se lembrar das coisas. | Magos e sábios. |
+| **Segunda Chance** | Geral | Rerole um teste falho contra uma ameaça uma vez. | O *Augúrio* do clérigo já dá uma. |
+| **Esforço Supremo** / **Sorte de Principiante** / **Tomar a Iniciativa** | Sorte | **Esforço Supremo:** Gaste um ponto heróico para ganhar um 20 efetivo em um teste específico. **Sorte de Principiante:** Gaste um ponto heróico para ganhar 5 graduações temporárias em uma perícia. **Tomar a Iniciativa:** Gaste um ponto heróico para agir primeiro na ordem de iniciativa. | Campanhas cinematográficas; assassinos. |
 
 ### Não combinam (sem justificativa)
 
@@ -1780,4 +1782,4 @@ Classificação das vantagens do livro básico para o gênero. As **recomendadas
 | **Inventor** | Usa Tecnologia para criar dispositivos tecnológicos temporários. Na fantasia, use **Artífice**. Um gnomo inventor de engenhocas é a exceção que confirma a regra. |
 | **Transe** | Quase morte voluntária. Serve a um monge muito avançado ou a um druida, como poder especial, não como vantagem comum. |
 
-**Benefícios sugeridos:** Riqueza (capítulo 12), Status (cavaleiro sagrado, sacerdote ordenado, membro de guilda), Renome (seção 12.6), Ambidestria, Licença de Conjurador (onde a magia é regulada pela coroa).
+**Benefícios sugeridos:** Riqueza (capítulo 12), Status (cavaleiro sagrado, sacerdote ordenado, membro de guilda), Renome (seção 12.7), Ambidestria, Licença de Conjurador (onde a magia é regulada pela coroa).
