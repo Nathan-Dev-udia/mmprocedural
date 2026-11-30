@@ -1,0 +1,3046 @@
+{
+  "fonte": "Star Wars Edição Saga, páginas 118 a 142 do PDF (capítulo 8: Equipamento; a pág. 117 é só a abertura ilustrada do capítulo)",
+  "duvidas": [
+    "Capítulo 8 vai das págs. 118 a 142 do PDF (a pág. 117 é só imagem de abertura e a 116 é o fim do capítulo 7).",
+    "Tabelas 8-3, 8-4 e 8-8 saíram embaralhadas no OCR (colunas deslocadas). Reconstruí linha a linha pela ordem de leitura e cruzei com o layout; ver 'duvidas' nos itens para os pontos menos certos.",
+    "Tabela 8-8: os custos de várias seções (computadores, gravadores, suporte de vida, sobrevivência, ferramentas) foram atribuídos pela ordem sequencial dos valores impressos. Mais incertos: chip de créditos 100, cilindro de códigos 500, kit de campo 1.000, propulsor a jato 300, pilha de energia 2, recarregador de energia 100.",
+    "Pistola blaster pesada: Tabela 8-4 imprime tamanho 'Pequeno' mas o texto (pág. 120) diz Média; registrado 'Médio'.",
+    "Esfera de energia: disponibilidade 'Licenciada, Rara' atribuída por posição na coluna; não há verbete próprio no livro.",
+    "Verbete da vibrobaioneta (pág. 125) traz no fim uma frase duplicada do vibromachado ('Esta poderosa vibro arma...' e 'Um vibromachado requer uma célula de energia...'); mantida como impressa.",
+    "Bowcaster: custo da aljava (10 dardos: 50 créditos, 1 kg) e demais munições estão nas descrições.",
+    "Armas físicas na tabela 8-3 sem coluna 'taxa de disparos'; o campo fica null. Taxa 'S' = tiro único e 'A' = automático (o texto da pág. 121 chama o tiro único de 'U').",
+    "Nas armaduras o livro chama a coluna de 'Bônus de Armadura na Defesa de Reflexo' (e não bônus de equipamento); usada a chave 'bonus_de_armadura_em_reflexo'.",
+    "Vibrolâmina pesa 1,80 kg na tabela (sequência de pesos 1; 1,80; 2; 1; 2; 6 kg nas armas avançadas); possível erro de OCR."
+  ],
+  "regras_gerais": {
+    "dinheiro": {
+      "pagina": 118,
+      "texto_introdutorio": "Em uma galáxia cheia de maravilhas tecnológicas, os únicos limites de que tipos de equipamento estão comercialmente disponíveis depende dos inventores, mercadores, e corporações que manufaturam e fornecem estes equipamentos. Muitos dos itens descritos neste capítulo estão disponíveis através de negociantes licenciados de armas e equipamento.",
+      "dinheiro": "A economia galáctica gira em torno da riqueza e dos produtos de bilhões de mundos. Através da história do espaço conhecido, o dinheiro é chamado por muitos nomes, mas a unidade básica sempre acaba sendo chamada de “crédito”. Conforme a República empalideceu e o Levantar do Império se aproximava (entre os Episódios I-III), os créditos da República (também chamados de “dataries”) não mais tem muito valor além dos Mundos Centrais e da Orla Interior. Ao invés dos créditos, valores locais se tornaram populares. Mais freqüentemente, as pessoas vivendo e trabalhando nas regiões distantes querem negociar em moedas de valores reais, não com chips de créditos eletrônicos.\nIsto mudou quando o Império chegou ao poder. Pelo tempo da era da Rebelião (Episódios IV-VI), os créditos Imperiais eram aceitos em qualquer lugar. Mesmo a Aliança usava este dinheiro, já que este era o padrão através do espaço conhecido até que Império finalmente caiu.\nA Nova Republica, é claro, cunhou seu próprios créditos após a vitoria em Endor e o estabelecimento do novo governo galáctico. Entretanto, planetas individuais, regiões, e setores também adotaram suas próprias moedas, e os remanescentes Imperiais determinaram seus próprios valores. As taxas de câmbio flutuaram severamente através deste período. O credito da Nova República foi estabelecido dez anos após a Batalha de Endor e eventualmente emergiu como a moeda principal no tempo da era da Nova Ordem dos Jedi.",
+      "unidade": "crédito",
+      "carregando_creditos": "Os métodos mais comuns para manter o registro dos seus créditos são o chip de crédito ou cartão de crédito. Eles contêm algoritmos de memória que podem monitorar de forma segura a quantidade dos créditos disponíveis do proprietário e adicionar ou subtrair com exatidão das quantidades de dinheiro conforme as transações ocorrem.",
+      "riqueza_alem_dos_creditos": "Alguns personagens com acesso a uma nave negociam mercadorias. Han Solo, por exemplo, contrabandeava bens de lugar para lugar antes de se unir a Aliança Rebelde. Outros personagens podem ser comerciantes legítimos, comprando e vendendo mercadorias para pagar suas viagens pela galáxia (e subsidiar as aventuras em que eles concluem participando). Associações e governos regulam o comercio. Licenças e mapas são concedidos, a carga é inspecionada regularmente, rotas de comércio são estabelecidas, e os pedágios dos portos são postados. Em geral, pequenos cargueiros podem receber a atenção dos portos locais e de naves de inspeção ocasionais, mas comerciantes independentes são de forma geral muito livres quando eles conduzem seus negócios.",
+      "bens_de_comercio_texto": "A Tabela 8-1: Bens de Comércio mostra os preços base para muitas categorias de bens. O Gamemaster pode ser mais especifico, adicionar ou remover itens dependendo da oferta e demanda na campanha, e ajustar preços para refletir tais flutuações no mercado. E também os preços podem variar grandemente em diferentes regiões do espaço, diferentes sistemas estelares, e até mesmo entre diferentes planetas dentro do mesmo sistema estelar.",
+      "tabela_8_1_bens_de_comercio": {
+        "pagina": 119,
+        "colunas": [
+          "mercadoria",
+          "custo"
+        ],
+        "linhas": [
+          {
+            "mercadoria": "Água, 1 litro de (1 kg)",
+            "custo": 1
+          },
+          {
+            "mercadoria": "Animal comum",
+            "custo": 100
+          },
+          {
+            "mercadoria": "Animal exótico",
+            "custo": 2000
+          },
+          {
+            "mercadoria": "Animal, gado",
+            "custo": 500
+          },
+          {
+            "mercadoria": "Arte comum",
+            "custo": 100
+          },
+          {
+            "mercadoria": "Arte de qualidade",
+            "custo": 1000
+          },
+          {
+            "mercadoria": "Arte preciosa",
+            "custo": 10000
+          },
+          {
+            "mercadoria": "Bacta, 1 litro de (1 kg)",
+            "custo": 100
+          },
+          {
+            "mercadoria": "Combustível, 1 litro de (1 kg)",
+            "custo": 50
+          },
+          {
+            "mercadoria": "Comida comum (1 kg)",
+            "custo": 10
+          },
+          {
+            "mercadoria": "Comida de qualidade (1 kg)",
+            "custo": 20
+          },
+          {
+            "mercadoria": "Comida exótica (1 kg)",
+            "custo": 50
+          },
+          {
+            "mercadoria": "Especiaria comum (1 kg)",
+            "custo": 1000
+          },
+          {
+            "mercadoria": "Especiaria exótica (1 grama)",
+            "custo": 20
+          },
+          {
+            "mercadoria": "Gema semipreciosa (1 grama)",
+            "custo": 100
+          },
+          {
+            "mercadoria": "Gema preciosa (1 grama)",
+            "custo": 1000
+          },
+          {
+            "mercadoria": "Gema exótica (1 grama)",
+            "custo": 10000
+          },
+          {
+            "mercadoria": "Holovídeo",
+            "custo": 10
+          },
+          {
+            "mercadoria": "Metal comum (1 tonelada métrica)",
+            "custo": 2500
+          },
+          {
+            "mercadoria": "Metal semiprecioso (1 kg)",
+            "custo": 200
+          },
+          {
+            "mercadoria": "Metal precioso (1 kg)",
+            "custo": 10000
+          },
+          {
+            "mercadoria": "Minério comum (1 tonelada métrica)",
+            "custo": 1500
+          },
+          {
+            "mercadoria": "Têxtil comum (1 metro)",
+            "custo": 5
+          },
+          {
+            "mercadoria": "Têxtil de qualidade (1 metro)",
+            "custo": 20
+          },
+          {
+            "mercadoria": "Têxtil exótico (1 metro)",
+            "custo": 100
+          }
+        ],
+        "duvidas": [
+          "Especiaria comum (1 kg) 1.000 e Especiaria exótica (1 grama) 20 estão exatamente como impressos; a relação parece estranha (exótica mais barata), mas não há outro dado no texto."
+        ]
+      },
+      "vendendo_itens": "Algumas vezes você ter a possessão de um item que você não quer. Nós não estamos falando sobre mercadorias aqui. Mercadorias são bens valiosos que podem ser facilmente trocados quase como dinheiro. Nós estamos falando sobre itens de listas apresentadas mais tarde neste capítulo. No geral, um mercador irá comprar equipamentos usados pela metade do preço listado. Se você tem uma blaster e quiser vendê-la para usar uma pistola blaster pesada, você poderá vender a blaster menor pela metade do preço.",
+      "venda_de_itens_usados_fracao_do_preco": 0.5
+    },
+    "itens_restritos": "Ver a chave de topo 'itens_restritos' (licença, mercado negro e Tabela 8-2).",
+    "armas": {
+      "pagina": 120,
+      "introducao": "A galáxia é um lugar perigoso. Muitas pessoas têm acesso a algum tipo de arma, e aquelas que viajam pelas rotas espaciais freqüentemente carregam uma blaster ou alguma outra arma como meio de defesa. A legalidade de uma arma depende de onde você está. Ninguém vai olhar torto para um personagem com uma blaster em sua cintura em Mos Espa ou em Nar Shaddaa. O mesmo personagem faria bem em escondê-la quando fosse visitar a brilhante metrópole de Coruscant.",
+      "grupos_de_armas": {
+        "pagina": 120,
+        "texto": "Combatentes perspicazes escolhem suas armas muito cuidadosamente. Entretanto, um personagem que sabe como carregar e disparar uma pistola lança-lesma pode manejar uma pistola blaster tão especializadamente quanto. Desse modo, as armas são categorizadas baseadas em sua forma e função, e um personagem que escolher o talento Proficiência em Arma apropriado (ver página 89) é considerado perito com todas as armas neste grupo. Armas exóticas como os bowcasters e os lança-chamas são exceções: Uma arma exótica é única em forma e função, e requer treinamento especial (isto é, o talento Proficiência em Arma Exótica) para brandi-la proficientemente.",
+        "grupos": [
+          {
+            "nome": "Armas de Ataque Físico Avançadas",
+            "pagina": 120,
+            "texto": "As mais comuns armas de ataque físico avançadas são as vibro armas de lâminas com geradores ultra-sônicos construídos em seus punhos ou cabos. A lâmina ultra-sônica de uma vibro arma concede a arma mais poder de corte com menos esforço. Armas de ataque físico avançadas incluem o eletrocajado, haste de força, vibroadaga, vibrolâmina, vibrobaioneta, e vibromachado.",
+            "armas": [
+              "eletrocajado",
+              "haste_de_forca",
+              "vibroadaga",
+              "vibrolamina",
+              "vibrobaioneta",
+              "vibromachado"
+            ]
+          },
+          {
+            "nome": "Armas Exóticas",
+            "pagina": 120,
+            "texto": "Diferentemente de outros grupos de armas, você deve selecionar o talento Proficiência em Arma Exótica a cada vez que você quiser saber como usar uma arma exótica diferente. Armas exóticas incluem o anficajado, atlatl, bowcaster, cesta, e lança-chamas.",
+            "armas": [
+              "anficajado",
+              "atlatl",
+              "bowcaster",
+              "cesta",
+              "lanca_chamas"
+            ]
+          },
+          {
+            "nome": "Armas Pesadas",
+            "pagina": 120,
+            "texto": "As armas grandes e poderosas que normalmente requerem um apoio ou tripé para fucionar caem na categoria de armas pesadas, como entram também armas ainda maiores instaladas em veículos e naves interestelares. Armas pesadas incluem o canhão blaster, lança-granadas, blaster repetidora pesada, lança mísseis, blaster repetidora E-Web.",
+            "armas": [
+              "canhao_blaster",
+              "lanca_granadas",
+              "blaster_repetidora_pesada",
+              "lanca_misseis",
+              "blaster_repetidora_e_web"
+            ]
+          },
+          {
+            "nome": "Sabres de Luz",
+            "pagina": 120,
+            "texto": "Este grupo inclui o sabre de luz padrão (um cabo feito pro punho que projeta uma única lâmina de energia) e todas as variações de sabre de luz, incluindo o sabre de luz de lâmina dupla (como o manejado por Darth Maul no Episódio I: A Ameaça Fantasma). Os sabres de luz ignoram a redução de dano a menos que especificado o contrário. Entretanto, o valor de escudo do alvo reduz o dano de um sabre de luz normalmente.",
+            "armas": [
+              "sabre_de_luz_curto",
+              "sabre_de_luz",
+              "sabre_de_luz_duplo"
+            ]
+          },
+          {
+            "nome": "Pistolas",
+            "pagina": 120,
+            "texto": "As pistolas são armas a distância que podem ser disparadas com uma mão. Os tipos de pistola incluem a pistola blaster (a arma de fogo mais comum no universo de Star Wars), a pistola blaster pesada, a blaster compacta, a blaster esportiva, a pistola de íon, e a pistola lança-lesma.",
+            "armas": [
+              "pistola_blaster",
+              "pistola_blaster_pesada",
+              "pistola_blaster_compacta",
+              "pistola_blaster_esportiva",
+              "pistola_de_ion",
+              "pistola_lanca_lesma"
+            ]
+          },
+          {
+            "nome": "Rifles",
+            "pagina": 121,
+            "texto": "Rifles causam mais dano e têm um alcance maior que pistolas, mas você sofre uma penalidade de -5 em rolagens de ataque se você manejar um rifle com apenas uma mão (sem levar em conta o tamanho da arma em relação a você). As armas deste grupo incluem a carabina blaster, rifle blaster, rifle blaster pesado, rifle blaster esportivo, blaster repetidora leve, rifle de íon, e rifle lança-lesma.",
+            "armas": [
+              "carabina_blaster",
+              "rifle_blaster",
+              "rifle_blaster_pesado",
+              "rifle_blaster_esportivo",
+              "blaster_repetidora_leve",
+              "rifle_de_ion",
+              "rifle_lanca_lesma"
+            ]
+          },
+          {
+            "nome": "Armas Simples",
+            "pagina": 121,
+            "texto": "Armas simples incluem armas que não requerem treinamento especial para se usar, como a clava, luvas de combate, faca, maça, bordão, bastão de atordoamento, granadas, e detonador termal. Também incluídas estão as armas primitivas como a lança, rede, funda, e arco.",
+            "armas": [
+              "clava_bastao",
+              "luvas_de_combate_pequeno",
+              "luvas_de_combate_medio",
+              "faca",
+              "maca",
+              "bordao",
+              "bastao_de_atordoamento",
+              "granada_de_atordoamento",
+              "granada_de_fragmento",
+              "granada_de_ion",
+              "detonador_termal",
+              "lanca",
+              "rede",
+              "funda",
+              "arco",
+              "baioneta",
+              "esfera_de_energia"
+            ]
+          }
+        ]
+      },
+      "tamanho_das_armas": {
+        "pagina": 121,
+        "texto": "O tamanho de uma arma comparada ao seu tamanho determina se a arma é leve, de uma mão, duas mãos, ou muito grande para você usar.",
+        "categorias": [
+          {
+            "nome": "Leve",
+            "texto": "Se o tamanho da arma for menor do que o seu tamanho (um Humano usando uma arma Pequena, como uma pistola blaster), então a arma é leve. Armas leves podem ser usadas durante a manobra agarrar, e armas de ataque físico podem ser usadas com o talento Acuidade com Arma (página 89)."
+          },
+          {
+            "nome": "Uma Mão",
+            "texto": "Se a categoria de tamanho da arma é igual ao seu tamanho (um Humano usando uma arma Média, como uma pistola blaster pesada), então a arma é de uma mão."
+          },
+          {
+            "nome": "Duas Mãos",
+            "texto": "Se a categoria de tamanho da arma é um tamanho maior que você (um Humano usando uma arma Grande, como uma blaster repetidora leve), então a arma requer duas mãos para usar (e algumas vezes um suporte especial como um tripé)."
+          },
+          {
+            "nome": "Muito Grande para Usar",
+            "texto": "Se a categoria de tamanho da arma for de duas ou mais categorias de tamanho maior que o seu tamanho (um Ewok usando uma arma Grande, como um canhão blaster), a arma é muito grande para ser usada. As exceções desta regra são as armas instaladas, instaladas em veículos ou em naves interestelares, que são alojadas em uma unidade que auxilia em seu uso."
+          }
+        ]
+      },
+      "qualidade_das_armas": {
+        "pagina": 121,
+        "texto_introdutorio": "Quando você escolher uma arma para o seu personagem, refira-se a Tabela 8-3: Armas de Ataque Físico e Tabela 8-4: Armas de Ataque à Distância para detalhes sobre os vários tipos de armas. As qualidades das armas nestas tabelas são explicadas abaixo:",
+        "qualidades": [
+          {
+            "nome": "Grupo de Armas",
+            "texto": "Um grupo de armas diz qual talento de Proficiência de Arma você precisa para ser considerado proficiente nesta arma. Se você não possuir o talento apropriado, você sofre uma penalidade de -5 em ataques feitos com a arma."
+          },
+          {
+            "nome": "Tamanho",
+            "texto": "O tamanho da arma (ver Tamanhos das Armas, acima)."
+          },
+          {
+            "nome": "Custo",
+            "texto": "O custo da arma em créditos."
+          },
+          {
+            "nome": "Dano",
+            "texto": "O dano que a arma causa com cada acerto. Armas de ataque físico também adicionam o bônus de Vigor do usuário da arma no dano, ou o dobro do bônus de Vigor do usuário da arma quando usada com as duas mãos.\nArmas duplas têm dois valores de dano separados por uma barra; estes representam o dano causado por cada extremidade da arma dupla."
+          },
+          {
+            "nome": "Dano Atordoante",
+            "texto": "Se a arma possuir uma configuração de atordoamento, seu dano de atordoamento é listado aqui. Uma arma configurada para atordoar causa um dano por atordoamento igual ao seu dano normal (ver Atordoando, página 162, para mais informações). Armas de ataque à distância configuradas para atordoar têm um alcance máximo de 6 quadrados a menos que esteja descrito de outra maneira."
+          },
+          {
+            "nome": "Taxa de Disparos",
+            "texto": "Armas de ataque à distância ou possuem uma configuração de tiro único (U) ou uma configuração automática (A). Poucas armas possuem ambas as configurações podendo ser configuradas ou no modo de tiro único ou no modo automático como uma ação rápida. Somente armas de ataque à distância que podem guardar múltiplos disparos de munição podem ter uma configuração automática.",
+            "nota": "A Tabela 8-4 imprime 'S' (provavelmente 'single', tiro único) onde o texto fala em 'U'; mantido 'S' nos itens, como impresso."
+          },
+          {
+            "nome": "Peso",
+            "texto": "O peso da arma em quilogramas."
+          },
+          {
+            "nome": "Tipo do Dano",
+            "texto": "O tipo de dano que uma arma causa. Algumas criaturas e objetos sofrem mais ou menos dano de armas que causam determinado tipo de dano (ver Redução de Dano, página 158). Algumas armas causam mais que um tipo de dano, dependendo de como a arma é usada: E: A arma causa ambos os tipos de dão simultaneamente. Ou: A arma causa um tipo de dano ou outro, escolhido imediatamente antes de fazer a rolagem de ataque. Armas duplas algumas vezes causam um tipo diferente de dano dependendo de que extremidade da arma é usada; neste caso, os dois tipos de dano são separados por uma barra. (Íon): Ver Dano por Íon, página 159, para as regras especiais a respeito de armas de íon."
+          },
+          {
+            "nome": "Disponibilidade",
+            "texto": "Algumas armas têm disponibilidade limitada, como notado abaixo. Licenciada, Restrita, Militar, ou Ilegal: A propriedade da arma é limitada a certos indivíduos (ver Itens Restritos, página 118). Rara: Uma arma rara normalmente está disponível apenas no seu planeta de origem (por exemplo, Naboo para o atlatl e cesta, ou Kashyyyk para o bowcaster) ou adquirindo-a diretamente do fabricante. Quando estiverem disponíveis no mercado livre em algum lugar, itens raros normalmente custam a metade do preço listado."
+          }
+        ]
+      },
+      "armas_de_ataque_fisico": {
+        "pagina": 121,
+        "texto": "Usado em combate físico (corpo a corpo), armas de ataque físico normalmente causam dano de concussão, cortante, ou perfurante, dependendo do desenho da arma. Algumas combinam componentes potencializados para aumentar a força do próprio usuário. Muitos tipos de armas de ataque físico estão largamente disponíveis e possuem poucas restrições governamentais ou legais. Civis, agentes aplicadores da lei, e pessoal militar podem ter porte destes itens.\nO modificador de Vigor de um personagem é sempre aplicado a rolagem de ataque e a rolagem de dano de uma arma de ataque físico."
+      },
+      "armas_de_ataque_a_distancia": {
+        "pagina": 125,
+        "texto": "Em qualquer tempo, centenas de fabricantes estão criando e vendendo uma larga variedade de armas à distância. Estas armas vão de pequenas armas ocultáveis até canhões instalados em tripés que requerem uma pequena equipe para funcionar."
+      },
+      "alcance_das_armas": {
+        "pagina": 125,
+        "texto": "Todas as armas de ataque à distância aplicam o modificador de Destreza do usuário à rolagem de ataque. Ataques à distância feitos dentro do alcance de queima roupa não sofrem penalidade. Entretanto, ataques a distância feitos a curto, médio ou longo alcance sofrem uma penalidade na rolagem de ataque, como mostrado na tabela 8-5: Alcance das Armas.",
+        "armas_de_arremesso_improvisadas": "Enquanto algumas armas são feitas para serem arremessadas, é fisicamente possível atirar quase qualquer arma do seu tamanho ou menor. Você sofre uma penalidade de -5 em uma rolagem de ataque feita como uma arma de arremesso improvisada. Além disso, a menos que a arma seja leve, a arma arremessada improvisada é tratada como inexata (ver acima).",
+        "tabela_8_5_alcance_das_armas": {
+          "pagina": 131,
+          "colunas": [
+            "tipo_de_arma_de_ataque_a_distancia",
+            "queima_roupa_sem_penalidade",
+            "curto_menos_2_de_ataque",
+            "medio_menos_5_de_ataque",
+            "longo_menos_10_de_ataque"
+          ],
+          "linhas": [
+            {
+              "tipo_de_arma_de_ataque_a_distancia": "Armas de arremesso",
+              "nota": "2",
+              "queima_roupa_sem_penalidade": "0-6 quadrados",
+              "curto_menos_2_de_ataque": "7-8 quadrados",
+              "medio_menos_5_de_ataque": "9-10 quadrados",
+              "longo_menos_10_de_ataque": "11-12 quadrados"
+            },
+            {
+              "tipo_de_arma_de_ataque_a_distancia": "Armas pesadas",
+              "queima_roupa_sem_penalidade": "0-50 quadrados",
+              "curto_menos_2_de_ataque": "51-100 quadrados",
+              "medio_menos_5_de_ataque": "101-250 quadrados",
+              "longo_menos_10_de_ataque": "251-500 quadrados"
+            },
+            {
+              "tipo_de_arma_de_ataque_a_distancia": "Armas simples",
+              "nota": "1",
+              "queima_roupa_sem_penalidade": "0-20 quadrados",
+              "curto_menos_2_de_ataque": "21-40 quadrados",
+              "medio_menos_5_de_ataque": "41-60 quadrados",
+              "longo_menos_10_de_ataque": "61-80 quadrados"
+            },
+            {
+              "tipo_de_arma_de_ataque_a_distancia": "Pistolas",
+              "queima_roupa_sem_penalidade": "0-20 quadrados",
+              "curto_menos_2_de_ataque": "21-40 quadrados",
+              "medio_menos_5_de_ataque": "41-60 quadrados",
+              "longo_menos_10_de_ataque": "61-80 quadrados"
+            },
+            {
+              "tipo_de_arma_de_ataque_a_distancia": "Rifles",
+              "queima_roupa_sem_penalidade": "0-30 quadrados",
+              "curto_menos_2_de_ataque": "31-60 quadrados",
+              "medio_menos_5_de_ataque": "61-150 quadrados",
+              "longo_menos_10_de_ataque": "151-300 quadrados"
+            }
+          ],
+          "notas": [
+            "1 Inclui arcos, fundas e esferas de energia lançadas de atlats e cestas.",
+            "2 Inclui granadas e armas de ataque físico arremessáveis como lanças e sabres de luz."
+          ],
+          "duvidas": [
+            "A tabela saiu embaralhada no OCR; os intervalos foram reconstruídos pela ordem das colunas. Conferir com o scan."
+          ]
+        },
+        "armas_exatas_e_inexatas": "Arma exata: não sofre penalidades ao disparar em alvos a curto alcance. Arma inexata: não pode disparar em alvos a longo alcance (notas 4 e 5 da Tabela 8-4)."
+      },
+      "coronhas_retrateis": {
+        "pagina": 131,
+        "texto": "Algumas armas, como o rifle blaster E-11 usado por stormtroopers e a carabina blaster E-5 usada por dróides de batalha, possuem uma coronha retrátil. Somente rifles e pistolas (e armas exóticas parecidas com rifles – ou pistolas) podem possuir uma coronha retrátil. Estender ou dobrar uma coronha retrátil é uma ação de movimento.",
+        "coronha_dobrada": [
+          "Trate a arma como uma pistola para propósitos de proficiência e alcance.",
+          "Você não poderá firmar a arma enquanto usá-la no modo automático (ver página 156), mesmo se for uma arma que funcione somente no modo automático."
+        ],
+        "coronha_estendida": [
+          "Trate a arma como um rifle para propósitos de proficiência e alcance.",
+          "Você sofre uma penalidade de -5 em rolagens de ataque se você usá-la com uma mão (apesar do tamanho da arma em relação a você)."
+        ]
+      },
+      "explosivos": {
+        "pagina": 131,
+        "texto": "Algumas vezes uma missão pede pelo uso de explosivos mais poderosos que granadas ou detonadores termais. Explosivos não são armas de ataque à distância e não podem ser utilizados como granadas. Plantar um explosivo requer um teste de Mecânica (ver página 68).\nQuando plantado e ativado, o timer da carga explosiva começa uma contagem regressiva. Um timer padrão pode ser configurado com até uma hora de atraso. Atrasos maiores requerem timers especializados.\nCom um teste bem sucedido de Mecânica, explosivos ignoram a redução de dano de objetos aos quais eles estão conectados. Resultados de testes de Mecânica particularmente bons podem aumentar ainda mais o dano (ver o uso da perícia Mecânica, Manejar Explosivos). Múltiplos explosivos aparelhados para explodir ao mesmo tempo causam dano extra: a cada vez que você dobrar o número de explosivos usados, você adiciona +2 dados de dano. Por exemplo, dois blocos de detonita causam 7d6 pontos de dano, enquanto quatro blocos causam 9d6 pontos de dano."
+      }
+    },
+    "armaduras": {
+      "pagina": 132,
+      "introducao": "Armadura protetora existe no universo de Star Wars, mas somente os tipos mais leves tem largo uso. Armaduras mais pesadas são consideradas muito caras, muitos restritivas, e não valem a pena a menos que ela possua uma função adicional (como prover proteção ambiental, como é o caso da armadura do snowtrooper Imperial). Ver Tabela 8-7: Armadura para a lista de tipos de armadura.\nMuitas formas de armadura são restritas ou até mesmo ilegais fora dos usos militares aprovados. Em locais onde armadura não é proibida, o usuário da armadura se identifica como alguém que ou espera causar problemas ou espera problemas aparecerem no seu caminho.",
+      "qualidade_das_armaduras": {
+        "texto_introdutorio": "Se você escolher uma armadura para o seu personagem, refira-se a Tabela 8-7: Armadura (página 132) para os detalhes sobre os vários tipos de armadura. As qualidades das armaduras na tabela são explicadas abaixo:",
+        "qualidades": [
+          {
+            "nome": "Custo",
+            "texto": "O custo da armadura. Armadura com tamanho apropriado para personagens pequenos custa metade do valor normal, enquanto armaduras para personagens grandes custam o dobro do preço listado. Algumas armaduras possuem disponibilidade limitada:"
+          },
+          {
+            "nome": "Bônus de Armadura na Defesa de Reflexo",
+            "texto": "Quando você estiver vestindo a armadura, você adiciona este valor como um bônus de armadura em sua Defesa de Reflexo (ao invés de adicionar seu nível heróico a sua Defesa de Reflexo)."
+          },
+          {
+            "nome": "Bônus de Equipamento na Defesa de Fortitude",
+            "texto": "quando você estiver vestindo a armadura você adiciona este valor como um bônus de equipamento em sua Defesa de Fortitude."
+          },
+          {
+            "nome": "Bônus de Destreza Máximo",
+            "texto": "Este é o bônus máximo que você pode aplicar em sua Defesa de Reflexo da Destreza quando vestir este tipo de armadura. Armaduras mais pesadas limitam sua mobilidade, reduzindo sua habilidade de evitar ataque. Por exemplo, um traje de vôo blindado tem um bônus de Destreza máximo de +3. Um personagem com uma Destreza de 18 normalmente recebe um bônus de +4 em sua Defesa de Reflexo vindo da Destreza, mas se ele estiver vestindo um traje de vôo blindado, ele aplica somente um bônus de +3 em sua Defesa de Reflexo."
+          },
+          {
+            "nome": "Velocidade",
+            "texto": "Armaduras médias e pesadas reduzem sua velocidade a três quartos do normal (arredondado para baixo). A Tabela 8-7 mostra esta redução se você tiver uma velocidade de 6 quadrados ou 4 quadrados. Além disso, quando vestir uma armadura pesada, você pode se mover a até três vezes a sua velocidade quando correr (ao invés das quatro vezes sua velocidade)."
+          },
+          {
+            "nome": "Peso",
+            "texto": "O peso da armadura. Armaduras feitas para personagens Pequenos pesam metade disso. Armaduras feitas para personagens Grandes pesam o dobro disso."
+          },
+          {
+            "nome": "Disponibilidade",
+            "texto": "Algumas armaduras possuem disponibilidade limitada, como indicado abaixo. Rara: Esta armadura geralmente está disponível apenas em seu planeta de origem ou adquirindo-a diretamente do seu usuário (por exemplo, pegar a armadura casco de caranguejo vonduun de um guerreiro Yuuzhan Vong). Quando disponível no mercado aberto em outro lugar, estes itens normalmente custam o dobro do preço listado, algumas vezes muito mais. Licenciada, Restrita, Militar ou Ilegal: A propriedade da armadura está limitada a certas pessoas, como descrito em Itens Restritos (ver página 118)."
+          }
+        ]
+      },
+      "multiplicadores_de_tamanho": {
+        "custo_para_personagens_pequenos": 0.5,
+        "custo_para_personagens_grandes": 2,
+        "peso_para_personagens_pequenos": 0.5,
+        "peso_para_personagens_grandes": 2
+      },
+      "penalidade_de_armadura_em_testes": {
+        "pagina": 133,
+        "texto": "Quando vestir armaduras nas quais você não é proficiente, você sofre uma penalidade de armadura em testes em rolagens de ataque e em testes de perícia feitos usando as seguintes perícias: Acrobacia, Escalar, Tolerância, Iniciativa, Saltar, Furtividade, e Nadar. O tipo de armadura usado determina o tamanho da penalidade: leve, -2; média, -5; pesada, -10. Adicionalmente, você não recebe os bônus de equipamento da armadura. Por exemplo, um personagem não proficiente com armadura leve que vestir uma armadura de stormtrooper sofre uma penalidade de -2 em rolagens de ataque e em certos testes de perícia (ver acima). Além disso, ele não recebe os bônus de equipamento da armadura em testes de Percepção e não pode aplicar o bônus de equipamento da armadura em sua Defesa de Fortitude.",
+        "pericias_afetadas": [
+          "Acrobacia",
+          "Escalar",
+          "Tolerância",
+          "Iniciativa",
+          "Saltar",
+          "Furtividade",
+          "Nadar"
+        ],
+        "por_tipo": {
+          "leve": -2,
+          "média": -5,
+          "pesada": -10
+        }
+      },
+      "vestir_armadura_ou_nao": {
+        "pagina": 134,
+        "texto": "A Defesa de Reflexo de um personagem pode ser melhorada com armadura; entretanto, um personagem que vestir armadura escolhe aplicar o bônus de armadura na Defesa de Reflexo ao invés de seu nível heróico. Ele também escolhe sofrer uma penalidade em certos testes de perícia (ver Penalidade de Armadura em Testes, página 132).\nConforme um personagem atinge novos níveis, a armadura se torna menos atraente. Por exemplo, um personagem heróico de 5º nível tem poucas razões para vestir uma armadura que conceda um bônus de armadura de +5 ou menos, a menos que a armadura conceda algum outro benefício ou o que personagem possua as aptidões Defesa Blindada ou Defesa Blindada Aprimorada (ver página 52). Ainda assim, alguns personagens gostam do benefício de possuir uma Defesa de Fortitude e um limiar de dano maior; contra oponentes muito perigosos, a armadura pode literalmente ser a diferença entre a vida e a morte."
+      }
+    },
+    "equipamento": {
+      "pagina": 134,
+      "introducao": "Uma lista dos equipamentos comuns disponíveis durante os períodos de tempo cobertos neste livro esta descrita na Tabela 8-8: Equipamento. Refira-se as descrições abaixo para outras informações pertinentes.",
+      "dispositivos_de_comunicacao": "Assume-se que os dispositivos de comunicação no Star Wars Roleplaying Game usam o mesmo grupo básico de freqüências. As diferenças primárias entre eles estão no alcance, tamanho, e que tipo de dados (áudio, visual, ou holo) eles podem carregar. Se dois ou mais dispositivos de comunicação estão dentro do alcance uns dos outros e partilham um tipo de dado, eles podem se comunicar.",
+      "computadores_e_dispositivos_de_armazenamento": "Um computador inclui qualquer dispositivo eletrônico que guarda e processa dados. O valor de Inteligência do computador representa sua capacidade de processamento e é relevante quando fizer testes de Usar Computador (ver páginas 75).\nSe a atitude do computador em relação a você for amistosa ou prestativa, ele concede um bônus de equipamento igual ao bônus de Inteligência dele (se houver) em qualquer teste que você fizer usando este computador.\nA Defesa de Vontade de um computador é igual a 15 + seu modificador de Inteligência. Quando tentar melhorar seu acesso a um computador (ver página 76), o seu resultado do teste de Usar Computador deve igualar ou exceder a Defesa de Vontade do computador.\nDispositivos de Armazenamento: Alguns computadores são muito simples e usados somente para gravação, armazenamento, ou exibição de dados. Alguns dispositivos de armazenamento incluem um sistema operacional básico que permitem a exibição, a introdução e a edição de dados, mas estes são mais caros.",
+      "dispositivos_de_deteccao_e_vigilancia": "Alguns dispositivos de detecção aumentam a habilidade natural de um personagem para compreender o ambiente a sua volta (por exemplo, macrobinóculos), concedendo um bônus ou reduzindo as penalidades em testes de Percepção. Outros usam sensores para rastrear seus arredores além da visão normal e da distância da audição.",
+      "suporte_de_vida": "O Star Wars Roleplaying Game inclui muitos ambientes hostis, indo de profundos oceanos passando por atmosferas venenosas até o vácuo do espaço. Estes dispositivos permitem que as criaturas sobrevivam em tais ambientes.",
+      "equipamento_medico": "O equipamento médico por si só não restaura pontos de vida perdidos – ele pode ajudar somente quando usado com a perícia Tratar Ferimento (ver página 74). Muitos tipos comuns de equipamentos médicos estão descritos abaixo.",
+      "equipamento_de_sobrevivencia": "Seja explorando o Mar Duna de Tatooine ou escalando as montanhas vulcânicas de Mustafar, você precisará do equipamento correto para sobreviver. As coisas mais importantes a se considerar são comida, água, abrigo, e uma maneira de sinalizar para pedir ajuda. Em muitos mundos, a falta de um equipamento de sobrevivência leva a uma morte rápida.",
+      "ferramentas": "Qualquer objeto criado para tornar uma tarefa mais fácil – ou tomar conta dela inteiramente – é essencialmente uma ferramenta. Muitos trabalhos técnicos podem ser executados com um kit de segurança ou kit de ferramentas, mas alguns dispositivos não inclusos nestes pacotes não se encaixam em nenhuma outra categoria, e estão apresentados aqui.",
+      "acessorios_de_armas_e_armaduras": "Alguns dos acessórios que podem aumentar a performance de alguém no campo de batalha.",
+      "servicos_e_despesas": "Uma breve listagem de serviços e despesas comuns está descrita na Tabela 8-9: Serviços e Despesas. Os custos demonstrados na tabela são apenas diretrizes; o custo de certos serviços e despesas podem ser maiores em áreas isoladas ou primitivas."
+    },
+    "tabela_8_8_nota": "Tabela 8-8 (pág. 136) não tem coluna de disponibilidade; 'restricao' dos itens de equipamento é null, exceto onde o texto diz algo (ex.: kit de segurança é ilegal em muitos mundos sem permissão, registrado só na descrição)."
+  },
+  "armas_fisicas": [
+    {
+      "id": "vibroadaga",
+      "nome": "Vibroadaga",
+      "pagina": 123,
+      "grupo": "Armas de Ataque Físico Avançadas",
+      "tamanho": "Miúdo",
+      "custo": 200,
+      "dano": "2d4",
+      "dano_atordoante": null,
+      "taxa_de_disparos": null,
+      "peso": 1,
+      "tipo_de_dano": "Cortante ou perfurante",
+      "restricao": null,
+      "pode_ser_arremessado": true,
+      "notas_da_tabela": [
+        "1 Pode ser arremessado"
+      ],
+      "pagina_verbete": 125,
+      "descricao": "Assassinos e bandidos insignificantes preferem as menores das vibro armas, a vibroadaga. Alguns civis a carregam para a autodefesa. Apenas ela entre as vibro armas está sujeita a muita pouca regulação, já que ela é vista como uma ferramenta comum para inventores e exploradores.\nUma vibroadaga requer uma célula de energia para funcionar.",
+      "pagina_do_verbete": 125,
+      "alcance": null
+    },
+    {
+      "id": "vibrolamina",
+      "nome": "Vibrolâmina",
+      "pagina": 123,
+      "grupo": "Armas de Ataque Físico Avançadas",
+      "tamanho": "Pequeno",
+      "custo": 250,
+      "dano": "2d6",
+      "dano_atordoante": null,
+      "taxa_de_disparos": null,
+      "peso": 1.8,
+      "tipo_de_dano": "Cortante ou perfurante",
+      "restricao": [
+        "Licenciada"
+      ],
+      "pagina_verbete": 125,
+      "descricao": "A vibrolâmina é uma arma de combate corpo a corpo preferida por soldados e mercenários através da galáxia. Ela lembra uma espada curta com uma aparência de alta tecnologia. Vibrolâminas são ilegais em muitas áreas urbanas.\nUma vibrolâmina requer uma célula de energia para funcionar.",
+      "pagina_do_verbete": 125,
+      "alcance": null
+    },
+    {
+      "id": "haste_de_forca",
+      "nome": "Haste de força",
+      "pagina": 123,
+      "grupo": "Armas de Ataque Físico Avançadas",
+      "tamanho": "Médio",
+      "custo": 500,
+      "dano": "2d8",
+      "dano_atordoante": "Sim",
+      "taxa_de_disparos": null,
+      "peso": 2,
+      "tipo_de_dano": "Perfurante e energia",
+      "restricao": [
+        "Restrita"
+      ],
+      "pagina_verbete": 123,
+      "descricao": "Hastes de força são bastões de um metro de comprimento com extremidades elétricas. Um interruptor de duas configurações elétricas localizado perto do fundo da haste permite que o usuário configure a arma para \"letal\" ou \"atordoamento\". Embora seja primariamente uma vibro arma, a haste de força também causa um choque elétrico através de sua extremidade, causando dano perfurante e dano de energia.\nUma haste de força requer duas células de energia para funcionar.",
+      "pagina_do_verbete": 123,
+      "alcance": null
+    },
+    {
+      "id": "vibrobaioneta",
+      "nome": "Vibrobaioneta",
+      "pagina": 123,
+      "grupo": "Armas de Ataque Físico Avançadas",
+      "tamanho": "Médio",
+      "custo": 350,
+      "dano": "2d6",
+      "dano_atordoante": null,
+      "taxa_de_disparos": null,
+      "peso": 1,
+      "tipo_de_dano": "Perfurante",
+      "restricao": [
+        "Licenciada"
+      ],
+      "pagina_verbete": 125,
+      "descricao": "Quando instalada em um rifle, uma vibrobaioneta permite que você use um rifle como uma potente arma de ataque físico. Mesmo se você tiver usado o rifle para fazer um ataque à distância em seu último turno, você ainda ameaça os quadrados dentro da sua extensão desde que o seu rifle tenha uma vibrobaioneta instalada e você pode usá-la para fazer ataques de oportunidade. Uma vibrobaioneta requer duas mãos para usar quando estiver instalada em um rifle.\nUma vibrobaioneta não pode ser usada instalada em um rifle com uma coronha dobrada. Uma vibrobaioneta separada de um rifle funciona como uma vibroadaga; uma vibrobaioneta instalada causa mais dano que uma vibroadaga por causa do volume e da alavancagem adicionadas. Esta poderosa vibro arma possui uma célula de energia que faz com que a lâmina vibre rapidamente quando ativada. Isto concede a arma um poder muito maior do que o de uma arma comum, com esforço mínimo do usuário.\nUm vibromachado requer uma célula de energia para funcionar (sua energia não drena energia da pilha de energia do rifle).",
+      "pagina_do_verbete": 125,
+      "alcance": null
+    },
+    {
+      "id": "eletrocajado",
+      "nome": "Eletrocajado",
+      "pagina": 123,
+      "grupo": "Armas de Ataque Físico Avançadas",
+      "tamanho": "Grande",
+      "custo": 3000,
+      "dano": "2d6/2d6",
+      "dano_atordoante": "Sim",
+      "taxa_de_disparos": null,
+      "peso": 2,
+      "tipo_de_dano": "Concussão",
+      "restricao": [
+        "Restrita"
+      ],
+      "arma_dupla": true,
+      "pagina_verbete": 121,
+      "descricao": "Um eletrocajado é uma arma dupla: cada extremidade tem um gerador de pulso eletromagnético que descarrega no impacto, permitindo-o causar ferimentos de concussão fortes. Se desejado, o pulso eletromagnético pode ser configurado para atordoar seu alvo. O cajado é feito de uma resistente liga de phrik que garante a ele uma RD 20; esta redução de dano se aplica mesmo contra ataques de sabre de luz.\nEletrocajados não são comuns exceto nas Guerras Clônicas. O dróide MagnaGuard Série IG-100 (ver página 201) tipicamente carrega um eletrocajado.\nUm eletrocajado requer duas células de energia para funcionar.",
+      "pagina_do_verbete": 122,
+      "alcance": null
+    },
+    {
+      "id": "vibromachado",
+      "nome": "Vibromachado",
+      "pagina": 123,
+      "grupo": "Armas de Ataque Físico Avançadas",
+      "tamanho": "Grande",
+      "custo": 500,
+      "dano": "2d10",
+      "dano_atordoante": null,
+      "taxa_de_disparos": null,
+      "peso": 6,
+      "tipo_de_dano": "Cortante",
+      "restricao": [
+        "Restrita"
+      ],
+      "pagina_verbete": 125,
+      "descricao": "Esta poderosa vibro arma possui uma célula de energia que faz com que a lâmina vibre rapidamente quando ativada. Isto concede a arma um poder muito maior do que o de uma arma comum, com esforço mínimo do usuário.\nUm vibromachado requer duas células de energia para funcionar.",
+      "pagina_do_verbete": 125,
+      "alcance": null
+    },
+    {
+      "id": "atlatl",
+      "nome": "Atlatl",
+      "pagina": 123,
+      "grupo": "Armas Exóticas",
+      "tamanho": "Médio",
+      "custo": 50,
+      "dano": "2d4",
+      "dano_atordoante": "Sim",
+      "taxa_de_disparos": null,
+      "peso": 1.5,
+      "tipo_de_dano": "Concussão",
+      "restricao": [
+        "Rara"
+      ],
+      "notas_da_tabela": [
+        "2 Pode ser usado para lançar esferas de energia (Ver Tabela 8-4: Armas de Ataque à Distância)."
+      ],
+      "pagina_verbete": 122,
+      "descricao": "Uma arma Gungan, o atlatl adiciona velocidade e poder como uma extensão de um braço lançador, permitindo que usuário lance esferas de energia mais longe com apenas uma sacudidela. Se for forçado em combate físico, o usuário pode usar o atlatl como uma clava. Embora o atlatl seja considerado uma arma exótica, Gungans são tratados como proficientes se eles tiverem o talento Proficiência em Arma (armas simples).",
+      "pagina_do_verbete": 122,
+      "alcance": null
+    },
+    {
+      "id": "anficajado",
+      "nome": "Anficajado",
+      "pagina": 123,
+      "grupo": "Armas Exóticas",
+      "tamanho": "Grande",
+      "custo": null,
+      "dano": "Especial",
+      "dano_atordoante": null,
+      "taxa_de_disparos": null,
+      "peso": 2,
+      "tipo_de_dano": "Ver descrição",
+      "restricao": [
+        "Rara"
+      ],
+      "pode_ser_arremessado": true,
+      "arma_de_haste": true,
+      "notas_da_tabela": [
+        "1 Pode ser arremessado",
+        "3 Arma de haste."
+      ],
+      "pagina_verbete": 122,
+      "descricao": "Um anficajado é uma criatura em forma de serpente geneticamente modificada pelos Yuuzhan Vong para servir como arma. O anficajado pode se tornar rígido como pedra ou tão flexível quanto corda, e ele pode contrair os músculos em volta da sua cabeça e cauda para formar extremidades afiadas como navalhas.\nO anficajado tem três formas de arma distintas, bordão, lança, ou chicote, para mudar de uma forma de arma para outra é necessária uma ação rápida.\nForma de bordão: Um anficajado tem todas as qualidades do bordão (ver abaixo).\nForma de Lança: Um anficajado rígido pode ser manejado ou arremessado como uma lança (ver abaixo). A cabeça da lança é venenosa: Se o alvo sofrer dano e a rolagem de ataque igualar ou exceder sua Defesa de Fortitude, o alvo se move -1 passo persistente ao longo do curso da condição. (ver Condições, página 148).\nForma de Chicote: um anficajado flexível tem uma extensão de 2 quadrados (ver Extensão, página 161), a cauda do chicote causa 1d4 pontos de dano perfurante (mais o modificador de Vigor do usuário) e é venenoso: se o alvo sofre dano e a rolagem de ataque igualar ou exceder sua Defesa de Fortitude, o alvo se move -1 passo persistente no curso da condição. Ao invés de causar dano com o chicote, o usuário pode usá-lo para imobilizar ou passar banda no alvo (ver Agarrar, página 153) como se estivesse usando o talento Imobilizar ou Banda (ver Capítulo 5: Talentos); o usuário deve ser proficiente no anficajado, mas não precisa ter o talento Imobilizar ou Banda para usar esta característica da arma.\nEm qualquer uma das formas da arma, um anficajado pode ser induzido pelo seu usuário a cuspir veneno a até 10 quadrados de distância (uma ação padrão). Se este ataque à distância acertar ambos a Defesa de Reflexo e a Defesa de Fortitude do alvo, o alvo se move -1 passo persistente no curso da condição. Um anficajado pode cuspir veneno apenas uma vez a cada 24 horas padrões.",
+      "pagina_do_verbete": 122,
+      "alcance": null
+    },
+    {
+      "id": "cesta",
+      "nome": "Cesta",
+      "pagina": 123,
+      "grupo": "Armas Exóticas",
+      "tamanho": "Grande",
+      "custo": 100,
+      "dano": "2d4",
+      "dano_atordoante": null,
+      "taxa_de_disparos": null,
+      "peso": 1.8,
+      "tipo_de_dano": "Concussão",
+      "restricao": [
+        "Rara"
+      ],
+      "arma_de_haste": true,
+      "notas_da_tabela": [
+        "2 Pode ser usado para lançar esferas de energia (Ver Tabela 8-4: Armas de Ataque à Distância).",
+        "3 Arma de haste."
+      ],
+      "pagina_verbete": 122,
+      "descricao": "Outra arma Gungan, a cesta é uma haste flexível usada para lançar pequenas esferas de energia. Ela também pode ser usada como um cajado em combate físico. Embora a cesta seja considerada uma arma exótica, Gungans são tratados como proficientes se eles tiverem o talento Proficiência em Arma (armas simples).",
+      "pagina_do_verbete": 122,
+      "alcance": null
+    },
+    {
+      "id": "sabre_de_luz_curto",
+      "nome": "Sabre de luz curto",
+      "pagina": 123,
+      "grupo": "Sabres de Luz",
+      "tamanho": "Pequeno",
+      "custo": 2500,
+      "dano": "2d6",
+      "dano_atordoante": null,
+      "taxa_de_disparos": null,
+      "peso": 0.5,
+      "tipo_de_dano": "Energia e cortante",
+      "restricao": [
+        "Rara"
+      ],
+      "pode_ser_arremessado": true,
+      "notas_da_tabela": [
+        "1 Pode ser arremessado"
+      ],
+      "pagina_verbete": 124,
+      "descricao": "Jedi pequenos como o Mestre Yoda preferem o sabre de luz curto, algumas vezes chamado de shoto. Jedi habilidosos em luta com duas armas freqüentemente escolhem usar o shoto em sua mão inábil\nUm sabre de luz curto requer uma célula de energia especial para funcionar (o custo é dez vezes o preço de uma célula de energia comum, mas dura quase que indefinidamente).",
+      "pagina_do_verbete": 125,
+      "alcance": null
+    },
+    {
+      "id": "sabre_de_luz",
+      "nome": "Sabre de luz",
+      "pagina": 123,
+      "grupo": "Sabres de Luz",
+      "tamanho": "Médio",
+      "custo": 3000,
+      "dano": "2d8",
+      "dano_atordoante": null,
+      "taxa_de_disparos": null,
+      "peso": 1,
+      "tipo_de_dano": "Energia e cortante",
+      "restricao": [
+        "Rara"
+      ],
+      "pode_ser_arremessado": true,
+      "notas_da_tabela": [
+        "1 Pode ser arremessado"
+      ],
+      "pagina_verbete": 123,
+      "descricao": "O sabre de luz, simples em design, porém difícil de manejar e dominar, possui um cabo feito para o punho que projeta uma lâmina de energia pura. A arma tradicional dos Jedi, o sabre de luz permanece como um símbolo de sua habilidade, dedicação, e autoridade.\nA lâmina de um sabre de luz é gerada por uma célula de energia e concentrada através de dentro do cabo, o sabre pode cortar muitos materiais (exceto outra lâmina de sabre de luz, um escudo de energia, ou alguns poucos materiais exóticos), desde que haja tempo o bastante. Pelo motivo de apenas o cabo ter algum peso, usuários não habilidosos têm dificuldade em determinar a posição da lâmina. O verdadeiro potencial do sabre de luz se torna aparente nas mãos de Jedi completamente treinados, que podem defender e atacar com a arma, defletindo tiros ou atacando oponentes com a lâmina brilhante.\nUm sabre de luz requer uma célula de energia especial para funcionar (o custo é dez vezes o preço de uma célula de energia comum, mas dura quase que indefinidamente).",
+      "pagina_do_verbete": 124,
+      "alcance": null
+    },
+    {
+      "id": "sabre_de_luz_duplo",
+      "nome": "Sabre de luz duplo",
+      "pagina": 123,
+      "grupo": "Sabres de Luz",
+      "tamanho": "Grande",
+      "custo": 7000,
+      "dano": "2d8/2d8",
+      "dano_atordoante": null,
+      "taxa_de_disparos": null,
+      "peso": 2,
+      "tipo_de_dano": "Energia e cortante",
+      "restricao": [
+        "Rara"
+      ],
+      "arma_dupla": true,
+      "pagina_verbete": 125,
+      "nome_no_verbete": "Sabre de Luz de Duas Lâminas",
+      "descricao": "O sabre de luz de duas lâminas consiste de dois sabres fundidos em seus cabos. Estas armas são raras e requerem ainda mais habilidade para serem manejadas do que um sabre de luz de uma única lâmina. Uma ou ambas as lâminas podem ser ativadas de uma vez.\nCom ambas as lâminas ligadas, um sabre de luz de duas lâminas é uma arma dupla. Você pode atacar com ambas as extremidades da arma como uma ação de rodada completa, mas ambas as rolagens de ataque sofrem uma penalidade de -10 (embora certos talentos e aptidões possam reduzir esta penalidade).\nUm sabre de luz de duas lâminas requer duas células de energia especiais para funcionar (o custo é dez vezes o preço de uma célula de energia comum, mas dura quase que indefinidamente).",
+      "pagina_do_verbete": 125,
+      "alcance": null
+    },
+    {
+      "id": "faca",
+      "nome": "Faca",
+      "pagina": 124,
+      "grupo": "Armas Simples",
+      "tamanho": "Miúdo",
+      "custo": 25,
+      "dano": "1d4",
+      "dano_atordoante": null,
+      "taxa_de_disparos": null,
+      "peso": 1,
+      "tipo_de_dano": "Cortante ou perfurante",
+      "restricao": null,
+      "pode_ser_arremessado": true,
+      "notas_da_tabela": [
+        "1 Pode ser arremessado"
+      ],
+      "pagina_verbete": 121,
+      "descricao": "Enquanto muitas armas contam com tecnologia altamente avançada, facas ainda têm uma larga utilização. Uma faca é completamente silenciosa e é muito útil em combates corpo a corpo.",
+      "pagina_do_verbete": 122,
+      "alcance": null
+    },
+    {
+      "id": "bastao_de_atordoamento",
+      "nome": "Bastão de atordoamento",
+      "pagina": 124,
+      "grupo": "Armas Simples",
+      "tamanho": "Pequeno",
+      "custo": 15,
+      "dano": "1d6",
+      "dano_atordoante": "Sim (2d6)",
+      "taxa_de_disparos": null,
+      "peso": 0.5,
+      "tipo_de_dano": "Concussão",
+      "restricao": null,
+      "pagina_verbete": 121,
+      "descricao": "Uma clava curta com uma pilha de energia no cabo, o bastão de atordoamento pode ser ativado para produzir uma carga atordoante quando atinge um alvo (Ver Atordoando, página 162).\nUm bastão de atordoamento requer uma célula de energia para funcionar.",
+      "pagina_do_verbete": 122,
+      "alcance": null
+    },
+    {
+      "id": "clava_bastao",
+      "nome": "Clava/bastão",
+      "pagina": 124,
+      "grupo": "Armas Simples",
+      "tamanho": "Pequeno",
+      "custo": 15,
+      "dano": "1d6",
+      "dano_atordoante": null,
+      "taxa_de_disparos": null,
+      "peso": 0.5,
+      "tipo_de_dano": "Concussão",
+      "restricao": null,
+      "pagina_verbete": 121,
+      "descricao": "Potencializada pela força bruta do usuário, as clavas quebram os ossos do oponente, ou pior. Elas são as armas favoritas de bandidos. Bastões (uma variedade da clava) são usados pelas forças policiais em mundos relativamente pacíficos e em situações de controle de multidões.",
+      "pagina_do_verbete": 122,
+      "alcance": null
+    },
+    {
+      "id": "baioneta",
+      "nome": "Baioneta",
+      "pagina": 124,
+      "grupo": "Armas Simples",
+      "tamanho": "Médio",
+      "custo": 50,
+      "dano": "1d8",
+      "dano_atordoante": null,
+      "taxa_de_disparos": null,
+      "peso": 1,
+      "tipo_de_dano": "Perfurante",
+      "restricao": [
+        "Licenciada"
+      ],
+      "pagina_verbete": 121,
+      "descricao": "Quando instalada em um rifle, uma baioneta permite que você use um rifle como uma arma de ataque físico de maneira parecida com a que você usa uma lança. Quando manejar um rifle com uma baioneta instalada, você ameaça os quadrados além da sua extensão (mesmo se você usou o rifle para fazer ataques à distância em seu último turno), e você pode usá-lo para fazer ataques de oportunidade. Uma baioneta requer duas mãos para usar quando estiver instalada em um rifle.\nUma baioneta não pode ser usada instalada em um rifle com uma coronha dobrada. Uma baioneta separada de um rifle é tratada como uma faca; uma baioneta instalada causa mais dano que uma faca por causa do volume e da alavancagem adicionadas.",
+      "pagina_do_verbete": 122,
+      "alcance": null
+    },
+    {
+      "id": "lanca",
+      "nome": "Lança",
+      "pagina": 124,
+      "grupo": "Armas Simples",
+      "tamanho": "Médio",
+      "custo": 60,
+      "dano": "1d8",
+      "dano_atordoante": null,
+      "taxa_de_disparos": null,
+      "peso": 1.5,
+      "tipo_de_dano": "Perfurante",
+      "restricao": null,
+      "pode_ser_arremessado": true,
+      "notas_da_tabela": [
+        "1 Pode ser arremessado"
+      ],
+      "pagina_verbete": 123,
+      "descricao": "Uma arma comum usada por caçadores e guerreiros em culturas primitivas, a lança é uma longa haste de madeira com uma ponta afiada de pedra ou metal. Membros de culturas mais avançadas gostam de usar lanças como esporte, embora estas armas sejam usualmente construídas de uma liga de metal resistente. Lanças podem ser usadas como armas de arremesso.",
+      "pagina_do_verbete": 123,
+      "alcance": null
+    },
+    {
+      "id": "maca",
+      "nome": "Maça",
+      "pagina": 124,
+      "grupo": "Armas Simples",
+      "tamanho": "Médio",
+      "custo": 50,
+      "dano": "1d8",
+      "dano_atordoante": null,
+      "taxa_de_disparos": null,
+      "peso": 2.5,
+      "tipo_de_dano": "Concussão",
+      "restricao": null,
+      "pagina_verbete": 124,
+      "descricao": "A maça é uma arma feita de metal, consistindo de uma pesada esfera no topo de um cabo.",
+      "pagina_do_verbete": 124,
+      "alcance": null
+    },
+    {
+      "id": "bordao",
+      "nome": "Bordão",
+      "pagina": 124,
+      "grupo": "Armas Simples",
+      "tamanho": "Grande",
+      "custo": 65,
+      "dano": "1d6/1d6",
+      "dano_atordoante": null,
+      "taxa_de_disparos": null,
+      "peso": 1.8,
+      "tipo_de_dano": "Concussão",
+      "restricao": null,
+      "arma_dupla": true,
+      "pagina_verbete": 122,
+      "descricao": "Um bordão é feito de madeira, plástico de aço, ou uma liga de metal. Um usuário pode atacar com qualquer extremidade do bordão, levando total vantagem de qualquer abertura na defesa de um oponente.\nUm bordão é uma arma dupla. Você pode atacar com ambas as extremidades da arma como uma ação de rodada completa, mas ambas as rolagens de ataque sofrem uma penalidade de -10; certos talentos e aptidões podem reduzir esta penalidade.",
+      "pagina_do_verbete": 122,
+      "alcance": null
+    },
+    {
+      "id": "desarmado_pequeno",
+      "nome": "Desarmado, personagem Pequeno",
+      "pagina": 124,
+      "grupo": "Desarmado",
+      "tamanho": "Pequeno",
+      "custo": null,
+      "dano": "1d3",
+      "dano_atordoante": null,
+      "taxa_de_disparos": null,
+      "peso": null,
+      "tipo_de_dano": "Concussão",
+      "restricao": null,
+      "tamanho_do_personagem": "Pequeno",
+      "descricao": null,
+      "pagina_do_verbete": null,
+      "alcance": null
+    },
+    {
+      "id": "luvas_de_combate_pequeno",
+      "nome": "Luvas de Combate (personagem Pequeno)",
+      "pagina": 124,
+      "grupo": "Desarmado",
+      "tamanho": "Pequeno",
+      "custo": 150,
+      "dano": "+1",
+      "dano_atordoante": null,
+      "taxa_de_disparos": null,
+      "peso": 0.4,
+      "tipo_de_dano": "Concussão",
+      "restricao": null,
+      "tamanho_do_personagem": "Pequeno",
+      "pagina_verbete": 123,
+      "descricao": "Um par de luvas estofadas concede um poder de acerto extra graças ao peso e os materiais usados para construí-las. Qualquer um que espera entrar em uma luta de punhos ou em uma briga provavelmente vai querer vestir luvas de combate. Elas provem um bônus de +1 no dano em um ataque desarmado bem sucedido.\nLuvas de combate são duas vezes menores que seus usuários (por exemplo, um par de luvas de combate desenhadas para um Humano são Miúdas) por causa da maneira que elas são vestidas, as luvas de combate não podem ser desarmadas ou derrubadas.",
+      "pagina_do_verbete": 123,
+      "alcance": null
+    },
+    {
+      "id": "desarmado_medio",
+      "nome": "Desarmado, personagem Médio",
+      "pagina": 124,
+      "grupo": "Desarmado",
+      "tamanho": "Médio",
+      "custo": null,
+      "dano": "1d4",
+      "dano_atordoante": null,
+      "taxa_de_disparos": null,
+      "peso": null,
+      "tipo_de_dano": "Concussão",
+      "restricao": null,
+      "tamanho_do_personagem": "Médio",
+      "descricao": null,
+      "pagina_do_verbete": null,
+      "alcance": null
+    },
+    {
+      "id": "luvas_de_combate_medio",
+      "nome": "Luvas de Combate (personagem Médio)",
+      "pagina": 124,
+      "grupo": "Desarmado",
+      "tamanho": "Médio",
+      "custo": 250,
+      "dano": "+1",
+      "dano_atordoante": null,
+      "taxa_de_disparos": null,
+      "peso": 0.5,
+      "tipo_de_dano": "Concussão",
+      "restricao": null,
+      "tamanho_do_personagem": "Médio",
+      "pagina_verbete": 123,
+      "descricao": "Um par de luvas estofadas concede um poder de acerto extra graças ao peso e os materiais usados para construí-las. Qualquer um que espera entrar em uma luta de punhos ou em uma briga provavelmente vai querer vestir luvas de combate. Elas provem um bônus de +1 no dano em um ataque desarmado bem sucedido.\nLuvas de combate são duas vezes menores que seus usuários (por exemplo, um par de luvas de combate desenhadas para um Humano são Miúdas) por causa da maneira que elas são vestidas, as luvas de combate não podem ser desarmadas ou derrubadas.",
+      "pagina_do_verbete": 123,
+      "alcance": null
+    }
+  ],
+  "armas_a_distancia": [
+    {
+      "id": "lanca_chamas",
+      "nome": "Lança-chamas",
+      "pagina": 127,
+      "grupo": "Armas Exóticas",
+      "tamanho": "Médio",
+      "custo": 1000,
+      "dano": "3d6",
+      "dano_atordoante": null,
+      "taxa_de_disparos": "S",
+      "peso": 7,
+      "tipo_de_dano": "Fogo",
+      "restricao": [
+        "Militar"
+      ],
+      "categoria_de_alcance": null,
+      "arma_de_area": true,
+      "arma_exata": false,
+      "arma_inexata": false,
+      "notas_da_tabela": [
+        "1 arma de ataque de área (ver Ataques de Área, página 155)."
+      ],
+      "pagina_verbete": 128,
+      "descricao": "O lança-chamas é uma arma de ataque à distância que dispara um cone de químicas flamejantes a 6 quadrados de comprimento e 6 quadrados de largura no ápice. Faça uma única rolagem de ataque e compare-a a Defesa de Reflexo de cada alvo dentro da área atingida. Um ataque bem sucedido causa 3d6 pontos de dano por fogo no alvo; se o ataque falhar, o alvo sofre metade do dano. Um alvo com a aptidão Evasão (ver página 50) sofre metade do dano em um ataque bem sucedido e não sofre dano se o ataque falhar.\nRecarregar o lança-chamas é uma ação de rodada completa. A arma pode ser usada cinco vezes antes do seu suprimento químico esgotar. Substituir um cartucho químico para o lança-chamas custa 200 créditos e pesa 4 kg cada.",
+      "pagina_do_verbete": 129
+    },
+    {
+      "id": "bowcaster",
+      "nome": "Bowcaster",
+      "pagina": 127,
+      "grupo": "Armas Exóticas",
+      "tamanho": "Grande",
+      "custo": 1500,
+      "dano": "3d10",
+      "dano_atordoante": null,
+      "taxa_de_disparos": "S",
+      "peso": 8,
+      "tipo_de_dano": "Energia e perfurante",
+      "restricao": [
+        "Licenciada",
+        "Rara"
+      ],
+      "categoria_de_alcance": "Rifles",
+      "arma_de_area": false,
+      "arma_exata": true,
+      "arma_inexata": false,
+      "notas_da_tabela": [
+        "4 Arma exata: Esta arma não sofre penalidades quando disparar em alvos à curto alcance."
+      ],
+      "pagina_verbete": 126,
+      "descricao": "O bowcaster é construído exclusivamente pelos Wookiees de Kashyyyk. Uma fusão de tecnologias antigas e modernas, a arma lança um dardo de energia explosiva a incrível velocidade, muito parecido com uma arcaica metralhadora giratória, embora o bowcaster seja uma arma exótica, Wookiees são tratados como se fossem proficientes se eles possuírem o talento Proficiência em Arma (rifles). Bowcasters são tratados como rifles para propósitos de determinar o alcance da arma.\nUma aljava de 10 dardos custa 50 créditos e pesa 1 kg.",
+      "pagina_do_verbete": 126
+    },
+    {
+      "id": "lanca_granadas",
+      "nome": "Lança-granadas",
+      "pagina": 127,
+      "grupo": "Armas Pesadas",
+      "tamanho": "Médio",
+      "custo": 500,
+      "dano": "Especial",
+      "dano_atordoante": "Especial",
+      "taxa_de_disparos": "S",
+      "peso": 5,
+      "tipo_de_dano": "Varia",
+      "restricao": [
+        "Militar"
+      ],
+      "categoria_de_alcance": "Armas pesadas",
+      "arma_de_area": false,
+      "arma_exata": false,
+      "arma_inexata": true,
+      "notas_da_tabela": [
+        "5 Arma inexata: Esta arma não pode disparar em alvos à longo alcance."
+      ],
+      "pagina_verbete": 129,
+      "descricao": "Lança-granadas são armas militares que melhoram grandemente o alcance das granadas. As granadas disparadas por lança-granadas sempre explodem no impacto, a despeito de timers ou outras considerações. O tipo de granada usado determina o dano, tipo e a área de explosão. Lança-granadas não podem ser usados para lançar detonadores termais por que estes dispositivos são muito grandes e pesados (embora alguns morteiros de granada maiores possam lançar detonadores de granada também).\nUm lança-granadas carrega quatro granadas e tem de ser recarregados como uma ação de rodada completa. Um lança-granadas pode ser instalado em um rifle (isto leva 1 minuto e requer um teste de Mecânica CD 15) ou usado como uma arma separada.",
+      "pagina_do_verbete": 129
+    },
+    {
+      "id": "blaster_repetidora_pesada",
+      "nome": "Blaster repetidora pesada",
+      "pagina": 127,
+      "grupo": "Armas Pesadas",
+      "tamanho": "Grande",
+      "custo": 4000,
+      "dano": "3d10",
+      "dano_atordoante": null,
+      "taxa_de_disparos": "A",
+      "peso": 12,
+      "tipo_de_dano": "Energia",
+      "restricao": [
+        "Militar"
+      ],
+      "categoria_de_alcance": "Armas pesadas",
+      "arma_de_area": false,
+      "arma_exata": false,
+      "arma_inexata": false,
+      "notas_da_tabela": [],
+      "pagina_verbete": 126,
+      "descricao": "A blaster repetidora pesada é uma arma temida tipicamente operada de um posto de casamata ou instalada em um veículo de combate. A blaster repetidora pesada funciona somente no modo automático (ver Modo Automático, página 156). Se você usar uma blaster repetidora pesada sem um tripé ou outro suporte, você não poderá firmar a arma antes de fazer um ataque no modo automático.\nUma blaster repetidora pesada requer uma pilha de energia para funcionar. Depois de 20 disparos, a pilha de energia deve ser substituído. Esta arma também pode ser conectada a um gerador de energia para um uso mais longo.",
+      "pagina_do_verbete": 126
+    },
+    {
+      "id": "canhao_blaster",
+      "nome": "Canhão blaster",
+      "pagina": 127,
+      "grupo": "Armas Pesadas",
+      "tamanho": "Grande",
+      "custo": 3000,
+      "dano": "3d12",
+      "dano_atordoante": null,
+      "taxa_de_disparos": "S",
+      "peso": 18,
+      "tipo_de_dano": "Energia",
+      "restricao": [
+        "Militar"
+      ],
+      "categoria_de_alcance": "Armas pesadas",
+      "arma_de_area": true,
+      "arma_exata": false,
+      "arma_inexata": true,
+      "notas_da_tabela": [
+        "1 arma de ataque de área (ver Ataques de Área, página 155).",
+        "5 Arma inexata: Esta arma não pode disparar em alvos à longo alcance."
+      ],
+      "pagina_verbete": 126,
+      "descricao": "Os canhões blasters portáteis usados sobre o ombro disparam poderosos raios de energia. Freqüentemente usados como uma arma anti-veículo, o canhão blaster tem um alcance e potência para devastar tropas e estruturas igualmente. Um canhão blaster é uma arma de efeito em área. Ela causa dano total no alvo se o ataque acertar sua Defesa de Reflexo (metade do dano se ele possuir a aptidão Evasão) e metade do dano se errar (sem dano se ele possuir a aptidão Evasão). Qualquer criatura ou objeto adjacente ao alvo sofre metade do dano se o ataque acertar (nenhum se ela possuir a aptidão Evasão). E não recebe dano se o ataque errar. Um canhão blaster requer uma pilha de energia para funcionar. Depois de 10 disparos, a pilha de energia deve ser substituída.",
+      "pagina_do_verbete": 126
+    },
+    {
+      "id": "lanca_misseis",
+      "nome": "Lança mísseis",
+      "pagina": 127,
+      "grupo": "Armas Pesadas",
+      "tamanho": "Grande",
+      "custo": 1500,
+      "dano": "6d6",
+      "dano_atordoante": null,
+      "taxa_de_disparos": "S",
+      "peso": 10,
+      "tipo_de_dano": "Cortante",
+      "restricao": [
+        "Militar"
+      ],
+      "categoria_de_alcance": "Armas pesadas",
+      "arma_de_area": true,
+      "arma_exata": false,
+      "arma_inexata": false,
+      "notas_da_tabela": [
+        "1 arma de ataque de área (ver Ataques de Área, página 155)."
+      ],
+      "pagina_verbete": 129,
+      "nome_no_verbete": "Lança-Mísseis",
+      "descricao": "Um lança-mísseis dispara um projétil a alta velocidade com uma ogiva explosiva. O míssil padrão libera pedaços afiados de metal com uma força explosiva, retalhando alvos dentro de um raio de 2 quadrados.\nUm lança-mísseis é uma arma de efeito em área. Faça uma única rolagem de ataque e compara o resultado com a Defesa de Reflexo de cada alvo no raio de explosão. Um ataque bem sucedido causa dano total ao alvo; se o ataque falhar, o alvo sofre metade do dano. Um alvo com a aptidão Evasão (ver página 50) sofre metade do dano de um ataque bem sucedido e não sofre dano se o ataque falhar.\nUm lança-mísseis carrega quatro mísseis e pode ser recarregado com uma ação de rodada completa. Mísseis substitutos são comprados em cartuchões pré-carregados que carregam quatro mísseis. Cartuchões custam 200 créditos e pesam 5 kg.",
+      "pagina_do_verbete": 129
+    },
+    {
+      "id": "blaster_repetidora_e_web",
+      "nome": "Blaster repetidora E-Web",
+      "pagina": 127,
+      "grupo": "Armas Pesadas",
+      "tamanho": "Enorme",
+      "custo": 8000,
+      "dano": "3d12",
+      "dano_atordoante": null,
+      "taxa_de_disparos": "A",
+      "peso": 38,
+      "tipo_de_dano": "Energia",
+      "restricao": [
+        "Militar"
+      ],
+      "categoria_de_alcance": "Armas pesadas",
+      "arma_de_area": false,
+      "arma_exata": false,
+      "arma_inexata": false,
+      "notas_da_tabela": [
+        "2 Uma blaster repetidora E-Web instalada em um tripé é tratada como uma arma Grande."
+      ],
+      "pagina_verbete": 126,
+      "descricao": "A blaster repetidora E-Web normalmente só pode ser disparada quando instalada em um tripé. Quando instalada em um tripé, ela é tratada como uma categoria de tamanho menor para propósitos de ser usada (permitindo que um personagem Médio opere-a com as duas mãos).\nA blaster repetidora E-Web somente funciona no modo automático (ver Modo Automático, página 156) e requer um gerador de energia para funcionar (ver página 139).\nNormalmente, a blaster repetidora E-Web requer um segundo integrante para regular o gerador de energia da arma; este segundo integrante deve gastar uma ação padrão enquanto estiver adjacente a arma para regular sua potência. Depois de você regular a potência da blaster repetidora E-Web, ela funcionará normalmente até o início do seu próximo turno. Se a potência da arma não estiver regulada (isto é, se um segundo integrante não tiver feito isso desde o mesmo valor de Iniciativa da rodada anterior), aplique uma penalidade de 2 em todas as rolagens de ataque feitas com a arma.",
+      "pagina_do_verbete": 126
+    },
+    {
+      "id": "pistola_blaster_compacta",
+      "nome": "Pistola blaster compacta",
+      "pagina": 127,
+      "grupo": "Pistolas",
+      "tamanho": "Miúdo",
+      "custo": 300,
+      "dano": "3d4",
+      "dano_atordoante": null,
+      "taxa_de_disparos": "S",
+      "peso": 0.5,
+      "tipo_de_dano": "Energia",
+      "restricao": [
+        "Ilegal"
+      ],
+      "categoria_de_alcance": "Pistolas",
+      "arma_de_area": false,
+      "arma_exata": false,
+      "arma_inexata": true,
+      "notas_da_tabela": [
+        "5 Arma inexata: Esta arma não pode disparar em alvos à longo alcance."
+      ],
+      "pagina_verbete": 129,
+      "descricao": "Blasters pequenas do tamanho da palma da mão possuem larga utilidade em áreas onde armas são restritas. Blasters compactas são encontradas comumente sob a posse de agentes, jogadores, vigaristas, ou nobres procurando se protegerem. Eles são algumas vezes carregadas como armas reservas para personagens mais letais.\nPor causa do seu design compacto, uma pistola blaster compacta concede um bônus de equipamento de +5 em testes de Furtividade feitos para esconder a arma.\nUma blaster compacta requer uma célula de energia para funcionar. Depois de 6 disparos, a célula de energia deve ser substituída.",
+      "pagina_do_verbete": 129
+    },
+    {
+      "id": "pistola_blaster",
+      "nome": "Pistola blaster",
+      "pagina": 127,
+      "grupo": "Pistolas",
+      "tamanho": "Pequeno",
+      "custo": 500,
+      "dano": "3d6",
+      "dano_atordoante": "Sim (2d6)",
+      "taxa_de_disparos": "S",
+      "peso": 1,
+      "tipo_de_dano": "Energia",
+      "restricao": [
+        "Restrita"
+      ],
+      "categoria_de_alcance": "Pistolas",
+      "arma_de_area": false,
+      "arma_exata": false,
+      "arma_inexata": false,
+      "notas_da_tabela": [],
+      "pagina_verbete": 129,
+      "descricao": "A palavra \"blaster\" é um termo vago para literalmente milhares de designs diferentes de centenas de fabricantes, como a popular DL-18 BlasTech. Blasters são populares em forças policiais urbanas, comerciantes, e qualquer um que precisa possuir um poder de fogo respeitável em um pacote fácil de carregar.\nUma pistola blaster requer uma pilha de energia para funcionar. Depois de 100 disparos, a pilha de energia deve ser substituída.",
+      "pagina_do_verbete": 129
+    },
+    {
+      "id": "pistola_blaster_esportiva",
+      "nome": "Pistola blaster esportiva",
+      "pagina": 127,
+      "grupo": "Pistolas",
+      "tamanho": "Pequeno",
+      "custo": 300,
+      "dano": "3d4",
+      "dano_atordoante": "Sim (2d4)",
+      "taxa_de_disparos": "S",
+      "peso": 1,
+      "tipo_de_dano": "Energia",
+      "restricao": [
+        "Licenciada"
+      ],
+      "categoria_de_alcance": "Pistolas",
+      "arma_de_area": false,
+      "arma_exata": true,
+      "arma_inexata": false,
+      "notas_da_tabela": [
+        "4 Arma exata: Esta arma não sofre penalidades quando disparar em alvos à curto alcance."
+      ],
+      "pagina_verbete": 130,
+      "descricao": "Esta blaster curta e compacta é usada para a caça de pequenas presas ou para defesa pessoal. A Princesa Leia Organa usou a blaster esportiva Defender DDC quando ela apareceu pela primeira vez no Episódio IV: Uma Nova Esperança.\nUma blaster compacta requer uma célula de energia para funcionar. Depois de 6 disparos, a célula de energia deve ser substituída. Uma blaster esportiva pode também ser conectada a uma pilha de energia, mas após 100 disparos a pilha de energia deve ser substituída.",
+      "pagina_do_verbete": 130
+    },
+    {
+      "id": "pistola_de_ion",
+      "nome": "Pistola de íon",
+      "pagina": 127,
+      "grupo": "Pistolas",
+      "tamanho": "Pequeno",
+      "custo": 250,
+      "dano": "3d6 íon",
+      "dano_atordoante": null,
+      "taxa_de_disparos": "S",
+      "peso": 1,
+      "tipo_de_dano": "Energia (íon)",
+      "restricao": [
+        "Licenciada"
+      ],
+      "categoria_de_alcance": "Pistolas",
+      "arma_de_area": false,
+      "arma_exata": false,
+      "arma_inexata": false,
+      "notas_da_tabela": [],
+      "pagina_verbete": 130,
+      "descricao": "Uma pistola de íon dispara uma corrente de energia que faz estragos em sistemas elétricos, fazendo-a efetiva contra dróides, veículos, dispositivos eletrônicos, e criaturas melhoradas ciberneticamente. Ele causa dano total contra estes alvos e tem uma chance de empurrá-lo para baixo no curso da condição (ver Dano por Íon, página 159). Criaturas sem cibernética sofrem metade do dano de um ataque bem sucedido e não sofrem outros efeitos debilitantes.\nUma pistola de íon requer uma pilha de energia para funcionar. Depois de 30 disparos, a pilha de energia deve ser substituída.",
+      "pagina_do_verbete": 130
+    },
+    {
+      "id": "pistola_lanca_lesma",
+      "nome": "Pistola lança-lesma",
+      "pagina": 127,
+      "grupo": "Pistolas",
+      "tamanho": "Pequeno",
+      "custo": 250,
+      "dano": "2d6",
+      "dano_atordoante": null,
+      "taxa_de_disparos": "S",
+      "peso": 1.4,
+      "tipo_de_dano": "Perfurante",
+      "restricao": [
+        "Licenciada"
+      ],
+      "categoria_de_alcance": "Pistolas",
+      "arma_de_area": false,
+      "arma_exata": false,
+      "arma_inexata": false,
+      "notas_da_tabela": [],
+      "pagina_verbete": 130,
+      "descricao": "Uma pistola lança-lesmas dispara balas de metal – chamadas \"lesmas\" – ao invés de raios de energia.\nLança-lesmas são na maior parte encontrados em mundos periféricos atrasados onde as blasters não estão prontamente disponíveis. Elas não precisam de pilhas de energia; ao invés disso, elas empregam pentes que guardam 10 lesmas cada. Os pentes custam 20 créditos e pesam 0,1 kg.",
+      "pagina_do_verbete": 130
+    },
+    {
+      "id": "pistola_blaster_pesada",
+      "nome": "Pistola blaster pesada",
+      "pagina": 127,
+      "grupo": "Pistolas",
+      "tamanho": "Médio",
+      "custo": 750,
+      "dano": "3d8",
+      "dano_atordoante": "Sim (2d8)",
+      "taxa_de_disparos": "S",
+      "peso": 1.3,
+      "tipo_de_dano": "Energia",
+      "restricao": [
+        "Militar"
+      ],
+      "categoria_de_alcance": "Pistolas",
+      "arma_de_area": false,
+      "arma_exata": false,
+      "arma_inexata": true,
+      "notas_da_tabela": [
+        "5 Arma inexata: Esta arma não pode disparar em alvos à longo alcance."
+      ],
+      "pagina_verbete": 130,
+      "duvidas": [
+        "Tabela 8-4 (pág. 126) imprime o tamanho 'Pequeno' antes desta linha (provável erro de OCR); a pág. 120 diz explicitamente que a pistola blaster pesada é uma arma Média, então foi registrado 'Médio'."
+      ],
+      "descricao": "As pistolas blaster pesadas foram inventadas para prover o tipo de poder de fogo que alguém espera de um rifle blaster, mas em uma arma compacta e fácil de carregar. A arma produz um \"soco\" adicional por absorver mais pesadamente da sua pilha de energia, reduzindo o número de tiros que a pilha de energia pode produzir (comparado a uma pistola blaster comum). Han Solo usa uma pistola blaster pesada, a DL-44 BlasTech.\nUma pistola blaster pesada requer uma pilha de energia para funcionar. Depois de 50 disparos, a pilha de energia deve ser substituída.",
+      "pagina_do_verbete": 130
+    },
+    {
+      "id": "carabina_blaster",
+      "nome": "Carabina blaster",
+      "pagina": 128,
+      "grupo": "Rifles",
+      "tamanho": "Médio",
+      "custo": 900,
+      "dano": "3d8",
+      "dano_atordoante": "Sim (2d8)",
+      "taxa_de_disparos": "S, A",
+      "peso": 2.2,
+      "tipo_de_dano": "Energia",
+      "restricao": [
+        "Restrita"
+      ],
+      "categoria_de_alcance": "Rifles",
+      "arma_de_area": false,
+      "arma_exata": false,
+      "arma_inexata": true,
+      "notas_da_tabela": [
+        "5 Arma inexata: Esta arma não pode disparar em alvos à longo alcance."
+      ],
+      "pagina_verbete": 125,
+      "grupo_no_verbete": "Rifle Blaster (ver texto)",
+      "custo_sem_coronha_retratil": 850,
+      "descricao": "Este pequeno rifle blaster tem um cano curto e um cabo para duas mãos, fazendo-a parecer mais como uma pistola longa do que com um rifle. Algumas carabinas blaster, como a E-5 usada por dróides de batalha B1, possuem uma coronha retrátil. Uma carabina blaster sem uma coronha retrátil custa 850 créditos (ao invés de 900 créditos). Por causa do seu design compacto, uma carabina blaster pode sempre ser usada para fazer um ataque de oportunidade mesmo se a sua coronha não estiver dobrada.\nUma carabina blaster requer uma pilha de energia para funcionar. Depois de 50 disparos, a pilha de energia deve ser substituída.",
+      "pagina_do_verbete": 126
+    },
+    {
+      "id": "rifle_blaster",
+      "nome": "Rifle blaster",
+      "pagina": 128,
+      "grupo": "Rifles",
+      "tamanho": "Médio",
+      "custo": 1000,
+      "dano": "3d8",
+      "dano_atordoante": "Sim (2d8)",
+      "taxa_de_disparos": "S, A",
+      "peso": 4.5,
+      "tipo_de_dano": "Energia",
+      "restricao": [
+        "Restrita"
+      ],
+      "categoria_de_alcance": "Rifles",
+      "arma_de_area": false,
+      "arma_exata": false,
+      "arma_inexata": false,
+      "notas_da_tabela": [],
+      "pagina_verbete": 130,
+      "grupo_no_verbete": "Rifle (ver texto)",
+      "custo_sem_coronha_retratil": 900,
+      "descricao": "O rifle blaster básico é o modelo padrão para os soldados pela galáxia. Alguns rifles blaster, como o E-11 BlasTech (ou seu \"clone\", o Stormtrooper One Sorosuub), possuem uma coronha retrátil. Um rifle blaster sem uma coronha retrátil custa 900 créditos (ao invés de 1.000 créditos).\nUm rifle blaster requer uma pilha de energia para funcionar. Depois de 50 disparos, a pilha de energia deve ser substituída.",
+      "pagina_do_verbete": 130
+    },
+    {
+      "id": "rifle_blaster_esportivo",
+      "nome": "Rifle blaster esportivo",
+      "pagina": 128,
+      "grupo": "Rifles",
+      "tamanho": "Médio",
+      "custo": 800,
+      "dano": "3d6",
+      "dano_atordoante": "Sim (2d6)",
+      "taxa_de_disparos": "S",
+      "peso": 4,
+      "tipo_de_dano": "Energia",
+      "restricao": [
+        "Licenciada"
+      ],
+      "categoria_de_alcance": "Rifles",
+      "arma_de_area": false,
+      "arma_exata": true,
+      "arma_inexata": false,
+      "notas_da_tabela": [
+        "4 Arma exata: Esta arma não sofre penalidades quando disparar em alvos à curto alcance."
+      ],
+      "pagina_verbete": 130,
+      "descricao": "Os rifles blaster esportivos são populares entre tanto entre a elite galáctica quanto entre os \"marginais\" que vivem em colônias isoladas. Rifles blaster esportivos são legais em muitos sistemas, e permissões especiais devem ser obtidas para portá-los em muitos mundos Centrais. Luke Skywalker mantinha um rifle blaster esportivo em seu landspeeder em Tatooine.\nRifles blaster esportivos freqüentemente possuem uma mira telescópica instalada neles (ver página 140), mas a mira telescópica não está incluída no custo listado na Tabela 8-4: Armas de Ataque à Distância.\nUm rifle blaster esportivo requer uma pilha de energia para funcionar. Depois de 100 disparos, a pilha de energia deve ser substituída.",
+      "pagina_do_verbete": 130
+    },
+    {
+      "id": "rifle_de_ion",
+      "nome": "Rifle de íon",
+      "pagina": 128,
+      "grupo": "Rifles",
+      "tamanho": "Médio",
+      "custo": 800,
+      "dano": "3d8 íon",
+      "dano_atordoante": null,
+      "taxa_de_disparos": "S",
+      "peso": 3.1,
+      "tipo_de_dano": "Energia (íon)",
+      "restricao": [
+        "Restrita"
+      ],
+      "categoria_de_alcance": "Rifles",
+      "arma_de_area": false,
+      "arma_exata": false,
+      "arma_inexata": false,
+      "notas_da_tabela": [],
+      "pagina_verbete": 131,
+      "descricao": "Um rifle de íon é simplesmente uma versão maior da pistola de íon (ver acima). Um rifle de íon requer uma pilha de energia para funcionar. Depois de 20 disparos, a pilha de energia deve ser substituída.",
+      "pagina_do_verbete": 131
+    },
+    {
+      "id": "rifle_lanca_lesma",
+      "nome": "Rifle lança-lesma",
+      "pagina": 128,
+      "grupo": "Rifles",
+      "tamanho": "Médio",
+      "custo": 300,
+      "dano": "2d8",
+      "dano_atordoante": null,
+      "taxa_de_disparos": "S, A",
+      "peso": 4,
+      "tipo_de_dano": "Perfurante",
+      "restricao": [
+        "Restrita"
+      ],
+      "categoria_de_alcance": "Rifles",
+      "arma_de_area": false,
+      "arma_exata": false,
+      "arma_inexata": false,
+      "notas_da_tabela": [],
+      "pagina_verbete": 131,
+      "descricao": "Um rifle lança-lesma é o primo maior da pistola lança-lesmas. Ela não precisa de uma pilha de energia; ao invés disso, ela usa pentes, e cada pente guarda 10 lesmas. Os pentes custam 40 créditos e pesam 0,2 kg.",
+      "pagina_do_verbete": 131
+    },
+    {
+      "id": "blaster_repetidora_leve",
+      "nome": "Blaster repetidora leve",
+      "pagina": 128,
+      "grupo": "Rifles",
+      "tamanho": "Grande",
+      "custo": 1200,
+      "dano": "3d8",
+      "dano_atordoante": null,
+      "taxa_de_disparos": "A",
+      "peso": 6,
+      "tipo_de_dano": "Energia",
+      "restricao": [
+        "Militar"
+      ],
+      "categoria_de_alcance": "Rifles",
+      "arma_de_area": false,
+      "arma_exata": false,
+      "arma_inexata": false,
+      "notas_da_tabela": [],
+      "pagina_verbete": 126,
+      "descricao": "A blaster repetidora leve é a maior arma do gênero rifle utilizada pelos militares. Ela é uma arma que só funciona no modo automático.\nUma blaster repetidora leve requer uma pilha de energia para funcionar. Depois de 30 disparos, a pilha de energia deve ser substituído. Esta arma pode ser conectada a um gerador de energia para uso prolongado.",
+      "pagina_do_verbete": 126
+    },
+    {
+      "id": "rifle_blaster_pesado",
+      "nome": "Rifle blaster pesado",
+      "pagina": 128,
+      "grupo": "Rifles",
+      "tamanho": "Grande",
+      "custo": 2000,
+      "dano": "3d10",
+      "dano_atordoante": "Sim (2d10)",
+      "taxa_de_disparos": "S, A",
+      "peso": 6,
+      "tipo_de_dano": "Energia",
+      "restricao": [
+        "Militar"
+      ],
+      "categoria_de_alcance": "Rifles",
+      "arma_de_area": false,
+      "arma_exata": false,
+      "arma_inexata": true,
+      "notas_da_tabela": [
+        "5 Arma inexata: Esta arma não pode disparar em alvos à longo alcance."
+      ],
+      "pagina_verbete": 131,
+      "descricao": "O rifle blaster pesado é uma versão maior e mais poderosa do rifle blaster (ver acima) freqüentemente utilizado por soldados clone, stormtroopers, e outras tropas durante batalhas em terreno aberto. Por causa do seu tamanho, ela não é ideal para combates corpo a corpo (ou lugares apertados).\nUm rifle blaster pesado requer uma pilha de energia para funcionar. Depois de 30 disparos, a pilha de energia deve ser substituída.",
+      "pagina_do_verbete": 131
+    },
+    {
+      "id": "detonador_termal",
+      "nome": "Detonador termal",
+      "pagina": 128,
+      "grupo": "Armas Simples",
+      "tamanho": "Miúdo",
+      "custo": 2000,
+      "dano": "8d6",
+      "dano_atordoante": null,
+      "taxa_de_disparos": "S",
+      "peso": 1,
+      "tipo_de_dano": "Energia",
+      "restricao": [
+        "Ilegal"
+      ],
+      "categoria_de_alcance": "Armas de arremesso",
+      "arma_de_area": true,
+      "arma_exata": false,
+      "arma_inexata": true,
+      "notas_da_tabela": [
+        "1 arma de ataque de área (ver Ataques de Área, página 155).",
+        "5 Arma inexata: Esta arma não pode disparar em alvos à longo alcance."
+      ],
+      "pagina_verbete": 127,
+      "descricao": "O detonador termal é uma esfera do tamanho do punho e que contém barádio, um poderoso explosivo. Fora da lei através do espaço conhecido exceto para profissionais de demolição altamente regulados, o detonador termal produz um reação de fusão que gera um campo de calor e de energia explosiva abrasadora que se expande rapidamente. Disfarçada como uma caçadora de recompensa, a Princesa Leia ameaçou Jabba com um detonador termal no início do Episódio VI: O Retorno do Jedi.\nO timer do detonador termal pode ser configurado para 6 segundos (1 rodada) até uma demora de 18 segundos (3 rodadas), e ele faz uma contagem regressiva até ele explodir ou for reconfigurado para sua posição segura.\nQuando você fizer um ataque de área com um detonador termal, você faz uma única rolagem de ataque e compara o resultado com a Defesa de Reflexo de cada alvo no raio de 4 quadrados da explosão da granada. Criaturas atingidas sofrem dano total, e criaturas erradas sofrem metade do dano. Um alvo com a aptidão Evasão (ver página 50) sofre metade do dano de um ataque bem sucedido e não sofre dano se o ataque falhar contra sua Defesa de Reflexo.",
+      "pagina_do_verbete": 127
+    },
+    {
+      "id": "esfera_de_energia",
+      "nome": "Esfera de energia",
+      "pagina": 128,
+      "grupo": "Armas Simples",
+      "tamanho": "Miúdo",
+      "custo": 20,
+      "dano": "2d8",
+      "dano_atordoante": null,
+      "taxa_de_disparos": "S",
+      "peso": 0.25,
+      "tipo_de_dano": "Energia",
+      "restricao": [
+        "Licenciada",
+        "Rara"
+      ],
+      "categoria_de_alcance": "Variável (ver nota 3)",
+      "arma_de_area": false,
+      "arma_exata": false,
+      "arma_inexata": false,
+      "notas_da_tabela": [
+        "3 Para propósitos de alcance, trate como uma arma de arremesso se for arremessada pela mão, uma arma simples se lançada por um atlatl, ou um arma exata se lançada por uma cesta."
+      ],
+      "pagina_verbete": null,
+      "duvidas": [
+        "Disponibilidade 'Licenciada, Rara' veio da coluna Disponibilidade da pág. 127; a ordem das cinco linhas de Armas Simples miúdas nessa coluna (Ilegal; Licenciada, Rara; Restrita; Militar; Restrita) está atribuída por posição, pois a tabela saiu desalinhada do OCR.",
+        "O livro não traz verbete próprio para a esfera de energia."
+      ],
+      "descricao": null,
+      "pagina_do_verbete": null
+    },
+    {
+      "id": "granada_de_atordoamento",
+      "nome": "Granada de atordoamento",
+      "pagina": 128,
+      "grupo": "Armas Simples",
+      "tamanho": "Miúdo",
+      "custo": 250,
+      "dano": null,
+      "dano_atordoante": "Somente (4d6)",
+      "taxa_de_disparos": "S",
+      "peso": 0.5,
+      "tipo_de_dano": "Energia",
+      "restricao": [
+        "Restrita"
+      ],
+      "categoria_de_alcance": "Armas de arremesso",
+      "arma_de_area": true,
+      "arma_exata": false,
+      "arma_inexata": false,
+      "notas_da_tabela": [
+        "1 arma de ataque de área (ver Ataques de Área, página 155)."
+      ],
+      "pagina_verbete": 128,
+      "descricao": "Quando o objetivo de uma missão é deter ao invés de matar, unidades mercenárias, pessoal militar, e agentes aplicadores da lei locais usem granadas de atordoamento. A granada de atordoamento padrão libera uma energia de concussão que nocauteia criaturas dentro do seu raio de explosão de 2 quadrados. Ela é desenhada para explodir ao contato depois de ser arremessada, efetivamente causando dano no mesmo turno em que ela foi lançada.\nQuando você fizer um ataque de área com uma granada de atordoamento, você faz uma única rolagem de ataque e compara o resultado da Defesa de Reflexo de cada alvo no raio de explosão da granada. As criaturas que você acertar sofrem dano por atordoamento total, e as criaturas que você errar sofrem metade do dano por atordoamento. Além disso, o dano por atordoamento tem uma chance de empurrar estes alvos para baixo do curso da condição (ver Atordoando página 162). Um alvo com a aptidão Evasão (ver página 50) sofre metade do dano por atordoamento de um ataque bem sucedido e não sofrem dano por atordoamento se o ataque falhar.\nDróides, veículos, e objetos são imunes a dano por atordoamento.",
+      "pagina_do_verbete": 128
+    },
+    {
+      "id": "granada_de_fragmento",
+      "nome": "Granada de fragmento",
+      "pagina": 128,
+      "grupo": "Armas Simples",
+      "tamanho": "Miúdo",
+      "custo": 200,
+      "dano": "4d6",
+      "dano_atordoante": null,
+      "taxa_de_disparos": "S",
+      "peso": 0.5,
+      "tipo_de_dano": "Cortante",
+      "restricao": [
+        "Militar"
+      ],
+      "categoria_de_alcance": "Armas de arremesso",
+      "arma_de_area": true,
+      "arma_exata": false,
+      "arma_inexata": false,
+      "notas_da_tabela": [
+        "1 arma de ataque de área (ver Ataques de Área, página 155)."
+      ],
+      "pagina_verbete": 129,
+      "descricao": "A granada de fragmentação libera pedaços afiados de metal com uma força explosiva, cortando qualquer um dentro de um raio de explosão de 2 quadrados. Ela é desenhada para explodir ao contato depois de ser arremessada, causando dano no mesmo turno em que ela foi lançada.\nQuando você fizer um ataque de área com uma granada de fragmento, você faz uma única rolagem de ataque e compara o resultado da Defesa de Reflexo de cada alvo no raio de explosão da granada. As criaturas que você acertar sofrem dano total, e as criaturas que você errar sofrem metade do dano. Um alvo com a aptidão Evasão (ver página 50) sofre metade do dano de um ataque bem sucedido e não sofrem dano se o ataque falhar.",
+      "pagina_do_verbete": 129
+    },
+    {
+      "id": "granada_de_ion",
+      "nome": "Granada de íon",
+      "pagina": 128,
+      "grupo": "Armas Simples",
+      "tamanho": "Miúdo",
+      "custo": 250,
+      "dano": "4d6 íon",
+      "dano_atordoante": null,
+      "taxa_de_disparos": "S",
+      "peso": 0.5,
+      "tipo_de_dano": "Energia (íon)",
+      "restricao": [
+        "Restrita"
+      ],
+      "categoria_de_alcance": "Armas de arremesso",
+      "arma_de_area": true,
+      "arma_exata": false,
+      "arma_inexata": false,
+      "notas_da_tabela": [
+        "1 arma de ataque de área (ver Ataques de Área, página 155)."
+      ],
+      "pagina_verbete": 129,
+      "descricao": "Quando o objetivo de uma missão é capturar dróides ou veículos, unidades mercenárias, pessoal militar, e agentes aplicadores da lei locais use granadas de íon. A granada de íon padrão libera um breve pulso eletrostático que desativa dróides, dispositivos eletrônicos, e velículos dentro do seu raio de explosão de 2 quadrados. Ela é desenhada para explodir ao contato depois de ser arremessada, efetivamente causando dano no mesmo turno em que ela foi lançada.\nQuando você fizer um ataque de área com uma granada de íon, você faz uma única rolagem de ataque e compara o resultado da Defesa de Reflexo de cada alvo no raio de explosão da granada. Dróides, veículos, dispositivos eletrônicos e as criaturas melhoradas ciberneticamente que você acertar sofrem dano total, e as criaturas que você errar sofrem metade do dano. Além disso, o dano por íon tem uma chance de empurrar estes alvos para baixo do curso da condição (ver Dano por Íon página 159). Criaturas sem cibernética sofrem metade do dano em um acerto e não Um alvo com a aptidão Evasão (ver página 50) sofre metade do dano por íon de um ataque bem sucedido e não sofrem dano por íon se o ataque falhar. E eles não sofrem outros efeitos debilitantes. Um alvo com a aptidão Evasão (ver página 50) sofre metade do dano por íon de um ataque bem sucedido e não sofre dano por íon se o ataque falhar.",
+      "pagina_do_verbete": 129
+    },
+    {
+      "id": "funda",
+      "nome": "Funda",
+      "pagina": 128,
+      "grupo": "Armas Simples",
+      "tamanho": "Pequeno",
+      "custo": 35,
+      "dano": "1d4",
+      "dano_atordoante": null,
+      "taxa_de_disparos": "S",
+      "peso": 0.3,
+      "tipo_de_dano": "Concussão",
+      "restricao": null,
+      "categoria_de_alcance": "Armas simples",
+      "arma_de_area": false,
+      "arma_exata": false,
+      "arma_inexata": false,
+      "notas_da_tabela": [],
+      "pagina_verbete": 128,
+      "descricao": "Uma arma primitiva, a funda lança balas ou pedras. O modificador de Vigor do usuário se aplica ao dano causado com uma funda.",
+      "pagina_do_verbete": 128
+    },
+    {
+      "id": "arco",
+      "nome": "Arco",
+      "pagina": 128,
+      "grupo": "Armas Simples",
+      "tamanho": "Médio",
+      "custo": 300,
+      "dano": "1d6",
+      "dano_atordoante": null,
+      "taxa_de_disparos": "S",
+      "peso": 1.4,
+      "tipo_de_dano": "Perfurante",
+      "restricao": null,
+      "categoria_de_alcance": "Armas simples",
+      "arma_de_area": false,
+      "arma_exata": false,
+      "arma_inexata": false,
+      "notas_da_tabela": [],
+      "pagina_verbete": 125,
+      "descricao": "O arco é uma arma típica de caçador em muitos mundos de baixa tecnologia, mas também é usada para esportes em planetas de alta tecnologia. Um arco e suas flechas primitivas são feitas de madeira e melhoradas com metal ou pedra, enquanto versões avançadas tendem a ser feitas de materiais leves e resistentes.\nO modificador de Vigor do usuário se aplica ao dano causado com um arco um arco somente contém uma única flecha de cada vez, mas pode ser recarregadas como uma ação livre. Uma aljava de 10 flechas custa 20 créditos e pesa 0.8 kg.",
+      "pagina_do_verbete": 125
+    },
+    {
+      "id": "rede",
+      "nome": "Rede",
+      "pagina": 128,
+      "grupo": "Armas Simples",
+      "tamanho": "Grande",
+      "custo": 25,
+      "dano": null,
+      "dano_atordoante": null,
+      "taxa_de_disparos": "S",
+      "peso": 4.5,
+      "tipo_de_dano": null,
+      "restricao": null,
+      "categoria_de_alcance": null,
+      "arma_de_area": false,
+      "arma_exata": false,
+      "arma_inexata": true,
+      "notas_da_tabela": [
+        "5 Arma inexata: Esta arma não pode disparar em alvos à longo alcance."
+      ],
+      "pagina_verbete": 130,
+      "descricao": "Redes são usadas para caça e pescaria em culturas primitivas e para controle de multidão em culturas mais avançadas.\nUma rede permite que você inicie a manobra apanhar (ver página 152) ou agarrar (ver página 153) contra um personagem dentro do alcance. Um personagem apanhado ou agarrado pode tentar escapar da rede (requerendo um teste de Acrobacia CD 15) ou atravessá-la (requerendo um teste de Vigor CD 20). Você pode usar o talento Imobilizar e Banda com um uma rede, mas você não pode usar os talentos Esmagar e Lançar.",
+      "pagina_do_verbete": 130
+    }
+  ],
+  "explosivos": [
+    {
+      "id": "carga_explosiva",
+      "nome": "Carga explosiva",
+      "pagina": 132,
+      "custo": 1500,
+      "dano": "10d6*",
+      "tipo_de_dano": "Energia",
+      "peso": 0.5,
+      "tamanho": "Diminuto",
+      "restricao": [
+        "Restrita"
+      ],
+      "notas_da_tabela": [
+        "* A explosão danifica tudo dentro de um raio de explosão de 1 quadrado."
+      ],
+      "raio_de_explosao_quadrados": 1,
+      "descricao": "Cargas explosivas são altamente restritas, normalmente disponíveis apenas a militares ou especialistas na manutenção da lei ou para unidades especializadas em construção. Han Solo e seu time de ataque usaram cargas explosivas para desativar o gerador de escudo em Endor no Episódio IV: O Retorno do Jedi.\nUma carga explosiva causa um bocado de energia destrutiva em um ponto específico, tornando-a perfeita para demolir estruturas ou afastar o entulho. Ela causa um dano desprezível além do seu raio de explosão de 1 quadrado. É claro, o dano colateral e explosões subseqüentes normalmente acompanham o uso de uma carga explosiva."
+    },
+    {
+      "id": "detonita",
+      "nome": "Detonita",
+      "pagina": 132,
+      "custo": 500,
+      "dano": "5d6*",
+      "tipo_de_dano": "Energia",
+      "peso": 0.1,
+      "tamanho": "Minúsculo",
+      "restricao": [
+        "Restrita"
+      ],
+      "notas_da_tabela": [
+        "* A explosão danifica tudo dentro de um raio de explosão de 1 quadrado."
+      ],
+      "raio_de_explosao_quadrados": 1,
+      "descricao": "A detonita é um explosivo de contato que vem em pequenos blocos parecidos com argila. Ela pode ser moldada em volta de um alvo e encher pequenas rachaduras. A detonita é muito estável em sua forma normal e requer um timer para ser deflagrada."
+    },
+    {
+      "id": "timer",
+      "nome": "Timer",
+      "pagina": 132,
+      "custo": 250,
+      "dano": null,
+      "tipo_de_dano": null,
+      "peso": 0.1,
+      "tamanho": "Minúsculo",
+      "restricao": [
+        "Licenciada"
+      ],
+      "notas_da_tabela": [],
+      "descricao": null
+    }
+  ],
+  "armaduras": [
+    {
+      "id": "capacete_e_traje_blast",
+      "nome": "Capacete e traje blast",
+      "pagina": 133,
+      "tipo": "leve",
+      "penalidade_nas_pericias": -2,
+      "custo": 500,
+      "bonus_de_armadura_em_reflexo": 2,
+      "bonus_de_equipamento_em_fortitude": null,
+      "bonus_maximo_de_destreza": 5,
+      "velocidade_6_quadrados": null,
+      "velocidade_4_quadrados": null,
+      "peso": 3,
+      "restricao": null,
+      "descricao": "Esta armadura consiste de um capacete leve e um conjunto de roupas que, quando vestidas juntas, concedem proteção limitada contra ataques.",
+      "pagina_do_verbete": 134,
+      "velocidade_nota": null
+    },
+    {
+      "id": "traje_de_voo_acolchoado",
+      "nome": "Traje de vôo acolchoado",
+      "pagina": 133,
+      "tipo": "leve",
+      "penalidade_nas_pericias": -2,
+      "custo": 2000,
+      "bonus_de_armadura_em_reflexo": 3,
+      "bonus_de_equipamento_em_fortitude": 1,
+      "bonus_maximo_de_destreza": 4,
+      "velocidade_6_quadrados": null,
+      "velocidade_4_quadrados": null,
+      "peso": 5,
+      "restricao": null,
+      "descricao": "Preferido pelos pilotos de caças estelares por toda a galáxia, o traje de vôo acolchoado protege contra descompressão, força-g, e ambientes perigosos. Ele concede proteção limitada contra ataques também. Um traje de vôo acolchoado vem com um capacete e luvas condizentes que lacram o usuário e providenciam até 10 horas de suporte a vida, permitindo que ele sobreviva no vácuo do espaço ou qualquer outro ambiente hostil.",
+      "pagina_do_verbete": 134,
+      "velocidade_nota": null
+    },
+    {
+      "id": "macacao_de_combate",
+      "nome": "Macacão de combate",
+      "pagina": 133,
+      "tipo": "leve",
+      "penalidade_nas_pericias": -2,
+      "custo": 1500,
+      "bonus_de_armadura_em_reflexo": 4,
+      "bonus_de_equipamento_em_fortitude": null,
+      "bonus_maximo_de_destreza": 4,
+      "velocidade_6_quadrados": null,
+      "velocidade_4_quadrados": null,
+      "peso": 8,
+      "restricao": [
+        "Licenciada"
+      ],
+      "descricao": "Este macacão pesadamente acolchoado é desenhado para prover proteção limitada contra ferimentos físicos e por energia sem restringir demais o movimento do usuário.",
+      "pagina_do_verbete": 134,
+      "velocidade_nota": null
+    },
+    {
+      "id": "traje_de_voo_blindado",
+      "nome": "Traje de vôo blindado",
+      "pagina": 133,
+      "tipo": "leve",
+      "penalidade_nas_pericias": -2,
+      "custo": 4000,
+      "bonus_de_armadura_em_reflexo": 5,
+      "bonus_de_equipamento_em_fortitude": 2,
+      "bonus_maximo_de_destreza": 3,
+      "velocidade_6_quadrados": null,
+      "velocidade_4_quadrados": null,
+      "peso": 10,
+      "restricao": [
+        "Licenciada"
+      ],
+      "descricao": "Um traje de vôo preparado para o combate que providencia proteção adicional contra o vácuo por períodos limitados, esta armadura possui vários modelos, incluindo o TX-3 Corelliano (preferido por várias gangues piratas) e o traje de vôo TIE Imperial (vestido pelos pilotos de caças TIE através do Império). Um traje de vôo blindado concede até 10 horas de suporte a vida, permitindo que ele sobreviva no vácuo do espaço ou qualquer outro ambiente hostil.",
+      "pagina_do_verbete": 134,
+      "velocidade_nota": null
+    },
+    {
+      "id": "casco_de_caranguejo_vonduun",
+      "nome": "Casco de caranguejo vonduun",
+      "pagina": 133,
+      "tipo": "leve",
+      "penalidade_nas_pericias": -2,
+      "custo": null,
+      "bonus_de_armadura_em_reflexo": 5,
+      "bonus_de_equipamento_em_fortitude": 5,
+      "bonus_maximo_de_destreza": 4,
+      "velocidade_6_quadrados": null,
+      "velocidade_4_quadrados": null,
+      "peso": 5,
+      "restricao": [
+        "Rara"
+      ],
+      "descricao": "Os guerreiros Yuuzhan Vong vestem esta \"armadura viva\" – obra da bioengenharia – em batalha. A armadura adere ao corpo do seu usuário como um parasita até o seu portador morrer ou decidir remove-la. Ela não é encontrada em lugar nenhum exceto nas mãos dos Yuuzhan Vong (ver página 285).",
+      "pagina_do_verbete": 134,
+      "velocidade_nota": null
+    },
+    {
+      "id": "armadura_de_stormtrooper",
+      "nome": "Armadura de stormtrooper",
+      "pagina": 133,
+      "tipo": "leve",
+      "penalidade_nas_pericias": -2,
+      "custo": 8000,
+      "bonus_de_armadura_em_reflexo": 6,
+      "bonus_de_equipamento_em_fortitude": 2,
+      "bonus_maximo_de_destreza": 3,
+      "velocidade_6_quadrados": null,
+      "velocidade_4_quadrados": null,
+      "peso": 10,
+      "restricao": [
+        "Militar",
+        "Rara"
+      ],
+      "descricao": "Vestida pelos soldados de elite do Império Galáctico, a armadura de stormtrooper possui uma variedade de modelos baseados na carapaça preta e branca padrão. Cheia de equipamentos eletrônicos que melhoram e auxiliam o stormtrooper no cumprimento dos seus deveres, ele inclui uma proteção ambiental rudimentar, um filtro sônico trifásico, e amplificação visual.\nVariantes desta armadura também existem, incluindo a armadura snowtrooper, armadura sandtrooper, e a armadura do soldado clone. Cada uma delas possui detalhes ligeiramente diferentes, mas todas elas incluem as características básicas comuns a todas as armaduras de stormtrooper. Embora não estejam disponíveis no mercado livre, estes trajes podem ocasionalmente se encontrados no mercado negro (ou algumas vezes muito mais difíceis de ser encontradas).\nA armadura de stormtrooper (incluindo todas as variantes) concede ao usuário que possui o talento Proficiência em Armadura (leve) um bônus de equipamento de +2 em testes de Percepção e visão na penumbra. A armadura de stormtrooper também inclui um comlink no capacete, permitindo, permitindo uma comunicação sem as mãos.\nUsar armadura de snowtrooper (18.000 créditos) te deixa imune aos efeitos do frio extremo (ver Temperaturas Extremas, página 254).\nUsar armadura de sandtrooper (18.000 créditos) te deixa imune aos efeitos do calor extremo (ver Temperaturas Extremas, página 254).",
+      "pagina_do_verbete": 133,
+      "variantes": [
+        {
+          "nome": "Armadura de snowtrooper",
+          "custo": 18000,
+          "efeito": "imune aos efeitos do frio extremo"
+        },
+        {
+          "nome": "Armadura de sandtrooper",
+          "custo": 18000,
+          "efeito": "imune aos efeitos do calor extremo"
+        }
+      ],
+      "velocidade_nota": null
+    },
+    {
+      "id": "armadura_cerimonial",
+      "nome": "Armadura cerimonial",
+      "pagina": 133,
+      "tipo": "média",
+      "penalidade_nas_pericias": -5,
+      "custo": 5000,
+      "bonus_de_armadura_em_reflexo": 7,
+      "bonus_de_equipamento_em_fortitude": null,
+      "bonus_maximo_de_destreza": 2,
+      "velocidade_6_quadrados": 4,
+      "velocidade_4_quadrados": 3,
+      "peso": 13,
+      "restricao": [
+        "Restrita"
+      ],
+      "descricao": "A armadura cerimonial é praticamente uma combinação de desenhos ornados. Os Guardas da República e os Guardas Reais do Império vestem diferentes estilos de armadura cerimonial. Um traje típico de armadura cerimonial consiste de um capacete, uma proteção resistente no peito, ombreiras, e articulações para as mãos e as pernas.",
+      "pagina_do_verbete": 133,
+      "velocidade_nota": "Armaduras médias e pesadas reduzem a velocidade a três quartos do normal (arredondado para baixo); colunas do livro para velocidade base de 6 e de 4 quadrados."
+    },
+    {
+      "id": "traje_de_forca_corelliano",
+      "nome": "Traje de força Corelliano",
+      "pagina": 133,
+      "tipo": "média",
+      "penalidade_nas_pericias": -5,
+      "custo": 10000,
+      "bonus_de_armadura_em_reflexo": 7,
+      "bonus_de_equipamento_em_fortitude": null,
+      "bonus_maximo_de_destreza": 3,
+      "velocidade_6_quadrados": 4,
+      "velocidade_4_quadrados": 3,
+      "peso": 20,
+      "restricao": [
+        "Restrita"
+      ],
+      "descricao": "Este traje de armadura corporal contém um exoesqueleto energizado e uma série de servomotores que aumentam a força física do usuário. Usado por soldados profissionais, mercenários, e caçadores de recompensa, o traje de força requer habilidade e treinamento para usá-lo.\nO traje de força Corelliano concede ao seu usuário um bônus de equipamento de +2 no Vigor, mas somente se o usuário possuir o talento Proficiência em Armadura (média).",
+      "pagina_do_verbete": 134,
+      "velocidade_nota": "Armaduras médias e pesadas reduzem a velocidade a três quartos do normal (arredondado para baixo); colunas do livro para velocidade base de 6 e de 4 quadrados."
+    },
+    {
+      "id": "armadura_de_batalha",
+      "nome": "Armadura de batalha",
+      "pagina": 133,
+      "tipo": "média",
+      "penalidade_nas_pericias": -5,
+      "custo": 7000,
+      "bonus_de_armadura_em_reflexo": 8,
+      "bonus_de_equipamento_em_fortitude": 2,
+      "bonus_maximo_de_destreza": 2,
+      "velocidade_6_quadrados": 4,
+      "velocidade_4_quadrados": 3,
+      "peso": 16,
+      "restricao": [
+        "Militar"
+      ],
+      "descricao": "A armadura de batalha combina metal protetor ou chapas compostas com um macacão acolchoado para formar uma camada de proteção. Enquanto a armadura de batalha inteira esta disponível para venda, muitos usuários reúnem equipamentos de várias fontes e a montam.",
+      "pagina_do_verbete": 133,
+      "velocidade_nota": "Armaduras médias e pesadas reduzem a velocidade a três quartos do normal (arredondado para baixo); colunas do livro para velocidade base de 6 e de 4 quadrados."
+    },
+    {
+      "id": "traje_espacial_encouracado",
+      "nome": "Traje espacial encouraçado",
+      "pagina": 133,
+      "tipo": "pesada",
+      "penalidade_nas_pericias": -10,
+      "custo": 12000,
+      "bonus_de_armadura_em_reflexo": 9,
+      "bonus_de_equipamento_em_fortitude": 3,
+      "bonus_maximo_de_destreza": 1,
+      "velocidade_6_quadrados": 4,
+      "velocidade_4_quadrados": 3,
+      "peso": 35,
+      "restricao": [
+        "Restrita"
+      ],
+      "descricao": "Esta volumosa proteção contém um sistema lacrado de suporte a vida que provê tudo que o usuário necessita para sobreviver por 24 horas no vácuo do espaço ou qualquer outro ambiente hostil.",
+      "notas_da_tabela": [
+        "1 Quando correr com uma armadura pesada, você pode se mover a até três vezes a sua velocidade (ao invés de quatro vezes)."
+      ],
+      "pagina_do_verbete": 134,
+      "velocidade_nota": "Armaduras médias e pesadas reduzem a velocidade a três quartos do normal (arredondado para baixo); colunas do livro para velocidade base de 6 e de 4 quadrados."
+    },
+    {
+      "id": "armadura_de_batalha_pesada",
+      "nome": "Armadura de batalha pesada",
+      "pagina": 133,
+      "tipo": "pesada",
+      "penalidade_nas_pericias": -10,
+      "custo": 15000,
+      "bonus_de_armadura_em_reflexo": 10,
+      "bonus_de_equipamento_em_fortitude": 4,
+      "bonus_maximo_de_destreza": 1,
+      "velocidade_6_quadrados": 4,
+      "velocidade_4_quadrados": 3,
+      "peso": 30,
+      "restricao": [
+        "Militar"
+      ],
+      "descricao": "Similar a armadura de batalha comum, a armadura de batalha pesada possui mais chapas que acolchoamento, incluindo várias peças moldadas para se encaixar ao usuário, como peitorais e armadura protegendo os braços e as pernas.",
+      "notas_da_tabela": [
+        "1 Quando correr com uma armadura pesada, você pode se mover a até três vezes a sua velocidade (ao invés de quatro vezes)."
+      ],
+      "pagina_do_verbete": 133,
+      "velocidade_nota": "Armaduras médias e pesadas reduzem a velocidade a três quartos do normal (arredondado para baixo); colunas do livro para velocidade base de 6 e de 4 quadrados."
+    }
+  ],
+  "equipamento": [
+    {
+      "id": "codificador_de_bolso",
+      "nome": "Codificador de bolso",
+      "categoria": "Dispositivos de comunicação",
+      "pagina": 136,
+      "custo": 400,
+      "peso": 0.5,
+      "restricao": null,
+      "descricao": "Este é um simples dispositivo adicional que pode ser conectado a qualquer dispositivo de comunicação normal, como o comlink e transmissores mais avançados. O codificador de bolso automaticamente codifica qualquer mensagem enviada para que ele possa ser lido somente por um dispositivo de comunicação equipado com um codificador de bolso. Qualquer um que interceptar a mensagem embaralhada deve fazer um teste de Usar Computador CD 30 para descriptografá-la.",
+      "pagina_do_verbete": 135
+    },
+    {
+      "id": "comlink_de_curta_distancia",
+      "nome": "Comlink de curta distância",
+      "categoria": "Dispositivos de comunicação",
+      "pagina": 136,
+      "custo": 25,
+      "peso": 0.1,
+      "restricao": null,
+      "descricao": "Um transmissor de comunicações pessoal, o comlink consiste de um receptor, um transmissor e uma fonte de energia. comlinks possuem uma larga variedade de formas e estilos.\ncomlinks de curta distância possuem um alcance de 50 quilômetros ou baixa órbita, e pode ser construído em capacetes e armadura; por exemplo, a armadura de stormtrooper inclui um capacete equipado com um comlink de curta distância.\ncomlinks de longa distância possuem um alcance de 200 quilômetros ou alta órbita, e ele requer um aparelho de comunicações do tamanho de uma mochila. Pelo dobro do custo, um comlink de longo alcance pode ser miniaturizado para uma unidade de pulso.\nCriptografar: Um comlink pode ter rotinas de criptografia (adicionando +10 a CD de todos os testes de Usar Computador feitos para interceptar sua transmissão) por 10 vezes o custo base.\nCapacidade de Vídeo: Um comlink pode ter capacidade de vídeo (imagens bi-dimensionais além do áudio) pelo dobro do custo base.\nCapacidade de Holo: Um comlink pode ter capacidade de holo (imagens tri-dimensionais além do áudio) por cinco vezes o custo base.",
+      "alcance": "50 quilômetros ou baixa órbita",
+      "modificadores_de_custo": {
+        "criptografar": "10 vezes o custo base (+10 na CD de Usar Computador para interceptar)",
+        "capacidade_de_video": "2 vezes o custo base",
+        "capacidade_de_holo": "5 vezes o custo base"
+      },
+      "pagina_do_verbete": 135
+    },
+    {
+      "id": "comlink_de_longa_distancia",
+      "nome": "Comlink de longa distância",
+      "categoria": "Dispositivos de comunicação",
+      "pagina": 136,
+      "custo": 250,
+      "peso": 1,
+      "restricao": null,
+      "descricao": "Um transmissor de comunicações pessoal, o comlink consiste de um receptor, um transmissor e uma fonte de energia. comlinks possuem uma larga variedade de formas e estilos.\ncomlinks de curta distância possuem um alcance de 50 quilômetros ou baixa órbita, e pode ser construído em capacetes e armadura; por exemplo, a armadura de stormtrooper inclui um capacete equipado com um comlink de curta distância.\ncomlinks de longa distância possuem um alcance de 200 quilômetros ou alta órbita, e ele requer um aparelho de comunicações do tamanho de uma mochila. Pelo dobro do custo, um comlink de longo alcance pode ser miniaturizado para uma unidade de pulso.\nCriptografar: Um comlink pode ter rotinas de criptografia (adicionando +10 a CD de todos os testes de Usar Computador feitos para interceptar sua transmissão) por 10 vezes o custo base.\nCapacidade de Vídeo: Um comlink pode ter capacidade de vídeo (imagens bi-dimensionais além do áudio) pelo dobro do custo base.\nCapacidade de Holo: Um comlink pode ter capacidade de holo (imagens tri-dimensionais além do áudio) por cinco vezes o custo base.",
+      "alcance": "200 quilômetros ou alta órbita",
+      "modificadores_de_custo": {
+        "miniaturizado_para_unidade_de_pulso": "2 vezes o custo",
+        "criptografar": "10 vezes o custo base (+10 na CD de Usar Computador para interceptar)",
+        "capacidade_de_video": "2 vezes o custo base",
+        "capacidade_de_holo": "5 vezes o custo base"
+      },
+      "pagina_do_verbete": 135
+    },
+    {
+      "id": "vox_box",
+      "nome": "Vox-box",
+      "categoria": "Dispositivos de comunicação",
+      "pagina": 136,
+      "custo": 200,
+      "peso": 0.1,
+      "restricao": null,
+      "descricao": "Uma vox-box é uma simples unidade de reprodução de áudio que compreende 12 frases pré-programadas em Básico (\"Sim.\" \"Não.\" \"Talvez.\" \"Saudações.\" \"Vá embora.\" \"Quanto é?\" \"Por favor leve-me a alguém com autoridade.\" \"Eu compreendo.\" \"Eu preciso de ajuda.\" \"Eu posso ajudar você.\" \"Não tenho intenção de ferir.\" \"Eu estou faminto.\"), cada um com o seu próprio botão. Estes dispositivos são úteis para raças que compreendem o básico, mas não podem falá-lo (como os Gamorreanos e os Wookiees). Dispositivos que falam estas frases em outras linguagens também existem.\nAlterar uma ou mais frases pré-programadas de uma vox-box requer um teste de Usar Computador CD 10.",
+      "pagina_do_verbete": 135
+    },
+    {
+      "id": "cartoes_de_dados_em_branco",
+      "nome": "Cartões de dados em branco (10)",
+      "categoria": "Computadores e dispositivos de armazenamento",
+      "pagina": 136,
+      "custo": 10,
+      "peso": 0.1,
+      "restricao": null,
+      "descricao": "Um cartão de dados é um dispositivo de armazenamento simples com Inteligência de 2. Ele serve unicamente como armazenamento externo para um computador, ele não possui interface direta para exibição, edição, ou inserção de dados.",
+      "inteligencia": 2,
+      "duvidas": [
+        "O custo (10) é por conjunto de 10 cartões. Custos/pesos desta seção atribuídos pela ordem sequencial dos valores impressos (a Tabela 8-8 saiu desalinhada no OCR e no layout)."
+      ],
+      "pagina_do_verbete": 135
+    },
+    {
+      "id": "chip_de_creditos",
+      "nome": "Chip de créditos",
+      "categoria": "Computadores e dispositivos de armazenamento",
+      "pagina": 136,
+      "custo": 100,
+      "peso": 0.1,
+      "restricao": null,
+      "descricao": "O chip de crédito é um pequeno cartão liso que representa um código de segurança e créditos em barras de memória algorítmicas. O chip pode guardar um número específico de créditos apropriados ao governo que o distribuiu, ou ele pode retirar os créditos de uma conta específica mantida pelo usuário. Os chips de crédito não somente permitem rápidas e fáceis transferências de fundos, mas também protegem os usuários de roubo.\nOs chips de crédito são dispositivos de armazenamento com uma Inteligência de 10 e Defesa de Vontade 15. Melhorar seu acesso a um chip de crédito é muito difícil por que o chip tem uma atitude inicial de hostil (ver página 75). Uma vez que ele for amistoso, você pode retirar créditos da conta com qual ele está ligado. Se você falhar por 5 ou mais em seu teste de Usar Computador para melhorar o acesso, o programa de segurança do chip de credito detecta a tentativa de intrusão e se autodestrói.\nModificar um chip de crédito para que os computadores do governo e dos bancos pensem que ele é retirado de uma conta diferente ou que ele possui um valor diferente guardado é quase impossível: Os computadores do banco central possuem Defesa de Vontade 30 e uma atitude inicial de hostil. (ver página 75); ainda pior, você não saberá se o seu teste foi bem sucedido até depois de você tentar usar o chip de credito modificado. Se você falhar, o computador do governo ou do banco ordena a ativação do programa de autodestruição do chip, arruinando-o. Se você falhar por 5 ou mais, o programa de autodestruição é ativado e o computador do governo ou do banco rastreia sua localização, despachando o pessoal de segurança para apreender você.",
+      "inteligencia": 10,
+      "defesa_de_vontade": 15,
+      "duvidas": [
+        "Custos/pesos desta seção atribuídos pela ordem sequencial dos valores impressos (a Tabela 8-8 saiu desalinhada no OCR e no layout). Computadores: cartões 10, chip 100, cilindro 500, portátil 5.000, datapad 1.000, datapad básico 100, holoprojetor 1.000 (o datapad básico a 100 créditos é confirmado pelo texto)."
+      ],
+      "pagina_do_verbete": 135
+    },
+    {
+      "id": "cilindro_de_codigos",
+      "nome": "Cilindro de códigos",
+      "categoria": "Computadores e dispositivos de armazenamento",
+      "pagina": 136,
+      "custo": 500,
+      "peso": 0.1,
+      "restricao": null,
+      "descricao": "Um dispositivo de segurança codificado compacto distribuído a muitos militares, políticos, ou oficiais, um cilindro de códigos acessa os dados de computadores através do conector de ligação de um dróide ou providencia entrada em instalações restritas. Cada cilindro representa os dados de autorização de segurança pessoal do usuário. Pessoal de alta patente pode carregar mais de um cilindro, cada um deles com diferentes códigos de acesso criptografados dentro deles. Cidadãos da República, oficiais do Império, e pessoal da Nova Republica os utiliza para facilitar as medidas de segurança.\nCilindros de código são dispositivos de armazenamento com Inteligência de 10 e Defesa de Vontade de 15. Melhorar seu acesso a um cilindro de códigos é difícil por que o cilindro tem uma atitude inicial hostil (ver página 75). Se o seu teste de Usar Computador falhar por 5 ou mais, o programa de autodestruição do cilindro é ativado e arruína o cilindro de códigos.",
+      "inteligencia": 10,
+      "defesa_de_vontade": 15,
+      "duvidas": [
+        "Custo por ordem sequencial (ver chip de créditos)."
+      ],
+      "pagina_do_verbete": 135
+    },
+    {
+      "id": "computador_portatil",
+      "nome": "Computador portátil",
+      "categoria": "Computadores e dispositivos de armazenamento",
+      "pagina": 136,
+      "custo": 5000,
+      "peso": 2,
+      "restricao": null,
+      "descricao": "Compacto e leve o bastante para ser carregado em uma pasta de documentos ou mochila, mas poderoso o bastante para rodar programas razoavelmente complexos, computadores portáteis são a tecnologia de informação da escolha de qualquer um que precise de acesso a uma porção de dados enquanto estiverem fora. Como tal, eles são particularmente populares para executivos de negócios viajantes, comandantes militares em campo, e invasores de sistemas.\nUm computador portátil tem Inteligência 14.",
+      "inteligencia": 14,
+      "duvidas": [
+        "Custo por ordem sequencial (ver chip de créditos)."
+      ],
+      "pagina_do_verbete": 137
+    },
+    {
+      "id": "datapad",
+      "nome": "Datapad",
+      "categoria": "Computadores e dispositivos de armazenamento",
+      "pagina": 136,
+      "custo": 1000,
+      "peso": 0.5,
+      "restricao": null,
+      "descricao": "Estes computadores pessoais do tamanho da mão servem como cadernos, agendas, calculadoras e rascunhos. Além de realizar funções básicas de computação, datapads podem interagir com redes de computadores maiores diretamente ou via comlink.\nUm datapad é um computador com Inteligência 12. Datapads mais simples também existem (Inteligência 10, 100 créditos), mas eles são na verdade apenas dispositivos de armazenamento com capacidade de exibição, inserção, e edição; eles não possuem habilidade de rodar programas.",
+      "inteligencia": 12,
+      "duvidas": [
+        "Custo por ordem sequencial (ver chip de créditos)."
+      ],
+      "pagina_do_verbete": 137
+    },
+    {
+      "id": "datapad_basico",
+      "nome": "Datapad básico",
+      "categoria": "Computadores e dispositivos de armazenamento",
+      "pagina": 136,
+      "custo": 100,
+      "peso": 0.3,
+      "restricao": null,
+      "descricao": "Estes computadores pessoais do tamanho da mão servem como cadernos, agendas, calculadoras e rascunhos. Além de realizar funções básicas de computação, datapads podem interagir com redes de computadores maiores diretamente ou via comlink.\nUm datapad é um computador com Inteligência 12. Datapads mais simples também existem (Inteligência 10, 100 créditos), mas eles são na verdade apenas dispositivos de armazenamento com capacidade de exibição, inserção, e edição; eles não possuem habilidade de rodar programas.",
+      "inteligencia": 10,
+      "subitem_de": "datapad",
+      "pagina_do_verbete": 137
+    },
+    {
+      "id": "holoprojetor_pessoal",
+      "nome": "Holoprojetor pessoal",
+      "categoria": "Computadores e dispositivos de armazenamento",
+      "pagina": 136,
+      "custo": 1000,
+      "peso": 0.5,
+      "restricao": null,
+      "descricao": "Um transmissor de hologramas pessoal do tamanho da mão pode ser usado para ver imagens em três dimensões em tempo real ou gravadas ou para passar informações através de uma conexão com um comlink. Este dispositivo de armazenamento possui Inteligência 2 e memória suficiente para armazenar 1 hora de gravação de holo ou 1.000 imagens holo.",
+      "inteligencia": 2,
+      "duvidas": [
+        "Custo por ordem sequencial (ver chip de créditos)."
+      ],
+      "pagina_do_verbete": 137
+    },
+    {
+      "id": "bastao_brilhante",
+      "nome": "Bastão brilhante",
+      "categoria": "Dispositivos de detecção e vigilância",
+      "pagina": 136,
+      "custo": 10,
+      "peso": 1,
+      "restricao": null,
+      "descricao": "Um bastão brilhante é um dispositivo de iluminação portátil que projeta um feixe de luz por até 6 quadrados.",
+      "pagina_do_verbete": 137
+    },
+    {
+      "id": "eletrobinoculos",
+      "nome": "Eletrobinóculos",
+      "categoria": "Dispositivos de detecção e vigilância",
+      "pagina": 136,
+      "custo": 1000,
+      "peso": 1,
+      "restricao": null,
+      "descricao": "Este dispositivo aumenta objetos distantes em condições mais iluminadas. Um visor interno concede as informações sobre distância, azimutes relativos e verdadeiros, e elevação. As opções de visor incluem zoom e observação panorâmica. Eletrobinóculos também possuem sensores de radiação e um modo de visão noturna que concede visão no escuro (ver Visão no Escuro, página 257) além do raio de visão normal do usuário.\nOs eletrobinóculos reduzem a penalidade de distância em testes de Percepção para -1 para cada 10 quadrados de distância (ao invés de -5 para cada 10 quadrados de distância).",
+      "pagina_do_verbete": 137
+    },
+    {
+      "id": "lanterna_de_fusao",
+      "nome": "Lanterna de fusão",
+      "categoria": "Dispositivos de detecção e vigilância",
+      "pagina": 136,
+      "custo": 25,
+      "peso": 2,
+      "restricao": null,
+      "descricao": "Uma fonte de luz maior que a de um bastão brilhante do tamanho da mão, a lanterna de fusão produz luz e calor. A luz se espalha para fora da lanterna, produzindo um raio de iluminação de 6 quadrados.",
+      "pagina_do_verbete": 137
+    },
+    {
+      "id": "mostrador_de_sensores",
+      "nome": "Mostrador de sensores",
+      "categoria": "Dispositivos de detecção e vigilância",
+      "pagina": 136,
+      "custo": 1500,
+      "peso": 9,
+      "restricao": null,
+      "descricao": "Um dispositivo de rastreamento portátil, o mostrador de sensor é um retângulo volumoso que possui uma variedade de marcadores e interruptores, um visor de leituras, e um painel de rastreamento. Ela concede detalhes gerais sobre sinais de comunicação, formas de vida, e perigos dentro de 1 quilômetro. Operar um mostrador de sensor requer uma ação padrão e concede um bônus de circunstância de +5 em seus testes de Percepção até o fim do seu próximo turno.",
+      "pagina_do_verbete": 137
+    },
+    {
+      "id": "unidade_de_gravacao",
+      "nome": "Unidade de gravação",
+      "categoria": "Dispositivos de detecção e vigilância",
+      "pagina": 136,
+      "custo": null,
+      "peso": null,
+      "restricao": null,
+      "descricao": "Este dispositivo de armazenamento é um gravador de áudio, vídeo, ou holo com uma função de reprodução. Ele tem Inteligência 1 e 1 unidade de memória. Você pode modificar uma gravação (editar, apagar, ou rearranjar a ordem dos eventos) com um teste de Usar Computador CD 15. Entretanto, qualquer um pode fazer um teste resistido de Percepção (se observar a gravação) ou um teste de Usar Computador resistido (se inspecionar os dados da gravação) para detectar qualquer modificação que você tiver feito. Editar ou modificar uma gravação uma gravação sem primeiro transferi-la para um computador pode ser difícil: Adicione o modificador de Inteligência da unidade de gravação (-5) para qualquer teste de Usar Computador que você fizer para modificar a gravação.",
+      "inteligencia": 1,
+      "duvidas": [
+        "Na Tabela 8-8 'Unidade de gravação' é só cabeçalho (sem custo/peso); os valores estão nas três linhas subordinadas."
+      ],
+      "pagina_do_verbete": 137
+    },
+    {
+      "id": "audiogravador",
+      "nome": "Audiogravador",
+      "categoria": "Dispositivos de detecção e vigilância",
+      "pagina": 136,
+      "custo": 25,
+      "peso": 0.1,
+      "restricao": null,
+      "descricao": "Este dispositivo de armazenamento é um gravador de áudio, vídeo, ou holo com uma função de reprodução. Ele tem Inteligência 1 e 1 unidade de memória. Você pode modificar uma gravação (editar, apagar, ou rearranjar a ordem dos eventos) com um teste de Usar Computador CD 15. Entretanto, qualquer um pode fazer um teste resistido de Percepção (se observar a gravação) ou um teste de Usar Computador resistido (se inspecionar os dados da gravação) para detectar qualquer modificação que você tiver feito. Editar ou modificar uma gravação uma gravação sem primeiro transferi-la para um computador pode ser difícil: Adicione o modificador de Inteligência da unidade de gravação (-5) para qualquer teste de Usar Computador que você fizer para modificar a gravação.\nAudiogravador: Um audiogravador armazena 100 horas de som de alta qualidade.",
+      "subitem_de": "unidade_de_gravacao",
+      "duvidas": [
+        "Custos dos gravadores (25, 100, 50) atribuídos na ordem Audio, Holo, Vídeo, a mesma da tabela. Custos/pesos desta seção atribuídos pela ordem sequencial dos valores impressos (a Tabela 8-8 saiu desalinhada no OCR e no layout)."
+      ],
+      "pagina_do_verbete": 137
+    },
+    {
+      "id": "hologravador",
+      "nome": "Hologravador",
+      "categoria": "Dispositivos de detecção e vigilância",
+      "pagina": 136,
+      "custo": 100,
+      "peso": 0.1,
+      "restricao": null,
+      "descricao": "Este dispositivo de armazenamento é um gravador de áudio, vídeo, ou holo com uma função de reprodução. Ele tem Inteligência 1 e 1 unidade de memória. Você pode modificar uma gravação (editar, apagar, ou rearranjar a ordem dos eventos) com um teste de Usar Computador CD 15. Entretanto, qualquer um pode fazer um teste resistido de Percepção (se observar a gravação) ou um teste de Usar Computador resistido (se inspecionar os dados da gravação) para detectar qualquer modificação que você tiver feito. Editar ou modificar uma gravação uma gravação sem primeiro transferi-la para um computador pode ser difícil: Adicione o modificador de Inteligência da unidade de gravação (-5) para qualquer teste de Usar Computador que você fizer para modificar a gravação.\nHologravador: Um hologravador armazena 1 hora de holo de alta qualidade.",
+      "subitem_de": "unidade_de_gravacao",
+      "duvidas": [
+        "Ver dúvida do audiogravador."
+      ],
+      "pagina_do_verbete": 137
+    },
+    {
+      "id": "videogravador",
+      "nome": "Videogravador",
+      "categoria": "Dispositivos de detecção e vigilância",
+      "pagina": 136,
+      "custo": 50,
+      "peso": 0.1,
+      "restricao": null,
+      "descricao": "Este dispositivo de armazenamento é um gravador de áudio, vídeo, ou holo com uma função de reprodução. Ele tem Inteligência 1 e 1 unidade de memória. Você pode modificar uma gravação (editar, apagar, ou rearranjar a ordem dos eventos) com um teste de Usar Computador CD 15. Entretanto, qualquer um pode fazer um teste resistido de Percepção (se observar a gravação) ou um teste de Usar Computador resistido (se inspecionar os dados da gravação) para detectar qualquer modificação que você tiver feito. Editar ou modificar uma gravação uma gravação sem primeiro transferi-la para um computador pode ser difícil: Adicione o modificador de Inteligência da unidade de gravação (-5) para qualquer teste de Usar Computador que você fizer para modificar a gravação.\nVídeogravador: Um vídeogravador armazena 10 horas de vídeo de alta qualidade.",
+      "subitem_de": "unidade_de_gravacao",
+      "duvidas": [
+        "Ver dúvida do audiogravador."
+      ],
+      "pagina_do_verbete": 137
+    },
+    {
+      "id": "mascara_respiratoria",
+      "nome": "Máscara respiratória",
+      "categoria": "Suporte de vida",
+      "pagina": 136,
+      "custo": 200,
+      "peso": 2,
+      "restricao": null,
+      "descricao": "Este sistema de filtragem de atmosfera pessoal consiste de uma máscara que se encaixa no nariz e na boca e uma mangueira que conecta a máscara a um sistema de suporte de vida portátil. Uma máscara respiratória provê 1 hora de atmosfera respirável antes do filtro e do tanque de atmosfera deva ser substituído. Uma máscara respiratória funcional concede imunidade a venenos inaláveis, incluindo atmosferas venenosas. Uma máscara respiratória não oferece proteção contra temperaturas extremas ou contra o vácuo.\nUm sistema de máscara respiratória pode ser construído em um traje de armadura; a armadura de Darth Vader contém este sistema.\nRecolocar o filtro e o tanque de atmosfera requer um teste de Mecânica CD 10.",
+      "duvidas": [
+        "Custos/pesos desta seção atribuídos pela ordem sequencial dos valores impressos (a Tabela 8-8 saiu desalinhada no OCR e no layout). Suporte de vida: máscara 200/2 kg, tanque-filtro 25/1 kg, respirador aquata 350/0,2 kg, traje de vôo 1.000/3 kg, traje espacial 2.000/15 kg."
+      ],
+      "pagina_do_verbete": 137
+    },
+    {
+      "id": "tanque_filtro_de_atmosfera",
+      "nome": "Tanque/filtro de atmosfera",
+      "categoria": "Suporte de vida",
+      "pagina": 136,
+      "custo": 25,
+      "peso": 1,
+      "restricao": null,
+      "descricao": "Este sistema de filtragem de atmosfera pessoal consiste de uma máscara que se encaixa no nariz e na boca e uma mangueira que conecta a máscara a um sistema de suporte de vida portátil. Uma máscara respiratória provê 1 hora de atmosfera respirável antes do filtro e do tanque de atmosfera deva ser substituído. Uma máscara respiratória funcional concede imunidade a venenos inaláveis, incluindo atmosferas venenosas. Uma máscara respiratória não oferece proteção contra temperaturas extremas ou contra o vácuo.\nUm sistema de máscara respiratória pode ser construído em um traje de armadura; a armadura de Darth Vader contém este sistema.\nRecolocar o filtro e o tanque de atmosfera requer um teste de Mecânica CD 10.",
+      "subitem_de": "mascara_respiratoria",
+      "pagina_do_verbete": 137
+    },
+    {
+      "id": "respirador_aquata",
+      "nome": "Respirador aquata",
+      "categoria": "Suporte de vida",
+      "pagina": 136,
+      "custo": 350,
+      "peso": 0.2,
+      "restricao": null,
+      "descricao": "Enquanto estiver sob a água, um Respirador Aquata pode prover até 2 horas de ar respirável através de sua boca. Qui-Gon Jinn e Obi-Wan Kenobi usaram Respiradores Aquata enquanto nadaram para Otoh Gunga no Episodio I: A Ameaça Fantasma, e Obi-Wan Kenobi a usou novamente enquanto fugia de soldados clones em Utapau no Episódio III: A Vingança dos Sith.",
+      "pagina_do_verbete": 138
+    },
+    {
+      "id": "traje_de_voo",
+      "nome": "Traje de vôo",
+      "categoria": "Suporte de vida",
+      "pagina": 136,
+      "custo": 1000,
+      "peso": 3,
+      "restricao": null,
+      "descricao": "O traje de vôo é uma única peça de roupa que recobre o usuário, (mais um capacete) que provê suporte à vida, protege o usuário de ambientes hostis, e previne o usuário de sucumbir aos efeitos adversos do vôo em alta velocidade. Um traje de vôo inclui um capacete condizente e luvas que lacram o usuário e garantem até 10 horas de suporte à vida.\nEnquanto você tiver suporte à vida restante, você fica imune a qualquer atmosfera hostil ou perigos de venenos inalados. O traje também garante um bônus de equipamento de +1 em sua Defesa de Fortitude.",
+      "pagina_do_verbete": 138
+    },
+    {
+      "id": "traje_espacial",
+      "nome": "Traje espacial",
+      "categoria": "Suporte de vida",
+      "pagina": 136,
+      "custo": 2000,
+      "peso": 15,
+      "restricao": null,
+      "descricao": "Este volumoso traje que cobre totalmente o usuário contém um sistema de suporte à vida lacrado que provê tudo que o usuário precisa para sobreviver por 24 horas no vácuo do espaço ou qualquer outro ambiente hostil.\nEnquanto você tiver suporte à vida restante, você fica imune a qualquer atmosfera hostil ou perigos de venenos inalados. O traje também garante um bônus de equipamento de +2 em sua Defesa de Fortitude.",
+      "pagina_do_verbete": 138
+    },
+    {
+      "id": "medpac",
+      "nome": "Medpac",
+      "categoria": "Equipamento médico",
+      "pagina": 136,
+      "custo": 100,
+      "peso": 1,
+      "restricao": null,
+      "descricao": "Medpacs são pacotes compactos desenhados para equipar um médico treinado para trabalho no campo e para permitir que indivíduos sem treinamento apliquem os primeiros socorros em emergências. Um medpac contém bandagens, bacta, sangue sintético, coagulantes, estimulantes, e outros remédios desenhados para ajudar um paciente ferido a se recuperar rapidamente.\nUma vez que você usar um medpac, seu conteúdo é consumido mesmo se o seu teste de Tratar Ferimento não for bem sucedido. Qualquer criatura tratada somente poderá se beneficiar do uso de um medpac uma vez em um período de 24 horas. (Ver a perícia Tratar Ferimento, página 74, para mais informações.)",
+      "pagina_do_verbete": 138
+    },
+    {
+      "id": "kit_cirurgico",
+      "nome": "Kit cirúrgico",
+      "categoria": "Equipamento médico",
+      "pagina": 136,
+      "custo": 1000,
+      "peso": 10,
+      "restricao": null,
+      "descricao": "Este pequeno kit contém os instrumentos que um personagem precisa para realizar cirurgias em um personagem ferido usando a perícia Tratar Ferimento (ver página 74). Você deve ser treinado na perícia Tratar Ferimento para realizar cirurgias usando um kit de cirurgia.",
+      "pagina_do_verbete": 138
+    },
+    {
+      "id": "kit_medico",
+      "nome": "Kit médico",
+      "categoria": "Equipamento médico",
+      "pagina": 136,
+      "custo": 600,
+      "peso": 20,
+      "restricao": null,
+      "descricao": "Este kit médico do tamanho de uma mochila inclui quase tudo que uma primeira pessoa precisa para salvar uma vida: analisadores de diagnóstico, antídotos contra venenos, medicina para neutralizar os efeitos de água contaminada e envenenamento por radiação, tratamento de queimaduras, desfibriladores, respiradores, cobertores de choque, medidores de pressão, uma padiola flutuante dobrável para transporte de pacientes (capaz de flutuar com uma carga de até 160 kg), e até mesmo ferramentas cirúrgicas limitadas. Além disso, um kit médico possui seis bolsos externos para carregar suprimentos médicos consumíveis, como os medpacs.\nVocê precisa de um kit médico para reviver um personagem agonizante, tratar doenças, tratar veneno, ou tratar radiação (ver a perícia Tratar Ferimento, página 74).",
+      "pagina_do_verbete": 138
+    },
+    {
+      "id": "protese_cibernetica",
+      "nome": "Prótese cibernética",
+      "categoria": "Equipamento médico",
+      "pagina": 136,
+      "custo": 1500,
+      "peso": "Varia",
+      "restricao": null,
+      "descricao": "Colocação de próteses no universo de Star Wars freqüentemente assume a forma de simulações mecânicas energizadas por pequenas baterias de alta capacidade e movimentadas pelos impulsos bioelétricos do implantado. Efetivamente, alguém que perde um membro ou uma extremidade pode ter uma substituição eletrônica que age (e em alguns casos parece) como o original.\nDispositivos de próteses cibernéticas são incomuns, mas dificilmente raros. Luke Skywalker recebeu uma substituição cibernética para sua mão direita, perdida em batalha contra Darth Vader – que, por sua vez, teve a maior parte do seu próprio corpo substituído pela cibernética anos antes.\nConectar uma prótese cibernética requer o talento Cirurgia Cibernética (ver página 83). Uma vez conectado, o implante cibernético funciona tão bem quanto o membro ou extremidade original. Próteses cibernéticas comuns incluem braços, mãos, pernas, pés, e vários órgãos internos. Além do custo da prótese, o implantado deve também cobrir o custo da cirurgia (ver Tabela 8-9: Serviços e Despesas, página 144).\nDiferentemente de outras criaturas, uma criatura com próteses cibernéticas sofre dano total de armas e ataques que causam dano por íon.\nPor causa da Força estar presente em todas as coisas vivas, porém não em máquinas, criaturas com próteses cibernéticas sofrem uma penalidade de -1 em testes de Usar a Força para cada implante de prótese (até a penalidade máxima de -5).",
+      "notas_da_tabela": [
+        "2 O custo de uma prótese cibernética não inclui o custo cirúrgico para instalá-la (500 créditos)."
+      ],
+      "custo_cirurgia_de_instalacao": 500,
+      "pagina_do_verbete": 138
+    },
+    {
+      "id": "tanque_de_bacta_vazio",
+      "nome": "Tanque de bacta (vazio)",
+      "categoria": "Equipamento médico",
+      "pagina": 136,
+      "custo": 100000,
+      "peso": 500,
+      "restricao": null,
+      "descricao": "Este grande tanque especializado é enchido com um poderoso agente curativo, bacta, que promove uma cura rápida.\nUm tanque de bacta pode ser utilizado em conjunto com cirúrgia (ver a perícia Tratar Ferimento, página 74). Se o teste de Tratar Ferimento for bem sucedido, o paciente cura um número de pontos de vida iguais ao seu nível de personagem além daqueles concedidos pela Cirúrgia.\nUm tanque de bacta pode também pode ser usado no tratamento de doenças, venenos, ou radiação em uma criatura. Neste caso, o tanque de bacta concede um bônus de equipamento em seu teste de Tratar Ferimento.\nUm tanque de bacta e um suprimento de bacta são caros, portanto tal equipamento médico é normalmente encontrado somente em hospitais, a bordo de naves capitais, e dentro de bases militares maiores. Cada hora de tratamento consome um litro de bacta, que custa 100 créditos. Um tanque típico suporta até 300 litros de bacta, e o tanque deve sempre possuir pelo menos 150 litros para providenciar qualquer benefício. Somente uma criatura pode ser imersa em um tanque em um determinado tempo.",
+      "pagina_do_verbete": 139
+    },
+    {
+      "id": "bacta_1_litro",
+      "nome": "1 litro de bacta",
+      "categoria": "Equipamento médico",
+      "pagina": 136,
+      "custo": 100,
+      "peso": 2,
+      "restricao": null,
+      "descricao": "Cada hora de tratamento consome um litro de bacta, que custa 100 créditos. Um tanque típico suporta até 300 litros de bacta, e o tanque deve sempre possuir pelo menos 150 litros para providenciar qualquer benefício.",
+      "notas_da_tabela": [
+        "1 São necessários 300 litros de bacta para encher um tanque de bacta."
+      ],
+      "pagina_do_verbete": 139
+    },
+    {
+      "id": "capa_de_todas_as_temperaturas",
+      "nome": "Capa de todas as temperaturas",
+      "categoria": "Equipamento de sobrevivência",
+      "pagina": 136,
+      "custo": 100,
+      "peso": 1.5,
+      "restricao": null,
+      "descricao": "Esta capa que envolve todo o usuário o protege de todos os elementos, concedendo um bônus de equipamento de +5 na Defesa de Fortitude do usuário contra calor ou frio extremo (ver Temperaturas Extremas, página 254).",
+      "pagina_do_verbete": 139
+    },
+    {
+      "id": "corda_sintetica",
+      "nome": "Corda sintética",
+      "categoria": "Equipamento de sobrevivência",
+      "pagina": 136,
+      "custo": 20,
+      "peso": 2.5,
+      "restricao": null,
+      "descricao": "Embora não tão compacta e conveniente como um reservatório de cabo líquido, a corda sintética é mais forte e mais resistente. Um rolo contém 45 metros (30 quadrados) de corda sintética, e diferentemente do cabo líquido ela é feita para ser reutilizada. Uma corda sintética possui um Vigor 30 e pode suportar com segurança até 720 kg, e ela pode ser quebrada com um teste de Vigor CD 25.",
+      "pagina_do_verbete": 139
+    },
+    {
+      "id": "corrente_3_metros",
+      "nome": "Corrente (3 metros)",
+      "categoria": "Equipamento de sobrevivência",
+      "pagina": 136,
+      "custo": 25,
+      "peso": 2.5,
+      "restricao": null,
+      "descricao": "Esta corrente de 3 metros (2 quadrados) tem redução de dano 10 e 5 pontos de vida. Ela tem Vigor 44 e pode suportar com segurança cerca de 5 toneladas métricas de peso, e ela pode ser quebrada com um teste de Vigor CD 32.",
+      "pagina_do_verbete": 139
+    },
+    {
+      "id": "kit_de_campo",
+      "nome": "Kit de campo",
+      "categoria": "Equipamento de sobrevivência",
+      "pagina": 136,
+      "custo": 1000,
+      "peso": 10,
+      "restricao": null,
+      "descricao": "Essencialmente uma mochila cheia de equipamentos de sobrevivência, um kit de campo contém dois cantis condensadores com sistemas de purificação de água embutidos, um rolo de escudo solar, uma semana de rações de comida, dois bastões brilhantes, duas máscaras respiratórias, 24 filtros, 12 tanques de atmosfera, e uma capa de todas as temperaturas.\nVocê precisa de um kit de campo para fazer um teste de Sobrevivência para resistir a temperaturas extremas (ver a perícia Sobrevivência, página 73).",
+      "duvidas": [
+        "Custos/pesos desta seção atribuídos pela ordem sequencial dos valores impressos (a Tabela 8-8 saiu desalinhada no OCR e no layout). Sobrevivência: capa 100, corda 20, corrente 25, kit de campo 1.000, rações 5, propulsor a jato 300, reservatório 10 (kit de campo a 1.000 e propulsor a 300 merecem conferência com o scan)."
+      ],
+      "pagina_do_verbete": 139
+    },
+    {
+      "id": "pacote_de_racoes",
+      "nome": "Pacote de rações",
+      "categoria": "Equipamento de sobrevivência",
+      "pagina": 136,
+      "custo": 5,
+      "peso": 0.1,
+      "restricao": null,
+      "descricao": "Pacotes de rações são alimentos compactos que ocupam pouco espaço (você pode guardar seis em uma bolsa desenhada para carregar um datapad), mas possui todos os requerimentos para nutrir uma pessoa por um dia. Cada pacote de rações é preparado para diversas espécies. A comida não é apetitosa, e ela não inclui água, mas ela previne desnutrição.",
+      "pagina_do_verbete": 139
+    },
+    {
+      "id": "propulsor_a_jato",
+      "nome": "Propulsor a jato",
+      "categoria": "Equipamento de sobrevivência",
+      "pagina": 136,
+      "custo": 300,
+      "peso": 30,
+      "restricao": null,
+      "descricao": "Um propulsor a jato é um sistema de propulsão embutido em uma espécie de mochila ao qual um personagem pode se afivelar, permitindo vôos em curtas distâncias. Controles de braço e de pulso são empregados para manobras. Ativar um propulsor a jato é uma ação rápida, e você recebe uma velocidade de vôo de 6 quadrados até o fim do seu turno. Um propulsor a jato possui 10 cargas e pode ser usado continuadamente; nenhuma ação rápida é requerida para ativar o propulsor a jato em rodadas subseqüentes de uso.\nManobras de rotina não requerem um teste de Pilotar, mas você deve fazer um teste de Pilotar CD 20 se você aterrissar após se mover por 12 quadrados durante o mesmo turno; em uma falha, você cai deitado.\nUm propulsor a jato pode erguer até 180 kg enquanto voa. Células de combustível substitutas custam 100 créditos.",
+      "pagina_do_verbete": 139
+    },
+    {
+      "id": "reservatorio_de_cabo_liquido_15_m",
+      "nome": "Reservatório de cabo líquido (15 metros)",
+      "categoria": "Equipamento de sobrevivência",
+      "pagina": 136,
+      "custo": 10,
+      "peso": 0.2,
+      "restricao": null,
+      "descricao": "Reservatórios de cabo contêm um líquido especial que solidifica instantaneamente em contato ou com a atmosfera ou com o vácuo para formar um cabo resistente, leve, e flexível. O reservatório contém líquido o bastante para 15 metros (10 quadrados) de cabo e é reabastecido em distribuidores autorizados. O cabo tem Vigor 28 e pode suportar com segurança até 560 kg, e ele pode ser quebrado com um teste de Vigor CD 24.",
+      "pagina_do_verbete": 139
+    },
+    {
+      "id": "algemas",
+      "nome": "Algemas",
+      "categoria": "Ferramentas",
+      "pagina": 136,
+      "custo": 50,
+      "peso": 0.5,
+      "restricao": null,
+      "descricao": "Algemas são dispositivos de controle feitos de duraço desenhados para prender dois membros de um prisioneiro juntos, normalmente os pulsos ou calcanhares, mas é possível prender um braço a uma perna ou usar as algemas para prender um prisioneiro a uma árvore. As algemas possuem redução de dano 10, 20 pontos de vida, e Vigor 40. Quebrá-las requer um teste de Vigor CD 30, e removê-las sem o código de soltura de sete dígitos requer um teste de Mecânica CD 25. As algemas podem ser presas aos membros de qualquer criatura de tamanho Grande, Médio, ou Pequeno.",
+      "duvidas": [
+        "Custos/pesos desta seção atribuídos pela ordem sequencial dos valores impressos (a Tabela 8-8 saiu desalinhada no OCR e no layout). Ferramentas: algemas 50, célula 10, cinto 500, extintor 50, fita 5, gerador 750, kit de ferramentas 250, kit de segurança 750, pilha 2, recarregador 100. Pilha de energia = 2 e recarregador = 100 merecem conferência com o scan."
+      ],
+      "pagina_do_verbete": 140
+    },
+    {
+      "id": "celula_de_energia",
+      "nome": "Célula de energia",
+      "categoria": "Ferramentas",
+      "pagina": 136,
+      "custo": 10,
+      "peso": null,
+      "restricao": null,
+      "descricao": "Esta pequena bateria provê energia para dispositivos, incluindo certos tipos de armas. Uma célula de energia aparece como um pequeno disco plano. Uma célula de energia pode ser recarregada com um recarregador de energia.",
+      "duvidas": [
+        "Peso impresso como '–' na tabela."
+      ],
+      "pagina_do_verbete": 140
+    },
+    {
+      "id": "cinto_de_utilidades",
+      "nome": "Cinto de utilidades",
+      "categoria": "Ferramentas",
+      "pagina": 136,
+      "custo": 500,
+      "peso": 4,
+      "restricao": null,
+      "descricao": "Um cinto de utilidades possui muitos bolsos contendo um suprimento de cápsulas de comida de três dias, um medpac, um kit de ferramentas, uma pilha de energia reserva, um bastão brilhante, um comlink, um reservatório de cabo líquido com um pequeno gancho de escalada, e um par de bolsos vazios para o quer que o usuário deseje adicionar (até 0,5 kg por bolso).",
+      "pagina_do_verbete": 140
+    },
+    {
+      "id": "extintor_de_incendio",
+      "nome": "Extintor de incêndio",
+      "categoria": "Ferramentas",
+      "pagina": 136,
+      "custo": 50,
+      "peso": 3,
+      "restricao": null,
+      "descricao": "Uma rajada de rodada total desta ferramenta produz uma nuvem química que provê encobrimento total (ver página 156). Aqueles dentro da nuvem não podem ver alvos fora da nuvem, e aqueles fora da nuvem não podem ver alvos dentro da nuvem. A nuvem se espalha 1 quadrado em todas as direções por cada rodada que estiver ativado. Ela se dissipa depois de três rodadas (não importa o quão grande seja a nuvem). Cada rajada de rodada completa esvazia um quinto do suprimento químico do extintor.\nSe usado para o propósito pela qual ele foi criado, o extintor pode apagar um fogo de até 10 quadrados em tamanho com uma velocidade 1 quadrado por rodada antes que esteja esvaziado.\nRecarregar o extintor de incêndio é uma ação de rodada completa. Cartuchos de substituição química para o extintor custam 25 créditos cada.",
+      "pagina_do_verbete": 140
+    },
+    {
+      "id": "fita_de_malha",
+      "nome": "Fita de malha",
+      "categoria": "Ferramentas",
+      "pagina": 136,
+      "custo": 5,
+      "peso": 0.5,
+      "restricao": null,
+      "descricao": "A utilidade da fita de malha é limitada apenas pela imaginação de um personagem. A fita adesiva de malha possui Vigor 15 e pode suportar até 90 kg indefinidamente (e até 180 kg por até 5 rodadas). A fita de malha por si só possui Vigor 20 quando usado para prender outro personagem e requer um teste de Vigor CD 20 para quebrar.\nUm rolo concede 30 metros (20 quadrados) de fita, 5 centímetros de largura.",
+      "pagina_do_verbete": 140
+    },
+    {
+      "id": "gerador_de_energia",
+      "nome": "Gerador de energia",
+      "categoria": "Ferramentas",
+      "pagina": 136,
+      "custo": 750,
+      "peso": 15,
+      "restricao": null,
+      "descricao": "Um gerador de energia é um pequeno reator de fusão que provê energia contínua para armas pesadas, veículos, estruturas e maquinaria. Ele pode energizar qualquer coisa até um veiculo ou estrutura Imensa indefinidamente, um veículo ou estrutura Colossal por 1 dia, e um veículo ou estrutura de tamanho Colossal (fragata) por 1 hora. Depois disso, ele fica desativado e deve ser reparado.\nSe um gerador de energia for destruído enquanto estiver em uso, seu reator de fusão sobrecarrega e explode, espalhando plasma na área ao redor. Quando um reator de fusão explode, faça uma rolagem de ataque (1d20 + 10) contra a Defesa de Reflexo de todos os alvos dentro de 4 quadrados. Se o ataque for bem sucedido, o alvo sofre 8d6 pontos de dano por energia. Se o ataque for mal sucedido, o alvo sofre metade do dano. Um alvo com a aptidão Evasão (ver página 50) sofre metade do dano se o ataque for bem sucedido ou não sofre dano se o ataque for mal sucedido. Este é um ataque de área.",
+      "duvidas": [
+        "Texto do livro diz 'Imensa ... Colossal ... Colossal (fragata)'; mantido como impresso (provável erro de tradução na segunda ocorrência)."
+      ],
+      "pagina_do_verbete": 140
+    },
+    {
+      "id": "kit_de_ferramentas",
+      "nome": "Kit de ferramentas",
+      "categoria": "Ferramentas",
+      "pagina": 136,
+      "custo": 250,
+      "peso": 1,
+      "restricao": null,
+      "descricao": "Você precisa de um kit de ferramentas para reprogramar um dróide ou para reparar um dróide ou veículo danificado. Um kit de ferramentas também faz com que reparar dispositivos seja muito mais simples.\nO kit de ferramentas representa uma larga coleção de ferramentas desenhadas para desmontar, analisar, modificar, e reconstruir qualquer dispositivo tecnológico. Muitos técnicos personalizam seus kits de ferramenta conforme o passar dos anos, mas quase todos contêm ao menos uma sonda de eletro-choque (para conectar componentes eletrônicos ou soldar fios), cortador de fusão (para cortar duraço e materiais similares), hidrochave (apertar e afrouxar todas as formas de parafusos e fechos), soldador a laser (para conectar coisas), calibrador de energia (para analisar circuitos e agir como uma célula de energia de emergência), pé de cabra elétrico (para forçar as coisas a abrir), sondas sensoriais, soldador sônico (para conectar coisas quando você quando não pode haver fogo), vários circuitos e fios conectores, vibrocortador (para situações onde não se encaixam um cortador de fusão), e óculos de soldador (para que você não queime seus olhos).\nMuitas destas ferramentas podem ser usadas como armas paliativas. Elas todas se qualificam como armas simples, mas já que elas não são desenhadas para o combate, eles impõem uma penalidade de -5 e rolagens de ataque. (Dróides com estas ferramentas em suportes de ferramentas não sofrem estas penalidades, já que eles não têm de lidar com as formas estranhas de manejar estas ferramentas.) Ferramentas diferentes causam danos diferentes: sonda de eletro-choque, 1d8 por íon; cortador de fusão, 2d6 por energia; soldador a laser, 1d8 por energia; pé de cabra elétrico, 1d8 por concussão; soldador sônico, 1d8 por energia.",
+      "ferramentas_como_armas": [
+        {
+          "ferramenta": "sonda de eletro-choque",
+          "dano": "1d8",
+          "tipo_de_dano": "íon"
+        },
+        {
+          "ferramenta": "cortador de fusão",
+          "dano": "2d6",
+          "tipo_de_dano": "energia"
+        },
+        {
+          "ferramenta": "soldador a laser",
+          "dano": "1d8",
+          "tipo_de_dano": "energia"
+        },
+        {
+          "ferramenta": "pé de cabra elétrico",
+          "dano": "1d8",
+          "tipo_de_dano": "concussão"
+        },
+        {
+          "ferramenta": "soldador sônico",
+          "dano": "1d8",
+          "tipo_de_dano": "energia"
+        }
+      ],
+      "pagina_do_verbete": 140
+    },
+    {
+      "id": "kit_de_seguranca",
+      "nome": "Kit de segurança",
+      "categoria": "Ferramentas",
+      "pagina": 136,
+      "custo": 750,
+      "peso": 1,
+      "restricao": null,
+      "descricao": "Um kit de segurança é um conjunto de ferramentas especiais para destrancar trancas eletrônicas e mecânicas. Eles normalmente incluem componentes eletrônicos e dispositivos de sensores dedicados. Em muitos mundos, a possessão de kits de segurança é ilegal para qualquer um que não possuir as permissões adequadas, como os membros de agências mantenedoras da lei e especialistas em segurança profissional.\nUm kit de segurança é necessário para destrancar armadilhas ou sistemas de segurança usando a perícia Mecânica (ver página 68). Um kit de segurança contém um comlink que monitora freqüências tipicamente usadas por alarmes silenciosos, então o usuário pode saber se um alarme foi ativado em qualquer ponto durante a operação.",
+      "pagina_do_verbete": 140
+    },
+    {
+      "id": "pilha_de_energia",
+      "nome": "Pilha de energia",
+      "categoria": "Ferramentas",
+      "pagina": 136,
+      "custo": 2,
+      "peso": 0.1,
+      "restricao": null,
+      "descricao": "Uma pilha de energia é uma bateria retangular compacta que se encaixa no cabo ou cano de uma arma de energia, como uma blaster, para prover a energia necessária para dispará-la. Uma pilha de energia pode ser recarregada com um recarregador de energia.",
+      "pagina_do_verbete": 140
+    },
+    {
+      "id": "recarregador_de_energia",
+      "nome": "Recarregador de energia",
+      "categoria": "Ferramentas",
+      "pagina": 136,
+      "custo": 100,
+      "peso": 1,
+      "restricao": null,
+      "descricao": "Um recarregador de energia é usado para recarregar uma pilha de energia ou célula de energia. O processo de recarga leva 4 horas, e somente uma pilha de energia ou célula de energia pode ser recarregada de uma vez. Um recarregador de energia possui energia suficiente para recarregar 100 pilhas ou células, mas normalmente ele está conectado ao suprimento de energia de uma nave ou construção, permitindo efetivamente capacidade de recarga ilimitada.",
+      "pagina_do_verbete": 141
+    },
+    {
+      "id": "cartucheira",
+      "nome": "Cartucheira",
+      "categoria": "Acessórios de armas e armaduras",
+      "pagina": 136,
+      "custo": 100,
+      "peso": 2,
+      "restricao": null,
+      "descricao": "Já que existem tantos tipos de armas, existe também um número igualmente grande de tipos de munição. Dependendo das armas que o usuário carrega, uma cartucheira pode conter células de energia ou pilhas de energia (para blasters), pentes (para lança-lesmas), dardos explosivos (para bowcasters), cartuchões (para lança-mísseis), granadas, facas, ou qualquer número de outras formas de munição.\nUma cartucheira possui 12 espaços que podem cada um guardar uma única arma Miúda (como uma granada ou uma faca) ou uma única peça de equipamento pesando até 0,5 kg. Qualquer item na cartucheira pode ser acessado com uma ação de movimento.",
+      "pagina_do_verbete": 141
+    },
+    {
+      "id": "coldre_escondido",
+      "nome": "Coldre, escondido",
+      "categoria": "Acessórios de armas e armaduras",
+      "pagina": 136,
+      "custo": 50,
+      "peso": 0.2,
+      "restricao": null,
+      "descricao": "Coldres estão geralmente disponíveis para todas as armas Médias ou menores. (Armas maiores normalmente são carregadas em correias nos ombros, ou outro tipo de acessório para guardar armas que custam tanto quanto um coldre de quadril.) Um coldre para uma arma de ataque físico normalmente é chamado de bainha.\nColdre de Quadril: Este coldre deixa a arma em um local de fácil acesso – e facilmente visto.\nColdre Escondido: Um coldre escondido é desenhado para ajudar a manter uma arma fora de vista (ver a perícia Furtividade, página 72). Em muitos casos, este é um coldre de ombros (a arma se encaixa sob as axilas do usuário, provavelmente sob uma jaqueta, túnica ou capa). Armas Pequenas ou Miúdas e sabres de luz de uma única lâmina podem ser carregados em coldres escondidos no cós (freqüentemente colocados dentro do cós do usuário na parte de trás da cintura). Armas miúdas e sabres de luz podem ser carregados também nos calcanhares, botas, ou coldres de pulso.\nUm coldre escondido permite que você saque uma arma escondida como uma ação de movimento ao invés de uma ação padrão, mas você sofre uma penalidade de -5 em seu teste de Furtividade para esconder a arma.",
+      "subitem_de": "coldre",
+      "pagina_do_verbete": 141
+    },
+    {
+      "id": "coldre_quadril",
+      "nome": "Coldre, quadril",
+      "categoria": "Acessórios de armas e armaduras",
+      "pagina": 136,
+      "custo": 25,
+      "peso": 0.5,
+      "restricao": null,
+      "descricao": "Coldres estão geralmente disponíveis para todas as armas Médias ou menores. (Armas maiores normalmente são carregadas em correias nos ombros, ou outro tipo de acessório para guardar armas que custam tanto quanto um coldre de quadril.) Um coldre para uma arma de ataque físico normalmente é chamado de bainha.\nColdre de Quadril: Este coldre deixa a arma em um local de fácil acesso – e facilmente visto.\nColdre Escondido: Um coldre escondido é desenhado para ajudar a manter uma arma fora de vista (ver a perícia Furtividade, página 72). Em muitos casos, este é um coldre de ombros (a arma se encaixa sob as axilas do usuário, provavelmente sob uma jaqueta, túnica ou capa). Armas Pequenas ou Miúdas e sabres de luz de uma única lâmina podem ser carregados em coldres escondidos no cós (freqüentemente colocados dentro do cós do usuário na parte de trás da cintura). Armas miúdas e sabres de luz podem ser carregados também nos calcanhares, botas, ou coldres de pulso.\nUm coldre escondido permite que você saque uma arma escondida como uma ação de movimento ao invés de uma ação padrão, mas você sofre uma penalidade de -5 em seu teste de Furtividade para esconder a arma.",
+      "subitem_de": "coldre",
+      "pagina_do_verbete": 141
+    },
+    {
+      "id": "conjunto_para_capacete",
+      "nome": "Conjunto para capacete",
+      "categoria": "Acessórios de armas e armaduras",
+      "pagina": 136,
+      "custo": 4000,
+      "peso": 1,
+      "restricao": null,
+      "descricao": "Quando instalado no capacete de um traje de armadura, este pacote eletrônico permite que a armadura conceda ao usuário um bônus de equipamento de +2 em testes de Percepção e visão na penumbra. Além disso, ele inclui um comunicador integrado livre de mãos. A armadura de stormtrooper e suas variantes incluem tal sistema (SAAMF, ou Sistema de Aquisição de Alvos Multi-Freqüência), já incluído em suas estatísticas. Instalar um conjunto para capacetes leva 1 hora em um teste de Mecânica CD 20.",
+      "pagina_do_verbete": 141
+    },
+    {
+      "id": "mira_telescopica_padrao",
+      "nome": "Mira telescópica, padrão",
+      "categoria": "Acessórios de armas e armaduras",
+      "pagina": 136,
+      "custo": 100,
+      "peso": 0.2,
+      "restricao": null,
+      "descricao": "Uma mira telescópica é um dispositivo visual que deixa mais fácil acertar alvos à distância. Entretanto, ela permite um campo de visão muito limitado fazendo com que seja difícil de usá-la. Instalar uma mira telescópica em um rifle ou pistola requer 10 minutos e um teste de Mecânica CD 10.\nPadrão: Uma mira telescópica reduz o alcance por uma categoria (por exemplo, de médio para curto campo de ação). Entretanto, você deve mirar em seu alvo para receber este beneficio e você perde o benefício se você trocar de alvo ou perder a linha de visão com o seu alvo (ver Mirar, página 154).",
+      "subitem_de": "mira_telescopica",
+      "pagina_do_verbete": 141
+    },
+    {
+      "id": "mira_telescopica_visao_na_penumbra_intensificada",
+      "nome": "Mira telescópica, visão na penumbra intensificada",
+      "categoria": "Acessórios de armas e armaduras",
+      "pagina": 136,
+      "custo": 1000,
+      "peso": 1.2,
+      "restricao": null,
+      "descricao": "Uma mira telescópica é um dispositivo visual que deixa mais fácil acertar alvos à distância. Entretanto, ela permite um campo de visão muito limitado fazendo com que seja difícil de usá-la. Instalar uma mira telescópica em um rifle ou pistola requer 10 minutos e um teste de Mecânica CD 10.\nVisão na Penumbra Intensificada: Uma mira telescópica de penumbra funciona da mesma maneira que uma mira telescópica padrão na luz normal. Entretanto, depois de mirar em um alvo, ela permite que o usuário ignore encobrimento (mas não encobrimento total) da escuridão quando atacar este alvo.",
+      "subitem_de": "mira_telescopica",
+      "pagina_do_verbete": 141
+    }
+  ],
+  "servicos_e_despesas": {
+    "pagina": 142,
+    "tabela": "8-9",
+    "colunas": [
+      "grupo",
+      "servico",
+      "custo"
+    ],
+    "linhas": [
+      {
+        "grupo": "Jantar (por refeição)",
+        "servico": "Luxuoso",
+        "custo": 150,
+        "id": "serv_01",
+        "pagina": 142
+      },
+      {
+        "grupo": "Jantar (por refeição)",
+        "servico": "Alta classe",
+        "custo": 50,
+        "id": "serv_02",
+        "pagina": 142
+      },
+      {
+        "grupo": "Jantar (por refeição)",
+        "servico": "Médio",
+        "custo": 10,
+        "id": "serv_03",
+        "pagina": 142
+      },
+      {
+        "grupo": "Jantar (por refeição)",
+        "servico": "No orçamento",
+        "custo": 2,
+        "id": "serv_04",
+        "pagina": 142
+      },
+      {
+        "grupo": "Alojamento (por dia)",
+        "servico": "Luxuoso",
+        "custo": 200,
+        "id": "serv_05",
+        "pagina": 142
+      },
+      {
+        "grupo": "Alojamento (por dia)",
+        "servico": "Alta classe",
+        "custo": 100,
+        "id": "serv_06",
+        "pagina": 142
+      },
+      {
+        "grupo": "Alojamento (por dia)",
+        "servico": "Médio",
+        "custo": 50,
+        "id": "serv_07",
+        "pagina": 142
+      },
+      {
+        "grupo": "Alojamento (por dia)",
+        "servico": "No orçamento",
+        "custo": 20,
+        "id": "serv_08",
+        "pagina": 142
+      },
+      {
+        "grupo": "Cuidados médicos",
+        "servico": "Tratamento em tanque de bacta (por hora)",
+        "custo": 300,
+        "id": "serv_09",
+        "pagina": 142
+      },
+      {
+        "grupo": "Cuidados médicos",
+        "servico": "Tratamento à longo prazo (por dia)",
+        "custo": 300,
+        "id": "serv_10",
+        "pagina": 142
+      },
+      {
+        "grupo": "Cuidados médicos",
+        "servico": "Tratamento por Medpac",
+        "custo": 300,
+        "id": "serv_11",
+        "pagina": 142
+      },
+      {
+        "grupo": "Cuidados médicos",
+        "servico": "Cirurgia (por hora)",
+        "custo": 500,
+        "id": "serv_12",
+        "pagina": 142
+      },
+      {
+        "grupo": "Cuidados médicos",
+        "servico": "Tratar doença (por dia)",
+        "custo": 500,
+        "id": "serv_13",
+        "pagina": 142
+      },
+      {
+        "grupo": "Cuidados médicos",
+        "servico": "Tratar venenos (por hora)",
+        "custo": 100,
+        "id": "serv_14",
+        "pagina": 142
+      },
+      {
+        "grupo": "Cuidados médicos",
+        "servico": "Tratar radiação (por dia)",
+        "custo": 1000,
+        "id": "serv_15",
+        "pagina": 142
+      },
+      {
+        "grupo": "Transporte",
+        "servico": "Táxi local",
+        "custo": 10,
+        "id": "serv_16",
+        "pagina": 142
+      },
+      {
+        "grupo": "Transporte",
+        "servico": "Passagem de terceira classe (por até 5 dias)",
+        "custo": 500,
+        "id": "serv_17",
+        "pagina": 142
+      },
+      {
+        "grupo": "Transporte",
+        "servico": "Passagem de segunda classe (por até 5 dias)",
+        "custo": 1000,
+        "id": "serv_18",
+        "pagina": 142
+      },
+      {
+        "grupo": "Transporte",
+        "servico": "Passagem de primeira classe (por até 5 dias)",
+        "custo": 2000,
+        "id": "serv_19",
+        "pagina": 142
+      },
+      {
+        "grupo": "Transporte",
+        "servico": "Passagem luxuosa (por até 5 dias)",
+        "custo": 5000,
+        "id": "serv_20",
+        "pagina": 142
+      },
+      {
+        "grupo": "Transporte",
+        "servico": "Transporte espacial fretado (por até 5 dias)",
+        "custo": 10000,
+        "id": "serv_21",
+        "pagina": 142
+      },
+      {
+        "grupo": "Manutenção (por mês)",
+        "servico": "Luxuoso",
+        "custo": 10000,
+        "id": "serv_22",
+        "pagina": 142
+      },
+      {
+        "grupo": "Manutenção (por mês)",
+        "servico": "Rico",
+        "custo": 5000,
+        "id": "serv_23",
+        "pagina": 142
+      },
+      {
+        "grupo": "Manutenção (por mês)",
+        "servico": "Confortável",
+        "custo": 2000,
+        "id": "serv_24",
+        "pagina": 142
+      },
+      {
+        "grupo": "Manutenção (por mês)",
+        "servico": "Médio",
+        "custo": 1000,
+        "id": "serv_25",
+        "pagina": 142
+      },
+      {
+        "grupo": "Manutenção (por mês)",
+        "servico": "Esforçado",
+        "custo": 500,
+        "id": "serv_26",
+        "pagina": 142
+      },
+      {
+        "grupo": "Manutenção (por mês)",
+        "servico": "Empobrecido",
+        "custo": 200,
+        "id": "serv_27",
+        "pagina": 142
+      },
+      {
+        "grupo": "Manutenção (por mês)",
+        "servico": "Auto-suficiente",
+        "custo": 100,
+        "id": "serv_28",
+        "pagina": 142
+      },
+      {
+        "grupo": "Aluguel de veículos (por dia)",
+        "servico": "Moto Speeder",
+        "custo": 20,
+        "id": "serv_29",
+        "pagina": 142
+      },
+      {
+        "grupo": "Aluguel de veículos (por dia)",
+        "servico": "Landspeeder médio",
+        "custo": 50,
+        "id": "serv_30",
+        "pagina": 142
+      },
+      {
+        "grupo": "Aluguel de veículos (por dia)",
+        "servico": "Landspeeder luxuoso",
+        "custo": 100,
+        "id": "serv_31",
+        "pagina": 142
+      },
+      {
+        "grupo": "Aluguel de veículos (por dia)",
+        "servico": "Airspeeder",
+        "custo": 500,
+        "id": "serv_32",
+        "pagina": 142
+      },
+      {
+        "grupo": "Aluguel de veículos (por dia)",
+        "servico": "Ônibus interplanetário",
+        "custo": 1000,
+        "id": "serv_33",
+        "pagina": 142
+      },
+      {
+        "grupo": "Aluguel de veículos (por dia)",
+        "servico": "Ônibus interestelar",
+        "custo": 2000,
+        "id": "serv_34",
+        "pagina": 142
+      }
+    ]
+  },
+  "carga": {
+    "pagina": 141,
+    "texto_introdutorio": "As regras de carga determinam quanto o seu equipamento te deixa mais lento. A carga possui duas partes: carga por armadura e carga por peso total.",
+    "carga_por_armadura": "Sua armadura define seu bônus de Destreza máxima na Defesa de Reflexo, sua penalidade de armadura em testes, sua velocidade, e o quão rápido você se move quando corre (ver Armadura, página 131). A menos que o seu personagem esteja fraco ou carregando muito equipamento, isso é tudo que você precisa saber. O equipamento extra que o seu personagem carrega, como armas e medpacs, não deixará seu personagem mais lento do que a sua armadura já deixa.\nSe o seu personagem está carregando um peso realmente pesado, no entanto, então você precisará calcular a carga pelo peso.",
+    "carga_por_peso": "Se você quiser determinar se o equipamento do seu personagem é pesado o bastante para deixá-lo mais lento (mais do que qualquer armadura já deixa), adicione o peso de todas as armaduras, armas, e equipamento que o personagem está carregando. Se o total igualar ou exceder o quadrado de metade do valor de Vigor do seu personagem, ele ou ela estará carregando uma carga pesada. Por exemplo, um personagem com Vigor 12 está carregando uma carga pesada se o peso total de sua armadura e equipamento forem de 36 kg (0,5 × 12, ao quadrado) ou mais.\nQuando carregar uma carga pesada, um personagem sofre uma penalidade de -10 em testes feitos usando as seguintes perícias: Acrobacia, Escalar, Tolerância, Iniciativa, Saltar, Furtividade, e Nadar. Uma carga pesada também reduz a velocidade de um personagem a três quartos do normal (arredondado para baixo). Um personagem pode se mover até três vezes sua velocidade quando correr com uma velocidade pesada (ao invés de quatro vezes).",
+    "carga_pesada": {
+      "limiar_de_peso_kg": "(Vigor × 0,5)² [quadrado de metade do valor de Vigor]",
+      "penalidade_em_testes": -10,
+      "pericias_afetadas": [
+        "Acrobacia",
+        "Escalar",
+        "Tolerância",
+        "Iniciativa",
+        "Saltar",
+        "Furtividade",
+        "Nadar"
+      ],
+      "reducao_de_velocidade": "três quartos do normal (arredondado para baixo)",
+      "corrida": "até 3 vezes a velocidade (em vez de 4)"
+    },
+    "capacidade_de_carga": {
+      "texto": "A quantidade de peso que você pode erguer (em quilogramas) é baseada em seu valor de Vigor e determinado pela seguinte fórmula: (valor de Vigor)2 × 0,5. Por exemplo, um personagem com Vigor 15 pode erguer 112,5 kg (15 × 15 ×0,5 kg).\nUm personagem pode forçar para erguer uma quantidade de peso (em quilogramas) igual ao seu valor de Vigor ao quadrado, mas ele poderá apenas cambalear com ele. Enquanto sobrecarregado dessa maneira, o personagem perde qualquer bônus de Destreza na Defesa de Reflexo e somente poderá se mover 1 quadrado por rodada (como uma ação de rodada completa).\nUm objeto arrastado tem peso efetivamente menor dependendo da resistência da superfície: chão normal, 1/2; superfície lisa ou rodas, 1/5; completamente sem fricção (como empurrar um objeto em g-zero ou em um flutuador), 1/10. Arrastar um objeto sobre chão irregular não é mais fácil que erguê-lo.",
+      "formula_erguer_kg": "Vigor² × 0,5",
+      "formula_forcar_cambalear_kg": "Vigor²",
+      "arrastar": {
+        "chao_normal": "1/2",
+        "superficie_lisa_ou_rodas": "1/5",
+        "sem_friccao": "1/10"
+      },
+      "criaturas_maiores_e_menores": {
+        "texto": "Criaturas maiores podem carregar mais peso dependendo da categoria de tamanho: Grande (×2), Enorme (×5), Imenso (×10), e Colossal (×20). Criaturas menores podem carregar menos peso dependendo da categoria de tamanho: Pequeno (×0,75), Miúdo (×0,5), Diminuto (×0,25), Minúsculo (×0,01).",
+        "multiplicadores": {
+          "Grande": 2,
+          "Enorme": 5,
+          "Imenso": 10,
+          "Colossal": 20,
+          "Pequeno": 0.75,
+          "Miúdo": 0.5,
+          "Diminuto": 0.25,
+          "Minúsculo": 0.01
+        }
+      }
+    }
+  },
+  "itens_restritos": {
+    "pagina": 119,
+    "texto": "Alguns objetos requerem licenças para possuí-los ou para operá-los, ou são restritos para organizações ou indivíduos qualificados. Nestes casos, um personagem deve pagar uma taxa de licença para possuir o objeto legalmente. Uma taxa de licença é um gasto em separado, comprado em conjunto com o objeto em que a licença se aplica.",
+    "categorias_de_restricao": [
+      {
+        "nome": "Licenciada",
+        "texto": "O proprietário deve obter uma licença para possuir ou para operar o objeto legalmente. Geralmente, a licença não é cara, e obtê-la possui poucos ou nenhum requerimento legal adicional."
+      },
+      {
+        "nome": "Restrita",
+        "texto": "Somente indivíduos ou organizações especificamente qualificados estão tecnicamente licenciados a se apropriar do objeto. Entretanto, os obstáculos reais para a propriedade são tempo e dinheiro; qualquer um com paciência e dinheiro o suficiente pode eventualmente adquirir a licença necessária."
+      },
+      {
+        "nome": "Militar",
+        "texto": "O objeto é vendido primariamente para policiais autênticos e organizações militares. As restrições militares são essencialmente as mesmas da restrita (ver acima), exceto que as fábricas e os comerciantes normalmente estão sob forte investigação do governo e, portanto eles têm muita cautela especialmente em vender para indivíduos privados."
+      },
+      {
+        "nome": "Ilegal",
+        "texto": "O objeto é ilegal em todos os casos exceto em circunstâncias específicas e altamente controladas."
+      }
+    ],
+    "conseguindo_uma_licenca": {
+      "pagina": 119,
+      "texto": "Para conseguir uma licença, você deve pagar a taxa requerida para arquivar a petição, o preço da taxa é uma percentagem do custo normal do objeto, como listado na Tabela 8-2: Objetos Restritos. Uma vez em que você tiver pagado a taxa, faça um teste de Conhecimento (burocracia) contra a CD listada na coluna CD da Perícia. Você não pode escolher 10 ou 20. Com um sucesso, sua licença é aprovada e estará disponível a você em um número de dias listado na coluna Tempo Requerido. Com uma falha, você gasta um número de dias listado na coluna Tempo Requerido, mas você não recebe a licença e sua taxa de petição é perdida. Você pode tentar quantas vezes quiser enquanto possuir créditos e tempo para isso.\nSendo bem sucedido ou não em seu teste de Conhecimento (burocracia), seu pedido é registrado nos registros públicos. Quanto mais restrita a licença, mais profunda é a checagem de histórico requerida, e isso deixa um rastro eletrônico detalhado para outros seguirem.",
+      "meios_ilicitos": {
+        "pagina": 120,
+        "texto": "Você pode escolher obter uma licença através de meios ilícitos. Se você quiser subornar um oficial, faça um teste de Persuasão ao invés de um teste de Conhecimento (burocracia). Se você quiser fabricar uma identidade falsa para roubar a identidade de outra pessoa, faça um teste de Enganar ao invés de um teste de Conhecimento (burocracia). Se um destes testes falhar por 5 ou mais, as autoridades locais são alertadas das suas atividades"
+      }
+    },
+    "mercado_negro": {
+      "pagina": 120,
+      "texto": "Quase tudo está disponível no mercado negro. Entretanto, você deve fazer um teste de Reunir Informação para localizar um comerciante do mercado negro que tem o objeto que você procura. A CD do teste está listada na coluna CD da Perícia da Tabela 8-2: Objetos Restritos, e o GM pode aplicar um bônus ou uma penalidade ao teste dependendo das circunstâncias. (Por exemplo, encontrar um negociante do mercado negro na lua de contrabandos de Nar Shaddaa é relativamente fácil e pode conceder um bônus de +5 no teste). Se você for bem sucedido no teste de Reunir Informação, você encontra um comerciante do mercado negro que tem acesso ao item que você procura. Se você falhar, você pode tentar novamente mais tarde. Se você falhar por 5 ou mais, alguém percebe que você está fazendo perguntas e vem para capturar, interrogar, ou silenciar você.\nUma vez que você encontrar alguém que pode conseguir o item para você, você terá que pagar dois, três, quatro, ou cinco vezes o preço normal do item (como listado na coluna Custo no Mercado Negro da Tabela 8-2: Itens Restritos) e esperar algum tempo para que o item se torne disponível (como listado na coluna Tempo Requerido)."
+    },
+    "tabela_8_2_objetos_restritos": {
+      "pagina": 120,
+      "colunas": [
+        "categoria_da_restricao",
+        "taxa_da_licenca_percentual_do_custo_base",
+        "custo_no_mercado_negro_multiplicador",
+        "cd_da_pericia",
+        "tempo_requerido_dias"
+      ],
+      "linhas": [
+        {
+          "categoria_da_restricao": "Licenciada",
+          "taxa_da_licenca_percentual_do_custo_base": 5,
+          "custo_no_mercado_negro_multiplicador": 2,
+          "cd_da_pericia": 10,
+          "tempo_requerido_dias": 1,
+          "tempo_requerido_texto": "1 dia"
+        },
+        {
+          "categoria_da_restricao": "Restrita",
+          "taxa_da_licenca_percentual_do_custo_base": 10,
+          "custo_no_mercado_negro_multiplicador": 3,
+          "cd_da_pericia": 15,
+          "tempo_requerido_dias": 2,
+          "tempo_requerido_texto": "2 dias"
+        },
+        {
+          "categoria_da_restricao": "Militar",
+          "taxa_da_licenca_percentual_do_custo_base": 20,
+          "custo_no_mercado_negro_multiplicador": 4,
+          "cd_da_pericia": 20,
+          "tempo_requerido_dias": 5,
+          "tempo_requerido_texto": "5 dias"
+        },
+        {
+          "categoria_da_restricao": "Ilegal",
+          "taxa_da_licenca_percentual_do_custo_base": 50,
+          "custo_no_mercado_negro_multiplicador": 5,
+          "cd_da_pericia": 25,
+          "tempo_requerido_dias": 10,
+          "tempo_requerido_texto": "10 dias"
+        }
+      ],
+      "notas": [
+        "1 A taxa de licença é uma porcentagem do custo base do objeto licenciado."
+      ]
+    },
+    "raro": {
+      "texto": "Armas raras normalmente estão disponíveis apenas no planeta de origem ou diretamente do fabricante; quando disponíveis no mercado livre, itens raros normalmente custam a metade do preço listado (armas, pág. 121). Armaduras raras custam o dobro do preço listado quando disponíveis no mercado aberto, algumas vezes muito mais (armaduras, pág. 132).",
+      "paginas": [
+        121,
+        132
+      ]
+    }
+  }
+}

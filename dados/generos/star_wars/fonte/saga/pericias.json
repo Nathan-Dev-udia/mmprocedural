@@ -1,0 +1,2257 @@
+{
+  "fonte": "Star Wars Edição Saga, páginas 58 a 78 do PDF (Capítulo 4: Perícias)",
+  "duvidas": [
+    "Tabela 4-2 (p. 63): no OCR a coluna 'Usar sem treinamento?' vem desalinhada; os valores foram lidos do extrato -layout (Percepção aparece como 'Sim1', embora o texto de Percepção não traga nenhum uso restrito a treinados). As colunas de classe foram reconstruídas a partir da Tabela 4-1, que está limpa, e conferem com a Tabela 4-2.",
+    "Usar a Força: a Tabela 4-2 traz 'Sim1' em 'Usar sem treinamento?', mas o texto (p. 76 e 'Testes sem Treinamento', p. 59) diz que só se pode usar com o talento Sensitividade da Força; o cabeçalho da perícia não diz 'Somente Treinado' e sim 'Requer o talento Sensitividade da Força', por isso somente_treinada=false e a chave 'requisito' foi acrescentada.",
+    "O texto de 'Penalidade de armadura' (p. 62) e as regras de Proficiência em Armadura (talentos, p. 87) listam Acrobacia, Escalar, Furtividade, Iniciativa, Nadar, Saltar e Tolerância; o cabeçalho de Montar (p. 69) também traz 'Penalidade de Armadura em Testes' e a Tabela 4-2 diz 'Sim' para Montar. Mantido como no cabeçalho de cada perícia.",
+    "p. 59: o texto diz 'Estas perícias são destacadas na Tabela 4-4: Perícias' e 'Tabela 4-2' em outro ponto; o livro cita a tabela de perícias com números diferentes (a tabela real é a 4-2). Mantido o texto original.",
+    "Intimidar (p. 71): os modificadores +5, +0, -5, -10, -15 foram pareados na ordem com as cinco situações impressas (inofensivo +5, menor número +0, equilibrado -5, você em menor número -10, você inofensivo -15); o OCR separa as colunas, a ordem vem do extrato -layout.",
+    "Tabela 4-3 (p. 65): a coluna de nível lista 'Absurda', enquanto a descrição fala em 'enganação improvável'/'absurdas'; mantido como impresso. Ponto final duplicado na linha 'Simples' corrigido.",
+    "Rastrear (p. 74): a linha de circunstância 'Cada uma das 3 criaturas no grupo está sendo rastreadas' (mod. -1) foi mantida como impressa; as linhas de tamanho do alvo foram prefixadas por 'Criatura maior sendo rastreada:' para ficarem legíveis.",
+    "Citações de ambientação (Han Solo, C-3PO, Darth Vader) que aparecem no meio do texto em caixas foram omitidas por não serem regra.",
+    "Os campos 'cd' dos usos listam só os números 'CD n' que aparecem no texto do uso; fórmulas de CD (ex.: Saltar = metros x 3 ou x 12; Evitar Surpresa) ficam apenas no texto. As tabelas de CD estão em 'tabelas'.",
+    "'Mover Objeto Leve' (p. 76): o texto diz 'a CD aumenta em 15' ao usar o objeto como arma de disparo; mantido sem alteração."
+  ],
+  "regras_gerais": {
+    "secoes": {
+      "introducao": {
+        "titulo": "INTRODUÇÃO",
+        "pagina": 58,
+        "texto": "Deel Surool, um vigarista, pode andar silenciosamente por trás de uma nave Imperial, se esgueirando nas sombras, e ouvindo cuidadosamente um comandante stormtrooper dando ordens para suas tropas. Se Vor’en Kurn, um soldado tentasse o mesmo, ele provavelmente faria tanto barulho que os stormtroopers ouviriam. Ele, entretanto poderia correr para a nave e assumir seus controles, voando para longe enquanto os stormtoopers atirariam nela impotentes. Estas ações e muitas mais são determinadas pelas perícias que os personagens possuem (neste caso, Percepção, Pilotar, e Furtividade)."
+      },
+      "sumario_das_pericias": {
+        "titulo": "SUMÁRIO DAS PERÍCIAS",
+        "pagina": 58,
+        "texto": "As perícias do seu personagem representam uma variedade de habilidades, e você melhora nelas conforme você aumenta de nível. Um teste de perícia leva em conta seu treinamento (bônus de perícia treinada), talento natural (modificador de habilidade), e sorte (a rolagem de dados). Ele também pode levar em conta a habilidade da sua espécie para certas perícias ou a armadura que você está vestindo (penalidade de armadura em testes), entre outras coisas."
+      },
+      "pericias_treinadas_vs_pericias_nao_treinadas": {
+        "titulo": "PERÍCIAS TREINADAS VS. PERÍCIAS NÃO TREINADAS",
+        "pagina": 58,
+        "texto": "Quando você cria um personagem, você tem permissão para selecionar um número de perícias como perícias treinadas. Seu personagem recebe um número de perícias treinadas baseadas na sua classe e no modificador de Inteligência (mínimo de 1 perícia treinada). Perícias treinadas são selecionadas da lista perícias de classe do personagem no 1º nível, e um personagem pode adquirir novas perícias treinadas escolhendo o talento Treinamento em Perícia (página 88). A maior diferença entre uma perícia treinada e uma perícia não treinada é que você recebe um bônus de +5 em testes de perícia em perícias nas quais você é treinado. Entretanto, algumas perícias (tal como Usar a Força) não podem ser usadas sem treinamento."
+      },
+      "usando_pericias": {
+        "titulo": "USANDO PERÍCIAS",
+        "pagina": 58,
+        "texto": "Para fazer um teste de perícia, role:\n1d20 + metade do nível do seu personagem + modificador de habilidade chave + modificadores variados Se você é treinado na perícia, adicione +5 ao resultado do teste de perícia.\nUm teste de perícia é feito como uma rolagem de ataque ou rolagem de salvamento. Quanto maior o resultado, melhor. Ou você estará tentando conseguir um resultado que iguale ou supere uma certa Classe de Dificuldade (CD), ou você estará tentando bater o resultado do teste de outro personagem. Por exemplo, para passar furtivamente por um guarda. Deel precisa bater o teste de Percepção do guarda com um teste de Furtividade.\nQuando adicionar “metade do nível do seu personagem”, sempre arredonde para baixo (um personagem de 1º nível adiciona +0).\nO “modificador de habilidade chave” é o bônus ou a penalidade para a habilidade associada a perícia (Vigor, Destreza, Constituição, Inteligência, Sabedoria, ou Carisma). A habilidade chave de uma perícia é notada em sua descrição e na Tabela 4-2: Perícias.\n“Modificadores variados” incluem penalidades de armadura e bônus concedidos por aptidões, talentos, ou equipamento.\nAlgumas perícias não podem ser usadas sem treinamento. Estas perícias são destacadas na Tabela 4-4: Perícias. Se seu personagem não for treinado nestas perícias em particular, você não terá permissão para fazer qualquer tipo de teste com elas."
+      },
+      "como_as_pericias_funcionam": {
+        "titulo": "COMO AS PERÍCIAS FUNCIONAM?",
+        "pagina": 59,
+        "texto": "Um personagem começa o jogo com uma quantidade de perícias treinadas baseadas na classe heróica inicial (Jedi, nobre, vigarista, batedor, ou soldado) e no modificador de Inteligência. Um personagem deve escolher suas perícias treinadas em uma lista maior de perícias de classe, como mostrado na Tabela 4-1: Perícias Treinadas por Classe.\nPor exemplo, Rorworr (um Wookiee batedor de 1º nível) recebe 5 perícias treinadas por ser um batedor. Já que o seu valor de Inteligência é igual a 12, ele recebe 1 perícia treinada adicional, resultando em um total de 6 perícias treinadas. Estas perícias devem ser selecionadas da lista de Pericias de classe do batedor. Rorworr seleciona Escalar, Iniciativa, Mecânica, Percepção, Pilotar, e Furtividade como suas perícias treinadas."
+      },
+      "fazendo_testes_de_pericia": {
+        "titulo": "FAZENDO TESTES DE PERÍCIA",
+        "pagina": 59,
+        "texto": "Quando seu personagem fizer um teste de perícia, role 1d20 e adicione a metade do seu nível de personagem + seu modificador de habilidade chave + quaisquer modificadores variados + 5 (se o personagem é treinado na perícia). O sucesso depende da dificuldade da tarefa a ser executada.\nExemplo: Rorworr, um Wookiee batedor de 1º nível com uma Inteligência de 12, tenta abrir a tranca de uma sela de detenção Imperial para libertar um agente Rebelde aprisionado. Primeiro ele tenta um teste de Mecânica. Rorworr é treinado na perícia, então ele pode tentar o teste (testes da perícia Mecânica não podem ser feitos destreinado). Ele rola 1d20 e adiciona metade do seu nível (+0), seu modificador de Inteligência (+1), e seu bônus de perícia treinada (+5). Ele consegue um 13. Infelizmente, o GM sabe que a tranca da porta da sela tem uma CD de 15. Falhando em seu teste e pressionado pelo tempo, Rorworr atira na tranca com sua blaster."
+      },
+      "aumentando_as_pericias": {
+        "titulo": "AUMENTANDO AS PERÍCIAS",
+        "pagina": 59,
+        "texto": "Já que os modificadores de perícia de um personagem são baseados no nível de personagem, eles automaticamente aumentam conforme o personagem atinge níveis. Quando um personagem alcança o 2º nível, todos os seus modificadores de perícia – em perícias treinadas e não treinadas – aumentam por 1. Os modificadores de perícia de um personagem também podem ser aumentados de outras maneiras."
+      },
+      "tipos_de_teste_de_pericia": {
+        "titulo": "TIPOS DE TESTE DE PERÍCIA",
+        "pagina": 59,
+        "texto": "Quando você usa uma perícia, você faz um teste de perícia para ver o quão bem você a usa. Quanto maior o resultado do seu teste de perícia, melhor você faz. Baseado nas circunstâncias, seu resultado deve igualar ou exceder um número em particular (uma CD ou o resultado de um teste de perícia resistido) para que você seja bem sucedido na utilização da perícia. Quanto mais difícil a tarefa, maior o número que você precisará rolar.\nAs circunstâncias podem afetar seu teste. Se você está livre para trabalhar sem distrações, você pode fazer uma tentativa cuidadosa para evitar erros simples. Se você tem muito tempo, você pode tentar e tentar de novo, assegurando que você eventualmente vai obter sucesso. Se outros ajudarem você, você pode ser bem sucedido quando de outra maneira falharia."
+      },
+      "teste_resistido": {
+        "titulo": "TESTE RESISTIDO",
+        "pagina": 59,
+        "texto": "Alguns testes de perícia são testes resistidos. Eles são feitos contra um número aleatório, normalmente o resultado do teste de perícia de outro personagem. Por exemplo, para passar furtivamente por um guarda, você precisa bater o resultado do teste de Percepção com o resultado do seu teste de Furtividade. Você faz um teste de Furtividade, e o GM faz um teste de Percepção para o guarda. Quem marcar o maior resultado vence o desafio.\nPara empates em testes resistidos, o personagem com o maior modificador de perícia vence. Por exemplo, se um teste de Furtividade resistido por um teste de Percepção resultar em um empate, o modificador do teste de Furtividade do furtivo seria comparado ao modificador do teste de Percepção do guarda. Se os valores forem iguais, role de novo."
+      },
+      "teste_contra_uma_classe_de_dificuldade_cd": {
+        "titulo": "TESTE CONTRA UMA CLASSE DE DIFICULDADE (CD)",
+        "pagina": 59,
+        "texto": "Alguns testes são feitos contra uma Classe de Dificuldade (CD). A Classe de Dificuldade é um número estipulado pelo GM (usando as regras da perícia como guia) que você deve alcançar em seu teste de perícia para obter sucesso. Por exemplo, escalar o muro de um depósito abandonado pode ter uma CD de 15. Para escalar o muro, você deve conseguir um resultado de 15 ou maior em um teste de Escalar."
+      },
+      "testes_sem_treinamento": {
+        "titulo": "TESTES SEM TREINAMENTO",
+        "pagina": 59,
+        "texto": "Algumas perícias somente podem ser usadas se você for treinado na perícia. Se você não for treinado em Usar a Força, por exemplo, não importando sua classe, valores de habilidade, e níveis de experiência, você simplesmente não sabe o bastante sobre o uso da Força para tentar manipulá-la conscientemente. Perícias que não podem ser usadas sem treinamento são marcadas com um “Não” na coluna “Sem Treinamento” na Tabela 4-2: Perícias."
+      },
+      "tentando_de_novo": {
+        "titulo": "TENTANDO DE NOVO",
+        "pagina": 59,
+        "texto": "Em geral, você pode tentar um teste de perícia de novo se você falhar, e você pode continuar tentando indefinidamente. Muitas perícias, no entanto, possuem conseqüências naturais causadas por falhas que devem ser levadas em consideração. Algumas perícias não podem ser tentadas novamente uma vez que o teste tenha falhado em alguma tarefa em particular. Para muitas perícias, quando um personagem obtém sucesso em determinada tarefa, sucessos adicionais não tem sentido.\nPor exemplo, se Deel Surool falhar em um teste de Mecânica para abrir uma tranca mecânica, ele pode tentar de novo e continuar tentando. Se, no entanto, um alarme soar quando o teste de Mecânica falha com uma diferença de 5 ou mais do valor da CD, então falhar possui sua própria penalidade.\nSimilarmente, se Rorworr falhar em um teste de Escalar, ele pode continuar tentando, mas se ele falhar com uma diferença de 5 ou mais, ele cai (e depois ele pode levantar e continuar tentando se a queda não tiver sido de muito alto ou muito dolorosa).\nSe não existir penalidades em caso de falhas em testes de perícia, você pode escolher 20 e assumir que você continuou tentando até que eventualmente obteve sucesso (ver Testes sem Rolagens, página 60)."
+      },
+      "re_rolando": {
+        "titulo": "RE-ROLANDO",
+        "pagina": 60,
+        "texto": "Alguns traços de espécie, aptidões, e outras habilidades especiais permitem que você re-role um teste de perícia. Você deve declarar que está usando esta opção imediatamente depois de fazer o teste, mas antes que quaisquer efeitos sejam resolvidos. Além disso, você deve aceitar o resultado da re-rolagem, mesmo se for pior. Para todos os propósitos, o resultado da re-rolagem é tratado como o resultado real do seu teste de perícia.\nMantendo o Melhor Resultado: Alguns traços de espécie, aptidões, e outras habilidades especiais são mais flexíveis, permitindo que você rerole mantendo o melhor dos dois resultados. Na maioria dos casos, isso é mais restrito e disponível apenas uma quantidade limitada de vezes por dia (tal como a aptidão Jeito, página 46) ou requer que você gaste um Ponto de Força (tal como a aptidão Perito em Poder da Força, página 214). Como sempre, você deve declarar que você está usando esta opção imediatamente depois de fazer o teste, mas antes que qualquer efeito seja resolvido.\nMúltiplas Re-rolagens: Algumas vezes você tem mais de um traço de espécie, aptidão, ou outra habilidade especial que permite que você re-role o mesmo teste de perícia. Neste caso, você pode escolher fazer cada rerolagem de cada vez na ordem que você desejar, resolvendo cada uma antes de decidir se vai usar uma ou outra.\nPor exemplo, um vigarista Cereano faz um teste de Iniciativa. Insatisfeito com o resultado, ele decide usar o traço da espécie Cereana que permite que ele re-role seu teste de Iniciativa, mantendo o novo resultado. Infelizmente, a segunda rolagem é ainda pior, então ele decide usar a aptidão Jeito (página 46) para re-rolar mais uma vez. Desta vez mantendo o melhor resultado da segunda ou da terceira rolagem. Alternativamente, ele poderia ter optado por ter usado o Jeito primeiro, mantendo o melhor resultado da primeira ou da segunda rolagem, e então (se necessário) usar seu traço da espécie Cereana para rolar uma terceira vez, mantendo o terceiro resultado ao invés do melhor dos dois primeiros resultados."
+      },
+      "circunstancias_favoraveis_e_desfavoraveis": {
+        "titulo": "CIRCUNSTÂNCIAS FAVORÁVEIS E DESFAVORÁVEIS",
+        "pagina": 60,
+        "texto": "Algumas situações podem fazer a utilização de uma perícia mais fácil ou mais difícil, resultando em um bônus ou em uma penalidade no modificador de perícia para o teste de perícia, ou uma mudança na CD do teste de perícia. Uma coisa é Kelko, um batedor Rodiano, caçar comida suficiente para comer enquanto ele estiver acampando por um dia na lua floresta de Endor, usando um teste de Sobrevivência. Procurar por comida enquanto cruza os 100 quilômetros do Deserto de Jundland em Tatooine é uma questão inteiramente diferente.\nO GM pode alterar as probabilidades de sucesso de quatro formas para levar em conta circunstâncias excepcionais:\n-  Conceder ao usuário da perícia um bônus de circunstância de +2 para representar circunstâncias que aumentam a performance, tal como ter a ferramenta perfeita para um trabalho, receber ajuda de outro personagem (ver Combinando Tentativas de Perícia, página 61), ou possuir uma informação excepcionalmente detalhada.\n-  Conceder ao usuário da perícia uma penalidade de circunstância de -2 para representar circunstâncias que atrapalham a performance, tal como ser forçado a usar ferramentas improvisadas, ou possuir uma informação desencaminhada.\n-  Reduzir a CD por 2 (ou assinalar penalidades a um teste resistido) para representar circunstâncias que tornam a tarefa mais fácil, tal como ter uma audiência amistosa ou realizar um trabalho que não precisa ser perfeito.\n-  Aumentar a CD por 2 (ou adicionar bônus a um teste resistido) para representar circunstâncias que tornam a tarefa mais difícil, tal como ter uma audiência hostil ou realizar um trabalho que precisa ser impecável.\nAs circunstâncias que afetam sua habilidade de executar a perícia modificam seu modificador de perícia. As circunstâncias que modificam o quão bem você precisa executar a perícia para ser bem sucedido, mudam a CD. Um bônus em seu modificador de perícia e uma redução na CD do teste tem o mesmo resultado – eles criam uma chance melhor de você ser bem sucedido. Mas eles representam diferentes circunstâncias, e algumas vezes essa diferença é importante.\nPor exemplo, Deel Surool, o vigarista Twi’lek quer se tornar amigo de um grupo de bandidos Trandoshanos que estão bebendo na cantina. Antes de começar sua performance, Deel escuta a conversa dos Trandoshanos para que ele possa julgar o humor deles. Fazendo isso ele aumenta suas chances de descobrir a forma certa de se aproximar quando ele resolver se apresentar a eles, concedendo-o um bônus de +2 no modificador de perícia para seu teste de Persuasão. Os Trandoshanos estão de bom humor por que recentemente eles receberam um grande aumento de salário, então o GM reduz o bônus que eles recebem por uma atitude indiferente para +0. (a tentativa de diplomacia de Deel não é melhor só por que os Trandoshanos estão de bom humor, então ele não recebe um bônus para adicionar em seu modificador de perícia.) Entretanto, o líder da gangue, um caçador de recompensa Humano, não conseguiu rastrear o Wookiee que ele está procurando, e ele suspeita de Deel. (afinal, os arquivos de dados não sugeriam que o Wookiee freqüentemente é visto na companhia de um Twi’lek?) Ele recebe um bônus de +2 em sua Defesa de Vontade para resistir ser persuadido (além do +2 normal por estar indiferente).\nDeel rola um 6 e adiciona +8 pelo seu modificador de perícia (incluindo +2 pela sua pesquisa improvisada). Seu resultado é igual a 14. Os Trandoshanos possuem uma Defesa de Vontade de 13, então o resultado do teste de perícia de Deel é alto o bastante para alterar suas atitudes para amistosa, mas não o líder deles (Defesa de Vontade 16). Os Trandoshanos aplaudem Deel Surool e se oferecem para pagar seu próximo drinque, mas o líder deles o observa suspeitosamente."
+      },
+      "tempo_e_testes_de_pericia": {
+        "titulo": "TEMPO E TESTES DE PERÍCIA",
+        "pagina": 61,
+        "texto": "A descrição de uma perícia te diz quando usar uma perícia é uma ação padrão, uma ação de movimento, uma ação rápida, uma ação de rodada completa, ou uma ação livre. Algumas perícias podem levar minutos ou horas para serem usadas.\nEm geral, usar uma perícia que requer concentração (e enfim, distraindo você de estar totalmente alerta do que está acontecendo a sua volta) provoca um ataque de oportunidade de um oponente se você se estiver dentro do raio da área ameaçada por ele quando tentar o teste de perícia. Ver Ataques de Oportunidade, página 155, para mais informações."
+      },
+      "testes_sem_rolagem": {
+        "titulo": "TESTES SEM ROLAGEM",
+        "pagina": 61,
+        "texto": "Um teste de perícia representa uma tentativa de cumprir algum objetivo, normalmente à face de algum tipo de pressão do tempo ou distração. Algumas vezes, entretanto, você pode usar uma perícia sob circunstâncias mais favoráveis e eliminar o fator sorte."
+      },
+      "escolhendo_10": {
+        "titulo": "ESCOLHENDO 10",
+        "pagina": 61,
+        "texto": "Quando você não estiver com pressa e não estiver sendo ameaçado ou distraído, você pode optar por escolher 10. Ao invés de rolar 1d20 para o teste de perícia, calcule seu resultado como se você tivesse rolado um dez (uma rolagem média no d20). Para muitas tarefas relativamente rotineiras, escolher resultados 10 resulta em sucessos.\nDistrações, ameaças e perigos impossibilitam que um personagem escolha 10. Você também não pode escolher 10 quando usar uma perícia sem treinamento, embora o GM possa permitir exceções para tarefas realmente rotineiras.\nExemplo: Rorworr o Wookiee tem um modificador da perícia Escalar de +10. A encosta íngreme e rochosa que ele está escalando tem uma CD de 15. Com um pouco de cuidado, ele pode escolher 10 e ser bem sucedido automaticamente. Mas na metade do caminho da encosta, um caçador de recompensa começa a atirar nele do alto. Rorworr precisa fazer um teste de Escalar para chegar ao caçador de recompensa, e desta vez ele não pode escolher 10. Ele deve fazer o teste de perícia normalmente enquanto estiver sob ataque."
+      },
+      "escolhendo_20": {
+        "titulo": "ESCOLHENDO 20",
+        "pagina": 61,
+        "texto": "Quando você tiver bastante tempo (geralmente 2 minutos para uma perícia que normalmente poderia ser testada em uma rodada), e quando a perícia tentada não possuir penalidades em caso de falha, você pode escolher 20. Escolher 20 representa fazer múltiplas rolagens, assumindo que eventualmente você poderá rolar um 20. Ao invés de rolar 1d20 para o teste de perícia, calcule o resultado como se você tivesse rolado um 20. Escolher 20 significa que você continuou tentando até acertar. Escolher 20 leva vinte vezes mais tempo do que fazer um simples teste.\nExemplo: Rorworr chega ao paredão de um penhasco. Ele escolhe 10 para escalar, para um resultado de 20 (10 mais seu modificador de perícia +10). Entretanto, a CD é 23, e o GM diz a ele que ele falhou em conseguir subir no penhasco. (seu teste pelo menos tem um resultado alto o suficiente para que ele não caia) Rorworr não pode escolher 20 por que há uma penalidade associada à falha (cair, neste caso).\nMais tarde, Rorworr encontra uma pequena casamata ao lado do paredão do penhasco e vasculha o que há dentro dela. O GM percebe que na descrição da perícia Percepção que cada área de 1 quadrado leva uma ação de rodada completa para procurar (e ele secretamente assinala uma CD de 15 para a tentativa). O GM estima que o chão, paredes, e teto da casamata tem cerca de 20 quadrados (cerca de 45 metros quadrados), então ele diz ao jogador de Rorworr que levará 2 minutos para procurar pela casamata inteira. Rorworr rola 1d20 e adiciona seu modificador de perícia de +5. O resultado de 11 resulta em uma falha. Agora Rorworr declara que ele vai vasculhar a casamata de cima a baixo, pelo tempo que levar. O GM pega o tempo original de 2 minutos e o multiplica por 20 por 40 minutos. Este é o tempo que Rorworr levará para procurar em toda a casamata até os mínimos detalhes. Agora o jogador de Rorworr trata sua rolagem como se fosse um 20, para um resultado de 25. Isso é mais que o suficiente para bater a CD de 15, e Rorworr encontra um datapad jogado em uma unidade de eliminação de lixo."
+      },
+      "combinando_tentativas_de_pericia": {
+        "titulo": "COMBINANDO TENTATIVAS DE PERÍCIA",
+        "pagina": 62,
+        "texto": "Quando mais do que um personagem tentar a mesma perícia na mesma hora pelo mesmo propósito, seus esforços podem ser combinados."
+      },
+      "eventos_individuais": {
+        "titulo": "EVENTOS INDIVIDUAIS",
+        "pagina": 62,
+        "texto": "Freqüentemente, muitos personagens tentam alguma ação, e cada um é bem ou mal sucedido individualmente.\nPor exemplo, Rorworr e cada um dos seus companheiros precisam subir uma encosta para chegar ao topo. Não importando o resultado de Rorworr, os outros personagens precisam de testes bem sucedidos também. Cada personagem faz um teste de perícia."
+      },
+      "cooperacao": {
+        "titulo": "COOPERAÇÃO",
+        "pagina": 62,
+        "texto": "Algumas vezes os heróis individualmente reagem à mesma circunstância, e eles podem agir juntos para se ajudarem. Neste caso, um herói é considerado o líder do esforço e faz um teste de perícia enquanto cada ajudante faz um teste de perícia contra CD 10. (você não pode escolher 10 neste teste.) Para cada ajudante que for bem sucedido, o líder recebe um bônus de circunstância de +2 (como regra para circunstâncias favoráveis). Em muitos casos, a ajuda de um personagem não possibilitará benefícios, ou somente um número limitado de personagens poderão ajudar ao mesmo tempo. O GM limita a cooperação conforme lhe parecer correto para cada circunstância.\nPor exemplo, se Kelko foi seriamente ferido, Vor’en Kurn pode tentar um teste de Tratar Ferimento para evitar que ele morra. Um outro personagem pode ajudar Vor’en. Se o outro herói fizer um teste de Tratar Ferimento contra CD 10, então Vor’en recebe um bônus de +2 no teste de Tratar Ferimento que ele faz para ajudar Kelko. O GM determina que dois personagens não podem ajudar Vor’en ao mesmo tempo por que uma terceira pessoa só iria atrapalhar.\nCooperação pode não requerer que todos os personagens façam o mesmo teste de perícia. Se Kelko e Deel Surool tentarem encontrar informações sobre um negócio ilegal em um datapad de um Hutt, somente um pode fazer um teste de Usar Computador. Enquanto Kelko checa o datapad, Deel Surool percebe que seu Conhecimento (negócios) pode ser capaz de dar pistas do que procurar. Surool pode fazer um teste de Conhecimento (negócios) CD 10 para conceder a Kelko um bônus de +2 em seu teste de Usar Computador."
+      },
+      "testes_de_habilidade": {
+        "titulo": "TESTES DE HABILIDADE",
+        "pagina": 62,
+        "texto": "Algumas vezes você tenta fazer alguma coisa que nenhuma perícia específica se aplica. Nestes casos, você faz um teste de habilidade: role 1d20 e aplique o modificador de habilidade apropriado. O GM determina a CD, ou um teste resistido quando dois personagens estão em uma competição usando uma habilidade contra o outro. O personagem que rolar o valor mais alto age primeiro.\nEm alguns casos, um teste da habilidade de alguém não envolve sorte. Da mesma maneira que você não faria um teste de altura para ver quem é mais alto, você não faz um teste de Vigor pra ver quem é mais forte. Quando dois personagens fazem uma queda de braço, por exemplo, o personagem mais forte simplesmente vence. No caso de valores idênticos, então faça testes de Vigor resistidos."
+      },
+      "descricao_das_pericias": {
+        "titulo": "DESCRIÇÃO DAS PERÍCIAS",
+        "pagina": 62,
+        "texto": "Esta seção descreve cada perícia, incluindo utilizações comuns e multiplicadores típicos. Personagens algumas vezes podem usar perícias para outros propósitos além daqueles listados aqui. Por exemplo, você pode ser capaz de impressionar os membros de um esquadrão de caças estelares fazendo um teste de Pilotar.\nAqui está o formato para as descrições das perícias. Títulos que não se aplicam a uma perícia em particular são omitidos na descrição da perícia.\nNOME DA PERÍCIA (HABILIDADE CHAVE)\nA linha do nome da perícia e a linha abaixo dela incluem as seguintes informações.\nHabilidade Chave: A abreviação para a habilidade cujo modificador se aplica no teste de perícia.\nSomente Treinado: Se “Somente Treinado” aparecer na linha abaixo do nome da perícia, você deve ser treinado nesta perícia para usá-lo. Se “Somente Treinado” estiver omitido, a perícia pode ser usada sem treinamento exceto para algumas utilizações. Se qualquer nota em especial se aplicar a uso treinado e destreinado, eles são explicados na seção Especial.\nPenalidade de Armadura em Testes: Se “Penalidade de Armadura em Testes” aparecer na linha abaixo do nome da perícia, um personagem sofre uma penalidade em testes de perícia feitos com esta perícia se ele estiver usando uma armadura na qual ele não seja proficiente. O tamanho da penalidade de armadura em testes depende do tipo de armadura: leve, -2; média. -5; ou pesada, -10. Por exemplo, Rorworr o Wookiee batedor é proficiente somente em armadura leve. Se ele tentar nadar com uma armadura média, ele sofre uma penalidade de armadura em testes de -5 em seu teste de Nadar.\nRe-tentar: Qualquer circunstância que se aplique a tentativas sucessivas de ser bem sucedido na utilização de uma perícia. Se este parágrafo for omitido, o teste de perícia pode ser tentado novamente sem qualquer penalidade inerente além de consumir um tempo adicional.\nEspecial: Qualquer nota em especial que seja aplicada, tais como regras de utilização de perícia sem treinamento e se você pode ou não escolher 10 ou escolher 20 quando usar uma perícia.\nTempo: Quanto tempo é necessário para fazer um teste com esta perícia, se esta informação não tiver sido detalhada em algum outro lugar."
+      }
+    },
+    "tabelas": {
+      "tabela_4_1_pericias_treinadas_por_classe": {
+        "nome": "Tabela 4-1: Perícias Treinadas por Classe",
+        "pagina": 60,
+        "colunas": [
+          "classe",
+          "numero_de_pericias_treinadas",
+          "pericias_de_classe"
+        ],
+        "linhas": [
+          {
+            "classe": "Jedi",
+            "numero_de_pericias_treinadas": "2 + modificador de Int",
+            "pericias_de_classe": [
+              "Acrobacia",
+              "Conhecimento (todas as perícias, escolhidas individualmente)",
+              "Iniciativa",
+              "Tolerância",
+              "Mecânica",
+              "Percepção",
+              "Pilotar",
+              "Saltar",
+              "Usar a Força"
+            ]
+          },
+          {
+            "classe": "Nobre",
+            "numero_de_pericias_treinadas": "6 + modificador de Int",
+            "pericias_de_classe": [
+              "Conhecimento (todas as perícias, escolhidas individualmente)",
+              "Enganar",
+              "Iniciativa",
+              "Montar",
+              "Percepção",
+              "Persuasão",
+              "Pilotar",
+              "Reunir Informação",
+              "Tratar Ferimento",
+              "Usar Computador"
+            ]
+          },
+          {
+            "classe": "Vigarista",
+            "numero_de_pericias_treinadas": "4 + modificador de Int",
+            "pericias_de_classe": [
+              "Acrobacia",
+              "Conhecimento (todas as perícias, escolhidas individualmente)",
+              "Enganar",
+              "Furtividade",
+              "Iniciativa",
+              "Mecânica",
+              "Percepção",
+              "Persuasão",
+              "Pilotar",
+              "Reunir Informação",
+              "Usar Computador"
+            ]
+          },
+          {
+            "classe": "Batedor",
+            "numero_de_pericias_treinadas": "5 + modificador de Int",
+            "pericias_de_classe": [
+              "Conhecimento (todas as perícias, escolhidas individualmente)",
+              "Escalar",
+              "Furtividade",
+              "Iniciativa",
+              "Mecânica",
+              "Montar",
+              "Nadar",
+              "Percepção",
+              "Pilotar",
+              "Saltar",
+              "Sobrevivência",
+              "Tolerância"
+            ]
+          },
+          {
+            "classe": "Soldado",
+            "numero_de_pericias_treinadas": "3 + modificador de Int",
+            "pericias_de_classe": [
+              "Conhecimento (táticas)",
+              "Escalar",
+              "Iniciativa",
+              "Mecânica",
+              "Nadar",
+              "Percepção",
+              "Pilotar",
+              "Saltar",
+              "Tolerância",
+              "Tratar Ferimento",
+              "Usar Computador"
+            ]
+          }
+        ]
+      },
+      "tabela_4_2_pericias": {
+        "nome": "Tabela 4-2: Perícias",
+        "pagina": 63,
+        "notas": [
+          "C = perícia de classe (as colunas de classe foram conferidas com a Tabela 4-1).",
+          "1 Alguns usos da perícia requerem que você seja treinado na perícia.",
+          "2 Conhecimento (táticas) somente.",
+          "3 Qualquer personagem com o talento Sensitividade da Força trata Usar a Força como uma perícia de classe."
+        ],
+        "linhas": [
+          {
+            "pericia": "Acrobacia",
+            "habilidade_chave": "Des",
+            "usar_sem_treinamento": "Sim¹",
+            "penalidade_de_armadura_em_testes": "Sim",
+            "pericia_de_classe_de": [
+              "Jedi",
+              "Vigarista"
+            ]
+          },
+          {
+            "pericia": "Conhecimento",
+            "habilidade_chave": "Int",
+            "usar_sem_treinamento": "Sim¹",
+            "penalidade_de_armadura_em_testes": "Não",
+            "pericia_de_classe_de": [
+              "Jedi",
+              "Nobre",
+              "Vigarista",
+              "Batedor",
+              "Soldado (somente táticas)"
+            ]
+          },
+          {
+            "pericia": "Enganar",
+            "habilidade_chave": "Car",
+            "usar_sem_treinamento": "Sim",
+            "penalidade_de_armadura_em_testes": "Não",
+            "pericia_de_classe_de": [
+              "Nobre",
+              "Vigarista"
+            ]
+          },
+          {
+            "pericia": "Escalar",
+            "habilidade_chave": "Vig",
+            "usar_sem_treinamento": "Sim",
+            "penalidade_de_armadura_em_testes": "Sim",
+            "pericia_de_classe_de": [
+              "Batedor",
+              "Soldado"
+            ]
+          },
+          {
+            "pericia": "Furtividade",
+            "habilidade_chave": "Des",
+            "usar_sem_treinamento": "Sim",
+            "penalidade_de_armadura_em_testes": "Sim",
+            "pericia_de_classe_de": [
+              "Vigarista",
+              "Batedor"
+            ]
+          },
+          {
+            "pericia": "Iniciativa",
+            "habilidade_chave": "Des",
+            "usar_sem_treinamento": "Sim",
+            "penalidade_de_armadura_em_testes": "Sim",
+            "pericia_de_classe_de": [
+              "Jedi",
+              "Nobre",
+              "Vigarista",
+              "Batedor",
+              "Soldado"
+            ]
+          },
+          {
+            "pericia": "Mecânica",
+            "habilidade_chave": "Int",
+            "usar_sem_treinamento": "Não",
+            "penalidade_de_armadura_em_testes": "Não",
+            "pericia_de_classe_de": [
+              "Jedi",
+              "Vigarista",
+              "Batedor",
+              "Soldado"
+            ]
+          },
+          {
+            "pericia": "Montar",
+            "habilidade_chave": "Des",
+            "usar_sem_treinamento": "Sim",
+            "penalidade_de_armadura_em_testes": "Sim",
+            "pericia_de_classe_de": [
+              "Nobre",
+              "Batedor"
+            ]
+          },
+          {
+            "pericia": "Nadar",
+            "habilidade_chave": "Vig",
+            "usar_sem_treinamento": "Sim",
+            "penalidade_de_armadura_em_testes": "Sim",
+            "pericia_de_classe_de": [
+              "Batedor",
+              "Soldado"
+            ]
+          },
+          {
+            "pericia": "Percepção",
+            "habilidade_chave": "Sab",
+            "usar_sem_treinamento": "Sim¹",
+            "penalidade_de_armadura_em_testes": "Não",
+            "pericia_de_classe_de": [
+              "Jedi",
+              "Nobre",
+              "Vigarista",
+              "Batedor",
+              "Soldado"
+            ]
+          },
+          {
+            "pericia": "Persuasão",
+            "habilidade_chave": "Car",
+            "usar_sem_treinamento": "Sim",
+            "penalidade_de_armadura_em_testes": "Não",
+            "pericia_de_classe_de": [
+              "Nobre",
+              "Vigarista"
+            ]
+          },
+          {
+            "pericia": "Pilotar",
+            "habilidade_chave": "Des",
+            "usar_sem_treinamento": "Sim¹",
+            "penalidade_de_armadura_em_testes": "Não",
+            "pericia_de_classe_de": [
+              "Jedi",
+              "Nobre",
+              "Vigarista",
+              "Batedor",
+              "Soldado"
+            ]
+          },
+          {
+            "pericia": "Reunir Informação",
+            "habilidade_chave": "Car",
+            "usar_sem_treinamento": "Sim",
+            "penalidade_de_armadura_em_testes": "Não",
+            "pericia_de_classe_de": [
+              "Nobre",
+              "Vigarista"
+            ]
+          },
+          {
+            "pericia": "Saltar",
+            "habilidade_chave": "Vig",
+            "usar_sem_treinamento": "Sim",
+            "penalidade_de_armadura_em_testes": "Sim",
+            "pericia_de_classe_de": [
+              "Jedi",
+              "Batedor",
+              "Soldado"
+            ]
+          },
+          {
+            "pericia": "Sobrevivência",
+            "habilidade_chave": "Sab",
+            "usar_sem_treinamento": "Sim¹",
+            "penalidade_de_armadura_em_testes": "Não",
+            "pericia_de_classe_de": [
+              "Batedor"
+            ]
+          },
+          {
+            "pericia": "Tolerância",
+            "habilidade_chave": "Con",
+            "usar_sem_treinamento": "Sim",
+            "penalidade_de_armadura_em_testes": "Sim",
+            "pericia_de_classe_de": [
+              "Jedi",
+              "Batedor",
+              "Soldado"
+            ]
+          },
+          {
+            "pericia": "Tratar Ferimento",
+            "habilidade_chave": "Sab",
+            "usar_sem_treinamento": "Sim¹",
+            "penalidade_de_armadura_em_testes": "Não",
+            "pericia_de_classe_de": [
+              "Nobre",
+              "Soldado"
+            ]
+          },
+          {
+            "pericia": "Usar a Força",
+            "habilidade_chave": "Car",
+            "usar_sem_treinamento": "Sim¹",
+            "penalidade_de_armadura_em_testes": "Não",
+            "pericia_de_classe_de": [
+              "Jedi"
+            ]
+          },
+          {
+            "pericia": "Usar Computador",
+            "habilidade_chave": "Int",
+            "usar_sem_treinamento": "Sim¹",
+            "penalidade_de_armadura_em_testes": "Não",
+            "pericia_de_classe_de": [
+              "Nobre",
+              "Vigarista",
+              "Soldado"
+            ]
+          }
+        ]
+      },
+      "exemplos_de_teste_de_habilidade": {
+        "nome": "Exemplos de teste de habilidade",
+        "pagina": 62,
+        "colunas": [
+          "exemplo_de_teste_de_habilidade",
+          "habilidade_chave"
+        ],
+        "linhas": [
+          {
+            "exemplo_de_teste_de_habilidade": "Forçar a abertura de uma porta bloqueada ou trancada",
+            "habilidade_chave": "Vigor"
+          },
+          {
+            "exemplo_de_teste_de_habilidade": "Amarrar uma corda",
+            "habilidade_chave": "Destreza"
+          },
+          {
+            "exemplo_de_teste_de_habilidade": "Segurar o fôlego",
+            "habilidade_chave": "Constituição"
+          },
+          {
+            "exemplo_de_teste_de_habilidade": "Navegar por um labirinto",
+            "habilidade_chave": "Inteligência"
+          },
+          {
+            "exemplo_de_teste_de_habilidade": "Lembrar de trancar uma porta",
+            "habilidade_chave": "Sabedoria"
+          },
+          {
+            "exemplo_de_teste_de_habilidade": "Ser notado no meio da multidão",
+            "habilidade_chave": "Carisma"
+          }
+        ]
+      }
+    }
+  },
+  "pericias": [
+    {
+      "id": "acrobacia",
+      "nome": "Acrobacia",
+      "pagina": 63,
+      "habilidade_chave": "Destreza",
+      "habilidade_chave_sigla": "Des",
+      "somente_treinada": false,
+      "penalidade_de_armadura": true,
+      "usar_sem_treinamento_tabela_4_2": "Sim¹",
+      "pericia_de_classe_de": [
+        "Jedi",
+        "Vigarista"
+      ],
+      "texto": "Você pode se mover em velocidade normal através de terrenos difíceis, manter o equilíbrio enquanto anda em uma superfície estreita, sofrer menos dano em uma queda, se libertar de contenções ou de um inimigo que te agarra, e levantar do chão em segurança. Além das opções específicas listadas abaixo, você pode usar Acrobacia para fazer cambalhotas, giros, ou manobras de ginástica típicas.",
+      "usos": [
+        {
+          "nome": "Equilíbrio",
+          "pagina": 63,
+          "texto": "Um teste bem sucedido de Acrobacia permite que você se mova com a metade da sua velocidade por uma superfície estreita tal como um peitoril, ou arame. A CD do teste de Acrobacia varia de acordo com a largura da superfície (ver abaixo). Se a superfície é escorregadia ou instável, aumente a CD por 5. Um teste falho significa que você caiu deitado e deve fazer um teste de Acrobacia CD 15 para agarrar o peitoril ou arame.\nVocê é considerado desprevenido enquanto estiver se equilibrando e, portanto perde seu bônus em Destreza em sua Defesa de Reflexo (se houver. Se você é treinado em Acrobacia, você não é considerado desprevenido enquanto estiver se equilibrando.\nSe você sofrer dano enquanto estiver se equilibrando, você deve imediatamente fazer outro teste de Acrobacia contra a mesma CD para evitar a queda.",
+          "tabelas": [
+            {
+              "nome": "Superfície estreita (Equilíbrio)",
+              "pagina": 63,
+              "colunas": [
+                "superficie_estreita",
+                "cd_da_acrobacia"
+              ],
+              "linhas": [
+                {
+                  "superficie_estreita": "8-15 cm de largura",
+                  "cd_da_acrobacia": 10
+                },
+                {
+                  "superficie_estreita": "4-7 cm de largura",
+                  "cd_da_acrobacia": 15
+                },
+                {
+                  "superficie_estreita": "Menos que 4 cm de largura",
+                  "cd_da_acrobacia": 20
+                }
+              ]
+            }
+          ],
+          "cd": [
+            15
+          ]
+        },
+        {
+          "nome": "Cruzar Terreno Difícil (Somente Treinado)",
+          "pagina": 64,
+          "texto": "Com um teste bem sucedido de Acrobacia CD15, você pode se mover através de terrenos difíceis com sua velocidade normal.",
+          "tabelas": [],
+          "cd": [
+            15
+          ]
+        },
+        {
+          "nome": "Escapar de Amarras",
+          "pagina": 64,
+          "texto": "Com um teste bem sucedido de Acrobacia, você pode se libertar de contenções (CD varia; ver tabela abaixo), pode se contorcer através de um espaço apertado (CD 20), ou escapar de uma agarrada (CD = o teste de agarrar do agarrador). A CD para escapar de uma contenção depende do tipo da contenção (ver tabela).\nLeva uma ação padrão para escapar de uma agarrada. Leva uma ação de rodada completa para escapar de uma rede ou para se mover 1 quadrado através de um espaço apertado. Leva um minuto para escapar de cordas, prendedores de punho ou algemas.",
+          "tabelas": [
+            {
+              "nome": "Contenção (Escapar de Amarras)",
+              "pagina": 64,
+              "colunas": [
+                "contencao",
+                "cd_da_acrobacia"
+              ],
+              "linhas": [
+                {
+                  "contencao": "Cordas",
+                  "cd_da_acrobacia": "Teste de Destreza do oponente + 10"
+                },
+                {
+                  "contencao": "Rede",
+                  "cd_da_acrobacia": 15
+                },
+                {
+                  "contencao": "Algemas",
+                  "cd_da_acrobacia": 25
+                }
+              ]
+            }
+          ],
+          "cd": [
+            20
+          ]
+        },
+        {
+          "nome": "Cair Deitado (Somente Treinado)",
+          "pagina": 64,
+          "texto": "Se você é treinado em Acrobacia e for bem sucedido em um teste com CD 15, você pode cair deitado como uma ação livre (ao invés de uma ação rápida).",
+          "tabelas": [],
+          "cd": [
+            15
+          ]
+        },
+        {
+          "nome": "Reduzir Dano de Queda (Somente Treinado)",
+          "pagina": 64,
+          "texto": "Com um teste bem sucedido de Acrobacia CD 15, você pode tratar uma queda como se fosse de 3 metros (2 quadrados) menor quando determinar o dano. Para cada 10 pontos em que você superar esta CD, você pode subtrair 3 metros a mais da queda para determinar o dano. Se você fizer este teste e não sofrer dano na queda. Você aterrissa em pé.\nSe você for atingido por um objeto que cai, você pode reduzir o dano que você sofre pela metade com um teste bem sucedido de Acrobacia CD 15 (ver Objetos que Caem, página 254).",
+          "tabelas": [],
+          "cd": [
+            15
+          ]
+        },
+        {
+          "nome": "Levantando do Chão (Somente Treinado)",
+          "pagina": 64,
+          "texto": "Se você é treinado em Acrobacia e for bem sucedido em um teste com CD 15, você pode levantar do chão como uma ação rápida (ao invés de uma ação de movimento).",
+          "tabelas": [],
+          "cd": [
+            15
+          ]
+        },
+        {
+          "nome": "Cambalhotas (Somente Treinado)",
+          "pagina": 64,
+          "texto": "Se você for bem sucedido em um teste de Acrobacia CD 15, você pode dar cambalhotas através da área ameaçada ou o espaço de luta de um inimigo como parte da sua ação de movimento sem provocar um ataque de oportunidade. Cada quadrado que você passar acrobaticamente conta como 2 quadrados de movimento.",
+          "tabelas": [],
+          "cd": [
+            15
+          ]
+        }
+      ],
+      "retentar": null,
+      "especial": "Você não pode escolher 10 ou escolher 20 em um teste de Acrobacia.\nSe você é treinado em Acrobacia, você recebe um bônus de esquiva de +5 em sua Defesa de Reflexo quando estiver lutando defensivamente (ver Lutar Defensivamente, página 152).",
+      "tempo": null
+    },
+    {
+      "id": "conhecimento",
+      "nome": "Conhecimento",
+      "pagina": 64,
+      "habilidade_chave": "Inteligência",
+      "habilidade_chave_sigla": "Int",
+      "somente_treinada": false,
+      "penalidade_de_armadura": false,
+      "usar_sem_treinamento_tabela_4_2": "Sim¹",
+      "pericia_de_classe_de": [
+        "Jedi",
+        "Nobre",
+        "Vigarista",
+        "Batedor",
+        "Soldado (somente táticas)"
+      ],
+      "texto": "Conhecimento engloba uma série de perícias distintas. Os conhecimentos representam o estudo de alguma doutrina, possivelmente uma disciplina acadêmica ou cientifica.\nA cada vez que você selecionar Conhecimento como uma perícia treinada, você deve escolher um campo de estudos da lista a seguir:",
+      "campos_de_estudo": [
+        {
+          "nome": "Burocracia",
+          "texto": "Procedimentos dos negócios, sistemas e regulamentos legais, e estruturas organizacionais"
+        },
+        {
+          "nome": "Ciências Biológicas",
+          "texto": "Biologia, botânica, genética, arqueologia, xenobiologia, medicina, e medicina legal"
+        },
+        {
+          "nome": "Ciências Exatas",
+          "texto": "Astronomia, astronavegação, química, matemática, física, e engenharia"
+        },
+        {
+          "nome": "Ciências Humanas",
+          "texto": "Sociologia, psicologia, filosofia, teologia, e criminologia"
+        },
+        {
+          "nome": "Táticas",
+          "texto": "Técnicas e estratégias para lançar e manobrar forças em combate"
+        },
+        {
+          "nome": "Tecnologia",
+          "texto": "Função e princípio de dispositivos tecnológicos, tanto quanto o conhecimento de teorias recentes e avanços tecnológicos."
+        },
+        {
+          "nome": "Tradições Galácticas",
+          "texto": "Planetas, mundos natais, setores do espaço, história galáctica, e a Força"
+        }
+      ],
+      "usos": [
+        {
+          "nome": "Conhecimento Comum",
+          "pagina": 64,
+          "texto": "Você pode responder uma questão básica sobre um assunto relacionado ao seu campo de estudo com um teste com CD 10. Por exemplo, um teste de Conhecimento (ciências biológicas) CD 10 é o suficiente para saber que Rodianos são caçadores habilidosos.",
+          "tabelas": [],
+          "cd": [
+            10
+          ]
+        },
+        {
+          "nome": "Conhecimento de Especialista (Somente Treinado)",
+          "pagina": 64,
+          "texto": "Você pode fazer um teste de Conhecimento como uma ação rápida para responder uma questão dentro do seu campo de estudo que requer algum nível de especialização. A CD do teste varia de 15 (para questões simples) até 25 (para questões difíceis). O GM pode ajustar a CD dependendo da experiência pessoal do personagem. Por exemplo, um teste de Conhecimento (tradições galácticas) CD 20 poderia revelar informações específicas sobre os habitantes do planeta Dathomir, mas a CD poderia ser menor se o personagem que estiver fazendo o teste já estiver estado lá.",
+          "tabelas": [],
+          "cd": [
+            20
+          ]
+        }
+      ],
+      "retentar": "Não, você não pode re-rolar um teste de Conhecimento mal sucedido. A rolagem representa o que você sabe, e pensar sobre um determinado assunto uma segunda vez não vai fazer com que você saiba alguma coisa que nunca aprendeu.",
+      "especial": "Você pode escolher 10 quando fazer um teste de Conhecimento, mas não pode escolher 20.",
+      "tempo": null
+    },
+    {
+      "id": "enganar",
+      "nome": "Enganar",
+      "pagina": 64,
+      "habilidade_chave": "Carisma",
+      "habilidade_chave_sigla": "Car",
+      "somente_treinada": false,
+      "penalidade_de_armadura": false,
+      "usar_sem_treinamento_tabela_4_2": "Sim",
+      "pericia_de_classe_de": [
+        "Nobre",
+        "Vigarista"
+      ],
+      "texto": "Você pode fazer o irreal parecer real, o absurdo parecer plausível, e o nefasto parecer ordinário. A perícia reúne vigarice, fala rápida, despistar, falsificação, disfarces, e mentiras deslavadas. Use um teste de Enganar para causar uma confusão temporária, se passar por alguém que você não é, fazer alguém virar a cabeça na direção que você apontar, ou passar documentos falsos como se fossem genuínos.",
+      "usos": [
+        {
+          "nome": "Enganar",
+          "pagina": 64,
+          "texto": "Quando você quer fazer com que outro personagem acredite em algo que não é verdade, você pode tentar iludi-lo. Você pode iludir um alvo de duas formas: produzindo uma aparência enganosa ou comunicando informações falsas.",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Aparência Enganosa",
+          "pagina": 64,
+          "texto": "Quando você produzir uma aparência enganosa, tal como disfarçar sua aparência ou produzir documentos falsos, faça um teste de Enganar resistido pelo teste de Percepção de qualquer alvo que observar a enganação. Se você for bem sucedido, este personagem acredita que a aparência é autentica. Se você falhar, o alvo detecta a enganação. Criar uma aparência enganosa requer ao menos 1 minuto (10 rodadas) para enganações simples, 10 minutos para enganações moderadas, 1 hora para enganações difíceis, 1 dia para enganações incríveis, ou 2 semanas para enganações absurdas. Você pode correr e criar a enganação em menos tempo (tratando como se fosse um passo mais fácil, até um mínimo de simples, mas você sofre uma penalidade de -10 em seu teste de Enganar. Em todos os casos, faça um teste simples de Enganar na hora que você criar a aparência enganosa e comparar o resultado do seu teste com o teste de Percepção de qualquer personagem que você encontrar e precisar enganar.",
+          "sub_de": "Enganar",
+          "tabelas": [
+            {
+              "nome": "Tabela 4-3: Enganações",
+              "pagina": 65,
+              "colunas": [
+                "enganacao",
+                "modificador_do_teste",
+                "descricao"
+              ],
+              "linhas": [
+                {
+                  "enganacao": "Simples",
+                  "modificador_do_teste": 5,
+                  "descricao": "Uma enganação simples funciona à favor do alvo ou atende as expectativas do alvo, e não requer nada que você já não tenha em mãos. Enganações simples incluem convencer um dono de ferro velho a comprar alguns dróides roubados; disfarçando-se como alguém comum ou de tamanho, espécie, e sexo similares; e criando uma identidade falsa que passará por uma inspeção casual, mas não uma mais cuidadosa."
+                },
+                {
+                  "enganacao": "Moderada",
+                  "modificador_do_teste": 0,
+                  "descricao": "Uma enganação moderada é crível e não afeta muito o alvo, e você tem muitos dos adereços que você precisa. Enganações moderadas incluem convencer um guarda suspeito que você não é um ladrão; se disfarçar como um membro de outra espécie ou sexo; e criar uma identidade falsa bem feita o suficiente para passar por uma analise visual mas não um exame eletrônico."
+                },
+                {
+                  "enganacao": "Difícil",
+                  "modificador_do_teste": -5,
+                  "descricao": "Uma enganação difícil é um pouco difícil de acreditar, coloca o alvo em algum tipo de risco, ou se coloca em uma averiguação. Os exemplos incluem convencer um grupo de bandidos que você quer e pode derrotá-los em uma luta na cantina, falsificar códigos de transponder de naves interestelares, passar por um oficial de forma convincente o suficiente para dar ordens a tropa, e criar documentos oficiais bem feitos o suficiente para passar por um exame eletrônico."
+                },
+                {
+                  "enganacao": "Incrível",
+                  "modificador_do_teste": -10,
+                  "descricao": "Uma enganação incrível é difícil de acreditar, coloca o alvo em um considerável risco, ou te requer que você passe por intensa averiguação. Enganações incríveis incluem convencer um respeitável vendedor de naves interestelares para comprar uma nave Imperial. Se passar por alguém de forma convincente o suficiente para convencer um velho amigo, e falsificar créditos."
+                },
+                {
+                  "enganacao": "Absurda",
+                  "modificador_do_teste": -20,
+                  "descricao": "Uma enganação improvável é quase tão improvável de se considerar ou requer material que você simplesmente não possui. Enganações absurdas incluem se passar por um Jedi (sem qualquer Sensitividade da Força) bem o bastante para enganar outro Jedi, dizer que é o Imperador disfarçado e dar ordens a stormtroopers, e falsificar documentos importantes sem ferramentas próprias ou exemplos para usar como molde."
+                }
+              ]
+            }
+          ],
+          "cd": null
+        },
+        {
+          "nome": "Informação Enganosa",
+          "pagina": 65,
+          "texto": "Quando você comunicar uma informação enganosa, tal como contar uma mentira ou distorcer fatos para levar um alvo à uma conclusão falsa, faça um teste de Enganar contra a Defesa de Vontade de qualquer alvo que puder ouvir você. Se você for bem sucedido, o alvo acredita que o que você está contando é verdade. Enquanto muitos casos de informação enganosa são ou verbais ou escritas, (requerendo que o alvo seja capaz de entender você), você pode enganar com gestos, linguagem corporal, expressões faciais, e daí por diante. Comunicar uma informação enganosa requer ao menos uma ação padrão para enganações simples, uma ação de rodada completa para enganações moderadas, 1 minuto (10 rodadas) ou ainda mais para enganações difíceis, incríveis, ou absurdas. Você pode correr e comunicar a enganação em menos tempo (tratando como se fosse um passo mais fácil, até um mínimo de simples, mas você sofre uma penalidade de -10 em seu teste de Enganar. Se a sua informação enganosa for escrita, gravada, ou de alguma outra forma preservadas para serem vistas mais tarde, o resultado do teste original é comparado a Defesa de Vontade de todos os alvos que mais tarde lerem ou observarem sua enganação.\nEm alguns casos, você pode comunicar juntas, uma aparência enganadora e uma informação enganadora. Por exemplo, se você criar um documento falsificado (tal como um relatório oficial, uma carta de um senador, ou ordens de um comandante militar), você deve produzir algo que pareça autêntico (aparência enganadora) enquanto cria também um conteúdo crível (informação enganosa). Neste caso, faça um teste simples de Enganar e compare-o a Percepção e a Defesa de Vontade do alvo ao mesmo tempo. Similarmente, você pode se disfarçar como um general do Império (aparência enganosa) e então dar ordens falsas a um stormtrooper (informação enganosa). Neste exemplo, você faz um teste de Enganar anteriormente para criar o disfarce e outro teste de Enganar na hora em que você der novas ordens ao stormtrooper.\nCircunstâncias favoráveis e desfavoráveis pesam muito no resultado de uma enganação. Duas circunstâncias podem pesar contra você: A enganação é difícil de se acreditar, ou se a ação que a enganação requer do alvo vá contra os próprios interesses, natureza, personalidade ou ordens do alvo.\nSe for importante, o GM pode diferenciar uma enganação que falha por que o alvo não acredita nela, e uma que falha simplesmente por que exige muito do alvo. Por exemplo, se a enganação pedir algo muito arriscado para o alvo, e o seu teste de enganação falhar por 10 ou menos, então o alvo até poderia não perceber a enganação, mas se provaria relutante a cumprir o que foi pedido mesmo acreditando ser verdade. Se o seu teste de Enganar falhar por 11 ou mais, ele percebe a enganação (e teria percebido mesmo se não representasse o mínimo risco para ele.).\nUm teste de Enganar bem sucedido indica que o alvo reage como você desejou, ao menos por um curto período de tempo, ou o alvo acredita em alguma coisa que você quer que ele acredite. Por exemplo, você poderia usar uma enganação para baixar a guarda de alguém dizendo a ele que tem alguém atrás dele. Na melhor das hipóteses, esta enganação faria com que o alvo apenas desse uma olhadinha por cima do ombro. Isso não faria o alvo ignorar você e virar completamente. Alternativamente, você poderia usar uma enganação para fazer o capitão de uma nave interestelar acreditar que ele tem ordens para levar a nave para Tatooine. Se for bem sucedido, o capitão cumpriria suas novas “ordens” mesmo que isso levasse um bom tempo, mas logo que ele encontrar informações contraditórias (tal como receber ordens contraditórias do seu real comandante, ou chegar a Tatooine e descobrir que ninguém o chamou) ele vai perceber que foi enganado.",
+          "sub_de": "Enganar",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Criar uma Distração para Se Esconder",
+          "pagina": 66,
+          "texto": "Você pode usar Enganar para te ajudar a se esconder. Um teste bem sucedido de Enganar que iguale ou supere a Defesa de Vontade lhe concede a distração momentânea que você precisa para tentar um teste de Furtividade enquanto o alvo estiver consciente de você (ver a perícia Furtividade, página 72).",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Finta",
+          "pagina": 66,
+          "texto": "Faça um teste de Enganar como uma ação padrão para determinar a CD do teste de Iniciativa do seu oponente. Se você bater a rolagem do seu oponente, este alvo é tratado como desprevenido contra o primeiro ataque que você fizer contra ele no próximo turno. Você sofre uma penalidade de -5 contra criaturas não humanóides ou contra criaturas com uma Inteligência menor que 3.",
+          "tabelas": [],
+          "cd": null
+        }
+      ],
+      "retentar": "Geralmente, um teste mal sucedido de Enganar deixa o alvo muito desconfiado para você tentar outro teste de Enganar nas mesmas circunstâncias. Para fintar em combate, você pode re-tentar livremente.",
+      "especial": "Você pode escolher 10 quando fizer uma enganação (exceto para fintar em combate), mas você não pode escolher 20.",
+      "tempo": "uma enganação leva pelo menos uma ação padrão, mas pode levar mais tempo se você tentar algo mais elaborado. Disfarces que requerem mudanças maiores em sua disposição física, ou documentos falsificados com muitos fiscais, podem levar horas ou mesmo dias."
+    },
+    {
+      "id": "escalar",
+      "nome": "Escalar",
+      "pagina": 66,
+      "habilidade_chave": "Vigor",
+      "habilidade_chave_sigla": "Vig",
+      "somente_treinada": false,
+      "penalidade_de_armadura": true,
+      "usar_sem_treinamento_tabela_4_2": "Sim",
+      "pericia_de_classe_de": [
+        "Batedor",
+        "Soldado"
+      ],
+      "texto": "Use esta perícia para escalar uma montanha, para entrar por uma janela no segundo andar de um prédio, ou escalar uma antena depois de cair do trafego aéreo no fundo de uma cidade flutuante.",
+      "usos": [
+        {
+          "nome": "Escalar Superfície",
+          "pagina": 66,
+          "texto": "Com cada teste bem sucedido de Escalar, você pode subir, descer, ou atravessar lateralmente uma inclinação ou um muro ou outra superfície inclinada (ou até mesmo um teto com lugares para pendurar). Uma inclinação é considerada um ângulo de menos de 60 graus; um muro é considerado um ângulo igual ou superior a 60 graus. Você pode escalar metade da sua velocidade como uma ação de rodada completa. Você pode se mover metade disso – um quarto de sua velocidade – como uma ação de movimento.\nUm teste de Escalar mal sucedido indica que você não fez progresso, e um teste que falha por 5 ou mais significa que você caiu da altura que você já tinha alcançado.\nA CD do teste depende das circunstâncias da escalada:\nJá que você não pode se mover para evitar um ataque enquanto estiver escalando, os oponentes recebem um bônus de +2 em rolagens de ataque contra você, e você perde quaisquer bônus de Destreza em sua Defesa de Reflexo.\nToda vez que você sofrer dano enquanto estiver escalando, faça um teste de Escalar contra a CD da inclinação ou muro. Uma falha significa que cai dá altura atual e sofre o dano de queda apropriado (ver Dano de Queda, página 255).",
+          "tabelas": [
+            {
+              "nome": "CD de Escalar por tipo de muro ou superfície",
+              "pagina": 67,
+              "colunas": [
+                "cd",
+                "exemplo_de_muro_ou_superficie"
+              ],
+              "linhas": [
+                {
+                  "cd": 0,
+                  "exemplo_de_muro_ou_superficie": "Inclinação muito acentuada para subir caminhando; uma corda com nós paralela a um muro."
+                },
+                {
+                  "cd": 5,
+                  "exemplo_de_muro_ou_superficie": "Uma corda paralela a um muro ou uma corda com nós, mas não ambos."
+                },
+                {
+                  "cd": 10,
+                  "exemplo_de_muro_ou_superficie": "Superfície com apoios firmes para as mãos e pros pés, como uma parede muito irregular."
+                },
+                {
+                  "cd": 15,
+                  "exemplo_de_muro_ou_superficie": "Superfície com apoios adequados para as mãos e para os pés (naturais ou artificiais), como uma superfície de rocha natural muito irregular ou uma árvore; uma corda sem nós."
+                },
+                {
+                  "cd": 20,
+                  "exemplo_de_muro_ou_superficie": "Superfície desigual com apoios estreitos para as mãos e os pés."
+                },
+                {
+                  "cd": 25,
+                  "exemplo_de_muro_ou_superficie": "Superfície irregular, como uma parede de rocha natural ou uma parede de tijolos."
+                },
+                {
+                  "cd": 25,
+                  "exemplo_de_muro_ou_superficie": "Saliência ou teto com apoios para as mãos, mas não para os pés."
+                },
+                {
+                  "cd": null,
+                  "exemplo_de_muro_ou_superficie": "Superfície perfeitamente lisa, plana e vertical que não pode ser escalada."
+                },
+                {
+                  "cd": "-10*",
+                  "exemplo_de_muro_ou_superficie": "Escalar dentro de um duto de ar ou outro local onde seja possível se apoiar entre duas paredes opostas (reduz a CD normal em 10)."
+                },
+                {
+                  "cd": "-5*",
+                  "exemplo_de_muro_ou_superficie": "Escalar um canto onde seja possível se apoiar entre paredes perpendiculares (reduz a CD normal em 5)."
+                },
+                {
+                  "cd": "+5*",
+                  "exemplo_de_muro_ou_superficie": "Superfície é escorregadia (aumenta a CD normal em 5)."
+                }
+              ],
+              "nota": "*Estes modificadores são cumulativos; use todos que se aplicam a situação."
+            }
+          ],
+          "cd": null
+        },
+        {
+          "nome": "Escalada Acelerada",
+          "pagina": 67,
+          "texto": "Você tenta escalar mais rapidamente, mas sofre uma penalidade de -5 em testes de Escalar. Escalada acelerada permite que você escale com sua velocidade total como uma ação de rodada completa. Você pode se move metade disso – metade da sua velocidade – como uma ação de movimento.",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Interrompendo a Queda",
+          "pagina": 67,
+          "texto": "É praticamente impossível segurar em um muro para interromper uma queda. Faça um teste de Escalar (DC = a CD do muro + 20) para conseguir. É relativamente mais fácil se segurar em uma inclinação (DC = CD da inclinação + 10).",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Criando Apoios para as Mãos e Pés",
+          "pagina": 67,
+          "texto": "você pode criar seus próprios apoios para as mãos e pés, cravando pítons em um muro. Fazer isso leva 1 minuto por píton, e um píton é necessário por metro. Similar a qualquer superfície com apoios para as mãos e os pés, um muro com pítons terá uma CD de 15. Da mesma forma, um alpinista com um machado de furar gelo ou instrumento similar poderia abrir apoios de mão e de pés em um muro de gelo.",
+          "tabelas": [],
+          "cd": [
+            15
+          ]
+        }
+      ],
+      "retentar": null,
+      "especial": "Alguém usando uma corda pode erguer um personagem (ou descê-lo) por meio da força bruta. Use as regras de carga (ver página 140) para determinar quanto peso um personagem pode levantar.\nVocê pode escolher 10 enquanto escala, mas não pode escolher 20.",
+      "tempo": null
+    },
+    {
+      "id": "furtividade",
+      "nome": "Furtividade",
+      "pagina": 67,
+      "habilidade_chave": "Destreza",
+      "habilidade_chave_sigla": "Des",
+      "somente_treinada": false,
+      "penalidade_de_armadura": true,
+      "usar_sem_treinamento_tabela_4_2": "Sim",
+      "pericia_de_classe_de": [
+        "Vigarista",
+        "Batedor"
+      ],
+      "texto": "Use esta perícia para esconder-se e passar por sentinelas sem ser ouvido, pegar seu inimigo com a guarda baixa, atirar de uma posição oculta, ou executar uma prestidigitação.",
+      "usos": [
+        {
+          "nome": "Passar Escondido",
+          "pagina": 67,
+          "texto": "Seu teste de Furtividade determina a CD para testes de Percepção feitos para perceber você. Se o teste de Percepção de um oponente igualar ou superar seu teste de Furtividade, seu oponente percebe você.\nQualquer circunstância que atrapalhar sua habilidade de passar escondido impõe uma penalidade de -2 em seu teste, enquanto qualquer circunstância favorável concede um bônus de +2. Por exemplo, passar escondido por uma superfície coberta de destroços impõe uma penalidade de -2 em seu teste de Furtividade, enquanto uma sala cheia de lugares para se esconder concede um bônus de +2 em seu teste.\nSe você se mover mais que a sua velocidade em determinada rodada, você sofre uma penalidade de -5 em seu teste de Furtividade. Se você se mover o mais que o dobro da sua velocidade em determinada rodada, você sofre uma penalidade de -10 em seu teste de Furtividade.\nSeu tamanho providencia um modificador em seus testes de Furtividade: Minúsculo, +20; Diminuto,+15; Miúdo, +10; Pequeno, +5; Médio, +0; Grande, -5; Enorme, -10; Imenso, -15; Colossal, -20.",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Esconder Item",
+          "pagina": 67,
+          "texto": "como uma ação padrão você pode tentar esconder um item (como uma arma) em sua pessoa. O item escondido deve ser ao menos uma categoria de tamanho menor que você, e você recebe um modificador em seu teste de perícia baseado no tamanho relativo do objeto: Um tamanho menor, -5; dois tamanhos menor, +0; três tamanhos menor, +5; quatro ou mais tamanhos menor, +10.\nOutros personagens podem perceber um objeto escondido com um teste bem sucedido de Percepção (resistido pelo resultado do seu teste de Furtividade), mas somente se você não tiver encobrimento total. Um personagem recebe um bônus de circunstância de +10 em seu teste de Percepção se ele te tocar fisicamente para procurar por itens; isto requer uma ação de rodada completa que somente pode ser executada se você for um alvo disposto a colaborar, imobilizado, ou indefeso.\nSacar uma arma escondida é uma ação padrão.",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Criar uma Distração para Se Esconder",
+          "pagina": 67,
+          "texto": "Você pode usar a perícia Enganar (página 64) para te ajudar a ser furtivo. Um teste bem sucedido de Enganar que iguale ou supere a Defesa de Vontade lhe concede a distração momentânea que você precisa para tentar um teste de Furtividade mesmo se as pessoas estiverem conscientes de você. Enquanto os outros desviam a atenção de você, você pode fazer um teste de Furtividade (normalmente, sem penalidade) se você puder alcançar um lugar qualquer para se esconder como uma ação de movimento.",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Furtar",
+          "pagina": 68,
+          "texto": "Com um teste bem sucedido de Furtividade, você pode furtar um objeto pequeno do tamanho da mão de um alvo dentro da sua extensão. Seu teste de Furtividade é resistido pelo teste de Percepção do alvo, e o alvo recebe um bônus de +5. Se você falhar por 4 ou menos, você é incapaz de pegar o item, mas o alvo não percebe a tentativa. Se você falhar por 5 ou mais, você é incapaz de pegar o item e o alvo te pega em flagrante.",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Prestidigitação",
+          "pagina": 68,
+          "texto": "Você pode empalmar objetos do tamanho da mão, executar truques mágicos, ou tentar executar uma pequena ação sem ser percebido (como apertar um interruptor, tirar o pino de um detonador termal, ou sacar uma arma escondida debaixo de uma mesa). Todos estes esforços são resistidos pelo teste de Percepção. Qualquer observador que bater seu teste de Furtividade percebe a ação que você tentou, e sabe como você fez.",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Tiro de Emboscada",
+          "pagina": 68,
+          "texto": "Depois de fazer um ataque de uma posição escondida, você pode tentar se esconder de novo. Você deve estar ao menos a 2 quadrados do alvo, e você já deve ter sido bem sucedido em usar Furtividade para se esconder do alvo. Faça um novo teste de Furtividade (normalmente, mas com uma penalidade de -10) como uma ação de movimento. Se você for bem sucedido, você permanece escondido; de outra forma, sua localização é revelada.",
+          "tabelas": [],
+          "cd": null
+        }
+      ],
+      "retentar": null,
+      "especial": "Você pode escolher 10 quando fizer um teste de Furtividade, mas você não pode escolher 20.",
+      "tempo": null
+    },
+    {
+      "id": "iniciativa",
+      "nome": "Iniciativa",
+      "pagina": 68,
+      "habilidade_chave": "Destreza",
+      "habilidade_chave_sigla": "Des",
+      "somente_treinada": false,
+      "penalidade_de_armadura": true,
+      "usar_sem_treinamento_tabela_4_2": "Sim",
+      "pericia_de_classe_de": [
+        "Jedi",
+        "Nobre",
+        "Vigarista",
+        "Batedor",
+        "Soldado"
+      ],
+      "texto": "Use esta perícia para conseguir a vantagem em combate.",
+      "usos": [
+        {
+          "nome": "Começar a Batalha",
+          "pagina": 68,
+          "texto": "Um teste de Iniciativa determina a ordem de combate quando uma luta começa. Cada personagem ciente da luta faz um teste de Iniciativa e vão da ordem do mais alto resultado até o mais baixo.\nQuando pilotar um veículo em combate, você deve aplicar o modificador de tamanho do veículo em seu teste de Iniciativa (ver Tabela 10-1: Tamanhos de Veículo, página 166).",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Evitar Finta",
+          "pagina": 68,
+          "texto": "Quando um oponente tenta fintar em combate, você resiste seu teste de Enganar com um teste de Iniciativa. Se você igualar ou bater o resultado do teste dele, sua tentativa de finta falha.",
+          "tabelas": [],
+          "cd": null
+        }
+      ],
+      "retentar": null,
+      "especial": "Você pode escolher 10 em um teste de Iniciativa, mas você não pode escolher 20.",
+      "tempo": null
+    },
+    {
+      "id": "mecanica",
+      "nome": "Mecânica",
+      "pagina": 68,
+      "habilidade_chave": "Inteligência",
+      "habilidade_chave_sigla": "Int",
+      "somente_treinada": true,
+      "penalidade_de_armadura": false,
+      "usar_sem_treinamento_tabela_4_2": "Não",
+      "pericia_de_classe_de": [
+        "Jedi",
+        "Vigarista",
+        "Batedor",
+        "Soldado"
+      ],
+      "texto": "Você pode desativar trancas e armadilhas, armar e desarmar explosivos, consertar dispositivos defeituosos, e modificar e reparar dróides danificados.",
+      "usos": [
+        {
+          "nome": "Desativar Dispositivo (requer kit de segurança)",
+          "pagina": 68,
+          "texto": "Você pode usar esta perícia para desabilitar um dispositivo de segurança, desativar uma tranca ou armadilha, ou sabotar um dispositivo para falhar quando for usado. O esforço leva uma ação de rodada completa, e a CD depende da complexidade e complicação do item desativado ou sabotado, como mostrado abaixo:\nSe o teste de Mecânica falhar por 5 ou mais, algo dá errado. Se for uma armadilha, você a ativa. Se for algum tipo de sabotagem, você acha que o dispositivo está desativado, mas ainda funciona normalmente.",
+          "tabelas": [
+            {
+              "nome": "Desativar Dispositivo",
+              "pagina": 68,
+              "colunas": [
+                "dispositivo",
+                "cd",
+                "exemplos"
+              ],
+              "linhas": [
+                {
+                  "dispositivo": "Simples",
+                  "cd": 15,
+                  "exemplos": "Sabotar um dispositivo mecânico, emperrar uma blaster, desativar uma tranca mecânica básica"
+                },
+                {
+                  "dispositivo": "Complicado",
+                  "cd": 20,
+                  "exemplos": "Sabotar um dispositivo eletrônico, desativar uma tranca eletrônica básica"
+                },
+                {
+                  "dispositivo": "Complexo",
+                  "cd": 25,
+                  "exemplos": "Desarmar um sistema de segurança eletrônico, desativar uma tranca mecânica ou eletrônica complexa"
+                }
+              ],
+              "nota": "*Se você tentar não deixar rastros da alteração, aumente a CD por 5."
+            }
+          ],
+          "cd": null
+        },
+        {
+          "nome": "Manejar Explosivos",
+          "pagina": 68,
+          "texto": "Plantar um explosivo para explodir em determinado local não requer um teste, mas conectar e armar sim. E também, plantar um explosivo para efeito máximo contra uma estrutura precisa de um teste, como para desarmar um dispositivo explosivo.\nArmar um detonador, plantar um dispositivo explosivo, ou desarmar um dispositivo explosivo é uma ação de rodada completa.",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Armar Detonador",
+          "pagina": 68,
+          "texto": "Muitos explosivos requerem um detonador para disparar a explosão. Conectar um detonador a um explosivo requer um teste de CD 10. Uma falha significa que o explosivo falha em disparar como planejado. Uma falha por 10 ou mais significa que o explosivo dispara enquanto o detonador está sendo instalado.\nVocê pode fazer com que um explosivo seja difícil de desarmar. Para tanto, você deve escolher a CD do desarme antes de fazer seu teste para armar o detonador (deve ser maior que 10). Sua CD para armar o detonador é igual a CD do desarme -5. Por exemplo, você pode decidir fazer o desarme ter CD 20. A CD para armar o detonador e desarmar o explosivo se torna 15 (ao invés do 10 normal).",
+          "sub_de": "Manejar Explosivos",
+          "tabelas": [],
+          "cd": [
+            10,
+            20
+          ]
+        },
+        {
+          "nome": "Plantar Dispositivo Explosivo",
+          "pagina": 68,
+          "texto": "Plantar cuidadosamente um explosivo em uma estrutura ou veículo (um objeto inanimado desacompanhado, imóvel) aumenta o dano causado explorando as fraquezas em sua construção. O GM faz o teste (para que então você não saiba exatamente o quão bem você fez). Com um resultado de 15 ou maior, você ignora a redução de dano de qualquer objeto no qual os explosivos estão presos. Com um resultado de 25 ou maior, o explosivo causa o dobro do dano a estrutura ou veículo contra o qual ele está colocado. Com um resultado de 35 ou maior, ele causa o triplo do dano. Em todos os casos, ele causa dano normal a todos os outros alvos dentro do seu raio de explosão.",
+          "sub_de": "Manejar Explosivos",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Desarmar Dispositivo Explosivo (requer um kit de segurança)",
+          "pagina": 69,
+          "texto": "Desarmar um explosivo que foi armado para disparar requer um teste. A CD normalmente 15, a menos que quem armou o detonador tenha escolhido uma CD de desarme maior (ver Armar Detonador acima). Se você falhar no teste, você não desarma o explosivo. Se você falhar por 5 ou mais, o explosivo detona enquanto você está adjacente a ele.",
+          "sub_de": "Manejar Explosivos",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Reparo Improvisado",
+          "pagina": 69,
+          "texto": "Você pode fazer reparos temporários em qualquer mecanismo ou dispositivo eletrônico desativado, desde uma simples ferramenta até um complexo componente de nave interestelar. Reparo Improvisado é uma ação de rodada completa e requer um teste bem sucedido CD 25. Se você usar um kit de ferramentas, você recebe um bônus de equipamento de +5 no teste. Um dispositivo com reparos improvisados recebe +2 passos no curso da condição e 1d8 pontos de vida. Ao fim de uma cena ou encontro, o dispositivo com reparos improvisados se move -5 passos ao longo do curso e fica desativado novamente. (ver Condições, pág. 148.)",
+          "tabelas": [],
+          "cd": [
+            25
+          ]
+        },
+        {
+          "nome": "Modificar Dróide (requer kit de ferramentas)",
+          "pagina": 69,
+          "texto": "Você pode fazer um teste de Mecânica para modificar um dróide (ver Modificando Dróides, página 197).",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Recarregar Escudos",
+          "pagina": 69,
+          "texto": "Quando agir como o operador de escudo em um veículo ou operar um dispositivo com um valor de escudo, você pode gastar três ações rápidas no mesmo turno ou em turnos consecutivos para fazer um teste de Mecânica CD 20 para recarregar os escudos do veículo. Se for bem sucedido, você restaura 5 pontos em seu valor de escudo, até no máximo o seu valor máximo normal.",
+          "tabelas": [],
+          "cd": [
+            20
+          ]
+        },
+        {
+          "nome": "Regular Potência",
+          "pagina": 69,
+          "texto": "Quando agir como engenheiro em um veículo ou operar um dispositivo, você pode gastar três ações rápidas para fazer um teste de Mecânica CD 20 para regular sua potência. Se você for bem sucedido, o veículo se move +1 passo no curso da condição (ver Condições, página 148).",
+          "tabelas": [],
+          "cd": [
+            20
+          ]
+        },
+        {
+          "nome": "Reparar (requer kit de ferramentas)",
+          "pagina": 69,
+          "texto": "Você pode reparar um dróide ou objeto danificado ou desativado (incluindo dispositivos e veículos). Isto requer ao menos 1 hora de trabalho, e ao fim deste tempo você deve fazer um teste de Mecânica. Somente um personagem pode reparar um determinado dróide ou objeto de cada vez, mas outros personagens podem usar a ação presta auxílio para ajudar (ver página 151).",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Reparar Dróide (requer um kit de ferramentas)",
+          "pagina": 69,
+          "texto": "Você pode gastar 1 hora e fazer um teste de Mecânica CD 20 para reparar um dróide danificado ou desativado, restaurando seus pontos de vida igual ao nível de personagem do dróide e removendo quaisquer condições persistentes atualmente afetando o dróide. Um dróide pode tentar reparar a si mesmo, mas ele sofre uma penalidade de -5 em seu teste de perícia.",
+          "sub_de": "Reparar (requer kit de ferramentas)",
+          "tabelas": [],
+          "cd": [
+            20
+          ]
+        },
+        {
+          "nome": "Reparar Objeto",
+          "pagina": 69,
+          "texto": "Você pode gastar 1 hora e fazer um teste de Mecânica CD 20 para reparar um objeto danificado ou desativado, restaurando 1d8 pontos de vida e removendo quaisquer condições persistentes atualmente afetando o dispositivo ou veículo. Se você estiver a bordo de um veículo danificado quando você tentar repará-lo, aplique quaisquer penalidades quanto à posição do veículo no curso da condição em seu teste de Mecânica. (maiores reparos em veículos são mais bem tentados em uma garagem, hangar, doca seca, ou outra instalação especializada.)",
+          "sub_de": "Reparar (requer kit de ferramentas)",
+          "tabelas": [],
+          "cd": [
+            20
+          ]
+        }
+      ],
+      "retentar": "você normalmente pode re-tentar um teste de Mecânica. Em alguns casos específicos, entretanto, um teste mal sucedido de Mecânica tem ramificações negativas que previnem testes repetidos (ver Desativar Dispositivo, acima, por exemplo).",
+      "especial": "Você pode escolher 10 ou escolher 20 em um teste de Mecânica. Quando fizer um teste de Mecânica para completar um reparo improvisado, você não pode escolher 20.\nPersonagens que não são treinados na perícia Mecânica ainda podem usar a ação prestar auxílio para ajudar em testes de Mecânica.",
+      "tempo": null
+    },
+    {
+      "id": "montar",
+      "nome": "Montar",
+      "pagina": 69,
+      "habilidade_chave": "Destreza",
+      "habilidade_chave_sigla": "Des",
+      "somente_treinada": false,
+      "penalidade_de_armadura": true,
+      "usar_sem_treinamento_tabela_4_2": "Sim",
+      "pericia_de_classe_de": [
+        "Nobre",
+        "Batedor"
+      ],
+      "texto": "Use esta perícia para se locomover sobre qualquer tipo de montaria, tal como os tauntaun, dewback, ou bantha.",
+      "usos": [
+        {
+          "nome": "Cavalgar Montaria",
+          "pagina": 70,
+          "texto": "As ações típicas de montaria não requerem teste. Você pode selar, montar, cavalgar, e desmontar sem problemas. Montar ou desmontar de um animal de um animal é uma ação de movimento. Algumas tarefas, como aquelas realizadas em combate ou outras circunstâncias extremas, requerem testes. Além disso, tentar truques de montaria ou convencer o animal a fazer algo fora do normal também requer um teste.",
+          "tabelas": [
+            {
+              "nome": "Tarefa de Montaria",
+              "pagina": 70,
+              "colunas": [
+                "tarefa_de_montaria",
+                "cd"
+              ],
+              "linhas": [
+                {
+                  "tarefa_de_montaria": "Guiar com joelhos",
+                  "cd": 10
+                },
+                {
+                  "tarefa_de_montaria": "Permanecer sobre a sela",
+                  "cd": 10
+                },
+                {
+                  "tarefa_de_montaria": "Cobertura",
+                  "cd": 15
+                },
+                {
+                  "tarefa_de_montaria": "Amortecer a queda",
+                  "cd": 15
+                },
+                {
+                  "tarefa_de_montaria": "Saltar",
+                  "cd": 15
+                },
+                {
+                  "tarefa_de_montaria": "Controlar montaria em batalha",
+                  "cd": 20
+                },
+                {
+                  "tarefa_de_montaria": "Montar ou desmontar rapidamente",
+                  "cd": "20*"
+                }
+              ],
+              "nota": "* Aplique a penalidade de armadura em testes."
+            }
+          ],
+          "cd": null
+        },
+        {
+          "nome": "Amortecer a Queda",
+          "pagina": 70,
+          "texto": "Você reage instantaneamente quando você cai de uma montaria, como quando ela morre ou quando ela cai, para tentar evitar o dano. Se você falhar, você sofre 1d6 pontos de dano por queda (ver Dano por Queda, página 255).",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Usar Montaria como Cobertura",
+          "pagina": 70,
+          "texto": "Você pode reagir instantaneamente para se abaixar e se pendurar ao lado de sua montaria, usando-a como meia cobertura. Você não pode atacar enquanto estiver usando sua montaria como cobertura. Se você falhar, você não recebe o benefício da cobertura.",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Controlar Montaria em Batalha",
+          "pagina": 70,
+          "texto": "Como uma ação de movimento, você pode tentar controlar uma montaria enquanto estiver em combate. Se você falhar, você não poderá fazer mais nada nesta rodada. Você não precisa rolar para animais especificamente treinados para batalha.",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Guiar com Joelhos",
+          "pagina": 70,
+          "texto": "Você pode reagir instantaneamente para guiar sua montaria com seus joelhos para que você possa usar ambas as mãos em combate ou para executar alguma outra ação. Faça o teste no início da sua rodada. Se você falhar, você poderá usar somente uma mão esta rodada por que você precisará usar a outra para controlar sua montaria.",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Montar ou Desmontar Rapidamente",
+          "pagina": 70,
+          "texto": "Você pode montar ou desmontar como uma ação rápida. Se você falhar no teste, montar ou desmontar é uma ação de movimento. (Você não pode tentar montar ou desmontar rapidamente a menos que você possa montar ou desmontar como uma ação de movimento esta rodada, o teste falharia.)",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Permanecer sobre a Sela",
+          "pagina": 70,
+          "texto": "Você pode reagir instantaneamente para tentar evitar cair quando sua montaria empinar ou disparar inesperadamente ou quando você sofrer dano.",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Saltar",
+          "pagina": 70,
+          "texto": "Você pode fazer sua montaria saltar obstáculos como parte do seu movimento. Use o modificador da perícia Montar ou o modificador da perícia Saltar da montaria, o que for menor, para ver o quão longe a montaria pode saltar (ver a perícia Saltar, página 68). Um teste de Montar CD 15 é necessário para permanecer na montaria quando ela saltar.",
+          "tabelas": [],
+          "cd": [
+            15
+          ]
+        }
+      ],
+      "retentar": null,
+      "especial": "Você pode escolher 10 quando fizer um teste de Montar, mas você não pode escolher 20.",
+      "tempo": "Montar é uma ação de movimento, exceto quando descrito de outra forma nas tarefas listadas acima."
+    },
+    {
+      "id": "nadar",
+      "nome": "Nadar",
+      "pagina": 70,
+      "habilidade_chave": "Vigor",
+      "habilidade_chave_sigla": "Vig",
+      "somente_treinada": false,
+      "penalidade_de_armadura": true,
+      "usar_sem_treinamento_tabela_4_2": "Sim",
+      "pericia_de_classe_de": [
+        "Batedor",
+        "Soldado"
+      ],
+      "texto": "Usando esta perícia, uma criatura terrestre pode nadar, mergulhar, navegar por obstáculos subaquáticos, e daí por diante.",
+      "usos": [
+        {
+          "nome": "Natação",
+          "pagina": 70,
+          "texto": "Um teste bem sucedido de Nadar permite que você nade um quarto da sua velocidade como uma ação de movimento ou metade da sua velocidade como uma ação de rodada completa. Role uma vez por rodada. Se você falhar, você não consegue avançar pela água. Se você falhar por 5 ou mais, você submerge e deverá segurar seu fôlego (ver a perícia Tolerância, página 66) até você alcançar a superfície obtendo sucesso em um teste de Nadar.\nA CD para o teste de Nadar depende da situação:",
+          "tabelas": [
+            {
+              "nome": "CD de Nadar",
+              "pagina": 70,
+              "colunas": [
+                "situacao",
+                "cd"
+              ],
+              "linhas": [
+                {
+                  "situacao": "Águas calmas",
+                  "cd": 10
+                },
+                {
+                  "situacao": "Águas agitadas",
+                  "cd": 15
+                },
+                {
+                  "situacao": "Águas violentas",
+                  "cd": 20
+                }
+              ]
+            }
+          ],
+          "cd": null
+        }
+      ],
+      "retentar": "Um novo teste é permitido na rodada seguinte a uma falha em um teste de Nadar.",
+      "especial": "Você pode escolher 10 quando fizer um teste de Nadar, mas você não pode escolher 20.",
+      "tempo": null
+    },
+    {
+      "id": "percepcao",
+      "nome": "Percepção",
+      "pagina": 70,
+      "habilidade_chave": "Sabedoria",
+      "habilidade_chave_sigla": "Sab",
+      "somente_treinada": false,
+      "penalidade_de_armadura": false,
+      "usar_sem_treinamento_tabela_4_2": "Sim¹",
+      "pericia_de_classe_de": [
+        "Jedi",
+        "Nobre",
+        "Vigarista",
+        "Batedor",
+        "Soldado"
+      ],
+      "texto": "Use esta perícia para perceber ameaças e seus arredores. A distância entre você e o que quer que você esteja tentando perceber afeta o seu teste de Percepção, como barreiras sólidas e encobrimento.",
+      "usos": [
+        {
+          "nome": "Evitar Surpresa",
+          "pagina": 70,
+          "texto": "Um teste de Percepção feito no início de uma batalha determina se você estará ou não estará surpreso (ver Surpresa, pág. 149). Um teste de Percepção feito para evitar surpresa é uma reação.",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Escutar às Escondidas",
+          "pagina": 70,
+          "texto": "Um teste de Percepção CD 10 permite que você escute às escondidas uma conversa. Você deve ser capaz de entender a linguagem sendo falada. A CD aumenta em 15 em áreas relativamente barulhentas (tal como uma cantina) ou 25 em áreas realmente barulhentas (tal como uma fabrica de dróides). Escutar às escondidas uma conversa é uma ação padrão.",
+          "tabelas": [],
+          "cd": [
+            10
+          ]
+        },
+        {
+          "nome": "Ouvir Sons Distantes ou Ambientes",
+          "pagina": 70,
+          "texto": "Um teste de Percepção CD 10 permite que você detecte e identifique sons distantes ou ambientes. Escutar ativamente por sons distantes ou ambientes é uma ação padrão.",
+          "tabelas": [],
+          "cd": [
+            10
+          ]
+        },
+        {
+          "nome": "Perceber Alvos",
+          "pagina": 70,
+          "texto": "Um teste permite que você ouça ou veja outros alvos ou detecte alguém ou alguma coisa se aproximando sorrateiramente por trás de você. Se o alvo estiver tentando ativamente permanecer sem ser detectado, seu teste de Percepção é resistido pelo teste de Furtividade do alvo. Se o alvo não estiver fazendo nenhum esforço especial para evitar a detecção, a CD do teste de Percepção é determinada pelo tamanho do alvo: Colossal, CD -15; Imenso, CD -10; Enorme, CD -5; Grande, CD 0; Médio, CD 5; Pequeno, CD 10; Miúdo, CD 15; Diminuto, CD 20; Minúsculo, CD 25.\nPara cada 10 quadrados de distância entre você e o alvo, você sofre uma penalidade de -5 em seu teste de Percepção. Você também sofre uma penalidade de -5 se o alvo tiver encobrimento ou cobertura, ou uma penalidade de -10 se ele tiver encobrimento total ou cobertura total.\nDetectar um alvo que entrar em sua linha de visão é uma reação. Procurar ou escutar ativamente por inimigos escondidos (incluindo aqueles com quem você não tem uma linha de visão) é uma ação padrão.\nVocê também pode perceber se um personagem possui armas ou objetos escondidos. Faça um teste de Percepção resistido pelo resultado do teste de Furtividade do alvo. Se você vencer o teste resistido, você percebe o objeto escondido. Se você vencer o teste resistido por 5 ou mais, você pode dizer que tipo de objeto está escondido (por exemplo, distinguir uma blaster de um datapad).",
+          "tabelas": [],
+          "cd": [
+            0,
+            5,
+            10,
+            15,
+            20,
+            25
+          ]
+        },
+        {
+          "nome": "Procurar",
+          "pagina": 71,
+          "texto": "Você pode examinar cuidadosamente uma área de 1 quadrado ou um volume de produtos de 1 metro cúbico como uma ação de rodada completa. Um teste de Percepção CD 15 permite que você encontre pistas, compartimentos escondidos, portas secretas, armadilhas, irregularidades, e outros detalhes que não estão claramente aparentes dentro desta área. O GM pode aumentar a CD para artigos especialmente obscuros e bem escondidos.\nVocê também pode revistar um personagem para encontrar armas ou objetos escondidos. Faça um teste de Percepção resistido pelo resultado do teste de Furtividade do alvo. Se você vencer o teste resistido, você encontra o objeto escondido. Você recebe um bônus de circunstância de +10 em seus testes de Percepção se você tocar fisicamente o alvo para procurar por itens escondidos; isto requer uma ação de rodada completa e pode ser usado somente em um alvo disposto a colaborar, imobilizado, ou indefeso.",
+          "tabelas": [],
+          "cd": [
+            15
+          ]
+        },
+        {
+          "nome": "Sentir Enganação",
+          "pagina": 71,
+          "texto": "Você pode usar a Percepção para perceber aparências enganosas feitas usando a perícia Enganar. Se o seu teste de igualar ou exceder o resultado do teste de Enganar, você percebe que você está sendo enganado. Seu teste de Percepção para sentir a enganação é uma reação.",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Sentir Influência",
+          "pagina": 71,
+          "texto": "Faça um teste de Percepção para determinar se alguém está sob a influência de um poder da Força de ação mental ou outro método de coerção (assumindo que o efeito não é óbvio). Isto requer uma ação de rodada completa e um teste de CD 20.",
+          "tabelas": [],
+          "cd": [
+            20
+          ]
+        }
+      ],
+      "retentar": "Você pode fazer um teste de Percepção toda vez que você tiver a oportunidade de perceber alguma coisa como uma reação. Como uma ação rápida, você pode tentar ver ou ouvir alguma coisa que você falhou (ou acreditar que falhou) em perceber antes.",
+      "especial": "Você pode escolher 10 ou escolher 20 quando fizer um teste de Percepção. Escolher 20 significa que você gastou 2 minutos tentando perceber algo que pode ou não estar lá.",
+      "tempo": null
+    },
+    {
+      "id": "persuasao",
+      "nome": "Persuasão",
+      "pagina": 71,
+      "habilidade_chave": "Carisma",
+      "habilidade_chave_sigla": "Car",
+      "somente_treinada": false,
+      "penalidade_de_armadura": false,
+      "usar_sem_treinamento_tabela_4_2": "Sim",
+      "pericia_de_classe_de": [
+        "Nobre",
+        "Vigarista"
+      ],
+      "texto": "Você pode influenciar outros com sua diplomacia, sutileza, e habilidade social, ou você pode ameaçá-los para serem mais cooperativos.",
+      "usos": [
+        {
+          "nome": "Mudar Atitude",
+          "pagina": 71,
+          "texto": "Como uma ação de rodada completa, você pode fazer um teste de Persuasão para ajustar a atitude de uma criatura com uma Inteligência de 2 ou maior usando palavras, linguagem corporal, ou uma combinação dos dois. O alvo deve ser capaz de ver você. Aplique um modificador no teste baseado na atitude atual do alvo em relação a você: hostil -10, pouco amistoso -5, indiferente -2, amistoso +0 (ver Tabela 4-4: Passos da Atitude). Se o teste igualar ou exceder a Defesa de Vontade do alvo, a atitude do alvo muda um passo a seu favor. Se a criatura alvo não entender sua fala, aplique uma penalidade de -5 em seu teste de Persuasão. Você pode tentar mudar a atitude de uma determinada criatura somente uma vez por encontro.",
+          "tabelas": [
+            {
+              "nome": "Tabela 4-4: Passos da Atitude",
+              "pagina": 71,
+              "colunas": [
+                "atitude",
+                "descricao"
+              ],
+              "linhas": [
+                {
+                  "atitude": "Hostil",
+                  "descricao": "Assume riscos para ferir você, normalmente atacando de imediato"
+                },
+                {
+                  "atitude": "Pouco Amistoso",
+                  "descricao": "Deseja seu mal, mas não sairá do caminho dele para lhe ferir"
+                },
+                {
+                  "atitude": "Indiferente",
+                  "descricao": "Não lhe considera nem uma ameaça nem um aliado e provavelmente não vai atacar você"
+                },
+                {
+                  "atitude": "Amistoso",
+                  "descricao": "Deseja bem a você, mas não vai assumir riscos de vida em seu favor"
+                },
+                {
+                  "atitude": "Prestativo",
+                  "descricao": "Assume riscos para lhe ajudar"
+                }
+              ]
+            },
+            {
+              "nome": "Modificador de Mudar Atitude conforme a atitude atual do alvo",
+              "pagina": 71,
+              "colunas": [
+                "atitude_atual",
+                "modificador_no_teste"
+              ],
+              "linhas": [
+                {
+                  "atitude_atual": "hostil",
+                  "modificador_no_teste": -10
+                },
+                {
+                  "atitude_atual": "pouco amistoso",
+                  "modificador_no_teste": -5
+                },
+                {
+                  "atitude_atual": "indiferente",
+                  "modificador_no_teste": -2
+                },
+                {
+                  "atitude_atual": "amistoso",
+                  "modificador_no_teste": 0
+                }
+              ],
+              "nota": "Dado no texto da perícia (Mudar Atitude), não é tabela impressa."
+            }
+          ],
+          "cd": null
+        },
+        {
+          "nome": "Pechinchar",
+          "pagina": 71,
+          "texto": "Toda vez que você usar a perícia Reunir Informação, você poderá fazer um teste de Persuasão como uma ação rápida para reduzir pela metade a quantidade que você deve pagar para adquirir a informação que você deseja. Inversamente, você pode usar esta perícia como uma ação de rodada completa para aumentar ou reduzir o preço de venda de um item desejado por 50%. A CD depende da atitude do individuo (ou indivíduos) com quem você está lidando: pouco amistoso CD 30, indiferente CD 25, amistoso CD 20, prestativo CD 15. Você não pode pechinchar com criaturas que são hostis em relação a você ou criaturas que possuem uma Inteligência de 2 ou menor. Não importa o quão habilidoso você é em pechinchar, uma criatura não vai pagar mais por um item que pode ser facilmente obtido em outro lugar pelo preço padrão definido.",
+          "tabelas": [
+            {
+              "nome": "CD de Pechinchar conforme a atitude",
+              "pagina": 71,
+              "colunas": [
+                "atitude",
+                "cd"
+              ],
+              "linhas": [
+                {
+                  "atitude": "pouco amistoso",
+                  "cd": 30
+                },
+                {
+                  "atitude": "indiferente",
+                  "cd": 25
+                },
+                {
+                  "atitude": "amistoso",
+                  "cd": 20
+                },
+                {
+                  "atitude": "prestativo",
+                  "cd": 15
+                }
+              ],
+              "nota": "Dado no texto da perícia (Pechinchar), não é tabela impressa."
+            }
+          ],
+          "cd": [
+            30,
+            25,
+            20,
+            15
+          ]
+        },
+        {
+          "nome": "Intimidar",
+          "pagina": 71,
+          "texto": "Como uma ação de rodada completa, você pode fazer um teste de Persuasão para forçar uma única criatura com uma Inteligência de 1 ou mais para desistir de uma confrontação, entregar uma das suas possessões, revelar parte de uma informação secreta, ou fugir de você por um curto período de tempo. A criatura deve ser capaz de ver você. O resultado do seu teste deve igualar ou exceder a Defesa de Vontade do alvo para que a tentativa do teste de intimidação seja bem sucedida. Aplique um modificador ao teste baseado na ameaça que o alvo sente vir de você:\nVocê não pode forçar o alvo a obedecer cada comando seu ou fazer alguma coisa que ponha em perigo sua vida ou as vidas dos seus aliados.\nUma criatura que você conseguir intimidar se torna um passo mais hostil em relação a você logo que você não for mais considerado por ela uma ameaça iminente (ver Tabela 4-4: Passos da Atitude).",
+          "tabelas": [
+            {
+              "nome": "Modificador de Intimidar conforme a ameaça",
+              "pagina": 71,
+              "colunas": [
+                "situacao",
+                "modificador"
+              ],
+              "linhas": [
+                {
+                  "situacao": "Alvo está inofensivo ou completamente à sua mercê",
+                  "modificador": 5
+                },
+                {
+                  "situacao": "Alvo está claramente em menor número ou em desvantagem",
+                  "modificador": 0
+                },
+                {
+                  "situacao": "Alvo está rigorosamente equilibrado com você",
+                  "modificador": -5
+                },
+                {
+                  "situacao": "Você está claramente em menor número ou em desvantagem",
+                  "modificador": -10
+                },
+                {
+                  "situacao": "Você está inofensivo ou completamente à mercê do alvo",
+                  "modificador": -15
+                }
+              ]
+            }
+          ],
+          "cd": null
+        }
+      ],
+      "retentar": "Se você falhar em um teste de Persuasão, você não poderá fazer mais nenhum teste de Persuasão contra a criatura alvo por 24 horas.",
+      "especial": "Você pode escolher 10 em um teste de Persuasão, mas você não pode escolher 20.",
+      "tempo": null
+    },
+    {
+      "id": "pilotar",
+      "nome": "Pilotar",
+      "pagina": 72,
+      "habilidade_chave": "Destreza",
+      "habilidade_chave_sigla": "Des",
+      "somente_treinada": false,
+      "penalidade_de_armadura": false,
+      "usar_sem_treinamento_tabela_4_2": "Sim¹",
+      "pericia_de_classe_de": [
+        "Jedi",
+        "Nobre",
+        "Vigarista",
+        "Batedor",
+        "Soldado"
+      ],
+      "texto": "Use está perícia para operar um veículo. A operação básica de um veículo não requer um teste de perícia ou treinamento especial, mas executar manobras evasivas e acrobacias difíceis sim.\nToda vez que você fizer um teste de Pilotar, você deve aplicar o modificador de tamanho do veículo ao seu teste (ver Tabela 10-1: Tamanhos de Veículo, página 166).",
+      "usos": [
+        {
+          "nome": "Evitar Colisão",
+          "pagina": 72,
+          "texto": "Você pode fazer um teste de Pilotar CD 15 como uma reação para reduzir ou negar o dano de uma colisão (ver Evitar Colisão, página 173).",
+          "tabelas": [],
+          "cd": [
+            15
+          ]
+        },
+        {
+          "nome": "Perseguição (Briga de Cão)",
+          "pagina": 72,
+          "texto": "Quando operar um veículo voador, você pode fazer um teste de Pilotar como uma ação padrão para entrar em uma perseguição (ver Perseguição, página 171).",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Se Engajando contra o Inimigo (Somente Treinado)",
+          "pagina": 72,
+          "texto": "Quando pilotar um veículo em combate, você pode escolher fazer um teste de Pilotar ao invés de um teste de Iniciativa para determinar seu lugar na ordem de Iniciativa.",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Aumentar Velocidade do Veículo (Somente Treinado)",
+          "pagina": 72,
+          "texto": "Você pode fazer um teste de Pilotar CD 20 como uma ação rápida para fazer seu veículo funcionar além dos seus limites. (Você não pode escolher 10 neste teste.) Se o teste falhar, a velocidade do veículo não aumenta, e o seu veículo se move -1 passo no curso da condição (ver Condições, página 148). Se você for bem sucedido, a velocidade do seu veículo aumenta em 1 quadrado até o início do seu próximo turno. Para cada 5 pontos em que você exceder a CD, a velocidade do veículo aumenta 1 quadrado adicional.",
+          "tabelas": [],
+          "cd": [
+            20
+          ]
+        },
+        {
+          "nome": "Bater",
+          "pagina": 72,
+          "texto": "Você pode fazer um teste de Pilotar como parte de uma ação de rodada completa para colidir intencionalmente com um alvo (ver Bater, página 172).",
+          "tabelas": [],
+          "cd": null
+        }
+      ],
+      "retentar": null,
+      "especial": "Você pode escolher 10 quando fizer um teste de Pilotar exceto quando estiver tentando aumentar a velocidade de um veículo. Você não pode escolher 20 em um teste de Pilotar.",
+      "tempo": null
+    },
+    {
+      "id": "reunir_informacao",
+      "nome": "Reunir Informação",
+      "pagina": 72,
+      "habilidade_chave": "Carisma",
+      "habilidade_chave_sigla": "Car",
+      "somente_treinada": false,
+      "penalidade_de_armadura": false,
+      "usar_sem_treinamento_tabela_4_2": "Sim",
+      "pericia_de_classe_de": [
+        "Nobre",
+        "Vigarista"
+      ],
+      "texto": "Use esta perícia para fazer contatos, descobrir novas histórias e rumores locais, e adquirir segredos.",
+      "usos": [
+        {
+          "nome": "Descobrir Notícias e Rumores",
+          "pagina": 72,
+          "texto": "Artigos importantes dos jornais e noticiários e rumores locais populares podem ser descobertos com um teste de Reunir Informação CD 10. Descobrir os fatos detalhados e não confidenciais de um artigo jornalístico ou determinar a veracidade de um rumor requer um teste de CD 20 e 50 créditos em suborno.",
+          "tabelas": [],
+          "cd": [
+            10,
+            20
+          ]
+        },
+        {
+          "nome": "Descobrir Informação Secreta",
+          "pagina": 72,
+          "texto": "“Informação secreta” inclui qualquer informação indisponível ao publico em geral. Exemplos incluem um relatório confidencial da policia, uma localização secreta, projetos e esquemas militares, procedimento de segurança de instalações, e códigos de acesso a computadores. Descobrir uma parte de informação secreta requer tipicamente um teste de CD 25 e 5.000 créditos em subornos; entretanto, informações que são especialmente difíceis de obter (como os esquemas técnicos da Estrela da Morte) poderiam requerer um teste de perícia com CD 30 ou mais e custar 50.000 créditos ou mais, à vontade do GM. Se o teste falhar em 5 ou mais, alguém percebe que você está fazendo perguntas demais e vai investigar, prender, ou silenciar você.",
+          "tabelas": [],
+          "cd": [
+            25,
+            30
+          ]
+        },
+        {
+          "nome": "Localizar Indivíduo",
+          "pagina": 72,
+          "texto": "Faça um teste de Reunir Informação para localizar um individuo específico – ou alguém que você conheça pelo nome ou alguém com a perícia, item, ou informação que você precisa. A CD do teste é igual a 15 se o alvo for relativamente fácil de localizar; se o alvo não for muito conhecido ou se tiver tomado providências para ocultar sua presença e/ou atividades, a CD é igual a 25 e a informação custa 500 créditos em suborno.",
+          "tabelas": [],
+          "cd": [
+            25
+          ]
+        }
+      ],
+      "retentar": null,
+      "especial": "Você pode escolher 10 em um teste de Reunir Informação, mas você não pode escolher 20. Um teste bem sucedido de Persuasão pode reduzir o custo monetário de um teste de Reunir Informação (ver a perícia Persuasão, página 71).\nAlgumas informações estão além do alcance do teste da perícia Reunir Informação. Por exemplo, personagens procurando por Darth Vader não vão encontrá-lo falando com tribos Ewoks na Lua Floresta de Endor, não importando quantos Ewoks eles questionarem.",
+      "tempo": "Cada teste de Reunir Informação representa 1d6 horas de tempo falando com informantes, esmiuçando as transmissões de notícias da HoloNet, ou examinando cabines de informação."
+    },
+    {
+      "id": "saltar",
+      "nome": "Saltar",
+      "pagina": 72,
+      "habilidade_chave": "Vigor",
+      "habilidade_chave_sigla": "Vig",
+      "somente_treinada": false,
+      "penalidade_de_armadura": true,
+      "usar_sem_treinamento_tabela_4_2": "Sim",
+      "pericia_de_classe_de": [
+        "Jedi",
+        "Batedor",
+        "Soldado"
+      ],
+      "texto": "Use esta perícia para saltar por sobre buracos, saltar cercas baixas, ou pular para os galhos mais baixos de uma árvore.",
+      "usos": [
+        {
+          "nome": "Salto em Distância",
+          "pagina": 72,
+          "texto": "A CD de um salto em distância em corrida é igual a distância a ser pulada (em metros) multiplicada por 3. Por exemplo, pular um buraco de 3 metros de largura (2 quadrados de largura) requer um teste bem sucedido de Saltar CD 9. Se você não conseguir uma corrida de impulsão de ao menos 4 quadrados, a CD é dobrada.",
+          "tabelas": [],
+          "cd": [
+            9
+          ]
+        },
+        {
+          "nome": "Salto em Altura",
+          "pagina": 72,
+          "texto": "A CD de um salto em altura em corrida é igual a distância a ser pulada (em metros) multiplicada por 12. Por exemplo, aterrissar no topo de um parapeito de 1,5 metro de altura (1 quadrado de altura) requer um teste bem sucedido de Saltar CD 18. Se você usar uma vara de altura suficiente para ajudar você a superar a distância, a CD é reduzida a metade. Se você não conseguir uma corrida de impulsão de ao menos 4 quadrados, a CD é dobrada.",
+          "tabelas": [],
+          "cd": [
+            18
+          ]
+        },
+        {
+          "nome": "Pular pra Baixo",
+          "pagina": 72,
+          "texto": "Se você pular intencionalmente de uma altura, você pode tentar um teste de Saltar com CD 15 para sofrer dano de queda como se você tivesse caído de 3 metros (2 quadrados) menos do que você realmente caiu. Para cada 10 pontos que você superar a CD, Você poderá subtrair 3 metros adicionais da queda quando determinar o dano. Se você for bem sucedido neste teste e não sofrer dano, você aterrissa em pé.",
+          "tabelas": [],
+          "cd": [
+            15
+          ]
+        }
+      ],
+      "retentar": null,
+      "especial": "Você pode escolher 10 quando fizer um teste de Saltar. Se não houver dano associado a queda, você pode escolher 20. A distância coberta por um salto em distância ou salto em altura conta contra seu movimento máximo em uma rodada; a distância coberta por pular pra baixo não conta.",
+      "tempo": null
+    },
+    {
+      "id": "sobrevivencia",
+      "nome": "Sobrevivência",
+      "pagina": 73,
+      "habilidade_chave": "Sabedoria",
+      "habilidade_chave_sigla": "Sab",
+      "somente_treinada": false,
+      "penalidade_de_armadura": false,
+      "usar_sem_treinamento_tabela_4_2": "Sim¹",
+      "pericia_de_classe_de": [
+        "Batedor"
+      ],
+      "texto": "Use esta perícia para caçar e sobreviver em ambientes selvagens, guiar um grupo de forma segura através de ermos áridos, identificar sinais de que gundarks vivem por perto, ou para evitar areia movediça e outros perigos naturais.",
+      "usos": [
+        {
+          "nome": "Sobrevivência Básica",
+          "pagina": 73,
+          "texto": "Uma vez por dia, você pode fazer um teste de Sobrevivência CD 15 para evitar perigos naturais e se manter seguro e alimentado na selva pelas próximas 24 horas. Você pode prover comida e água para uma pessoa adicional para cada 2 pontos em que o resultado do seu teste exceder 10.",
+          "tabelas": [],
+          "cd": [
+            15
+          ]
+        },
+        {
+          "nome": "Tolerar Temperaturas Extremas (requer kit de campo)",
+          "pagina": 73,
+          "texto": "uma vez por dia, você pode fazer um teste de Sobrevivência CD 20 para ignorar os efeitos do frio extremo ou calor extremo pelas próximas 24 horas (ver Temperaturas Extremas, página 254).",
+          "tabelas": [],
+          "cd": [
+            20
+          ]
+        },
+        {
+          "nome": "Intuir Direção",
+          "pagina": 73,
+          "texto": "Como uma ação de rodada completa, você pode descobrir para qual direção é o norte sendo bem sucedido em um teste de Sobrevivência CD 10 (desde que você esteja em algum lugar onde as direções cardeais importem).",
+          "tabelas": [],
+          "cd": [
+            10
+          ]
+        },
+        {
+          "nome": "Rastrear (Somente Treinado)",
+          "pagina": 73,
+          "texto": "Encontrar rastros ou segui-los requer uma ação de rodada completa e um teste bem sucedido de Sobrevivência. A CD do teste depende da superfície e das circunstâncias dominantes, como determinado. Você deverá fazer outro teste de Sobrevivência toda vez que os rastros se tornarem difíceis de seguir, como quando outros rastros se cruzarem com o que você está seguindo ou quando as circunstâncias dominantes mudarem.\nVocê se move na metade da velocidade normal enquanto estiver rastreando. Você pode escolher se mover na sua velocidade normal, mas você sofrerá uma penalidade de -5 em testes de Sobrevivência feitos para seguir rastros.\nChão Macio: Qualquer superfície (neve fresca, cinzas espessas, lama) que deixa claras impressões de pegadas.\nChão Firme: Qualquer superfície exterior (gramados, campos, bosques) ou superfícies internas excepcionalmente macias ou sujas (chãos empoeirados, carpetes grossos) que podem capturar pegadas da passagem de uma criatura.\nChão Duro: Qualquer superfície que não deixa pegadas de maneira nenhuma (rocha lisa, concreto, conveses revestidos de metal).",
+          "tabelas": [
+            {
+              "nome": "CD de Rastrear por superfície",
+              "pagina": 74,
+              "colunas": [
+                "superficie",
+                "cd"
+              ],
+              "linhas": [
+                {
+                  "superficie": "Chão Macio",
+                  "cd": 10
+                },
+                {
+                  "superficie": "Chão Firme",
+                  "cd": 20
+                },
+                {
+                  "superficie": "Chão Duro",
+                  "cd": 30
+                }
+              ]
+            },
+            {
+              "nome": "Modificadores da CD de Rastrear por circunstância",
+              "pagina": 74,
+              "colunas": [
+                "circunstancia",
+                "mod_da_cd"
+              ],
+              "linhas": [
+                {
+                  "circunstancia": "Cada uma das 3 criaturas no grupo está sendo rastreadas",
+                  "mod_da_cd": -1
+                },
+                {
+                  "circunstancia": "Cada dia desde que a trilha foi aberta",
+                  "mod_da_cd": 1
+                },
+                {
+                  "circunstancia": "Cada hora de chuva desde que a trilha foi aberta",
+                  "mod_da_cd": 1
+                },
+                {
+                  "circunstancia": "Cobertura de neve fresca desde que a trilha foi aberta",
+                  "mod_da_cd": 5
+                },
+                {
+                  "circunstancia": "Visibilidade Ruim",
+                  "mod_da_cd": 5
+                },
+                {
+                  "circunstancia": "Alvo rastreado esconde sua trilha (e se move com metade de sua velocidade)",
+                  "mod_da_cd": 5
+                },
+                {
+                  "circunstancia": "Criatura maior sendo rastreada: Enorme ou maior",
+                  "mod_da_cd": -10
+                },
+                {
+                  "circunstancia": "Criatura maior sendo rastreada: Grande",
+                  "mod_da_cd": -5
+                },
+                {
+                  "circunstancia": "Criatura maior sendo rastreada: Médio",
+                  "mod_da_cd": 0
+                },
+                {
+                  "circunstancia": "Criatura maior sendo rastreada: Pequeno",
+                  "mod_da_cd": 5
+                },
+                {
+                  "circunstancia": "Criatura maior sendo rastreada: Miúdo ou menor",
+                  "mod_da_cd": 10
+                }
+              ]
+            }
+          ],
+          "cd": null
+        }
+      ],
+      "retentar": null,
+      "especial": "Você pode escolher 10 quando fizer um teste de Sobrevivência. Você pode escolher 20 se não perigo ou penalidade em caso de falha, mas levará vinte vezes mais tempo que o normal para tanto.",
+      "tempo": null
+    },
+    {
+      "id": "tolerancia",
+      "nome": "Tolerância",
+      "pagina": 74,
+      "habilidade_chave": "Constituição",
+      "habilidade_chave_sigla": "Con",
+      "somente_treinada": false,
+      "penalidade_de_armadura": true,
+      "usar_sem_treinamento_tabela_4_2": "Sim",
+      "pericia_de_classe_de": [
+        "Jedi",
+        "Batedor",
+        "Soldado"
+      ],
+      "texto": "Você pode se esforçar além dos seus limites físicos normais.",
+      "usos": [
+        {
+          "nome": "Marcha Forçada",
+          "pagina": 74,
+          "texto": "Cada hora de caminhada depois de 8 horas requer que você tente um teste de Tolerância CD 10 (+2 por hora depois da primeira). Se você falhar, você se move um passo persistente ao longo do curso da condição (ver Condições, página 148). Você pode remover esta condição persistente somente se você descansar por 8 horas.",
+          "tabelas": [],
+          "cd": [
+            10
+          ]
+        },
+        {
+          "nome": "Segurar Fôlego",
+          "pagina": 74,
+          "texto": "Você pode segurar seu fôlego por um número de rodadas igual ao seu valor de Constituição. Depois deste período de tempo, você deve ser bem sucedido em um teste de Tolerância CD 10 para continuar segurando seu fôlego. A CD aumenta em +2 por rodada adicional. Se você falhar, você deve respirar ou você se moverá -1 passo no curso da condição (ver página 149). Se você alcançar o fundo do curso da condição, você cai desmaiado. Se você ainda for incapaz de respirar em seu próximo turno depois de cair desmaiado, você morre.",
+          "tabelas": [],
+          "cd": [
+            10
+          ]
+        },
+        {
+          "nome": "Ignorar Fome",
+          "pagina": 74,
+          "texto": "Você pode ficar sem comida por um número de dias igual ao seu modificador de Constituição (mínimo de 1 dia). Depois deste tempo, você deve ser bem sucedido em um teste de Tolerância a cada dia ou você se moverá -1 passo persistente ao longo do curso da condição (ver página 149). Você pode remover esta condição persistente somente se você comer uma refeição nutritiva. A CD é igual a 10 no primeiro dia e aumenta por +2 a cada dia seguinte.",
+          "tabelas": [],
+          "cd": [
+            10
+          ]
+        },
+        {
+          "nome": "Ignorar Sede",
+          "pagina": 74,
+          "texto": "Você pode ficar sem água por um número de dias igual a três vezes seu modificador de Constituição. Depois deste tempo, você deve ser bem sucedido em um teste de Tolerância a cada hora ou você se moverá -1 passo persistente ao longo do curso da condição (ver página 149). Você pode remover esta condição persistente somente se você beber ao menos 1 litro de água, para criaturas que não são do tamanho Médio, multiplique a água necessária por 10 para cada categoria de tamanho acima de Médio ou divida-a por 10 para cada categoria de tamanho abaixo de Médio. A CD é igual a 10 no primeiro dia e aumenta por +2 a cada dia seguinte.",
+          "tabelas": [],
+          "cd": [
+            10
+          ]
+        },
+        {
+          "nome": "Correr",
+          "pagina": 75,
+          "texto": "Você pode correr como uma ação de rodada completa. Quando você correr, você pode se mover até quatro vezes sua velocidade em uma linha reta (ou três vezes sua velocidade em uma linha reta se você estiver usando armadura pesada ou carregando uma carga pesada). Você perde qualquer bônus de Destreza em sua Defesa de Reflexo enquanto você estiver correndo, já que você não poderá evitar ataques ativamente.\nVocê pode correr por um número de rodadas igual ao seu valor de Constituição sem quaisquer problemas. Se você quiser continuar correndo depois disso, você deve ser em sucedido em um teste de Tolerância CD 10. Você deve fazer um teste novamente a cada rodada em que você continuar correndo, e a CD do teste de Tolerância aumenta em 1 para cada teste anterior que você tenha feito. Quando você falhar em um teste, você se move -1 passo persistente (ver Condições, página 148). Você pode remover esta condição persistente somente descansando pelo mesmo período de tempo em que você esteve correndo. Durante este período de descanso, você poderá somente se mover em sua velocidade normal.",
+          "tabelas": [],
+          "cd": [
+            10
+          ]
+        },
+        {
+          "nome": "Dormir na Armadura",
+          "pagina": 75,
+          "texto": "Você pode dormir enquanto estiver usando armadura sendo bem sucedido em um teste de Tolerância (CD 10 para armadura leve, CD 15 para armadura média, e CD 20 para armadura pesada). Se você falhar, você não dorme e se move -1 passo persistente ao longo do curso da condição (ver página 149). Você pode remover esta condição persistente somente dormindo por 8 horas.",
+          "tabelas": [],
+          "cd": [
+            10,
+            15,
+            20
+          ]
+        },
+        {
+          "nome": "Nadar/Boiar na Água",
+          "pagina": 75,
+          "texto": "Cada hora que você nadar, você deve ser bem sucedido em um teste de Tolerância CD 15 ou se mover -1 passo persistente ao longo do curso da condição (ver página 149). Você pode remover esta condição persistente somente descansando (sem nadar ou boiar na água) pelo mesmo período de tempo que você esteve nadando. Cada hora consecutiva de natação aumenta a CD por +2. S você estiver somente boiando na água, reduza a CD por 5.",
+          "tabelas": [],
+          "cd": [
+            15
+          ]
+        }
+      ],
+      "retentar": null,
+      "especial": null,
+      "tempo": null
+    },
+    {
+      "id": "tratar_ferimento",
+      "nome": "Tratar Ferimento",
+      "pagina": 75,
+      "habilidade_chave": "Sabedoria",
+      "habilidade_chave_sigla": "Sab",
+      "somente_treinada": false,
+      "penalidade_de_armadura": false,
+      "usar_sem_treinamento_tabela_4_2": "Sim¹",
+      "pericia_de_classe_de": [
+        "Nobre",
+        "Soldado"
+      ],
+      "texto": "Use esta perícia para evitar que um amigo gravemente ferido morra, para curar os feridos, ou para tratar um personagem doente ou envenenado.",
+      "usos": [
+        {
+          "nome": "Primeiros Socorros (requer um medpac)",
+          "pagina": 75,
+          "texto": "Como uma ação de rodada completa, você pode administrar os primeiros socorros em uma criatura desmaiada ou ferida. Se você for bem sucedido em um teste de Tratar Ferimento CD 15, a criatura recupera um número de pontos de vida igual ao nível de personagem dela, +1 para cada ponto em que o resultado do seu teste exceder a CD. Usar um kit de medicina concede um bônus de equipamento de +2 em seu teste de perícia. Se o teste de perícia for bem sucedido, a criatura tratada não poderá se beneficiar de primeiros socorros adicionais por 24 horas.\nVocê pode administrar os primeiros socorros em si mesmo, mas você sofre uma penalidade de-5 em seu teste de Tratar Ferimento.",
+          "tabelas": [],
+          "cd": [
+            15
+          ]
+        },
+        {
+          "nome": "Cuidados à Longo Prazo",
+          "pagina": 75,
+          "texto": "Se você tratar de uma criatura por 8 horas consecutivas, esta criatura recupera pontos de vida igual ao nível de personagem dela além daqueles recuperados através da cura natural (ver Cura Natural, página 148). Uma criatura pode se beneficiar de cuidados à longo prazo somente uma vez a cada período de 24 horas. Você pode tratar uma criatura de cada vez se não for treinado, ou até seis simultaneamente se for treinado. Você não pode dar cuidados à longo prazo a si mesmo.",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Realizar Cirurgia (Somente Treinado; requer um kit de cirurgia)",
+          "pagina": 75,
+          "texto": "Você pode realizar cirurgia para curar os danos a uma criatura ferida, remover uma condição persistente, ou instalar uma prótese cibernética (ver página 137). Qualquer uma destas operações requer 1 hora de trabalho ininterrupto, e ao fim deste tempo você deve fazer um teste de Tratar Ferimento. Se você falhar no seu teste, a cirurgia não concede nenhum benefício (mas quaisquer recursos usados ainda serão perdidos). Além disso, se você falhar no seu teste por 5 ou mais, a criatura sofre dano igual ao seu limiar de dano. Se este dano reduzir os pontos de vida da criatura a 0, ela morre (ver 0 Pontos de Vida, página 146).",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Curar Dano",
+          "pagina": 76,
+          "texto": "Você pode fazer um teste de Tratar Ferimento CD 20 para realizar uma cirurgia em uma criatura ferida, curando uma quantidade de dano igual ao bônus de Constituição da criatura (mínimo 1) × o nível da criatura. Se você falhar no teste, a criatura sofre dano igual ao limiar de dano dela. Se a criatura já estava com 0 pontos de vida, ela morre a menos que ela possa gastar um Ponto de Força para se salvar (ver página 93). Você pode realizar uma cirurgia em si mesmo para curar dano, mas você sofre uma penalidade de -5 em seu teste de perícia. Realizar cirurgia para curar dano também remove quaisquer condições persistentes afligindo o alvo.",
+          "sub_de": "Realizar Cirurgia (Somente Treinado; requer um kit de cirurgia)",
+          "tabelas": [],
+          "cd": [
+            20
+          ]
+        },
+        {
+          "nome": "Instalar uma Prótese Cibernética",
+          "pagina": 76,
+          "texto": "Você deve ter o talento Cirurgia Cibernética (ver página 83) para instalar uma prótese cibernética em um ser vivo. Ao fim do procedimento, faça um teste de Tratar Ferimento CD 20. Se o teste for bem sucedido, a prótese estará instalada propriamente. Se o teste falhar, a prótese não estará; entretanto, você poderá tentar de novo após outra hora ininterrupta de cirurgia. Você pode instalar uma prótese cibernética em si mesmo, mas você sofre uma penalidade de -5 em seu teste de perícia.",
+          "sub_de": "Realizar Cirurgia (Somente Treinado; requer um kit de cirurgia)",
+          "tabelas": [],
+          "cd": [
+            20
+          ]
+        },
+        {
+          "nome": "Revivificar (Somente Treinado; requer um kit de medicina)",
+          "pagina": 76,
+          "texto": "Como uma ação de rodada completa, você pode reviver uma criatura que acabou de morrer. Você deve alcançar a criatura morta dentro de 1 rodada de sua morte para revivê-la, e você deve ser bem sucedido em um teste de Tratar Ferimento CD 25. Usar um medpac concede um bônus de equipamento de +2 no teste de perícia. Se o teste for bem sucedido, a criatura fica desmaiada ao invés de morta. Se o teste falhar, você será incapaz de reviver a criatura.",
+          "tabelas": [],
+          "cd": [
+            25
+          ]
+        },
+        {
+          "nome": "Tratar Doença (Somente Treinado; requer um kit de medicina)",
+          "pagina": 76,
+          "texto": "Tratar um personagem doente requer 8 horas. Ao fim deste tempo, faça um teste de Tratar Ferimento contra a CD da doença (ver Doença, página 254). Se o teste for bem sucedido, o paciente estará curado e não mais sofrerá quaisquer efeitos da doença (incluindo condições persistentes causadas pela doença). Você pode tratar uma criatura de cada vez se não for treinado, ou até seis simultaneamente se for treinado.",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Tratar Veneno (Somente Treinado; requer um kit de medicina)",
+          "pagina": 76,
+          "texto": "Como uma ação de rodada completa, você pode tratar um personagem envenenado. Faça um teste de Tratar Ferimento; se o resultado igualar ou exceder a CD do veneno (ver Veneno, página 255), você é bem sucedido em desintoxicar o veneno do sistema do personagem e o paciente não mais sofrerá quaisquer efeitos da doença (incluindo condições persistentes causadas pelo veneno).",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Tratar Radiação (Somente Treinado; requer um kit de medicina)",
+          "pagina": 76,
+          "texto": "Tratar um personagem irradiado requer 8 horas. Ao fim deste tempo, faça um teste de Tratar Ferimento contra a CD da radiação (ver Radiação, página 255). Se o teste for bem sucedido, o paciente estará curado e não mais sofrerá quaisquer efeitos da radiação (incluindo condições persistentes causadas pela radiação). Você pode tratar uma criatura de cada vez se não for treinado, ou até seis simultaneamente se for treinado.",
+          "tabelas": [],
+          "cd": null
+        }
+      ],
+      "retentar": null,
+      "especial": "Você pode escolher 10 quando fizer um teste de Tratar Ferimento, mas você não pode escolher 20.",
+      "tempo": null
+    },
+    {
+      "id": "usar_a_forca",
+      "nome": "Usar a Força",
+      "pagina": 76,
+      "habilidade_chave": "Carisma",
+      "habilidade_chave_sigla": "Car",
+      "somente_treinada": false,
+      "penalidade_de_armadura": false,
+      "requisito": "Requer o talento Sensitividade da Força",
+      "usar_sem_treinamento_tabela_4_2": "Sim¹",
+      "pericia_de_classe_de": [
+        "Jedi"
+      ],
+      "texto": "Você invoca a Força para te ajudar a se recuperar de ferimentos, conseguir uma perspicácia especial, ou realizar outros atos incríveis. Você deve ter o talento Sensitividade da Força (página 85) para ser treinado nesta perícia.",
+      "usos": [
+        {
+          "nome": "Ativar Poder da Força (Somente Treinado)",
+          "pagina": 76,
+          "texto": "Você faz um teste de Usar a Força para usar um poder da Força (ver Poderes da Força, página 95). Este uso da perícia não requer ação.",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Transe da Força (Somente Treinado)",
+          "pagina": 76,
+          "texto": "Como uma ação de rodada completa, você pode entrar em um transe da Força com um teste de Usar a Força CD 10. Neste estado, você permanece totalmente consciente dos seus arredores. A cada hora que você permanecer no transe, você recupera um número de pontos de vida igual ao seu nível de personagem. Você pode voltar do transe como uma ação rápida. Se você permanecer em um transe da Força por 4 horas consecutivas, você volta do transe totalmente descansado (como se você estivesse descansado por 8 horas).\nEnquanto você estiver em um transe da Força, você pode continuar 10 vezes mais tempo que o normal sem comida ou água (ver a perícia Tolerância, página 66).",
+          "tabelas": [],
+          "cd": [
+            10
+          ]
+        },
+        {
+          "nome": "Mover Objeto Leve (Somente Treinado)",
+          "pagina": 76,
+          "texto": "Como uma ação de movimento, você pode usar a Força para levantar e mover telecineticamente um objeto relativamente leve em sua linha de visão. Um teste de Usar a Força CD 10 permite que você mova um objeto pesando até 5 quilos por uma distância de 6 quadrados em qualquer direção. Como uma ação padrão, você pode usar o objeto como uma arma de disparo, mas a CD aumenta em 15. Se o seu teste de Usar a Força bater Defesa de Reflexo do alvo, o objeto acerta e causa 1d6 pontos de dano de concussão.",
+          "tabelas": [],
+          "cd": [
+            10
+          ]
+        },
+        {
+          "nome": "Buscar em seus Sentimentos",
+          "pagina": 76,
+          "texto": "Como uma ação de rodada completa, você pode fazer um teste de Usar a Força CD 15 para determinar se uma ação em particular irá render resultados favoráveis ou desfavoráveis para você em um futuro imediato (10 minutos ou menos). Por exemplo, você pode fazer o teste para determinar se destruir um artefato do lado sombrio terá repercussões imediatas imprevistas. A resposta não leva em conta as conseqüências à longo prazo de uma ação prevista. Usando o exemplo acima, um teste bem sucedido não preveria um futuro encontro com integrantes vingativos do lado sombrio enfurecidos com a destruição do artefato do lado sombrio. (O GM deve avaliar as conseqüências imediatas da ação, baseado no que ele sabe sobre as circunstâncias.)",
+          "tabelas": [],
+          "cd": [
+            15
+          ]
+        },
+        {
+          "nome": "Sentir a Força (Somente Treinado)",
+          "pagina": 76,
+          "texto": "Você automaticamente sente perturbações na Força. Uma localidade em que o lado sombrio da Força é poderoso pode ser sentido em um raio de 1 quilômetro, um parente, companheiro, ou amigo próximo em perigo mortal ou em grande dor pode ser sentido em um raio de 10.000 anos luz. Um grande distúrbio, como a destruição de um planeta inteiramente habitado ou a angústia de uma ordem inteira de aliados, pode ser sentido em qualquer lugar na mesma galáxia. Como uma ação de rodada completa, você pode fazer um teste de Usar a Força para determinar a distância e a direção geral da localidade da perturbação.\nComo uma ação de rodada completa, você pode usar esta habilidade para sentir ativamente outros usuários da Força dentro de um raio de 100 quilômetros. Se você for bem sucedido em um teste de Usar a Força CD 15, você sabe quantos usuários da Força estão dentro do raio, sua distância aproximada e a direção deles em relação a você, e se você já os encontrou antes ou não. Outro usuário dentro do raio pode tentar ocultar sua própria presença de você fazendo um teste resistido de Usar a Força. Se ele igualar ou exceder seu teste de Usar a Força, você definitivamente não sente sua presença.",
+          "tabelas": [],
+          "cd": [
+            15
+          ]
+        },
+        {
+          "nome": "Sentir os Arredores",
+          "pagina": 77,
+          "texto": "Como uma ação rápida, você pode fazer um teste de Usar a Força CD 15 para ignorar os efeitos da cobertura e encobrimento quando fizer testes de Percepção para detectar ou observar alvos. Aumente a CD por 5 se esta habilidade for usada contra alvos com cobertura total.",
+          "tabelas": [],
+          "cd": [
+            15
+          ]
+        },
+        {
+          "nome": "Telepatia",
+          "pagina": 77,
+          "texto": "Como uma ação padrão, você pode estabelecer uma ligação telepática com uma criatura distante. Através da ligação, você pode trocar emoções ou um simples pensamento, como “Vai!”, “Ajuda!”, ou “Perigo!” o alvo deve ter uma Inteligência de 2 ou mais, e a distância entre você e o alvo determina a CD (ver abaixo). Contra um alvo que não estiver disposto a colaborar, você deve fazer um teste de Usar a Força contra a Defesa de Vontade do alvo; se o teste falhar, você não pode estabelecer uma ligação telepaticamente ou tentar um contato telepático com o alvo por 24 horas a menos que o alvo torne-se disposto a colaborar.",
+          "tabelas": [
+            {
+              "nome": "Distância da Telepatia",
+              "pagina": 77,
+              "colunas": [
+                "distancia",
+                "cd"
+              ],
+              "linhas": [
+                {
+                  "distancia": "Mesmo planeta",
+                  "cd": 15
+                },
+                {
+                  "distancia": "Mesmo sistema",
+                  "cd": 20
+                },
+                {
+                  "distancia": "Mesma região/quadrante da galáxia",
+                  "cd": 25
+                },
+                {
+                  "distancia": "Região/quadrante diferente da galáxia",
+                  "cd": 30
+                }
+              ]
+            }
+          ],
+          "cd": null
+        }
+      ],
+      "retentar": null,
+      "especial": "Você não pode fazer teste de Usar a Força a menos que você possua o talento Sensitividade da Força (ver página 85). Usar a Força é uma perícia de classe para qualquer personagem com o talento Sensitividade da Força.\nVocê pode escolher 10 em um teste de Usar a Força, mas você não pode escolher 20.",
+      "tempo": null
+    },
+    {
+      "id": "usar_computador",
+      "nome": "Usar Computador",
+      "pagina": 77,
+      "habilidade_chave": "Inteligência",
+      "habilidade_chave_sigla": "Int",
+      "somente_treinada": false,
+      "penalidade_de_armadura": false,
+      "usar_sem_treinamento_tabela_4_2": "Sim¹",
+      "pericia_de_classe_de": [
+        "Nobre",
+        "Vigarista",
+        "Soldado"
+      ],
+      "texto": "Use esta perícia para acessar arquivos protegidos e derrotar sistemas de segurança.",
+      "usos": [
+        {
+          "nome": "Acessar Informação (requer que a atitude do computador seja de indiferente para melhor)",
+          "pagina": 77,
+          "texto": "Conseguir informação através de um computador requer que você se conecte com a rede apropriada (como a HoloNet, ou sua equivalente em outras eras) e localizar os arquivos que você procura. Conectar-se a uma rede (uma ação de rodada completa) não requer um teste de perícia se você usar um computador que já está conectado a ela. Entretanto, estabelecer uma conexão a uma rede usando um computador remoto requer um teste de Usar Computador CD 10. Você também pode conseguir informação sem se conectar a uma rede se você usar um computador cuja memória contenha esta informação; o GM decide que informação a memória de um computador vai realmente conter.\nEncontrar informação sobre um único assunto requer uma determinada quantidade de tempo (ver abaixo); ao fim deste tempo, você deve fazer um teste de Usar Computador. O tempo necessário e a CD do teste são determinados pelo tipo de informação procurada. Por exemplo, localizar informações comuns sobre um senador é mais fácil que localizar informações específicas (como por exemplo, a data de nascimento do senador), que é mais fácil que achar informações privadas (como por exemplo, o código do canal de comunicação privado do senador), que é mais fácil que descobrir informações secretas (como por exemplo, o código do cred stick do senador).",
+          "tabelas": [
+            {
+              "nome": "Acessar Informação",
+              "pagina": 77,
+              "colunas": [
+                "informacao",
+                "cd",
+                "tempo_necessario"
+              ],
+              "linhas": [
+                {
+                  "informacao": "Comum",
+                  "cd": 15,
+                  "tempo_necessario": "1 minuto (10 rodadas)"
+                },
+                {
+                  "informacao": "Específica",
+                  "cd": 20,
+                  "tempo_necessario": "10 minutos"
+                },
+                {
+                  "informacao": "Privada",
+                  "cd": 25,
+                  "tempo_necessario": "1 hora"
+                },
+                {
+                  "informacao": "Secreta*",
+                  "cd": 30,
+                  "tempo_necessario": "1 dia (8 horas)"
+                }
+              ],
+              "nota": "*Informações secretas podem ser acessadas somente em um computador que está prestativo a você."
+            }
+          ],
+          "cd": [
+            10
+          ]
+        },
+        {
+          "nome": "Astronavegar (Somente Treinado)",
+          "pagina": 77,
+          "texto": "Você pode planejar um curso seguro através do hiperespaço. Fazer isso normalmente leva 1 minuto, e ao fim do deste tempo você deve ser bem sucedido em um teste de Usar Computador. Vários fatores influenciam a CD do teste (ver Astronavegação, página 237).",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Desativar ou Apagar Programa (Somente Treinado; a atitude do computador deve ser prestativa)",
+          "pagina": 77,
+          "texto": "Você pode desativar ou apagar um programa em um computador que seja prestativo em relação a você (Ver Tabela 4-5: Passos da Atitude do Computador). Desativar ou apagar um programa leva 10 minutos e requer um teste de Usar Computador CD 15.",
+          "tabelas": [],
+          "cd": [
+            15
+          ]
+        },
+        {
+          "nome": "Melhorar Acesso (Somente Treinado)",
+          "pagina": 77,
+          "texto": "Como uma ação de rodada completa, você pode fazer um teste de Usar Computador para ajustar a atitude de um computador para conseguir acesso aos seus programas e informações. Você deve ser capaz de se comunicar com o computador através de uma interface direta (como um teclado) ou conectando-se a ele através de uma rede apropriada (como a HoloNet). Aplique um modificador ao teste baseado na atitude atual do computador em relação a você: hostil -10, pouco amistoso -5, indiferente -2, amistoso +0 (ver Tabela 4-5: Passos da Atitude do Computador). Se o teste igualar ou exceder a Defesa de Vontade do computador, a atitude do computador muda um passo em seu favor. Se você falhar por 5 ou mais, o computador se torna um passo pior (por exemplo, de indiferente para pouco amistoso) e o computador notifica o administrador do computador sobre a tentativa de acesso.\nUm computador hostil pode ser perigoso. Se um computador se tornar hostil ou se você falhar em qualquer teste de Usar Computador feito para melhorar o acesso a um computador hostil, ele rastreia sua localização exata e notifica o pessoal de segurança mais próximo. Além disso, se você falhar por 5 ou mais quando tentar melhorar o acesso a um computador hostil, ele isola sua conexão e rejeita qualquer outra tentativa sua de acesso por 24 horas.",
+          "tabelas": [
+            {
+              "nome": "Tabela 4-5: Passos da Atitude do Computador",
+              "pagina": 78,
+              "colunas": [
+                "atitude",
+                "o_computador"
+              ],
+              "linhas": [
+                {
+                  "atitude": "Hostil",
+                  "o_computador": "Trata você como um intruso hostil e tenta rastrear sua localização e isolar sua conexão."
+                },
+                {
+                  "atitude": "Pouco Amistoso",
+                  "o_computador": "Trata você como um usuário não autorizado e bloqueia seu acesso aos seus programas e informações."
+                },
+                {
+                  "atitude": "Indiferente",
+                  "o_computador": "Trata você como um convidado ou visitante e concede a você acesso a programas e informações não confidenciais (desde que isso não entre em conflito com comandos anteriores)."
+                },
+                {
+                  "atitude": "Amistoso",
+                  "o_computador": "Trata você como um usuário autorizado e concede a você acesso a quaisquer programas e informações não confidenciais (desde que isso não entre em conflito com comandos anteriores). Você pode adicionar qualquer bônus de equipamento disponibilizado pelo computador em seus testes de Usar Computador."
+                },
+                {
+                  "atitude": "Prestativo",
+                  "o_computador": "Trata você como o proprietário ou administrador, concedendo acesso a todos os seus programas e informações (mesmo que isso se sobreponha a comandos anteriores). Você pode adicionar qualquer bônus de equipamento disponibilizado pelo computador em seus testes de Usar Computador."
+                }
+              ]
+            }
+          ],
+          "cd": null
+        },
+        {
+          "nome": "Emitir Comando de Rotina (requer que a atitude do computador seja amistosa ou melhor)",
+          "pagina": 77,
+          "texto": "Como uma ação padrão, você pode emitir um comando de rotina para um computador. Exemplos incluem ligar ou desligar um computador, ver e editar documentos ou gravações em sua memória, imprimir uma cópia de um documento ou uma imagem em uma folha de flimsiplástico abrir ou fechar portas que o computador controla, etc.\nEmitir comandos de rotina normalmente não requer testes de Usar Computador. Entretanto, se outro personagem emitir um comando contraditório, o computador segue o comando do personagem com quem ele tem a melhor atitude (por exemplo, ele seguirá o comando de alguém com quem ele é prestativo ao invés de alguém com quem ele é amistoso). Se o computador tem a mesma atitude em relação a ambos os personagens, faça um teste resistido de Usar Computador contra o personagem adversário. Se você for bem sucedido, seu comando tem efeito. Se você falhar, o comando do personagem adversário tem efeito.",
+          "tabelas": [],
+          "cd": null
+        },
+        {
+          "nome": "Reprogramar Dróide (Somente Treinado; requer kit de ferramentas)",
+          "pagina": 78,
+          "texto": "Você pode fazer um teste para reprogramar um dróide para obedecer a um novo mestre, copiar dados armazenados em seu banco de memória, mudar suas perícias treinadas, apagar memórias seletivamente, ou apagar sua memória inteiramente (reiniciando o dróide para a sua configuração de fábrica). A CD para qualquer uma destas ações é igual a Defesa de Vontade do dróide. Reprogramar um dróide leva 10 minutos.",
+          "tabelas": [],
+          "cd": null
+        }
+      ],
+      "retentar": null,
+      "especial": "Você pode escolher 10 em testes de Usar Computador. Você pode escolher 20 em um teste de Usar Computador exceto quando tentar melhorar acesso.\nQuando um computador é prestativo ou amistoso em relação a você, você recebe um bônus de equipamento em todos os testes de Usar Computador feitos com este computador igual ao bônus de Inteligência dele.",
+      "tempo": null
+    }
+  ]
+}

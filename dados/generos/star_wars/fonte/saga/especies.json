@@ -1,0 +1,1261 @@
+{
+  "fonte": "Star Wars Edição Saga, páginas 22 a 34 do PDF (Capítulo 2: Espécies)",
+  "duvidas": [
+    "Sumário (p.4 do PDF) lista 17 espécies (Humanos a Zabrak); o arquivo traz 17.",
+    "A página 21 do PDF não tem texto extraído (provável abertura ilustrada); o capítulo começa na 22.",
+    "Não há espécie de tamanho Grande neste capítulo; só Médio e Pequeno (Ewok).",
+    "Tabela 2-1 vs. bloco do Wookiee: Con +2 na tabela e +4 no bloco (ver Wookiees).",
+    "Trandoshanos: valor do bônus de armadura natural não impresso."
+  ],
+  "regras_gerais": {
+    "introducao": "A galáxia de Star Wars contém uma confusa variedade de espécies, cada qual com sua própria aparência e civilização. Embora os Humanos dominem a galáxia conhecida, existem muitas espécies alienígenas inteligentes que podem ser encontradas onde quer que você viaje. Humanos vivem nos Mundos Centrais, através da Orla Média, e mesmo nos mundos dos territórios da Orla Exterior. Muitas das espécies alienígenas têm seus próprios mundos e colônias, mas alguns indivíduos podem ser encontrados em qualquer lugar, graças à freqüência da viagem hiperespacial. A promessa de lucro e poder freqüentemente atrai membros de todas as espécies para as mesmas áreas, incluindo espaço-portos e cidades metropolitanas. Algumas vezes é fácil acreditar que todos os Rodianos são fora-da-lei ou que todos os Wookiees são pavio curto, mas a verdade é que cada membro de cada espécie é único. Dependendo da era em que a sua campanha é posta, espécies não-humanas tem vantagens ou desvantagens sociais, como explicado no box Notas da Era: Espécies (página 23).",
+    "escolhendo_uma_especie": "Depois que você rolar seus valores de habilidade e antes que você os escreva na sua ficha de personagem, escolha a espécie do seu personagem. Ao mesmo tempo, você vai querer selecionar a classe do seu personagem, já que a espécie afeta o que o personagem pode fazer em cada classe. Uma vez que você tiver decidido a espécie e a classe do seu personagem, assinale os valores de habilidade nas habilidades em particular. Altere os valores de acordo com a espécie (veja a Tabela 2-1: Modificadores de Habilidade das Espécies) e continue detalhando seu personagem. Você pode jogar com um personagem de qualquer espécie apresentado neste capítulo, mas certas espécies são melhores em perseguir certas classes. A espécie do seu personagem dispõe de muitas pistas de que tipo de pessoa ele ou ela é, como ele ou ela se sente quanto a personagens de outras espécies, e o que motiva ele ou ela. Lembre-se, entretanto, que a descrição das espécies somente se aplica a maioria das pessoas de um povo. Em cada espécie alguns indivíduos divergem da norma, e o seu personagem pode ser um destes. Não deixe uma descrição te impedir de detalhar seu personagem como quiser.",
+    "ajustes_de_habilidade": "Encontre a espécie do seu personagem na Tabela 2-1: Ajuste de Habilidade das Espécies e aplique os ajustes que você ver lá nos valores de habilidade do seu personagem. Se as mudanças aumentarem um valor acima de 18 ou abaixo de 3, está tudo bem. Por exemplo, um Rodiano recebe um bônus de espécie de +2 em seu valor de Destreza e uma penalidade de -2 em seus valores de Sabedoria e Carisma. Sabendo disso, o jogador coloca o seu melhor resultado das rolagens (15) na Destreza e vê o resultado aumentar para 17. Ele não quer uma penalidade em Sabedoria ou Carisma no seu personagem, então ele coloca valores acima da média (13 e 12) em Sabedoria e Carisma. Estes caem para 11 e 10, sem bônus ou penalidade.",
+    "tabela_2_1_ajuste_de_habilidade": {
+      "Humano": "Nenhum",
+      "Bothan": "+2 Des, -2 Con",
+      "Cereano": "+2 Int, +2 Sab, -2 Des",
+      "Duros": "+2 Des, +2 Int, -2 Con",
+      "Ewok": "+2 Des, -2 Vig",
+      "Gamorreano": "+2 Vig, -2 Des, -2 Int",
+      "Gungan": "+2 Des, -2 Int, -2 Car",
+      "Ithoriano": "+2 Sab, +2 Car, -2 Des",
+      "Kel Dor": "+2 Des, +2 Sab, -2 Con",
+      "Mon Calamariano": "+2 Int, +2 Sab, -2 Con",
+      "Quarren": "+2 Con, -2 Sab, -2 Car",
+      "Rodiano": "+2 Des, -2 Sab, -2 Car",
+      "Sullustano": "+2 Des, -2 Con",
+      "Trandoshano": "+2 Vig, -2 Des",
+      "Twi’lek": "+2 Car, -2 Sab",
+      "Wookiee": "+4 Vig, +2 Con, -2 Des, -2 Sab, -2 Car",
+      "Zabrak": "Nenhum"
+    },
+    "tamanho_e_deslocamento": "O capítulo traz apenas os tamanhos Médio e Pequeno (Ewok). Tamanho Médio: sem bônus ou penalidades devido ao tamanho; velocidade básica de 6 quadrados. Tamanho Pequeno (Ewok): bônus de tamanho de +1 na Defesa de Reflexo e +5 em testes de Furtividade, limite para empurrar e carregar de três quartos em relação a criaturas Médias, velocidade básica de 4 quadrados. Nenhuma espécie do capítulo é Grande. Gungans, Mon Calamarianos e Quarren têm também velocidade de natação de 4 quadrados. (Síntese dos traços das espécies; o livro não traz um bloco geral de tamanhos neste capítulo.)",
+    "linguagens_comuns": "A galáxia de Star Wars é lar de milhões de linguagens, mas pegar linguagens para o seu personagem não precisa ser desencorajador. Algumas das linguagens mais comuns estão listadas abaixo. Entre estas, o Básico é o mais largamente falado. Outras linguagens importantes incluem Huttês (particularmente comum no Anel Exterior), Binário (usado por dróides e programadores), e Bocce (uma linguagem de comércio que pode ser falada por quase todas as espécies).",
+    "lista_linguagens_comuns": [
+      "Básico",
+      "Binário",
+      "Bocce",
+      "Bothês",
+      "Cereano",
+      "Dosh",
+      "Durês",
+      "Ewokês*",
+      "Gamorreano",
+      "Gunganês*",
+      "Alto Galáctico",
+      "Huttês",
+      "Ithorês",
+      "Linguagem de Comércio Jawa*",
+      "Kel Dor",
+      "Mon Calamariano",
+      "Quarrenês",
+      "Rodês",
+      "Ryl",
+      "Shyriiwook",
+      "Sullustês",
+      "Zabrak"
+    ],
+    "nota_lista_linguagens": "*Linguagem local não largamente falada exceto em seu planeta de origem.",
+    "linguagens_conhecidas": "A linguagem primária usada pelo espaço é chamada Básico. Muitos personagens podem falar Básico, e todos os personagens entendem mesmo se não puderem falar. Personagens não humanos podem também falar, ler, e escrever na linguagem associada com suas espécies; por exemplo, Bothans falam, lêem, e escrevem Bothês tão bem quanto o Básico. Personagens com um bônus de Inteligência sabem como falar, ler, e escrever outras linguagens também. Para cada ponto bônus no modificador de Inteligência, um personagem pode falar, ler, e escrever uma linguagem adicional de sua escolha. Algumas espécies (Gamorreanos e Wookiees, por exemplo) são incapazes de falar qualquer linguagem além da língua nativa, mas eles podem aprender a ler e escrever outras linguagens normalmente.",
+    "como_ler_o_bloco_de_caracteristicas": "Cada espécie traz uma seção 'Traços da Espécie' com: Modificadores de Habilidade (aplicados depois de escolher os valores), Tamanho, Velocidade (em quadrados), as características nomeadas e Linguagens Automáticas. Re-rolagens: o resultado da re-rolagem deve ser aceito mesmo se for pior. 'Talento Bônus Condicional': o talento (Foco em Perícia) só é recebido se o personagem tiver a perícia indicada como treinada. (Síntese de leitura; o livro não traz um bloco explicativo.)",
+    "notas_da_era_especies": {
+      "texto_introdutorio": "Personagens não Humanos possuem algumas restrições colocadas sobre eles, dependendo da era em que sua campanha será rodada. Estas restrições estão descritas abaixo.",
+      "o_levantar_do_imperio": "O Levantar do Império (50 à 0 anos antes do Episódio IV): Durante o tempo que viu a derrocada da Velha República e o levantar do Império, incluindo o período envolvendo os Episódios I-III, todas as espécies participaram em uma galáxia mais ou menos cosmopolita. A única restrição em sua escolha de uma espécie nesta época refere-se às espécies que ainda não “foram descobertas” pela galáxia afora. Ewoks, portanto, não estão disponíveis se sua campanha for ambientada nesta era.",
+      "a_rebeliao": "A Rebelião (0 à 5 anos após o Episódio IV): O Império estava particularmente cheio de sentimentos anti-alienígenas. Durante este período da história galáctica, muitas espécies alienígenas estavam ou escravizadas ou subjugadas pelo Império. No Anel Exterior, espécies não-humanas continuaram a levar suas vidas tão normalmente quanto podiam, mas nas regiões mais civilizadas, não-humanos foram relegados à categoria de cidadãos de segunda classe – ou pior. Muitos alienígenas se juntaram à Rebelião, lutando lado a lado com humanos em um esforço de se livrar dos grilhões da opressão e da tirania. Ewoks são mostrados no fim desta era durante a Batalha de Endor, e Wookiees livres raramente aparecem devido à sua categoria de escravos do Império. Mais tarde nesta era, com o declínio do Império e o nascimento de uma Nova República, não-humanos mais uma vez tomam um proeminente e igualitário papel nas questões da galáxia.",
+      "a_nova_ordem_dos_jedi": "A Nova Ordem dos Jedi (25+ anos após o Episodio IV): Todas as espécies estão disponíveis sem restrições nesta época. A era é marcada pela batalha da Nova República contra os invasores Yuuzhan Vong e manchada pela crescente desconfiança nos Cavaleiros Jedi."
+    }
+  },
+  "especies": [
+    {
+      "id": "humano",
+      "nome": "Humanos",
+      "pagina": 24,
+      "descricao_resumida": "Dominam os Mundos Centrais e estão em quase todos os cantos da galáxia; são fisicamente, culturalmente e politicamente diversos. Adaptáveis, tenazes, flexíveis e ambiciosos.",
+      "mundos_natais": [
+        "Coruscant",
+        "Corellia",
+        "Naboo",
+        "Tatooine",
+        "Alderaan"
+      ],
+      "altura_media": "1,80 m",
+      "tamanho": "Médio",
+      "deslocamento": 6,
+      "modificadores_habilidade": {},
+      "caracteristicas": [
+        {
+          "nome": "Tamanho Médio",
+          "tipo": "tamanho",
+          "texto": "Como criaturas Médias, Humanos não possuem bônus ou penalidades devido ao tamanho."
+        },
+        {
+          "nome": "Velocidade",
+          "tipo": "velocidade",
+          "texto": "A velocidade básica de um Humano é de 6 quadrados."
+        },
+        {
+          "nome": "Bônus de Perícia Treinada",
+          "tipo": "bonus_pericia_treinada",
+          "texto": "Humanos são versáteis e podem concluir diversas tarefas. Um personagem Humano escolhe uma perícia treinada adicional no 1º nível. A perícia deve ser escolhida da lista de perícias de classe do personagem (veja o Capítulo 3: Classes Heróicas)."
+        },
+        {
+          "nome": "Talento Bônus",
+          "tipo": "talento_bonus",
+          "texto": "Humanos recebem um talento bônus no 1º nível (veja o Capítulo 5: Talentos)."
+        },
+        {
+          "nome": "Linguagem Bônus",
+          "tipo": "linguagem_bonus",
+          "texto": "Básico."
+        }
+      ],
+      "linguagens": [
+        "Básico",
+        "frequentemente aprendem outras linguagens, incluindo as obscuras"
+      ],
+      "nomes_exemplo": [
+        "Anakin",
+        "Arani",
+        "Bail",
+        "Ben",
+        "Beru",
+        "Biggs",
+        "Boba",
+        "Corran",
+        "Dack",
+        "Dané",
+        "Galak",
+        "Garm",
+        "Han",
+        "Jango",
+        "Jodo",
+        "Lando",
+        "Leia",
+        "Luke",
+        "Mace",
+        "Mara",
+        "Obi-Wan",
+        "Owen",
+        "Padmé",
+        "Qui-Gon",
+        "Sia-Lan",
+        "Rann",
+        "Talon",
+        "Vor’en",
+        "Wedge",
+        "Winter"
+      ],
+      "notas_da_era": null
+    },
+    {
+      "id": "bothan",
+      "nome": "Bothans",
+      "pagina": 24,
+      "descricao_resumida": "Humanóides baixos e cobertos de pelos, nativos de Bothawui, que usam informação como medida de riqueza e poder; sua SpyNet é uma das maiores agências de inteligência da galáxia.",
+      "mundos_natais": [
+        "Bothawui",
+        "mundos colônias dos Territórios da Orla Intermediária"
+      ],
+      "altura_media": "1,60 m",
+      "tamanho": "Médio",
+      "deslocamento": 6,
+      "modificadores_habilidade": {
+        "Destreza": 2,
+        "Constituição": -2
+      },
+      "caracteristicas": [
+        {
+          "nome": "Modificadores de Habilidade",
+          "tipo": "modificadores_habilidade",
+          "texto": "+2 de Destreza, -2 de Constituição. Bothans são ágeis, mas não particularmente resistentes."
+        },
+        {
+          "nome": "Tamanho Médio",
+          "tipo": "tamanho",
+          "texto": "Como criaturas Médias, Bothans não possuem bônus ou penalidades devido ao seu tamanho."
+        },
+        {
+          "nome": "Velocidade",
+          "tipo": "velocidade",
+          "texto": "A velocidade básica de um Bothan é de 6 quadrados."
+        },
+        {
+          "nome": "Vontade de Ferro",
+          "tipo": "defesa",
+          "texto": "Bothans têm uma força de vontade acima da média e recebem +2 de bônus de espécie em sua Defesa de Vontade."
+        },
+        {
+          "nome": "Talento Bônus Condicional",
+          "tipo": "talento_bonus_condicional",
+          "texto": "Bothans são espiões e investigadores naturais. Um Bothan com Reunir Informação como uma perícia treinada recebe Foco em Perícia (Reunir Informação) como um talento bônus."
+        },
+        {
+          "nome": "Linguagens Automáticas",
+          "tipo": "linguagens_automaticas",
+          "texto": "Básico e Bothês."
+        }
+      ],
+      "linguagens": [
+        "Básico",
+        "Bothês"
+      ],
+      "nomes_exemplo": [
+        "Borsk Fey’lya",
+        "Karka Kre’fey",
+        "Koth Melan",
+        "Tav Breil’lya",
+        "Tereb Ab’lon"
+      ],
+      "notas_da_era": null,
+      "duvidas": [
+        "Texto de Aventureiros cita 'SkyNet' (provável erro de tradução para SpyNet)."
+      ]
+    },
+    {
+      "id": "cereano",
+      "nome": "Cereanos",
+      "pagina": 25,
+      "descricao_resumida": "Sofisticada espécie humanóide de Cerea, de crânios alongados e cérebros binários; sociedade matriarcal e pacífica, famosos como astronavegadores, criptógrafos e economistas.",
+      "mundos_natais": [
+        "Cerea"
+      ],
+      "altura_media": "2 m",
+      "tamanho": "Médio",
+      "deslocamento": 6,
+      "modificadores_habilidade": {
+        "Inteligência": 2,
+        "Sabedoria": 2,
+        "Destreza": -2
+      },
+      "caracteristicas": [
+        {
+          "nome": "Modificadores de Habilidade",
+          "tipo": "modificadores_habilidade",
+          "texto": "+2 de Inteligência, +2 de Sabedoria, -2 de Destreza. Cereanos são brilhantes e intuitivos, porem menos coordenados que muitas outras espécies."
+        },
+        {
+          "nome": "Tamanho Médio",
+          "tipo": "tamanho",
+          "texto": "Como criaturas Médias, Cereanos não possuem bônus ou penalidades especiais devido ao seu tamanho."
+        },
+        {
+          "nome": "Velocidade",
+          "tipo": "velocidade",
+          "texto": "A velocidade base do Cereano é de 6 quadrados."
+        },
+        {
+          "nome": "Iniciativa Intuitiva",
+          "tipo": "re_rolagem",
+          "texto": "Um Cereano pode escolher re-rolar qualquer teste de Iniciativa, mas o resultado da re-rolagem deve ser aceito mesmo se for pior. Apesar de sua falta de coordenação geral, a velocidade de reação dos Cereanos é superior a de muitas outras espécies."
+        },
+        {
+          "nome": "Talento Bônus Condicional",
+          "tipo": "talento_bonus_condicional",
+          "texto": "Um Cereano com Iniciativa como uma perícia treinada ganha Foco em Perícia (Iniciativa) como um talento bônus."
+        },
+        {
+          "nome": "Linguagens Automáticas",
+          "tipo": "linguagens_automaticas",
+          "texto": "Básico e Cereano."
+        }
+      ],
+      "linguagens": [
+        "Básico",
+        "Cereano"
+      ],
+      "nomes_exemplo": [
+        "Ki-Adi",
+        "So Leet",
+        "Sylvn",
+        "Ti-Dal",
+        "Maj-Odo"
+      ],
+      "notas_da_era": null
+    },
+    {
+      "id": "duros",
+      "nome": "Duros",
+      "pagina": 26,
+      "descricao_resumida": "Humanóides altos e sem cabelos do sistema Duro, afinidade natural com viagem espacial e astronavegação; presentes em quase todas as colônias do espaço conhecido.",
+      "mundos_natais": [
+        "Cidades orbitais do sistema Duro"
+      ],
+      "altura_media": "1,80 m",
+      "tamanho": "Médio",
+      "deslocamento": 6,
+      "modificadores_habilidade": {
+        "Destreza": 2,
+        "Inteligência": 2,
+        "Constituição": -2
+      },
+      "caracteristicas": [
+        {
+          "nome": "Modificadores de Habilidade",
+          "tipo": "modificadores_habilidade",
+          "texto": "+2 de Destreza, +2 de Inteligência, -2 de Constituição. Duros são ágeis na mente e no corpo, mas eles não são um povo fisicamente forte."
+        },
+        {
+          "nome": "Tamanho Médio",
+          "tipo": "tamanho",
+          "texto": "Como criaturas Médias, Duros não possuem Bônus ou penalidades especiais devido ao seu tamanho."
+        },
+        {
+          "nome": "Velocidade",
+          "tipo": "velocidade",
+          "texto": "Duros possuem uma velocidade base de 6 quadrados."
+        },
+        {
+          "nome": "Piloto Especialista",
+          "tipo": "re_rolagem",
+          "texto": "Como viajantes espaciais naturais, um Duros pode escolher re-rolar qualquer teste de Pilotar, mas o resultado da rerolagem deve ser aceito mesmo se for pior."
+        },
+        {
+          "nome": "Linguagens Automáticas",
+          "tipo": "linguagens_automaticas",
+          "texto": "Básico e Durês."
+        }
+      ],
+      "linguagens": [
+        "Básico",
+        "Durês"
+      ],
+      "nomes_exemplo": [
+        "Baniss Keeg",
+        "Ellor",
+        "Kadlo",
+        "Kir Vantai",
+        "Lai Nootka",
+        "Monnda Tebbo"
+      ],
+      "notas_da_era": null
+    },
+    {
+      "id": "ewok",
+      "nome": "Ewoks",
+      "pagina": 26,
+      "descricao_resumida": "Onívoros inteligentes de uma lua de Endor, vivem em tribos nas árvores; tecnologicamente primitivos, mas espertos, inquisitivos e inventivos.",
+      "mundos_natais": [
+        "A lua floresta de Endor"
+      ],
+      "altura_media": "1 m",
+      "tamanho": "Pequeno",
+      "deslocamento": 4,
+      "modificadores_habilidade": {
+        "Destreza": 2,
+        "Vigor": -2
+      },
+      "caracteristicas": [
+        {
+          "nome": "Modificadores de Habilidade",
+          "tipo": "modificadores_habilidade",
+          "texto": "+2 de Destreza, -2 de Vigor. Ewoks são muito ágeis, mas de certa forma fracos."
+        },
+        {
+          "nome": "Tamanho Pequeno",
+          "tipo": "tamanho",
+          "texto": "Como criaturas Pequenas, Ewoks recebem um bônus de tamanho de +1 em sua Defesa de Reflexo e um bônus de tamanho de +5 em testes de Furtividade. Entretanto, seu limite para empurrar e carregar é de três quartos se comparado a criaturas Médias."
+        },
+        {
+          "nome": "Velocidade",
+          "tipo": "velocidade",
+          "texto": "A velocidade básica de um Ewok é de 4 quadrados."
+        },
+        {
+          "nome": "Primitivo",
+          "tipo": "restricao",
+          "texto": "Ewoks não recebem Proficiência em Arma (pistolas, rifles, ou armas pesadas) como talentos iniciais no 1º nível, mesmo se a sua classe dispuser destes talentos normalmente."
+        },
+        {
+          "nome": "Rastro",
+          "tipo": "habilidade_especial",
+          "texto": "Ewoks têm um forte sentido de faro. À curta distância (dentro de um raio de 10 quadrados), Ewoks ignoram encobrimento e cobertura para propósitos de testes de Percepção, e eles não sofrem penalidade por visibilidade ruim quando rastrearem (veja a perícia Sobrevivência, página 73)."
+        },
+        {
+          "nome": "Furtivo",
+          "tipo": "re_rolagem",
+          "texto": "Um Ewok pode escolher re-rolar qualquer teste de Furtividade, mas o resultado da re-rolagem deve ser aceito mesmo se for pior."
+        },
+        {
+          "nome": "Talento Bônus Condicional",
+          "tipo": "talento_bonus_condicional",
+          "texto": "Ewoks são rastreadores habilidosos. Um Ewok com Sobrevivência como uma perícia treinada recebe Foco em Perícia (Sobrevivência) como um talento bônus."
+        },
+        {
+          "nome": "Linguagens Automáticas",
+          "tipo": "linguagens_automaticas",
+          "texto": "Ewokês (somente falado)."
+        }
+      ],
+      "linguagens": [
+        "Ewokês (somente falado; sem forma escrita)",
+        "podem aprender a falar Básico"
+      ],
+      "nomes_exemplo": [
+        "Asha",
+        "Chirpa",
+        "Deej",
+        "Kneesaa",
+        "Latara",
+        "Logray",
+        "Malani",
+        "Nippet",
+        "Paploo",
+        "Shodu",
+        "Teebo",
+        "Wicket",
+        "Wiley"
+      ],
+      "notas_da_era": "O Levantar do Império: Ewoks não estão disponíveis (ainda não foram “descobertos” pela galáxia). A Rebelião: Ewoks são mostrados no fim desta era durante a Batalha de Endor."
+    },
+    {
+      "id": "gamorreano",
+      "nome": "Gamorreanos",
+      "pagina": 27,
+      "descricao_resumida": "Criaturas semelhantes a porcos, de pele verde, nativas de Gamorr; violentos, brutos e orgulhosos, vivem em guerras entre clãs e preferem armas de ataque físico.",
+      "mundos_natais": [
+        "Gamorr"
+      ],
+      "altura_media": "1,80 m",
+      "tamanho": "Médio",
+      "deslocamento": 6,
+      "modificadores_habilidade": {
+        "Vigor": 2,
+        "Destreza": -2,
+        "Inteligência": -2
+      },
+      "caracteristicas": [
+        {
+          "nome": "Modificadores de Habilidade",
+          "tipo": "modificadores_habilidade",
+          "texto": "+2 de Vigor, -2 de Destreza, -2 de Inteligência. Gamorreanos possuem grande poder físico, porém eles têm agilidade e inteligência limitada."
+        },
+        {
+          "nome": "Tamanho Médio",
+          "tipo": "tamanho",
+          "texto": "Como criaturas Médias, Gamorreanos não possuem bônus ou penalidades especiais devido ao tamanho."
+        },
+        {
+          "nome": "Velocidade",
+          "tipo": "velocidade",
+          "texto": "A velocidade básica de um Gamorreano é de 6 quadrados."
+        },
+        {
+          "nome": "Primitivo",
+          "tipo": "restricao",
+          "texto": "Gamorreanos não recebem Proficiência em Arma (pistolas, rifles, ou armas pesadas) como talentos iniciais no 1º nível, mesmo se a sua classe dispuser destes talentos normalmente."
+        },
+        {
+          "nome": "Grande Fortitude",
+          "tipo": "defesa",
+          "texto": "Gamorreanos recebem um bônus de espécie de +2 em sua Defesa de Fortitude, devido a sua grande resistência física."
+        },
+        {
+          "nome": "Talento Bônus",
+          "tipo": "talento_bonus",
+          "texto": "Gamorreanos recebem Limiar de Dano Aprimorado como um talento bônus."
+        },
+        {
+          "nome": "Linguagens Automáticas",
+          "tipo": "linguagens_automaticas",
+          "texto": "Básico (não pode falar) e Gamorreano (somente falado)."
+        }
+      ],
+      "linguagens": [
+        "Gamorreano (somente falado; sem forma escrita)",
+        "podem aprender a entender, mas não falar outras linguagens"
+      ],
+      "nomes_exemplo": [
+        "Gartogg",
+        "Jubnuk",
+        "Ortugg",
+        "Ugmush",
+        "Venorra",
+        "Warlug"
+      ],
+      "notas_da_era": null
+    },
+    {
+      "id": "gungan",
+      "nome": "Gungans",
+      "pagina": 27,
+      "descricao_resumida": "Humanóides onívoros dos pântanos de Naboo, tecnologicamente avançados em biotecnologia; cultura pacífica nascida de guerras de clãs.",
+      "mundos_natais": [
+        "Naboo"
+      ],
+      "altura_media": "1,60 m a 2 m",
+      "tamanho": "Médio",
+      "deslocamento": 6,
+      "deslocamento_natacao": 4,
+      "modificadores_habilidade": {
+        "Destreza": 2,
+        "Inteligência": -2,
+        "Carisma": -2
+      },
+      "caracteristicas": [
+        {
+          "nome": "Modificadores de Habilidade",
+          "tipo": "modificadores_habilidade",
+          "texto": "+2 de Destreza, -2 de Inteligência. -2 de Carisma. Gungans são ágeis, mas não são particularmente espirituosos ou astutos."
+        },
+        {
+          "nome": "Tamanho Médio",
+          "tipo": "tamanho",
+          "texto": "Como criaturas Médias, Gungans não possuem bônus ou penalidades especiais devido ao tamanho."
+        },
+        {
+          "nome": "Velocidade",
+          "tipo": "velocidade",
+          "texto": "A velocidade básica de um Gungan é de 6 quadrados. Eles têm uma velocidade de natação de 4 quadrados."
+        },
+        {
+          "nome": "Nadador Especialista",
+          "tipo": "re_rolagem",
+          "texto": "Um Gungan pode escolher re-rolar qualquer teste de Nadar, mas o resultado da re-rolagem deve ser aceito mesmo se for pior. Além disso, um Gungan pode escolher 10 em testes de Nadar mesmo quando distraído ou ameaçado."
+        },
+        {
+          "nome": "Segurar Fôlego",
+          "tipo": "habilidade_especial",
+          "texto": "Gungans estão em casa seja no ar ou na água. Um Gungan pode segurar seu fôlego por um número de rodadas igual a 25 vezes seu valor de Constituição antes de precisar fazer testes de Tolerância para segurar seu fôlego (veja a perícia Tolerância, página 66)"
+        },
+        {
+          "nome": "Reflexo Relâmpago",
+          "tipo": "defesa",
+          "texto": "Gungans recebem um bônus de espécie de +2 em sua Defesa de Reflexo, contando com sua habilidade incrível de evitar o perigo."
+        },
+        {
+          "nome": "Visão na Penumbra",
+          "tipo": "visao",
+          "texto": "Gungans ignoram encobrimento (mas não encobrimento total) da escuridão."
+        },
+        {
+          "nome": "Familiaridade com Armas",
+          "tipo": "familiaridade_arma",
+          "texto": "Gungans com o talento Proficiência em Arma (armas simples) proficientes no atlat e na cesta (veja a pág. 121)."
+        },
+        {
+          "nome": "Linguagens Automáticas",
+          "tipo": "linguagens_automaticas",
+          "texto": "Básico e Gunganês."
+        }
+      ],
+      "linguagens": [
+        "Básico",
+        "Gunganês"
+      ],
+      "nomes_exemplo": [
+        "Fassa",
+        "Jar Jar",
+        "Rugor",
+        "Tarpals",
+        "Toba",
+        "Tobler Ceel",
+        "Yoss"
+      ],
+      "notas_da_era": null,
+      "duvidas": [
+        "Familiaridade com Armas: frase do livro está incompleta ('proficientes no atlat e na cesta', falta 'são'); mantida como impresso (p.28)."
+      ]
+    },
+    {
+      "id": "ithoriano",
+      "nome": "Ithorianos",
+      "pagina": 28,
+      "descricao_resumida": "Humanóides altos de cabeça em forma de martelo, pacíficos e gentis, grandes ecologistas, artistas e diplomatas; vivem em cidades flutuantes e naves manada.",
+      "mundos_natais": [
+        "Ithor",
+        "uma nave manada específica"
+      ],
+      "altura_media": "1,80 m a 2,30 m",
+      "tamanho": "Médio",
+      "deslocamento": 6,
+      "modificadores_habilidade": {
+        "Sabedoria": 2,
+        "Destreza": -2
+      },
+      "caracteristicas": [
+        {
+          "nome": "Modificadores de Habilidade",
+          "tipo": "modificadores_habilidade",
+          "texto": "+2 de Sabedoria, -2 de Destreza. Ithorianos são pensadores sábios e deliberados cuja natureza pessoal permite que eles se dêem bem com os outros, mas eles não são ágeis."
+        },
+        {
+          "nome": "Tamanho Médio",
+          "tipo": "tamanho",
+          "texto": "Como criaturas Médias, Ithorianos não possuem bônus ou penalidades devido ao tamanho."
+        },
+        {
+          "nome": "Velocidade",
+          "tipo": "velocidade",
+          "texto": "A velocidade básica de um Ithoriano é de 6 quadrados."
+        },
+        {
+          "nome": "Vontade de Ferro",
+          "tipo": "defesa",
+          "texto": "Ithorianos tem uma força de vontade acima da média e recebem um bônus de espécie de +2 à sua Defesa de Vontade."
+        },
+        {
+          "nome": "Berro",
+          "tipo": "habilidade_especial",
+          "texto": "Como uma ação padrão, um Ithoriano pode abrir todas as suas quatro gargantas e emitir um terrível berro subsônico. O Ithoriano faz uma rolagem de ataque especial (1d20 + seu nível de personagem) e compara o resultado com a Defesa de Fortitude de todas as criaturas e de objetos soltos em um cone de 6 quadrados. Um acerto bem-sucedido causa 3d6 pontos de dano sônico; se o ataque falhar, o alvo sofre metade do dano. Cada uso desta habilidade move o Ithoriano -1 passo ao longo do curso da condição (ver Condições, pag. 148). Um Ithoriano pode escolher adicionar mais dados (d6s) ao dano causado pelo berro, mas cada 1d6 de dano adicional move o Ithoriano outro -1 passo ao longo do curso da condição."
+        },
+        {
+          "nome": "Instinto de Sobrevivência",
+          "tipo": "re_rolagem",
+          "texto": "Um Ithoriano pode escolher re-rolar qualquer teste de Sobrevivência, mas o resultado da re-rolagem deve ser aceito mesmo se for pior."
+        },
+        {
+          "nome": "Talento Bônus Condicional",
+          "tipo": "talento_bonus_condicional",
+          "texto": "Ithorianos gostam de manter laços próximos com a natureza. Um Ithoriano com Conhecimento (ciências biológicas) como uma perícia treinada recebe Foco em Perícia (Conhecimento [ciências biológicas]) como um talento bônus."
+        },
+        {
+          "nome": "Linguagens Automáticas",
+          "tipo": "linguagens_automaticas",
+          "texto": "Básico e Ithorês."
+        }
+      ],
+      "linguagens": [
+        "Básico estereofônico",
+        "Ithorês"
+      ],
+      "nomes_exemplo": [
+        "Fandomar",
+        "Momaw",
+        "Oraltor",
+        "Tomla",
+        "Trangle",
+        "Umwaw"
+      ],
+      "notas_da_era": null
+    },
+    {
+      "id": "kel_dor",
+      "nome": "Kel Dor",
+      "pagina": 29,
+      "descricao_resumida": "Nativos de Dorin, cuja atmosfera de hélio os obriga a usar máscaras respiratórias e óculos em outros mundos; calmos, bondosos e com senso de justiça.",
+      "mundos_natais": [
+        "Dorin"
+      ],
+      "altura_media": "1,60 m a 2 m",
+      "tamanho": "Médio",
+      "deslocamento": 6,
+      "modificadores_habilidade": {
+        "Destreza": 2,
+        "Sabedoria": 2,
+        "Constituição": -2
+      },
+      "caracteristicas": [
+        {
+          "nome": "Modificadores de Habilidade",
+          "tipo": "modificadores_habilidade",
+          "texto": "+2 de Destreza, +2 de Sabedoria, -2 de Constituição. Kel Dor são ágeis e sábios, mas eles sofrem de uma constituição mais fraca do que outras espécies."
+        },
+        {
+          "nome": "Tamanho Médio",
+          "tipo": "tamanho",
+          "texto": "Como criaturas Médias, Kel Dor não possuem bônus ou penalidades devido ao tamanho."
+        },
+        {
+          "nome": "Velocidade",
+          "tipo": "velocidade",
+          "texto": "A velocidade básica de um Kel Dor é de 6 quadrados."
+        },
+        {
+          "nome": "Percepção da Força Apurada",
+          "tipo": "re_rolagem",
+          "texto": "Kel Dor podem escolher re-rolar qualquer teste de Usar a Força feito para buscar em seus sentimentos ou sentir a Força, mantendo o melhor dos dois resultados."
+        },
+        {
+          "nome": "Visão na Penumbra",
+          "tipo": "visao",
+          "texto": "Kel Dor ignoram encobrimento (mas não encobrimento total) da escuridão."
+        },
+        {
+          "nome": "Equipamento Especial",
+          "tipo": "restricao",
+          "texto": "Os Kel Dor sofrem limitações fora da sua atmosfera nativa. Sem óculos protetores, um Kel Dor é considerado cego (ver página 254). Sem uma máscara respiratória antioxidante, um Kel Dor começa a sufocar (ver Tolerância, página 66). Uma máscara substituta custa 2.000 créditos (500 em Dorin), e um suprimento anual de filtros custa 200 créditos (50 em Dorin). Personagens Kel Dor começam o jogo com estes itens sem custo. Uma máscara respiratória antioxidante é venenosa à outras espécies (ver página 255)."
+        },
+        {
+          "nome": "Linguagens Automáticas",
+          "tipo": "linguagens_automaticas",
+          "texto": "Básico e Kel Dor."
+        }
+      ],
+      "linguagens": [
+        "Básico",
+        "Kel Dor"
+      ],
+      "nomes_exemplo": [
+        "Dorn Tlo",
+        "Plo Koon",
+        "Torin Dol"
+      ],
+      "notas_da_era": null
+    },
+    {
+      "id": "mon_calamariano",
+      "nome": "Mon Calamarianos",
+      "pagina": 29,
+      "descricao_resumida": "Anfíbios de fala tranqüila que dividem Mon Calamari com os Quarren; analíticos, organizados e reconhecidos como excelentes projetistas de naves.",
+      "mundos_natais": [
+        "Mon Calamari"
+      ],
+      "altura_media": "1,80 m",
+      "tamanho": "Médio",
+      "deslocamento": 6,
+      "deslocamento_natacao": 4,
+      "modificadores_habilidade": {
+        "Inteligência": 2,
+        "Sabedoria": 2,
+        "Constituição": -2
+      },
+      "caracteristicas": [
+        {
+          "nome": "Modificadores de Habilidade",
+          "tipo": "modificadores_habilidade",
+          "texto": "+2 de Inteligência, +2 de Sabedoria, -2 de Constituição. Mon Calamarianos são brilhantes e prudentes, mas eles possuem corpos fisicamente frágeis."
+        },
+        {
+          "nome": "Tamanho Médio",
+          "tipo": "tamanho",
+          "texto": "Como criaturas Médias, Mon Calamarianos não possuem bônus ou penalidades devido ao tamanho."
+        },
+        {
+          "nome": "Velocidade",
+          "tipo": "velocidade",
+          "texto": "A velocidade básica de um Mon Calamariano é de 6 quadrados. Eles têm uma velocidade de natação de 4 quadrados."
+        },
+        {
+          "nome": "Respiração Subaquática",
+          "tipo": "habilidade_especial",
+          "texto": "Como criaturas anfíbias, Mon Calamarianos não se afogam na água."
+        },
+        {
+          "nome": "Nadador Especialista",
+          "tipo": "re_rolagem",
+          "texto": "Um Mon Calamariano pode escolher re-rolar qualquer teste de Nadar, mas o resultado da re-rolagem deve ser aceito mesmo se for pior. Além disso, um Mon Calamariano pode escolher 10 em testes de Nadar mesmo quando distraído ou ameaçado."
+        },
+        {
+          "nome": "Visão na Penumbra",
+          "tipo": "visao",
+          "texto": "Mon Calamarianos ignoram encobrimento (mas não encobrimento total) da escuridão."
+        },
+        {
+          "nome": "Talento Bônus Condicional",
+          "tipo": "talento_bonus_condicional",
+          "texto": "Profundamente perceptivo, um Mon Calamariano com Percepção como uma perícia treinada recebe Foco em Perícia (Percepção) como um talento bônus."
+        },
+        {
+          "nome": "Linguagens Automáticas",
+          "tipo": "linguagens_automaticas",
+          "texto": "Básico e Mon Calamariano."
+        }
+      ],
+      "linguagens": [
+        "Básico",
+        "Mon Calamariano",
+        "tendem a aprender Quarrenês"
+      ],
+      "nomes_exemplo": [
+        "Ackbar",
+        "Bant",
+        "Cilghal",
+        "Ibtisam",
+        "Jesmin",
+        "Oro",
+        "Perit",
+        "Rekara"
+      ],
+      "notas_da_era": null
+    },
+    {
+      "id": "quarren",
+      "nome": "Quarren",
+      "pagina": 30,
+      "descricao_resumida": "Aquáticos isolacionistas de Mon Calamari, de cabeça com quatro tentáculos; práticos e conservadores, muitas vezes ligados a pirataria, contrabando e espionagem.",
+      "mundos_natais": [
+        "Mon Calamari"
+      ],
+      "altura_media": "1,80 m",
+      "tamanho": "Médio",
+      "deslocamento": 6,
+      "deslocamento_natacao": 4,
+      "modificadores_habilidade": {
+        "Constituição": 2,
+        "Sabedoria": -2,
+        "Carisma": -2
+      },
+      "caracteristicas": [
+        {
+          "nome": "Modificadores de Habilidade",
+          "tipo": "modificadores_habilidade",
+          "texto": "+2 de Constituição, -2 de Sabedoria, -2 de Carisma. Os Quarren são extremamente resistentes e fisicamente fortes, embora eles tenham deficiências na sabedoria e habilidades sociais."
+        },
+        {
+          "nome": "Tamanho Médio",
+          "tipo": "tamanho",
+          "texto": "Como criaturas Médias, Quarren não possuem bônus ou penalidades devido ao tamanho."
+        },
+        {
+          "nome": "Velocidade",
+          "tipo": "velocidade",
+          "texto": "A velocidade básica de um Quarren é de 6 quadrados. Eles têm uma velocidade de natação de 4 quadrados."
+        },
+        {
+          "nome": "Respiração Subaquática",
+          "tipo": "habilidade_especial",
+          "texto": "Como criaturas anfíbias, Quarren não se afogam na água."
+        },
+        {
+          "nome": "Nadador Especialista",
+          "tipo": "re_rolagem",
+          "texto": "Um Quarren pode escolher re-rolar qualquer teste de Nadar, mas o resultado da re-rolagem deve ser aceito mesmo se for pior. Além disso, um Quarren pode escolher 10 em testes de Nadar mesmo quando distraído ou ameaçado."
+        },
+        {
+          "nome": "Visão na Penumbra",
+          "tipo": "visao",
+          "texto": "Quarren ignoram encobrimento (mas não encobrimento total) da escuridão."
+        },
+        {
+          "nome": "Talento Bônus Condicional",
+          "tipo": "talento_bonus_condicional",
+          "texto": "Comerciantes e negociadores peritos, os Quarren com Persuasão como uma perícia treinada recebe Foco em Perícia (Persuasão) como um talento bônus."
+        },
+        {
+          "nome": "Linguagens Automáticas",
+          "tipo": "linguagens_automaticas",
+          "texto": "Básico e Quarrenês."
+        }
+      ],
+      "linguagens": [
+        "Básico",
+        "Quarrenês",
+        "tendem a aprender Mon Calamariano"
+      ],
+      "nomes_exemplo": [
+        "Kelmut",
+        "Seggor",
+        "Tessek",
+        "Tsillin",
+        "Vekker",
+        "Vuhlg"
+      ],
+      "notas_da_era": null
+    },
+    {
+      "id": "rodiano",
+      "nome": "Rodianos",
+      "pagina": 30,
+      "descricao_resumida": "Humanóides verde-escuros de olhos multifacetados do sistema Tyrius, cuja cultura gira em torno da “caçada”; muitos se tornam caçadores de recompensa.",
+      "mundos_natais": [
+        "Ródia"
+      ],
+      "altura_media": "1,60 m",
+      "tamanho": "Médio",
+      "deslocamento": 6,
+      "modificadores_habilidade": {
+        "Destreza": 2,
+        "Sabedoria": -2,
+        "Carisma": -2
+      },
+      "caracteristicas": [
+        {
+          "nome": "Modificadores de Habilidade",
+          "tipo": "modificadores_habilidade",
+          "texto": "+2 de Destreza, -2 de Sabedoria, -2 de Carisma. Os Rodianos são rápidos e bem coordenados, mas freqüentemente agem antes de pensar duas vezes e são freqüentemente rudes e tentam intimidar os outros."
+        },
+        {
+          "nome": "Tamanho Médio",
+          "tipo": "tamanho",
+          "texto": "Como criaturas Médias, Rodianos não possuem bônus ou penalidades devido ao tamanho."
+        },
+        {
+          "nome": "Velocidade",
+          "tipo": "velocidade",
+          "texto": "A velocidade básica de um Rodiano é de 6 quadrados."
+        },
+        {
+          "nome": "Consciência Aumentada",
+          "tipo": "re_rolagem",
+          "texto": "Um Rodiano pode escolher re-rolar qualquer teste de Percepção, mas o resultado da re-rolagem deve ser aceito mesmo se for pior."
+        },
+        {
+          "nome": "Visão na Penumbra",
+          "tipo": "visao",
+          "texto": "Rodianos ignoram encobrimento (mas não encobrimento total) da escuridão."
+        },
+        {
+          "nome": "Talento Bônus Condicional",
+          "tipo": "talento_bonus_condicional",
+          "texto": "Os Rodianos aprendem como rastrear e sobreviver nas selvas de Ródia desde muito pequenos. Um Rodiano com Sobrevivência como uma perícia treinada recebe Foco em Perícia (Sobrevivência) como um talento bônus."
+        },
+        {
+          "nome": "Linguagens Automáticas",
+          "tipo": "linguagens_automaticas",
+          "texto": "Básico e Rodês."
+        }
+      ],
+      "linguagens": [
+        "Básico",
+        "Rodês",
+        "muitos aprendem Huttês"
+      ],
+      "nomes_exemplo": [
+        "Andoorni",
+        "Beedo",
+        "Chido",
+        "Doda",
+        "Greedo",
+        "Greeata",
+        "Kelko",
+        "Navik",
+        "Neela",
+        "Neesh",
+        "Wald"
+      ],
+      "notas_da_era": null
+    },
+    {
+      "id": "sullustano",
+      "nome": "Sullustanos",
+      "pagina": 31,
+      "descricao_resumida": "Humanóides de olhos e orelhas grandes que vivem em cavernas do vulcânico Sullust; sociáveis, amistosos, bons navegadores e pilotos.",
+      "mundos_natais": [
+        "Sullust"
+      ],
+      "altura_media": "1,50 m",
+      "tamanho": "Médio",
+      "deslocamento": 6,
+      "modificadores_habilidade": {
+        "Destreza": 2,
+        "Constituição": -2
+      },
+      "caracteristicas": [
+        {
+          "nome": "Modificadores de Habilidade",
+          "tipo": "modificadores_habilidade",
+          "texto": "+2 de Destreza, -2 de Constituição. Os Sullustanos são rápidos, ágeis, e bons com armas de ataque à distância, mas eles não são tão resistentes como as outras espécies."
+        },
+        {
+          "nome": "Tamanho Médio",
+          "tipo": "tamanho",
+          "texto": "Como criaturas Médias, Sullustanos não possuem bônus ou penalidades devido ao tamanho."
+        },
+        {
+          "nome": "Velocidade",
+          "tipo": "velocidade",
+          "texto": "A velocidade básica de um Sullustano é de 6 quadrados."
+        },
+        {
+          "nome": "Visão no Escuro",
+          "tipo": "visao",
+          "texto": "Sullustanos ignoram encobrimento (incluindo encobrimento total) da escuridão. Entretanto, eles não podem diferenciar cores na escuridão total."
+        },
+        {
+          "nome": "Escalador Especialista",
+          "tipo": "habilidade_especial",
+          "texto": "Sullustanos são peritos em escalada em seus lares subterrâneos. Um Sullustano pode escolher 10 em testes de Escalar mesmo quando distraído ou ameaçado."
+        },
+        {
+          "nome": "Consciência Aumentada",
+          "tipo": "re_rolagem",
+          "texto": "Um Sullustano pode escolher re-rolar qualquer teste de Percepção, mas o resultado da re-rolagem deve ser aceito mesmo se for pior."
+        },
+        {
+          "nome": "Linguagens Automáticas",
+          "tipo": "linguagens_automaticas",
+          "texto": "Básico e Sullustês."
+        }
+      ],
+      "linguagens": [
+        "Básico",
+        "Sullustês"
+      ],
+      "nomes_exemplo": [
+        "Aril Nunb",
+        "Dllr Nep",
+        "Nien Nunb",
+        "Sian Tevv",
+        "Syub Snunb"
+      ],
+      "notas_da_era": null
+    },
+    {
+      "id": "trandoshano",
+      "nome": "Trandoshanos",
+      "pagina": 32,
+      "descricao_resumida": "Reptilianos fortes e guerreiros de Trandosha, de olhos infravermelhos e capazes de regenerar membros; inimigos antigos dos Wookiees e muitas vezes caçadores de recompensa.",
+      "mundos_natais": [
+        "Trandosha"
+      ],
+      "altura_media": "1,80 m a 2,10 m",
+      "tamanho": "Médio",
+      "deslocamento": 6,
+      "modificadores_habilidade": {
+        "Vigor": 2,
+        "Destreza": -2
+      },
+      "caracteristicas": [
+        {
+          "nome": "Modificadores de Habilidade",
+          "tipo": "modificadores_habilidade",
+          "texto": "+2 de Vigor, -2 de Destreza. Trandoshanos são poderosos, mas lhe falta agilidade."
+        },
+        {
+          "nome": "Tamanho Médio",
+          "tipo": "tamanho",
+          "texto": "Como criaturas Médias, Trandoshanos não possuem bônus ou penalidades devido ao tamanho."
+        },
+        {
+          "nome": "Velocidade",
+          "tipo": "velocidade",
+          "texto": "A velocidade básica de um Trandoshano é de 6 quadrados."
+        },
+        {
+          "nome": "Visão no Escuro",
+          "tipo": "visao",
+          "texto": "Trandoshanos ignoram encobrimento (incluindo encobrimento total) da escuridão. Entretanto, eles não podem diferenciar cores na escuridão total."
+        },
+        {
+          "nome": "Regeneração de Membros",
+          "tipo": "habilidade_especial",
+          "texto": "Um membro perdido de um Trandoshano cresce novamente em 1d10 dias. Ao fim deste tempo, todas as penalidades associadas com a perda do membro são removidas."
+        },
+        {
+          "nome": "Armadura Natural",
+          "tipo": "defesa",
+          "texto": "Trandoshanos têm grossas escamas que garantem um bônus de armadura natural a sua Defesa de Reflexo. Um bônus de armadura natural acumula com um bônus de armadura."
+        },
+        {
+          "nome": "Talento Bônus",
+          "tipo": "talento_bonus",
+          "texto": "Fortes e resistentes, Trandoshanos recebem Vitalidade como um talento bônus."
+        },
+        {
+          "nome": "Linguagens Automáticas",
+          "tipo": "linguagens_automaticas",
+          "texto": "Básico e Dosh."
+        }
+      ],
+      "linguagens": [
+        "Básico",
+        "Dosh"
+      ],
+      "nomes_exemplo": [
+        "Bossk",
+        "Fusset",
+        "Krussk",
+        "Ssuurg",
+        "Tusserk"
+      ],
+      "notas_da_era": null,
+      "duvidas": [
+        "Armadura Natural (p.32): o livro NÃO imprime o valor numérico do bônus de armadura natural na Defesa de Reflexo (texto: 'um bônus de armadura natural'); possível omissão do OCR/tradução. Conferir no PDF/errata."
+      ]
+    },
+    {
+      "id": "twilek",
+      "nome": "Twi’leks",
+      "pagina": 32,
+      "descricao_resumida": "Humanóides altos e magros de Ryloth, com “caudas na cabeça” (lekku); calculistas, pragmáticos e carismáticos, preferem agir nas sombras.",
+      "mundos_natais": [
+        "Ryloth"
+      ],
+      "altura_media": "1,60 m a 2 m",
+      "tamanho": "Médio",
+      "deslocamento": 6,
+      "modificadores_habilidade": {
+        "Carisma": 2,
+        "Sabedoria": -2
+      },
+      "caracteristicas": [
+        {
+          "nome": "Modificadores de Habilidade",
+          "tipo": "modificadores_habilidade",
+          "texto": "+2 de Carisma, -2 de Sabedoria. Twi’leks convencem como diplomatas, mas são de mente relativamente fraca."
+        },
+        {
+          "nome": "Tamanho Médio",
+          "tipo": "tamanho",
+          "texto": "Como criaturas Médias, Twi’leks não possuem bônus ou penalidades devido ao tamanho."
+        },
+        {
+          "nome": "Velocidade",
+          "tipo": "velocidade",
+          "texto": "A velocidade básica de um Twi’lek é de 6 quadrados."
+        },
+        {
+          "nome": "Enganador",
+          "tipo": "re_rolagem",
+          "texto": "Naturalmente habilidosos em manipulação, um Twi’lek pode escolher re-rolar qualquer teste de Enganar, mas o resultado da rerolagem deve ser aceito mesmo se for pior."
+        },
+        {
+          "nome": "Grande Fortitude",
+          "tipo": "defesa",
+          "texto": "Twi’leks recebem um bônus de espécie de +2 em sua Defesa de Fortitude, Twi’leks possuem uma ótima saúde com uma resistência natural a toxinas e enfermidades."
+        },
+        {
+          "nome": "Visão na Penumbra",
+          "tipo": "visao",
+          "texto": "Twi’leks ignoram encobrimento (mas não encobrimento total) da escuridão."
+        },
+        {
+          "nome": "Linguagens Automáticas",
+          "tipo": "linguagens_automaticas",
+          "texto": "Básico e Ryl."
+        }
+      ],
+      "linguagens": [
+        "Básico",
+        "Ryl",
+        "comunicação por lekku (linguagem de sinais)",
+        "alguns aprendem Huttês"
+      ],
+      "nomes_exemplo": [
+        "Bib Fortuna",
+        "Deel Surool",
+        "Firith Olan",
+        "Koyi Komad",
+        "Lyn Me",
+        "Oola",
+        "Tott Doneeta"
+      ],
+      "notas_da_era": null
+    },
+    {
+      "id": "wookiee",
+      "nome": "Wookiees",
+      "pagina": 33,
+      "descricao_resumida": "Grandes bípedes peludos de Kashyyyk, entre as espécies mais fortes e ferozes; honrados, leais e de pavio curto, com tradições como honra da família e dívida de vida.",
+      "mundos_natais": [
+        "Kashyyyk"
+      ],
+      "altura_media": "2 m a 2,30 m",
+      "tamanho": "Médio",
+      "deslocamento": 6,
+      "modificadores_habilidade": {
+        "Vigor": 4,
+        "Constituição": 4,
+        "Destreza": -2,
+        "Sabedoria": -2,
+        "Carisma": -2
+      },
+      "caracteristicas": [
+        {
+          "nome": "Modificadores de Habilidade",
+          "tipo": "modificadores_habilidade",
+          "texto": "+4 de Vigor, +4 de Constituição, -2 de Destreza, -2 de Sabedoria, -2 de Carisma. Wookiees são poderosos e resistentes, mas eles ágeis tendem a ser impulsivos, e tem pouca paciência para diplomacia."
+        },
+        {
+          "nome": "Tamanho Médio",
+          "tipo": "tamanho",
+          "texto": "Como criaturas Médias, Wookiees não possuem bônus ou penalidades devido ao tamanho."
+        },
+        {
+          "nome": "Velocidade",
+          "tipo": "velocidade",
+          "texto": "A velocidade básica de um Wookiee é de 6 quadrados."
+        },
+        {
+          "nome": "Recuperação Extraordinária",
+          "tipo": "habilidade_especial",
+          "texto": "Um Wookiee recupera pontos de vida com o dobro da velocidade (Ver Cura Natural, página 148)."
+        },
+        {
+          "nome": "Fúria",
+          "tipo": "habilidade_especial",
+          "texto": "Uma vez por dia, um Wookiee pode entrar em fúria como uma ação rápida. Enquanto em fúria, o Wookiee recebe temporariamente um bônus de fúria de +2 em rolagens de ataque físico e rolagens de dano físico, mas não podem usar perícias que requerem paciência e concentração, tal como Mecânica, Furtividade, ou Usar a Força. Uma utilização da fúria dura por um número de rodadas igual a 5 + o modificador de Constituição do Wookiee. Quando chegar ao fim da fúria, um Wookiee move-se -1 passo persistente ao longo do curso da condição (ver Condições, página 148). As penalidades impostas por esta condição persistem até o Wookiee tomar pelo menos 10 minutos para se recuperar, durante este tempo o Wookiee não pode entrar em nenhuma atividade extenuante."
+        },
+        {
+          "nome": "Familiaridade com Armas",
+          "tipo": "familiaridade_arma",
+          "texto": "Wookiees com o talento Proficiência em Arma (rifles) são proficientes no bowcaster."
+        },
+        {
+          "nome": "Perícias",
+          "tipo": "pericia",
+          "texto": "Wookiees são grandes escaladores e podem escolher 10 em testes de escalar mesmo quando distraídos ou ameaçados. Conhecidos por saírem-se bem em situações de risco, eles podem escolher re-rolar qualquer teste de Persuasão feito para intimidar os outros, mas o resultado deve ser aceito mesmo se for pior."
+        },
+        {
+          "nome": "Linguagens Automáticas",
+          "tipo": "linguagens_automaticas",
+          "texto": "Básico (não pode falar) e Shyriiwook."
+        }
+      ],
+      "linguagens": [
+        "Shyriiwook (grunhidos e rosnados complexos)",
+        "entendem Básico, mas não podem falá-lo"
+      ],
+      "nomes_exemplo": [
+        "Chewbacca",
+        "Gorwooken",
+        "Groznik",
+        "Low-Bacca",
+        "Ralrra",
+        "Rorworr",
+        "Salporin"
+      ],
+      "notas_da_era": "A Rebelião: Wookiees livres raramente aparecem devido à sua categoria de escravos do Império.",
+      "duvidas": [
+        "Tabela 2-1 (p.23) lista '+4 Vig, +2 Con, -2 Des, -2 Sab, -2 Car', mas o bloco de traços (p.33) diz '+4 de Constituição'. Usado +4 Con (bloco da espécie); conferir."
+      ]
+    },
+    {
+      "id": "zabrak",
+      "nome": "Zabrak",
+      "pagina": 33,
+      "descricao_resumida": "Humanóides de chifres vestigiais, de Iridonia e colônias da Orla Intermediária; confiantes, dedicados e intensos, definem-se pela colônia de origem.",
+      "mundos_natais": [
+        "Iridonia",
+        "oito colônias na Orla Intermediária"
+      ],
+      "altura_media": "1,80 m",
+      "tamanho": "Médio",
+      "deslocamento": 6,
+      "modificadores_habilidade": {},
+      "caracteristicas": [
+        {
+          "nome": "Modificadores de Habilidade",
+          "tipo": "modificadores_habilidade",
+          "texto": "Os Zabrak não possuem ajustes nos valores de habilidade"
+        },
+        {
+          "nome": "Tamanho Médio",
+          "tipo": "tamanho",
+          "texto": "Como criaturas Médias, Zabrak não possuem bônus ou penalidades devido ao tamanho."
+        },
+        {
+          "nome": "Velocidade",
+          "tipo": "velocidade",
+          "texto": "A velocidade básica de um Zabrak é de 6 quadrados."
+        },
+        {
+          "nome": "Consciência Aumentada",
+          "tipo": "re_rolagem",
+          "texto": "Possuindo um forte instinto de sobrevivência e reações rápidas, um Zabrak pode escolher re-rolar qualquer teste de Percepção, mas o resultado da re-rolagem deve ser aceito mesmo se for pior."
+        },
+        {
+          "nome": "Defesas Superiores",
+          "tipo": "defesa",
+          "texto": "Adaptado a um ambiente muito difícil e penoso, Zabrak recebem um bônus de espécie de +1 em todas as suas defesas."
+        },
+        {
+          "nome": "Linguagens Automáticas",
+          "tipo": "linguagens_automaticas",
+          "texto": "Básico e Zabrak."
+        }
+      ],
+      "linguagens": [
+        "Básico",
+        "Zabrak"
+      ],
+      "nomes_exemplo": [
+        "Aagh Odok",
+        "Eeth Koth",
+        "Kooth Aan"
+      ],
+      "notas_da_era": null
+    }
+  ]
+}

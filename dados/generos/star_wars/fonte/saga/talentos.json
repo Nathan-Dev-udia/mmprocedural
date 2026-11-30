@@ -1,0 +1,1089 @@
+{
+  "fonte": "Star Wars Edição Saga, páginas 80 a 90 do PDF (Capítulo 5: Talentos)",
+  "duvidas": [
+    "Ataque Triplo (p. 84): o texto do talento traz o pré-requisito 'Bônus base de ataque +11', mas a Tabela 5-1 (p. 81) imprime 'Bônus base de ataque +9'. Mantido o texto do talento; o valor da tabela fica registrado aqui. Possível erro de OCR/tradução em um dos dois.",
+    "Domínio de Armas Duplas III (p. 85): a Tabela 5-1 imprime 'bônus base de ataque 11' sem o sinal de +; o texto do talento diz '+11'.",
+    "Ataque Duplo / Ataque Triplo: o texto cita, entre os grupos de armas, 'armas de ataque físico avançadas'; mantido como impresso (em outras passagens o livro usa o termo 'armas de ataque físico', tradução de melee weapons).",
+    "O livro não agrupa os talentos em categorias na lista da Tabela 5-1 nem no capítulo (ordem alfabética), por isso 'categoria' é null em todos. A Tabela 5-1 traz também um resumo de uma linha do benefício de cada talento; não foi copiada porque o texto integral de cada talento está no corpo do capítulo.",
+    "Alguns textos de talentos citam números de página (ex.: Mira Fatal 'página 84', Rajada de Tiros 'página 82') que são as páginas impressas do livro (1 a menos que a do PDF); mantidos como impressos.",
+    "Tiro Preciso (p. 89) está escrito 'Pré-requisito: Tiro à Queima Roupa' e Tiro Longo 'Pré-requisitos: Tiro à Queima Roupa' (plural com um só item); Atirador de Elite usa 'Pré-requisito:' com três itens. Mantidos como impressos (a lista pre_requisitos já separa os itens).",
+    "'pode_repetir' foi deduzido do campo Especial (frases 'múltiplas vezes' / 'mais de uma vez'); o livro não tem um campo próprio."
+  ],
+  "regras_gerais": {
+    "secoes": {
+      "introducao": {
+        "titulo": "INTRODUÇÃO",
+        "pagina": 80,
+        "texto": "Um talento é uma característica especial que ou concede ao seu personagem uma nova capacidade ou melhora uma que ele já tenha. diferentemente das perícias e das aptidões, sua escolha de talentos não é restringida pela sua classe. Qualquer personagem pode escolher qualquer talento desde que os pré-requisitos sejam atendidos."
+      },
+      "adquirindo_talentos": {
+        "titulo": "ADQUIRINDO TALENTOS",
+        "pagina": 80,
+        "texto": "Escolha os talentos que você sentir que melhor representam os interesses e as capacidades do seu personagem. Cada personagem recebe um talento quando o personagem é criado (no 1º nível). no 3º, 6º, 9º, 12º, 15º, e 18º nível, personagens recebem outro talento (ver Tabela 3-1: Benefícios Dependentes de Nível e de Experiência, página 37). Para personagens multiclasse, talentos são ganhos de acordo com a experiência total do personagem, não pelos níveis individuais das classes.\nAlém disso, as classes recebem talentos bônus escolhidos de listas especiais (ver as descrições das classes no Capítulo 3: Classes Heróicas). Humanos também recebem um talento bônus no 1º nível, escolhidos entre todos os talentos para os quais o personagem se qualifica."
+      },
+      "pre_requisitos": {
+        "titulo": "PRÉ-REQUISITOS",
+        "pagina": 80,
+        "texto": "Alguns talentos possuem pré-requisitos. Um personagem deve ter o valor de habilidade, talento, perícia treinada, ou bônus base de ataque listado para poder selecionar ou usar este talento. Um personagem pode adquirir um talento no mesmo nível em que ele adquirir o pré-requisito(s).\nUm pré-requisito que conter um valor numérico é o mínimo; qualquer valor maior que o demonstrado também atende o pré-requisito. Por exemplo, os pré-requisitos para o talento Trespassar são “Vigor 13, Ataque Poderoso.” Qualquer personagem com um valor de Vigor de 13 ou maior e o talento Ataque Poderoso atende os pré-requisitos. Você não poderá usar um talento se você tiver perdido um pré-requisito. Por exemplo, se o seu valor de Vigor cair abaixo de 13 por qualquer razão, você não poderá usar o talento Ataque Poderoso até o seu Vigor retornar para 13 ou maior."
+      },
+      "descricao_dos_talentos": {
+        "titulo": "DESCRIÇÃO DOS TALENTOS",
+        "pagina": 80,
+        "texto": "Aqui está o formato para as descrições dos talentos.\nNOME DO TALENTO\nUma descrição do que o talento faz ou representa em linguagem clara, sem mecânicas de jogo.\nPré-requisito(s): Um valor de habilidade mínimo, outro talento ou talentos, um bônus base de ataque mínimo, um requerimento de uma perícia especial, e/ou um nível mínimo em uma classe que um personagem deve ter para adquirir este talento. Este tópico não aparece se um talento não possuir um pré-requisito.\nBenefício: O que o talento permite que você (o personagem) faça. Normal: O que um personagem que não possui este talento está limitado ou restringido de fazer. Se não possuir este talento não causar desvantagens, este tópico não aparece. Especial: Fatos adicionais sobre o talento que podem ser um auxílio quando você decidir se vai ou não adquirir o talento."
+      }
+    },
+    "tabela_5_1": {
+      "pagina": 81,
+      "nota": "Lista dos 64 talentos com pré-requisitos e resumo do benefício; os dados completos estão em 'talentos'.",
+      "talentos": [
+        "Acuidade com Arma",
+        "Artes Marciais I",
+        "Artes Marciais II",
+        "Artes Marciais III",
+        "Ataque Acrobático",
+        "Ataque Coordenado",
+        "Ataque Duplo",
+        "Ataque em Corrida",
+        "Ataque Poderoso",
+        "Ataque Rápido",
+        "Ataque Triplo",
+        "Ataque Turbilhão",
+        "Atirador de Elite",
+        "Banda",
+        "Benção da Força",
+        "Cirurgia Cibernética",
+        "Combate Veicular",
+        "Defesa de Ataque Físico",
+        "Defesas Aprimoradas",
+        "Desarme Aprimorado",
+        "Domínio de Armas Duplas I",
+        "Domínio de Armas Duplas II",
+        "Domínio de Armas Duplas III",
+        "Encontrão do Bantha",
+        "Esmagar",
+        "Especialização Cirúrgica",
+        "Esquiva",
+        "Foco em Arma",
+        "Foco em Perícia",
+        "Forte na Força",
+        "Fúria Extra",
+        "Fúria Terrível",
+        "Golpe Impetuoso",
+        "Imobilizar",
+        "Investida Aprimorada",
+        "Investida Poderosa",
+        "Lançar",
+        "Limiar de Dano Aprimorado",
+        "Lingüística",
+        "Mira Fatal",
+        "Mobilidade",
+        "Proficiência em Arma",
+        "Proficiência em Arma Exótica",
+        "Proficiência em Armadura (leve)",
+        "Proficiência em Armadura (média)",
+        "Proficiência em Armadura (pesada)",
+        "Rajada de Tiros",
+        "Reflexos de Combate",
+        "Saque Rápido",
+        "Segunda Chance Extra",
+        "Se Livrar",
+        "Sensitividade da Força",
+        "Tiro à Queima Roupa",
+        "Tiro Cuidadoso",
+        "Tiro em Investida",
+        "Tiro Longo",
+        "Tiro Preciso",
+        "Tiro Rápido",
+        "Treinamento da Força",
+        "Treinamento em Perícia",
+        "Trespassar",
+        "Trespassar Maior",
+        "Triplo Crítico",
+        "Vitalidade"
+      ]
+    }
+  },
+  "talentos": [
+    {
+      "id": "acuidade_com_arma",
+      "nome": "Acuidade com Arma",
+      "pagina": 83,
+      "descricao": "Você é especialmente habilidoso em usar armas que podem se beneficiar tanto da Destreza quanto do Vigor.",
+      "pre_requisitos": [
+        "Bônus base de ataque +1"
+      ],
+      "pre_requisitos_texto": "Bônus base de ataque +1.",
+      "beneficio": "Quando usar uma arma de ataque físico ou um sabre de luz, você pode usar seu modificador de Destreza ao invés do seu modificador de Vigor em rolagens de ataque.",
+      "normal": null,
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "artes_marciais_i",
+      "nome": "Artes Marciais I",
+      "pagina": 83,
+      "descricao": "Você é perito em lutar desarmado.",
+      "pre_requisitos": [],
+      "pre_requisitos_texto": null,
+      "beneficio": "O dano causado pelos seus ataques desarmados aumenta por uma categoria de dado: 1d3 se torna 1d4, 1d4 se torna 1d6, e 1d6 se torna 1d8. Além disso, você recebe um bônus de esquiva de +1 em sua Defesa de Reflexo.",
+      "normal": "A quantidade de dano que você causa com um ataque desarmado bem sucedido é baseado no seu tamanho: Pequeno, 1d3; Médio, 1d4; Grande, 1d6.",
+      "especial": "Uma situação que faria você perder seu bônus de Destreza na Defesa de Reflexo (se houver) também faz você perder os bônus de esquiva. E também, os bônus de esquiva se acumulam, diferentemente de muitos outros tipos de bônus.",
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "artes_marciais_ii",
+      "nome": "Artes Marciais II",
+      "pagina": 83,
+      "descricao": "Você é mestre em lutar desarmado.",
+      "pre_requisitos": [
+        "Artes Marciais I",
+        "bônus base de ataque +3"
+      ],
+      "pre_requisitos_texto": "Artes Marciais I, bônus base de ataque +3.",
+      "beneficio": "O dano causado pelos seus ataques desarmados aumenta por uma categoria de dado: 1d4 se torna 1d6, 1d6 se torna 1d8, e 1d8 se torna 1d10. Além disso, você recebe um bônus de esquiva de +1 em sua Defesa de Reflexo (Que se acumula com o bônus de esquiva concedido pelo talento Artes Marciais I).",
+      "normal": "A quantidade de dano que você causa com um ataque desarmado bem sucedido é baseado no seu tamanho: Pequeno, 1d3; Médio, 1d4; Grande, 1d6.",
+      "especial": "Uma situação que faria você perder seu bônus de Destreza na Defesa de Reflexo (se houver) também faz você perder os bônus de esquiva. E também, os bônus de esquiva se acumulam, diferentemente de muitos outros tipos de bônus.",
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "artes_marciais_iii",
+      "nome": "Artes Marciais III",
+      "pagina": 83,
+      "descricao": "Suas proezas em artes marciais são insuperáveis.",
+      "pre_requisitos": [
+        "Artes Marciais I",
+        "Artes Marciais II",
+        "bônus base de ataque +6"
+      ],
+      "pre_requisitos_texto": "Artes Marciais I, Artes Marciais II, bônus base de ataque +6.",
+      "beneficio": "O dano causado pelos seus ataques desarmados aumenta por uma categoria de dado: 1d6 se torna 1d8, 1d8 se torna 1d10, e 1d10 se torna 1d12. Além disso, você recebe um bônus de esquiva de +1 em sua Defesa de Reflexo (Que se acumula com os bônus de esquiva concedidos pelos talentos Artes Marciais I, Artes Marciais II).",
+      "normal": "A quantidade de dano que você causa com um ataque desarmado bem sucedido é baseado no seu tamanho: Pequeno, 1d3; Médio, 1d4; Grande, 1d6.",
+      "especial": "Uma situação que faria você perder seu bônus de Destreza na Defesa de Reflexo (se houver) também faz você perder os bônus de esquiva. E também, os bônus de esquiva se acumulam, diferentemente de muitos outros tipos de bônus.",
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "ataque_acrobatico",
+      "nome": "Ataque Acrobático",
+      "pagina": 83,
+      "descricao": "Suas manobras ágeis e acrobacias habilidosas permitem que você passe pelas defesas do inimigo e profira um ataque preciso contra ele.",
+      "pre_requisitos": [
+        "Treinado na perícia Acrobacia"
+      ],
+      "pre_requisitos_texto": "Treinado na perícia Acrobacia.",
+      "beneficio": "Se você for bem sucedido em dar cambalhotas para evitar um ataque de oportunidade (ver a perícia Acrobacia, página 62), você recebe um bônus de +5 no próximo ataque que você fizer contra este oponente desde que o ataque ocorra antes do fim do seu turno atual.",
+      "normal": null,
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "ataque_coordenado",
+      "nome": "Ataque Coordenado",
+      "pagina": 83,
+      "descricao": "Você é habilidoso em coordenar seus ataques com os seus aliados.",
+      "pre_requisitos": [
+        "Bônus base de ataque +2"
+      ],
+      "pre_requisitos_texto": "Bônus base de ataque +2.",
+      "beneficio": "Você é automaticamente bem sucedido quando usar a ação prestar auxílio para ajudar o ataque de um aliado ou suprimir um inimigo desde que o alvo esteja adjacente a você ou dentro do alcance de queima roupa.",
+      "normal": "Você deve fazer uma rolagem de ataque contra uma Defesa de Reflexo de 10 para receber os benefícios da ação prestar auxílio.",
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "ataque_duplo",
+      "nome": "Ataque Duplo",
+      "pagina": 83,
+      "descricao": "Você pode fazer um ataque adicional durante uma rodada do combate.",
+      "pre_requisitos": [
+        "Bônus base de ataque +6",
+        "proficiente na arma escolhida"
+      ],
+      "pre_requisitos_texto": "Bônus base de ataque +6, proficiente na arma escolhida.",
+      "beneficio": "Escolha uma única arma exótica ou um dos seguintes grupos de arma: armas de ataque físico avançadas, armas pesadas, sabres de luz, pistolas, rifles, armas simples. Quando você usar a ação de ataque total, você poderá fazer um ataque adicional quando manejar tal arma. Entretanto, você sofre uma penalidade de -5 em todas as rolagens de ataque até o seu próximo turno por que você estará trocando precisão por velocidade.",
+      "normal": "Fazer um único ataque é uma ação padrão.",
+      "especial": "Você pode selecionar este talento múltiplas vezes. Cada vez que você selecionar este talento, ele se aplica a uma arma exótica ou a um grupo de armas diferente.",
+      "categoria": null,
+      "pode_repetir": true
+    },
+    {
+      "id": "ataque_em_corrida",
+      "nome": "Ataque em Corrida",
+      "pagina": 83,
+      "descricao": "Você pode se mover enquanto ataca.",
+      "pre_requisitos": [
+        "Destreza 13"
+      ],
+      "pre_requisitos_texto": "Destreza 13.",
+      "beneficio": "Quando fizer um ataque com uma arma de ataque físico ou de ataque à distância, você poderá se mover antes e depois do ataque, desde que a distância total já percorrida não seja maior que a sua velocidade.",
+      "normal": null,
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "ataque_poderoso",
+      "nome": "Ataque Poderoso",
+      "pagina": 83,
+      "descricao": "Você pode fazer ataques físicos excepcionalmente poderosos.",
+      "pre_requisitos": [
+        "Vigor 13"
+      ],
+      "pre_requisitos_texto": "Vigor 13.",
+      "beneficio": "Em sua ação, antes de fazer uma rolagem de ataque, você pode escolher subtrair um número de todas as rolagens de ataque físico e adicionar o mesmo número em todas as rolagens de danos por ataque físico. Este número não pode exceder seu bônus base de ataque. A penalidade em ataques e bônus no dano se aplica até o começo do seu próximo turno.",
+      "normal": null,
+      "especial": "Se você atacar com uma arma de duas mãos ou de uma mão usando as duas mãos, adicione ao dano o dobro do número subtraído das suas rolagens de ataque. Você não pode adicionar o bônus do Ataque Poderoso ao dano causado em um objeto ou veículo.",
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "ataque_rapido",
+      "nome": "Ataque Rápido",
+      "pagina": 84,
+      "descricao": "Você pode fazer dois ataques rápidos com uma arma de ataque físico como um único ataque.",
+      "pre_requisitos": [
+        "Destreza 13",
+        "bônus base de ataque +1",
+        "proficiente na arma"
+      ],
+      "pre_requisitos_texto": "Destreza 13, bônus base de ataque +1, proficiente na arma.",
+      "beneficio": "Quando usar uma arma de ataque físico, você pode fazer dois ataques como um único ataque contra um único alvo. Você sofre uma penalidade de -2 em sua rolagem de ataque, mas você causa +1 dado de dano com um ataque bem sucedido.\nOs efeitos deste talento não se acumulam com o dano extra causado pelo talento Golpe Impetuoso.",
+      "normal": null,
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "ataque_triplo",
+      "nome": "Ataque Triplo",
+      "pagina": 84,
+      "descricao": "Você pode fazer um ataque adicional durante uma rodada de combate.",
+      "pre_requisitos": [
+        "Bônus base de ataque +11",
+        "Ataque Duplo (arma escolhida)",
+        "proficiente na arma escolhida"
+      ],
+      "pre_requisitos_texto": "Bônus base de ataque +11, Ataque Duplo (arma escolhida), proficiente na arma escolhida.",
+      "beneficio": "Escolha uma única arma exótica ou um dos seguintes grupos de arma: armas de ataque físico avançadas, armas pesadas, sabres de luz, pistolas, rifles, armas simples. Quando você usar a ação de ataque total, você poderá fazer um ataque adicional quando manejar tal arma. Entretanto, você sofre uma penalidade de -5 em todas as rolagens de ataque até o seu próximo turno por que você estará trocando precisão por velocidade. O ataque extra e a penalidade extra se acumulam com aqueles do Ataque Duplo.",
+      "normal": "Fazer um único ataque é uma ação padrão.",
+      "especial": "Você pode selecionar este talento múltiplas vezes. Cada vez que você selecionar este talento, ele se aplica a uma arma exótica ou a um grupo de armas diferente.",
+      "categoria": null,
+      "pode_repetir": true
+    },
+    {
+      "id": "ataque_turbilhao",
+      "nome": "Ataque Turbilhão",
+      "pagina": 84,
+      "descricao": "Você pode atacar oponentes próximos em um surpreendente ataque físico giratório.",
+      "pre_requisitos": [
+        "Destreza 13",
+        "Inteligência 13",
+        "Defesa de Ataque Físico",
+        "bônus base de ataque +4"
+      ],
+      "pre_requisitos_texto": "Destreza 13, Inteligência 13, Defesa de Ataque Físico, bônus base de ataque +4.",
+      "beneficio": "Como uma ação de rodada completa, você pode fazer um ataque de área com sua arma de ataque físico, atacando todos os alvos dentro da extensão do seu ataque. Este ataque turbilhão usa as regras de ataque de área (ver Ataques de Área, página 155); você faz uma rolagem de ataque e aplica o resultado a todos os alvos dentro da extensão do seu ataque.",
+      "normal": null,
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "atirador_de_elite",
+      "nome": "Atirador de Elite",
+      "pagina": 84,
+      "descricao": "Você é particularmente perito em acertar o alvo certo na multidão.",
+      "pre_requisitos": [
+        "Tiro à Queima Roupa",
+        "Tiro Preciso",
+        "bônus base de ataque +4"
+      ],
+      "pre_requisitos_texto": "Tiro à Queima Roupa, Tiro Preciso, bônus base de ataque +4.",
+      "beneficio": "Você sempre ignora cobertura móvel (isto é, cobertura concedida por um personagem, criatura, ou dróide) quando você fizer um ataque à distância.",
+      "normal": "Você pode ignorar cobertura somente se você mirar (ver página 154) antes de fazer um ataque à distância.",
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "banda",
+      "nome": "Banda",
+      "pagina": 84,
+      "descricao": "Você é habilidoso em passar banda em inimigos agarrados.",
+      "pre_requisitos": [
+        "Bônus base de ataque +1"
+      ],
+      "pre_requisitos_texto": "Bônus base de ataque +1.",
+      "beneficio": "Se você for bem sucedido em um teste de agarrar (ver página 153) e se o seu oponente falhar em um teste de agarrar resistido, ele cai deitado no próprio espaço dele e não é mais considerado agarrado.\nUm oponente deitado sofre uma penalidade de -5 em rolagens de ataque físico. Ataques físicos feitos contra um oponente deitado recebem um bônus de +5, enquanto ataques à distância feitos contra um oponente deitado sofrem uma penalidade de -5.",
+      "normal": null,
+      "especial": "Você não pode usar os talentos Imobilizar e Banda durante a mesma rodada.",
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "bencao_da_forca",
+      "nome": "Benção da Força",
+      "pagina": 84,
+      "descricao": "Você é capaz de invocar a Força mais freqüentemente que usuários menos habilidosos.",
+      "pre_requisitos": [
+        "Sensitividade da Força"
+      ],
+      "pre_requisitos_texto": "Sensitividade da Força.",
+      "beneficio": "Você recebe três Pontos de Força adicionais em cada nível.",
+      "normal": null,
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "cirurgia_cibernetica",
+      "nome": "Cirurgia Cibernética",
+      "pagina": 84,
+      "descricao": "Você pode realizar os procedimentos cirúrgicos necessários para enxertar componentes cibernéticos em carne viva.",
+      "pre_requisitos": [
+        "Treinado na perícia Tratar Ferimento"
+      ],
+      "pre_requisitos_texto": "Treinado na perícia Tratar Ferimento.",
+      "beneficio": "Você pode instalar uma prótese cibernética (ver página 137) em um ser vivo. O procedimento cirúrgico leva 1 hora de trabalho ininterrupto, depois do qual você deve fazer um teste de Tratar Ferimento CD 20. Se o teste for bem sucedido, a prótese é instalada corretamente. Se o teste falhar, a prótese não é instalada corretamente; entretanto, você pode tentar de novo depois de outra hora ininterrupta de cirurgia.",
+      "normal": null,
+      "especial": "Você pode instalar uma prótese cibernética em si mesmo, mas você sofre uma penalidade de -5 em um teste na perícia Tratar Ferimento. Se você tem o talento Especialização Cirúrgica (ver página 88), você poderá instalar um prótese cibernética em 10 minutos ao invés de 1 hora.",
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "combate_veicular",
+      "nome": "Combate Veicular",
+      "pagina": 84,
+      "descricao": "Você pode evitar ataques feitos contra o seu veículo.",
+      "pre_requisitos": [
+        "Treinado na perícia Pilotar"
+      ],
+      "pre_requisitos_texto": "Treinado na perícia Pilotar.",
+      "beneficio": "Uma vez por rodada (como uma reação), quando você pilotar um veículo ou nave interestelar, você pode negar um acerto de arma fazendo um teste de Pilotar bem sucedido. A CD do teste de perícia é igual ao resultado da rolagem de ataque que você quer negar.\nAlém disso, enquanto você pilotar um veículo, você é considerado proficiente com armas de veículo operadas pelo piloto. (As descrições dos veículos no Capítulo 10 indicam quais armas são operadas pelo piloto.)",
+      "normal": null,
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "defesa_de_ataque_fisico",
+      "nome": "Defesa de Ataque Físico",
+      "pagina": 84,
+      "descricao": "Você é treinado em usar sua habilidade de combate para defesa tanto quanto para o ataque.",
+      "pre_requisitos": [
+        "Inteligência 13"
+      ],
+      "pre_requisitos_texto": "Inteligência 13.",
+      "beneficio": "Quando você usar uma ação padrão para fazer um ataque físico, você pode sofrer uma penalidade de até -5 em sua rolagem de ataque e adicione o mesmo número (até +5) como um bônus de esquiva em sua Defesa de Reflexo. Este número não pode exceder seu bônus base de ataque. As mudanças nas rolagens de ataque e na Defesa de Reflexo duram até o início do seu próximo turno.",
+      "normal": "Um personagem sem o talento Defesa de Ataque Físico pode lutar defensivamente enquanto usa a ação de ataque para sofrer uma penalidade de -5 em sua rolagem de ataque e receber um bônus de esquiva de +2 em sua Defesa de Reflexo.",
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "defesas_aprimoradas",
+      "nome": "Defesas Aprimoradas",
+      "pagina": 85,
+      "descricao": "Você é habilidoso em defender-se de ataques de muitas formas.",
+      "pre_requisitos": [],
+      "pre_requisitos_texto": null,
+      "beneficio": "Você recebe um bônus de+1 em sua Defesa de Reflexo, Defesa de Fortitude, e Defesa de Vontade.",
+      "normal": null,
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "desarme_aprimorado",
+      "nome": "Desarme Aprimorado",
+      "pagina": 85,
+      "descricao": "Você é habilidoso em desarmar oponentes em combate físico.",
+      "pre_requisitos": [
+        "Inteligência 13",
+        "Defesa de Ataque Físico"
+      ],
+      "pre_requisitos_texto": "Inteligência 13, Defesa de Ataque Físico.",
+      "beneficio": "Você recebe um bônus de +5 em qualquer rolagem de ataque físico feito para desarmar um oponente. Além disso, se você falhar em desarmar seu oponente, ele não consegue fazer um ataque livre contra você.",
+      "normal": "Ver as regras normais de desarme na página 152.",
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "dominio_de_armas_duplas_i",
+      "nome": "Domínio de Armas Duplas I",
+      "pagina": 85,
+      "descricao": "Você é perito em lutar com duas armas e armas duplas.",
+      "pre_requisitos": [
+        "Destreza 13",
+        "bônus base de ataque +1"
+      ],
+      "pre_requisitos_texto": "Destreza 13, bônus base de ataque +1.",
+      "beneficio": "Quando você atacar com duas armas ou com ambas as extremidades de uma arma dupla como parte de uma ação de ataque total, você sofre uma penalidade de -5 (ao invés de uma penalidade de -10) em todas as rolagens de ataque até o começo do seu próximo turno. Você recebe esta penalidade reduzida somente se você estiver manejando uma arma na qual você é proficiente.",
+      "normal": "Se você usar a ação de ataque total para realizar mais do que um ataque no seu turno (ver Ataque Total, página 154), você recebe uma penalidade de -10 em todas as rolagens de ataque pela rodada.",
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "dominio_de_armas_duplas_ii",
+      "nome": "Domínio de Armas Duplas II",
+      "pagina": 85,
+      "descricao": "Você é mestre em lutar com duas armas e armas duplas.",
+      "pre_requisitos": [
+        "Destreza 15",
+        "bônus base de ataque +6",
+        "Domínio de Armas Duplas I"
+      ],
+      "pre_requisitos_texto": "Destreza 15, bônus base de ataque +6, Domínio de Armas Duplas I.",
+      "beneficio": "Quando você atacar com duas armas ou com ambas as extremidades de uma arma dupla como parte de uma ação de ataque total, você sofre uma penalidade de -2 (ao invés de uma penalidade de -10) em todas as rolagens de ataque até o começo do seu próximo turno. Você recebe esta penalidade reduzida somente se você estiver manejando uma arma na qual você é proficiente.",
+      "normal": "Se você usar a ação de ataque total para realizar mais do que um ataque no seu turno (ver Ataque Total, página 154), você recebe uma penalidade de -10 em todas as rolagens de ataque pela rodada.",
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "dominio_de_armas_duplas_iii",
+      "nome": "Domínio de Armas Duplas III",
+      "pagina": 85,
+      "descricao": "Você pode manejar duas armas ou uma arma dupla sem penalidade.",
+      "pre_requisitos": [
+        "Destreza 17",
+        "bônus base de ataque +11",
+        "Domínio de Armas Duplas I",
+        "Domínio de Armas Duplas II"
+      ],
+      "pre_requisitos_texto": "Destreza 17, bônus base de ataque +11, Domínio de Armas Duplas I, Domínio de Armas Duplas II.",
+      "beneficio": "Quando você atacar com duas armas ou com ambas as extremidades de uma arma dupla como parte de uma ação de ataque total, você não sofre penalidades em suas rolagens de ataque. Você recebe benefício somente se você estiver manejando uma arma na qual você é proficiente.",
+      "normal": "Se você usar a ação de ataque total para realizar mais do que um ataque no seu turno (ver Ataque Total, página 154), você recebe uma penalidade de -10 em todas as rolagens de ataque pela rodada.",
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "encontrao_do_bantha",
+      "nome": "Encontrão do Bantha",
+      "pagina": 85,
+      "descricao": "Você pode empurrar seus oponentes pelo campo de batalha para conseguir uma vantagem tática.",
+      "pre_requisitos": [
+        "Vigor 13",
+        "bônus base de ataque +1"
+      ],
+      "pre_requisitos_texto": "Vigor 13, bônus base de ataque +1.",
+      "beneficio": "Depois de fazer um ataque físico bem sucedido contra um oponente de até uma categoria de tamanho maior que você, você pode escolher mover este oponente 1 quadrado em qualquer direção como uma ação livre. Você não pode realizar um encontrão do bantha em um oponente que está sendo apanhado ou agarrado, e você não pode realizar um encontrão do bantha em seu oponente para dentro de um objeto solido ou para dentro do espaço de luta de outra criatura.",
+      "normal": null,
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "esmagar",
+      "nome": "Esmagar",
+      "pagina": 85,
+      "descricao": "Você pode causar dano a uma criatura que você tenha agarrado.",
+      "pre_requisitos": [
+        "Imobilizar",
+        "bônus base de ataque +1"
+      ],
+      "pre_requisitos_texto": "Imobilizar, bônus base de ataque +1.",
+      "beneficio": "Se você for bem sucedido em imobilizar um oponente com um ataque de agarrar (ver o talento Imobilizar, página 87), você pode imediatamente causar dano de concussão a ele igual ao seu dano desarmado ou dano de garra, o que for maior.",
+      "normal": null,
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "especializacao_cirurgica",
+      "nome": "Especialização Cirúrgica",
+      "pagina": 85,
+      "descricao": "Você pode realizar habilidosos procedimentos cirúrgicos rapidamente.",
+      "pre_requisitos": [
+        "Treinado na perícia Tratar Ferimento"
+      ],
+      "pre_requisitos_texto": "Treinado na perícia Tratar Ferimento.",
+      "beneficio": "Você pode realizar cirurgia em 10 minutos.",
+      "normal": "Realizar cirurgia tipicamente leva 1 hora (ver a perícia Tratar Ferimento, página 74).",
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "esquiva",
+      "nome": "Esquiva",
+      "pagina": 85,
+      "descricao": "Você é perito em desviar de golpes.",
+      "pre_requisitos": [
+        "Destreza 13"
+      ],
+      "pre_requisitos_texto": "Destreza 13.",
+      "beneficio": "Durante seu turno, você determina um oponente e recebe um bônus de esquiva de +1 em sua Defesa de Reflexo contra ataques deste oponente. Você pode selecionar um novo oponente em qualquer ação.\nUma situação que faria você perder seu bônus de Destreza na Defesa de Reflexo (se houver) também faz você perder os bônus na esquiva. E também, os bônus de esquiva se acumulam, diferentemente de muitos outros tipos de bônus.",
+      "normal": null,
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "foco_em_arma",
+      "nome": "Foco em Arma",
+      "pagina": 86,
+      "descricao": "Escolha uma única arma exótica ou grupo de armas, você é especialmente bom em usar estas armas. Você pode escolher ataque desarmado ou agarrar como sua arma para os propósitos deste talento.",
+      "pre_requisitos": [
+        "Proficiente na arma exótica escolhida ou grupo de armas"
+      ],
+      "pre_requisitos_texto": "Proficiente na arma exótica escolhida ou grupo de armas.",
+      "beneficio": "Você recebe um bônus de +1 em todas as rolagens de ataque que você realizar usando a arma exótica selecionada ou grupo de armas.",
+      "normal": null,
+      "especial": "Você pode escolher este talento múltiplas vezes. Seus efeitos não se acumulam. A cada vez que você selecionar este talento, ele se aplica a uma nova arma exótica ou grupo de armas.",
+      "categoria": null,
+      "pode_repetir": true
+    },
+    {
+      "id": "foco_em_pericia",
+      "nome": "Foco em Perícia",
+      "pagina": 86,
+      "descricao": "Uma de suas perícias é particularmente bem treinada.",
+      "pre_requisitos": [],
+      "pre_requisitos_texto": null,
+      "beneficio": "Você recebe um bônus de competência de +5 em testes de perícia feitos com uma perícia treinada de sua escolha.",
+      "normal": null,
+      "especial": "Este Talento pode ser selecionado múltiplas vezes. Seus efeitos não se acumulam. A cada vez que você selecionar este talento, ele se aplica a uma perícia treinada diferente.",
+      "categoria": null,
+      "pode_repetir": true
+    },
+    {
+      "id": "forte_na_forca",
+      "nome": "Forte na Força",
+      "pagina": 86,
+      "descricao": "Você tem uma conexão especialmente forte com a Força.",
+      "pre_requisitos": [],
+      "pre_requisitos_texto": null,
+      "beneficio": "Quando você gastar um Ponto de Força para ajustar o resultado de uma rolagem de ataque, teste de perícia, ou teste de habilidade, você rola d8s ao invés de d6s.",
+      "normal": null,
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "furia_extra",
+      "nome": "Fúria Extra",
+      "pagina": 86,
+      "descricao": "Você pode entrar em fúria mais freqüentemente.",
+      "pre_requisitos": [
+        "Traço de espécie fúria"
+      ],
+      "pre_requisitos_texto": "Traço de espécie fúria.",
+      "beneficio": "Você pode entrar em fúria uma vez adicional por dia.",
+      "normal": null,
+      "especial": "Você pode escolher este talento múltiplas vezes; cada vez que você escolher o talento, você pode entrar em fúria uma vez adicional por dia.",
+      "categoria": null,
+      "pode_repetir": true
+    },
+    {
+      "id": "furia_terrivel",
+      "nome": "Fúria Terrível",
+      "pagina": 86,
+      "descricao": "Você causa um dano horrendo enquanto está em fúria.",
+      "pre_requisitos": [
+        "Traço de espécie fúria",
+        "bônus base de ataque +1"
+      ],
+      "pre_requisitos_texto": "Traço de espécie fúria, bônus base de ataque +1.",
+      "beneficio": "Enquanto está em fúria, seu bônus de fúria em rolagens de ataque físico e rolagens de dano físico aumentam em +5.",
+      "normal": "Um personagem com o traço de espécie recebe um bônus de fúria de +2 em rolagens de ataque físico e rolagens de dano físico enquanto estiver em fúria.",
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "golpe_impetuoso",
+      "nome": "Golpe Impetuoso",
+      "pagina": 86,
+      "descricao": "Você é capaz de realizar poderosos ataques físicos.",
+      "pre_requisitos": [
+        "Vigor 13"
+      ],
+      "pre_requisitos_texto": "Vigor 13.",
+      "beneficio": "Você pode gastar duas ações rápidas na mesma rodada para causar +1 dado de dano em seu próximo ataque físico na mesma rodada.\nOs efeitos deste talento não se acumulam com o dano extra concedido pelo talento Ataque Rápido.",
+      "normal": null,
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "imobilizar",
+      "nome": "Imobilizar",
+      "pagina": 86,
+      "descricao": "Você é habilidoso em imobilizar inimigos agarrados.",
+      "pre_requisitos": [
+        "Bônus base de ataque +1"
+      ],
+      "pre_requisitos_texto": "Bônus base de ataque +1.",
+      "beneficio": "Se você for bem sucedido em um ataque de agarrar e seu oponente falhar no teste resistido de agarrar, seu oponente fica automaticamente imobilizado até o início do seu próximo turno. Uma criatura imobilizada não pode se mover ou realizar qualquer ação enquanto estiver imobilizado, e ele perde seu bônus de Destreza (se houver) na Defesa de Reflexo.",
+      "normal": null,
+      "especial": "Você não pode usar os talentos Imobilizar e Banda durante a mesma rodada. Entretanto, você pode usar os talentos Imobilizar e Esmagar na mesma rodada.",
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "investida_aprimorada",
+      "nome": "Investida Aprimorada",
+      "pagina": 86,
+      "descricao": "Você pode investir através de obstáculos.",
+      "pre_requisitos": [
+        "Destreza 13",
+        "Esquiva",
+        "Mobilidade"
+      ],
+      "pre_requisitos_texto": "Destreza 13, Esquiva, Mobilidade.",
+      "beneficio": "Você pode fazer uma investida (ver página 152) sem ter que se mover por uma linha reta, e você pode alterar sua direção quando fizer uma investida para evitar obstáculos. Todas as outras regras de investida continuam sendo aplicadas normalmente.",
+      "normal": "Um personagem deve investir em uma linha reta desobstruída.",
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "investida_poderosa",
+      "nome": "Investida Poderosa",
+      "pagina": 86,
+      "descricao": "Você pode realizar uma investida com força extra.",
+      "pre_requisitos": [
+        "Tamanho médio ou maior",
+        "bônus base de ataque +1"
+      ],
+      "pre_requisitos_texto": "Tamanho médio ou maior, bônus base de ataque +1.",
+      "beneficio": "Quando você investir, você recebe um bônus adicional de +2 em sua rolagem de ataque físico. Se o seu ataque físico for bem sucedido, você causa dano adicional igual a metade do seu nível.",
+      "normal": null,
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "lancar",
+      "nome": "Lançar",
+      "pagina": 86,
+      "descricao": "Você pode lançar uma criatura que você agarrou.",
+      "pre_requisitos": [
+        "Banda",
+        "bônus base de ataque +1"
+      ],
+      "pre_requisitos_texto": "Banda, bônus base de ataque +1.",
+      "beneficio": "Se você passar uma banda bem sucedida em um oponente com um ataque de agarrar, o oponente cai deitado em qualquer espaço desocupado que você desejar até um quadrado além da extensão do seu ataque e sofre dano por concussão igual ao dano que você causa em ataques desarmados. Um oponente lançado não é mais considerado agarrado.",
+      "normal": null,
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "limiar_de_dano_aprimorado",
+      "nome": "Limiar de Dano Aprimorado",
+      "pagina": 86,
+      "descricao": "Você é mais difícil de ser derrotado em uma luta.",
+      "pre_requisitos": [],
+      "pre_requisitos_texto": null,
+      "beneficio": "Você aumenta seu limiar de dano em 5 (ver Limiar de Dano, página 146).",
+      "normal": "Uma criatura sem este talento tem um limiar de dano igual a sua Defesa de Fortitude mais o seu modificador de tamanho (+5 para Grande, +10 para Enorme, +20 para Imenso, ou +50 para Colossal).",
+      "especial": "Você pode escolher este talento mais de uma vez. Seus efeitos se acumulam. A cada vez que você escolher este talento, aumente seu limiar de dano por 5.",
+      "categoria": null,
+      "pode_repetir": true
+    },
+    {
+      "id": "linguistica",
+      "nome": "Lingüística",
+      "pagina": 87,
+      "descricao": "Você compreende as linguagens mais rápido e mais facilmente.",
+      "pre_requisitos": [
+        "Inteligência 13"
+      ],
+      "pre_requisitos_texto": "Inteligência 13.",
+      "beneficio": "Você recebe um número de linguagens bônus igual a 1 mais seu bônus de Inteligência (mínimo de 1). Ver o box na página 22 para uma lista de linguagens comuns.",
+      "normal": null,
+      "especial": "Você pode escolher este talento mais de uma vez. A cada vez que você escolher este talento, você recebe um número de linguagens adicionais igual a 1 mais o seu bônus no modificador de Inteligência (mínimo 1).",
+      "categoria": null,
+      "pode_repetir": true
+    },
+    {
+      "id": "mira_fatal",
+      "nome": "Mira Fatal",
+      "pagina": 87,
+      "descricao": "Você é habilidoso em derrubar inimigos com ataques à distância precisos.",
+      "pre_requisitos": [
+        "Tiro à Queima Roupa",
+        "Tiro Preciso",
+        "bônus base de ataque +4"
+      ],
+      "pre_requisitos_texto": "Tiro à Queima Roupa, Tiro Preciso, bônus base de ataque +4.",
+      "beneficio": "Se você mirar antes de fazer um ataque à distância (ver Mirar, página 154) e o ataque for bem sucedido, aumente o dano causado por um dado da arma adicional. Por exemplo, se você acertar um tiro com uma pistola blaster usando o talento Mira Fatal, o tiro da blaster causa 4d6 pontos de dano (ao invés dos 3d6 pontos normais).\nOs efeitos deste talento não se acumulam com o dano extra concedido pelos talentos Rajada de Tiros ou Tiro Rápido.",
+      "normal": null,
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "mobilidade",
+      "nome": "Mobilidade",
+      "pagina": 87,
+      "descricao": "Você é habilidoso em passar pelos oponentes e evitar ataques oportunistas.",
+      "pre_requisitos": [
+        "Destreza 13",
+        "Esquiva"
+      ],
+      "pre_requisitos_texto": "Destreza 13, Esquiva.",
+      "beneficio": "Você recebe um bônus de esquiva de +5 em sua Defesa de Reflexo contra ataques de oportunidade causados quando você se move para dentro ou para fora de uma área ameaçada (ver Ataques de Oportunidade, página 155). Uma situação que faria você perder seu bônus de Destreza na Defesa de Reflexo (se houver) também faz com que você perca os bônus de esquiva. Os bônus de esquiva se acumulam diferentemente de muitos outros tipos de bônus.",
+      "normal": null,
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "proficiencia_em_arma",
+      "nome": "Proficiência em Arma",
+      "pagina": 87,
+      "descricao": "Você é proficiente em um tipo particular de armamento.",
+      "pre_requisitos": [],
+      "pre_requisitos_texto": null,
+      "beneficio": "Escolha um dos seguintes grupos de armas: armas de ataque físico avançadas, armas pesadas (que incluem armas de veículos e armas de naves interestelares), sabres de luz, pistolas, rifles, e armas simples. Você é proficiente em todas as armas do grupo selecionado. Para mais informações sobre grupos de armas, ver página 119.",
+      "normal": "Se você manejar uma arma com a qual você não seja proficiente, você sofre uma penalidade de -5 em suas rolagens de ataque.",
+      "especial": "Você pode escolher este talento múltiplas vezes. A cada vez que você escolher este talento, ele se aplica a um grupo de armas diferente. Você não pode escolher armas exóticas como um grupo de armas; ao invés disso, você deve selecionar o talento Proficiência em Arma Exótica (ver página 84) para ganhar proficiência com uma arma exótica específica (tal como o bowcaster ou o lança-chamas).",
+      "categoria": null,
+      "pode_repetir": true
+    },
+    {
+      "id": "proficiencia_em_arma_exotica",
+      "nome": "Proficiência em Arma Exótica",
+      "pagina": 87,
+      "descricao": "Escolha uma arma exótica, como um bowcaster ou atlatl (ver Armas Exóticas, página 119). Você entende como usar este tipo de arma exótica em combate.",
+      "pre_requisitos": [
+        "Bônus base de ataque +1"
+      ],
+      "pre_requisitos_texto": "Bônus base de ataque +1.",
+      "beneficio": "Você faz rolagens de ataque com a arma normalmente.",
+      "normal": "Um personagem que usar uma arma com a qual não seja proficiente sofre uma penalidade de -5 em suas rolagens de ataque.",
+      "especial": "Você pode escolher este talento múltiplas vezes. A cada vez que você escolher este talento, ele se aplica a uma arma diferente.",
+      "categoria": null,
+      "pode_repetir": true
+    },
+    {
+      "id": "proficiencia_em_armadura_leve",
+      "nome": "Proficiência em Armadura (leve)",
+      "pagina": 87,
+      "descricao": "Você é proficiente em armadura leve (ver Tabela 8-7: Armadura) e pode usá-la sem impedimentos.",
+      "pre_requisitos": [],
+      "pre_requisitos_texto": null,
+      "beneficio": "Quando você usar armadura leve, você não sofre penalidade de armadura em testes em rolagens de ataque ou testes de perícia. Adicionalmente, você se beneficia de todos os bônus de equipamento especiais da armadura (se houver).",
+      "normal": "Um personagem que vestir armadura leve na qual ele não é proficiente sofre uma penalidade de armadura em testes de -2 em rolagens de ataque e em testes de perícia realizados usando as seguintes perícias: Acrobacia, Escalar, Furtividade, Iniciativa, Nadar, Saltar, e Tolerância. Adicionalmente, o personagem não recebe nenhum dos bônus de equipamento especiais da armadura.",
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "proficiencia_em_armadura_media",
+      "nome": "Proficiência em Armadura (média)",
+      "pagina": 87,
+      "descricao": "Você é proficiente em armadura média (ver Tabela 8-7: Armadura) e pode usá-la sem impedimentos.",
+      "pre_requisitos": [
+        "Proficiência em Armadura (leve)"
+      ],
+      "pre_requisitos_texto": "Proficiência em Armadura (leve)",
+      "beneficio": "Quando você usar armadura média, você não sofre penalidade de armadura em testes em rolagens de ataque ou testes de perícia. Adicionalmente, você se beneficia de todos os bônus de equipamento especiais da armadura (se houver).",
+      "normal": "Um personagem que vestir armadura média na qual ele não é proficiente sofre uma penalidade de armadura em testes de -5 em rolagens de ataque e em testes de perícia realizados usando as seguintes perícias: Acrobacia, Escalar, Furtividade, Iniciativa, Nadar, Saltar, e Tolerância. Adicionalmente, o personagem não recebe nenhum dos bônus de equipamento especiais da armadura.",
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "proficiencia_em_armadura_pesada",
+      "nome": "Proficiência em Armadura (pesada)",
+      "pagina": 87,
+      "descricao": "Você é proficiente em armadura pesada (ver Tabela 8-7: Armadura) e pode usá-la sem impedimentos.",
+      "pre_requisitos": [
+        "Proficiência em Armadura (leve)",
+        "Proficiência em Armadura (média)"
+      ],
+      "pre_requisitos_texto": "Proficiência em Armadura (leve), Proficiência em Armadura (média).",
+      "beneficio": "Quando você usar armadura pesada, você não sofre penalidade de armadura em testes em rolagens de ataque ou testes de perícia. Adicionalmente, você se beneficia de todos os bônus de equipamento especiais da armadura (se houver).",
+      "normal": "Um personagem que vestir armadura pesada na qual ele não é proficiente sofre uma penalidade de armadura em testes de -10 em rolagens de ataque e em testes de perícia realizados usando as seguintes perícias: Acrobacia, Escalar, Furtividade, Iniciativa, Nadar, Saltar, e Tolerância. Adicionalmente, o personagem não recebe nenhum dos bônus de equipamento especiais da armadura.",
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "rajada_de_tiros",
+      "nome": "Rajada de Tiros",
+      "pagina": 88,
+      "descricao": "Quando usar uma arma de ataque à distância no modo automático, você pode atirar uma rajada curta em um único inimigo.",
+      "pre_requisitos": [
+        "Vigor 13",
+        "Proficiência em Arma (armas pesadas)",
+        "proficiente na arma"
+      ],
+      "pre_requisitos_texto": "Vigor 13, Proficiência em Arma (armas pesadas), proficiente na arma.",
+      "beneficio": "Quando usar uma arma de ataque à distância com capacidade de ser configurada no modo automático, você pode disparar uma rajada curta como um único ataque contra um único alvo. Você sofre uma penalidade de -5 na rolagem de ataque, mas causa +2 dados de dano. Por exemplo, uma arma que cause 3d10 pontos de dano causará 5d10 de dano.\nOs efeitos deste talento não se acumulam com o dano extra concedido pelos talentos Mira Fatal ou Tiro Rápido.",
+      "normal": "O modo automático usa dez tiros, tem como alvo uma área de 2 quadrados por dois quadrados, e não pode ser mirado em um alvo específico. Sem este talento, se você tentar um ataque no modo automático em um alvo específico, ele simplesmente conta como um ataque normal e todos os tiros extras são desperdiçados.",
+      "especial": "Atirar uma rajada gasta cinco tiros e somente pode ser feito se a arma tiver ao menos cinco tiros restantes.",
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "reflexos_de_combate",
+      "nome": "Reflexos de Combate",
+      "pagina": 88,
+      "descricao": "Você pode responder rápida e repetidamente contra oponentes que deixam sua guarda baixa.",
+      "pre_requisitos": [],
+      "pre_requisitos_texto": null,
+      "beneficio": "Quando os oponentes deixam a guarda aberta, você pode fazer um número de ataques de oportunidade igual ao seu modificador de Destreza.\nPor exemplo, um personagem com uma Destreza de 15 pode fazer um total de três ataques de oportunidade em uma rodada: um ataque de oportunidade a qual todo personagem tem direito, mais dois ataques por causa do seu bônus de +2 no modificador de Destreza. Se quatro stormtroopers se movem através da área ameaçada pelo personagem, ele pode fazer ataques de oportunidade contra três dos quatro. Você ainda só pode fazer um ataque de oportunidade contra cada oponente.\nCom este talento, você também pode fazer ataques de oportunidade enquanto estiver desprevenido.",
+      "normal": "Um personagem sem o talento Reflexos de Combate pode fazer apenas um único ataque de oportunidade por rodada e não pode fazer ataques de oportunidade enquanto estiver desprevenido. (Ver Ataques de Oportunidade, página 155, para mais informações.)",
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "saque_rapido",
+      "nome": "Saque Rápido",
+      "pagina": 88,
+      "descricao": "Você pode sacar e embainhar armas com surpreendente rapidez.",
+      "pre_requisitos": [
+        "Bônus base de ataque +1"
+      ],
+      "pre_requisitos_texto": "Bônus base de ataque +1.",
+      "beneficio": "Você pode sacar ou embainhar uma arma como uma ação rápida ao invés de uma ação de movimento.",
+      "normal": null,
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "segunda_chance_extra",
+      "nome": "Segunda Chance Extra",
+      "pagina": 88,
+      "descricao": "Você tem tendência a voltar da beira da morte mais freqüentemente.",
+      "pre_requisitos": [
+        "Treinado na perícia Tolerância"
+      ],
+      "pre_requisitos_texto": "Treinado na perícia Tolerância.",
+      "beneficio": "Você pode pegar sua segunda chance uma vez adicional por dia, mas você ainda só pode pegar uma segunda chance extra por encontro (ver Segunda Chance, página 146).",
+      "normal": "Um herói pode pegar sua segunda chance uma vez por dia.",
+      "especial": "Um personagem não heróico que escolher este talento pela primeira vez pode pegar uma segunda chance uma vez por dia. Você pode escolher este talento múltiplas vezes; a cada vez que você escolher este talento, você pode pegar uma segunda chance uma vez adicional por dia.",
+      "categoria": null,
+      "pode_repetir": true
+    },
+    {
+      "id": "se_livrar",
+      "nome": "Se Livrar",
+      "pagina": 88,
+      "descricao": "Você aprendeu a se livrar de condições debilitantes.",
+      "pre_requisitos": [
+        "Constituição 13",
+        "treinado na perícia Tolerância"
+      ],
+      "pre_requisitos_texto": "Constituição 13, treinado na perícia Tolerância.",
+      "beneficio": "Você pode gastar duas ações rápidas ao invés de três ações rápidas para se mover +1 passo ao longo do curso da condição (ver Condições, página 148).",
+      "normal": "São necessárias três ações rápidas para se mover +1 passo ao longo do curso da condição.",
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "sensitividade_da_forca",
+      "nome": "Sensitividade da Força",
+      "pagina": 88,
+      "descricao": "Você é um sensitivo da Força, permitindo que você invoque a Força e aprenda a se utilizar do seu poder.",
+      "pre_requisitos": [
+        "Não pode ser dróide"
+      ],
+      "pre_requisitos_texto": "Não pode ser dróide.",
+      "beneficio": "Você pode fazer testes de Usar a Força, e Usar a Força é considerada uma perícia de classe para você. Além disso, toda vez que você receber uma nova aptidão, você tem a opção de selecionar uma aptidão da Força. Você deve atender os pré-requisitos da aptidão da Força para selecioná-la (ver Aptidões da Força, página 100).",
+      "normal": "Você não pode fazer testes de Usar a Força (página 77) ou selecionar aptidões da Força a menos que você tenha o talento Sensitividade da Força.",
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "tiro_a_queima_roupa",
+      "nome": "Tiro à Queima Roupa",
+      "pagina": 89,
+      "descricao": "Você é habilidoso em dar tiros bem localizados com armas de ataque à distância no alcance de queima roupa.",
+      "pre_requisitos": [],
+      "pre_requisitos_texto": null,
+      "beneficio": "Você recebe um bônus de +1 nas rolagens de ataque e dano com armas de ataque à distância contra oponentes dentro do alcance de queima roupa (ver Tabela 8-5: Alcance das Armas, página 129).",
+      "normal": null,
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "tiro_cuidadoso",
+      "nome": "Tiro Cuidadoso",
+      "pagina": 89,
+      "descricao": "Você é particularmente habilidoso em mirar seus ataques.",
+      "pre_requisitos": [
+        "Tiro à Queima Roupa",
+        "bônus base de ataque +2"
+      ],
+      "pre_requisitos_texto": "Tiro à Queima Roupa, bônus base de ataque +2.",
+      "beneficio": "Se você mirar antes de fazer um ataque à distância (ver Mirar na página 154), você recebe um bônus de +1 na sua rolagem de ataque.",
+      "normal": null,
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "tiro_em_investida",
+      "nome": "Tiro em Investida",
+      "pagina": 89,
+      "descricao": "Você é capaz de fazer ataques à distância enquanto realiza uma investida.",
+      "pre_requisitos": [
+        "Bônus base de ataque +4"
+      ],
+      "pre_requisitos_texto": "Bônus base de ataque +4.",
+      "beneficio": "Quando você investir, você pode fazer um ataque à distância ao invés de um ataque físico ao fim do seu movimento. Diferentemente de uma investida normal, seu ímpeto não ajuda a superar seu alvo, então você não recebe bônus na rolagem de ataque. Como em uma investida normal, você ainda sofre uma penalidade de -2 em sua Defesa de Reflexo.",
+      "normal": "Você pode fazer um único ataque físico com um bônus de +2 em sua rolagem de ataque no fim de uma investida.",
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "tiro_longo",
+      "nome": "Tiro Longo",
+      "pagina": 89,
+      "descricao": "Você é melhor em atirar em inimigos distantes.",
+      "pre_requisitos": [
+        "Tiro à Queima Roupa"
+      ],
+      "pre_requisitos_texto": "Tiro à Queima Roupa.",
+      "beneficio": "Quando você usar uma arma de ataque à distância contra alvos à curta, média ou longa distância, a categoria de alcance é considerada uma a menos. Em outras palavras, você não sofre penalidades em rolagens de ataque à distancia feitas a curto alcance, sofre uma penalidade de -2 em rolagens de ataque à distância feitas contra alvos a médio alcance, e uma penalidade de -5 em rolagens de ataque à distância feitas contra alvos a longo alcance.",
+      "normal": "quando fizer uma rolagem de ataque à distância, um personagem sofre uma penalidade de -2 contra alvos a curto alcance, uma penalidade de -5 contra alvos a médio alcance, e uma penalidade de -10 contra alvos a longo alcance.",
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "tiro_preciso",
+      "nome": "Tiro Preciso",
+      "pagina": 89,
+      "descricao": "Você é habilidoso em calcular seus ataques à distância para que você não acerte seus aliados por engano.",
+      "pre_requisitos": [
+        "Tiro à Queima Roupa"
+      ],
+      "pre_requisitos_texto": "Tiro à Queima Roupa.",
+      "beneficio": "Você pode atirar ou arremessar uma arma de ataque à distância em um oponente engajado em combate físico com um ou mais dos seus aliados sem sofrer a penalidade padrão de -5 (ver Atirar ou Arremessar em um Combate Físico, página 161).",
+      "normal": null,
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "tiro_rapido",
+      "nome": "Tiro Rápido",
+      "pagina": 89,
+      "descricao": "Você pode fazer dois tiros rápidos com uma arma de ataque à distância como um único ataque.",
+      "pre_requisitos": [
+        "Vigor 13",
+        "bônus base de ataque +1",
+        "proficiente na arma"
+      ],
+      "pre_requisitos_texto": "Vigor 13, bônus base de ataque +1, proficiente na arma.",
+      "beneficio": "Quando usar uma arma de ataque à distância, você pode disparar dois tiros como um único ataque contra um único alvo. Você sofre uma penalidade de -2 em sua rolagem de ataque, mas você causa +1 dado de dano com um ataque bem sucedido.",
+      "normal": null,
+      "especial": "Usar este talento consome dois disparos e somente pode ser feito se a arma tiver munição o suficiente restante. Os efeitos deste talento não se acumulam com o dano extra concedido pelo talento Rajada de Tiros (página 82) ou o talento Mira Fatal (página 84).",
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "treinamento_da_forca",
+      "nome": "Treinamento da Força",
+      "pagina": 90,
+      "descricao": "Você aprende um ou mais poderes da Força (ver Poderes da Força, página 95).",
+      "pre_requisitos": [
+        "Sensitividade da Força",
+        "treinado na perícia Usar a Força"
+      ],
+      "pre_requisitos_texto": "Sensitividade da Força, treinado na perícia Usar a Força.",
+      "beneficio": "Você adiciona ao seu conjunto de poderes da Força um número de poderes da Força igual a 1 + seu modificador de Sabedoria (mínimo de 1). Você pode adicionar o mesmo poder mais de uma vez.",
+      "normal": null,
+      "especial": "Você pode escolher este talento mais de uma vez. A cada vez que você escolher este talento, você adiciona ao seu conjunto da Força um número de poderes da Força igual a 1 + seu modificador de Sabedoria.",
+      "categoria": null,
+      "pode_repetir": true
+    },
+    {
+      "id": "treinamento_em_pericia",
+      "nome": "Treinamento em Perícia",
+      "pagina": 90,
+      "descricao": "Você é considerado treinado em uma nova perícia.",
+      "pre_requisitos": [],
+      "pre_requisitos_texto": null,
+      "beneficio": "Escolha uma perícia não treinada da sua lista de perícias de classe. Você se torna treinado nesta perícia.",
+      "normal": null,
+      "especial": "Este talento pode ser selecionado múltiplas vezes. A cada vez que você escolher este talento, ele se aplica a uma perícia de classe diferente.",
+      "categoria": null,
+      "pode_repetir": true
+    },
+    {
+      "id": "trespassar",
+      "nome": "Trespassar",
+      "pagina": 90,
+      "descricao": "Você pode dar segmento a um poderoso ataque físico.",
+      "pre_requisitos": [
+        "Vigor 13",
+        "Ataque Poderoso"
+      ],
+      "pre_requisitos_texto": "Vigor 13, Ataque Poderoso.",
+      "beneficio": "Se você causar a um oponente dano o suficiente para reduzir seus pontos de vida a 0, você recebe um ataque físico extra contra outro oponente dentro da extensão do seu ataque. Você não pode ajustar 1 quadrado antes de fazer este ataque extra. O ataque extra deve ser feito com a mesma arma e com o mesmo bônus que o ataque que derrubou o oponente anterior. Você pode usar esta habilidade uma vez por rodada.",
+      "normal": null,
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "trespassar_maior",
+      "nome": "Trespassar Maior",
+      "pagina": 90,
+      "descricao": "Você pode manejar uma arma de ataque físico com tal poder que você pode atacar múltiplas vezes enquanto você derrubar seus oponentes.",
+      "pre_requisitos": [
+        "Vigor 13",
+        "Ataque Poderoso",
+        "Trespassar",
+        "bônus base de ataque +4"
+      ],
+      "pre_requisitos_texto": "Vigor 13, Ataque Poderoso, Trespassar, bônus base de ataque +4.",
+      "beneficio": "Como o talento Trespassar (acima), exceto que você não tem limite para o número de vezes que você pode usá-lo por rodada.",
+      "normal": null,
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    },
+    {
+      "id": "triplo_critico",
+      "nome": "Triplo Crítico",
+      "pagina": 90,
+      "descricao": "Escolha um tipo de arma, como uma pistola blaster, vibroadaga, ou sabre de luz. Você causa mais dano em um acerto critico com esta arma.",
+      "pre_requisitos": [
+        "Proficiente na arma",
+        "bônus base de ataque +8"
+      ],
+      "pre_requisitos_texto": "Proficiente na arma, bônus base de ataque +8.",
+      "beneficio": "Quando você conseguir um acerto crítico com a arma selecionada, você causa dano triplo. Você pode selecionar “ataque desarmado” como uma arma para os propósitos deste talento.",
+      "normal": "Um acerto crítico normalmente causa dano duplo ao alvo.",
+      "especial": "Você pode escolher este talento múltiplas vezes. Os efeitos não se acumulam. A cada vez que você escolher este talento, ele se aplica a uma arma diferente.",
+      "categoria": null,
+      "pode_repetir": true
+    },
+    {
+      "id": "vitalidade",
+      "nome": "Vitalidade",
+      "pagina": 90,
+      "descricao": "Você é mais vigoroso que o normal.",
+      "pre_requisitos": [],
+      "pre_requisitos_texto": null,
+      "beneficio": "Você recebe +1 ponto de vida por nível de personagem.",
+      "normal": null,
+      "especial": null,
+      "categoria": null,
+      "pode_repetir": false
+    }
+  ]
+}

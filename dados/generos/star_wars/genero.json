@@ -1,0 +1,86 @@
+{
+  "id": "star_wars",
+  "nome": "Star Wars",
+  "descricao": "Há muito tempo, numa galáxia muito, muito distante: contrabandistas, rebeldes, caçadores de recompensas, dróides e Jedi contra o Império. Espécies, classes e a Força do Star Wars Edição Saga.",
+  "perfis_de_poder": [
+    "Animais",
+    "Aquáticos",
+    "Blindados",
+    "Cinéticos",
+    "Elétricos",
+    "Luminosos",
+    "Marciais",
+    "Mentais",
+    "Meta-Poderes",
+    "Sensoriais",
+    "Sombrios",
+    "Sônicos",
+    "Talentos Poderosos",
+    "Velozes",
+    "Vitais"
+  ],
+  "configuracoes": {
+    "rotulo_poderes": "Poderes da Força",
+    "rotulo_arquetipo": "Classe",
+    "rotulo_foco": "Especialização",
+    "rotulo_raca": "Espécie",
+    "equipamento": "dinheiro",
+    "moeda": "cr",
+    "np_padrao_jogador": 6,
+    "nps_disponiveis": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "itens_basicos": [
+      "comlink_curto"
+    ],
+    "prioridades_gerais": [
+      "defesa:Esquiva",
+      "defesa:Aparar",
+      "defesa:Fortitude",
+      "defesa:Vontade",
+      "pericia:Percepção",
+      "pericia:Atletismo",
+      "pericia:Intuição",
+      "pericia:Veículos",
+      "vantagem:Rolamento Defensivo",
+      "habilidade:Vig"
+    ],
+    "pericias_de_reserva": [
+      "Percepção",
+      "Atletismo",
+      "Intuição",
+      "Furtividade",
+      "Acrobacia",
+      "Persuasão",
+      "Enganação",
+      "Intimidação",
+      "Investigação",
+      "Tecnologia",
+      "Veículos",
+      "Especialidade: Sobrevivência"
+    ]
+  },
+  "era": {
+    "padrao": "rebeliao",
+    "nome": "A Era da Rebelião",
+    "outras": [
+      "O Levantar do Império",
+      "A Nova Ordem Jedi"
+    ],
+    "fonte": "Star Wars Edição Saga, cap. 15 (Eras de Jogo)"
+  },
+  "letalidade": {
+    "padrao": "equilibrada",
+    "ataques_letais": "Blasters, sabres de luz, vibroarmas, explosivos e armas de nave são letais. Blasters no modo atordoar, bastões de atordoamento, socos e a maioria dos poderes da Força não são.",
+    "cura_mortal": "Medpacs (Tratamento CD 15) estabilizam; ferimentos graves pedem um kit médico ou um tanque de bacta, que fecha em horas o que levaria semanas."
+  }
+}

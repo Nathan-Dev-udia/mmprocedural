@@ -1,0 +1,497 @@
+[
+  {
+    "id": "stormtrooper",
+    "nome": "Soldado de assalto (stormtrooper)",
+    "nomes": "designacao",
+    "capanga": true,
+    "np_maximo": 8,
+    "descricao": "A infantaria do Império: armadura branca, rifle blaster e obediência cega.",
+    "prioridades": [
+      "pericia:Combate à Distância: Blasters",
+      "defesa:Esquiva",
+      "habilidade:Des",
+      "defesa:Fortitude",
+      "pericia:Percepção",
+      "pericia:Intimidação",
+      "defesa:Aparar",
+      "habilidade:Vig"
+    ],
+    "faixas": [
+      {
+        "np": 4,
+        "nome": "Soldado de assalto",
+        "fonte": "[Casa] conversão do Star Wars Edição Saga, cap. 16: Soldado de Assalto Imperial",
+        "status_dados": "ilustrativo",
+        "observacao": "Rifle blaster e armadura de stormtrooper (Proteção 3).",
+        "ficha": {
+          "habilidades": {
+            "For": 1,
+            "Vig": 2,
+            "Agi": 1,
+            "Des": 2,
+            "Lut": 2,
+            "Int": 0,
+            "Pro": 1,
+            "Pre": 0
+          },
+          "defesas_compradas": {
+            "Esquiva": 1,
+            "Fortitude": 1,
+            "Vontade": 1
+          },
+          "pericias": {
+            "Combate à Distância: Blasters": 1,
+            "Percepção": 2,
+            "Atletismo": 2,
+            "Intimidação": 2
+          },
+          "vantagens": {
+            "Equipamento": 4,
+            "Trabalho em Equipe": 1
+          },
+          "equipamento": [
+            "rifle_blaster",
+            "armadura_de_stormtrooper"
+          ],
+          "ataque_desarmado": true
+        }
+      },
+      {
+        "np": 6,
+        "nome": "Sargento de assalto",
+        "fonte": "[Casa] conversão do Star Wars Edição Saga, cap. 16: Soldado de Assalto Imperial (veterano)",
+        "status_dados": "ilustrativo",
+        "observacao": "Veterano da tropa, com rifle pesado e granadas.",
+        "ficha": {
+          "habilidades": {
+            "For": 1,
+            "Vig": 3,
+            "Agi": 2,
+            "Des": 3,
+            "Lut": 2,
+            "Int": 1,
+            "Pro": 2,
+            "Pre": 1
+          },
+          "defesas_compradas": {
+            "Esquiva": 2,
+            "Fortitude": 2,
+            "Vontade": 2
+          },
+          "pericias": {
+            "Combate à Distância: Blasters": 3,
+            "Percepção": 4,
+            "Atletismo": 4,
+            "Intimidação": 4,
+            "Especialidade: Táticas": 2
+          },
+          "vantagens": {
+            "Equipamento": 8,
+            "Trabalho em Equipe": 1,
+            "Liderança": 1
+          },
+          "equipamento": [
+            "rifle_blaster_pesado",
+            "armadura_de_stormtrooper",
+            "granada_de_fragmento"
+          ],
+          "ataque_desarmado": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "oficial_imperial",
+    "nome": "Oficial imperial",
+    "nomes": "humano",
+    "capanga": false,
+    "np_maximo": 8,
+    "descricao": "Oficial de uniforme cinza: arrogante, ambicioso e cercado de soldados.",
+    "prioridades": [
+      "pericia:Intimidação",
+      "pericia:Especialidade: Táticas",
+      "pericia:Intuição",
+      "defesa:Vontade",
+      "pericia:Combate à Distância: Blasters",
+      "habilidade:Pre",
+      "defesa:Esquiva",
+      "pericia:Persuasão"
+    ],
+    "faixas": [
+      {
+        "np": 5,
+        "nome": "Oficial imperial",
+        "fonte": "[Casa] conversão do Star Wars Edição Saga, cap. 16: Oficial Imperial",
+        "status_dados": "ilustrativo",
+        "observacao": "Comanda um pelotão; foge quando o combate aperta.",
+        "ficha": {
+          "habilidades": {
+            "For": 0,
+            "Vig": 1,
+            "Agi": 1,
+            "Des": 2,
+            "Lut": 1,
+            "Int": 2,
+            "Pro": 2,
+            "Pre": 2
+          },
+          "defesas_compradas": {
+            "Esquiva": 2,
+            "Fortitude": 1,
+            "Vontade": 3
+          },
+          "pericias": {
+            "Combate à Distância: Blasters": 2,
+            "Intimidação": 6,
+            "Intuição": 4,
+            "Persuasão": 4,
+            "Especialidade: Táticas": 6,
+            "Percepção": 2
+          },
+          "vantagens": {
+            "Equipamento": 2,
+            "Liderança": 1,
+            "Inspirar": 1
+          },
+          "equipamento": [
+            "pistola_blaster",
+            "cilindro_de_codigos"
+          ],
+          "ataque_desarmado": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "soldado_rebelde",
+    "nome": "Soldado rebelde",
+    "nomes": "humano",
+    "capanga": true,
+    "np_maximo": 8,
+    "descricao": "Soldado da Aliança Rebelde: mal equipado, bem treinado e disposto a tudo pela causa.",
+    "prioridades": [
+      "pericia:Combate à Distância: Blasters",
+      "defesa:Esquiva",
+      "habilidade:Des",
+      "defesa:Fortitude",
+      "pericia:Percepção",
+      "pericia:Atletismo",
+      "defesa:Vontade",
+      "habilidade:Agi"
+    ],
+    "faixas": [
+      {
+        "np": 4,
+        "nome": "Soldado rebelde",
+        "fonte": "[Casa] conversão do Star Wars Edição Saga, cap. 16: Soldado Rebelde",
+        "status_dados": "ilustrativo",
+        "observacao": "Rifle blaster e colete simples.",
+        "ficha": {
+          "habilidades": {
+            "For": 1,
+            "Vig": 2,
+            "Agi": 2,
+            "Des": 2,
+            "Lut": 2,
+            "Int": 0,
+            "Pro": 1,
+            "Pre": 0
+          },
+          "defesas_compradas": {
+            "Esquiva": 1,
+            "Fortitude": 1,
+            "Vontade": 1
+          },
+          "pericias": {
+            "Combate à Distância: Blasters": 1,
+            "Percepção": 2,
+            "Atletismo": 2,
+            "Furtividade": 2
+          },
+          "vantagens": {
+            "Equipamento": 4,
+            "Trabalho em Equipe": 1
+          },
+          "equipamento": [
+            "rifle_blaster",
+            "capacete_e_traje_blast"
+          ],
+          "ataque_desarmado": true
+        }
+      },
+      {
+        "np": 6,
+        "nome": "Comando rebelde",
+        "fonte": "[Casa] conversão do Star Wars Edição Saga, cap. 16: Soldado Rebelde de Elite",
+        "status_dados": "ilustrativo",
+        "observacao": "Tropas de elite que se infiltram atrás das linhas inimigas.",
+        "ficha": {
+          "habilidades": {
+            "For": 1,
+            "Vig": 3,
+            "Agi": 3,
+            "Des": 3,
+            "Lut": 3,
+            "Int": 1,
+            "Pro": 2,
+            "Pre": 0
+          },
+          "defesas_compradas": {
+            "Esquiva": 2,
+            "Fortitude": 2,
+            "Vontade": 2
+          },
+          "pericias": {
+            "Combate à Distância: Blasters": 3,
+            "Percepção": 4,
+            "Atletismo": 4,
+            "Furtividade": 6,
+            "Especialidade: Sobrevivência": 4
+          },
+          "vantagens": {
+            "Equipamento": 7,
+            "Trabalho em Equipe": 1,
+            "Iniciativa Aprimorada": 1
+          },
+          "equipamento": [
+            "carabina_blaster",
+            "capacete_e_traje_blast",
+            "granada_de_fragmento"
+          ],
+          "ataque_desarmado": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "capanga_do_submundo",
+    "nome": "Capanga do submundo",
+    "nomes": "humano",
+    "capanga": true,
+    "np_maximo": 7,
+    "descricao": "Brutamontes e pistoleiros a serviço de um senhor do crime Hutt.",
+    "prioridades": [
+      "pericia:Combate à Distância: Blasters",
+      "pericia:Intimidação",
+      "defesa:Fortitude",
+      "habilidade:For",
+      "defesa:Aparar",
+      "habilidade:Lut",
+      "pericia:Percepção",
+      "defesa:Esquiva"
+    ],
+    "faixas": [
+      {
+        "np": 3,
+        "nome": "Capanga",
+        "fonte": "[Casa] conversão do Star Wars Edição Saga, cap. 16: Capanga",
+        "status_dados": "ilustrativo",
+        "observacao": "Pistola blaster barata e pouca vontade de morrer pelo chefe.",
+        "ficha": {
+          "habilidades": {
+            "For": 2,
+            "Vig": 2,
+            "Agi": 1,
+            "Des": 1,
+            "Lut": 2,
+            "Int": 0,
+            "Pro": 0,
+            "Pre": 0
+          },
+          "defesas_compradas": {
+            "Fortitude": 1
+          },
+          "pericias": {
+            "Combate à Distância: Blasters": 1,
+            "Intimidação": 4,
+            "Especialidade: Submundo": 2
+          },
+          "vantagens": {
+            "Equipamento": 3
+          },
+          "equipamento": [
+            "pistola_blaster",
+            "vibroadaga"
+          ],
+          "ataque_desarmado": true
+        }
+      },
+      {
+        "np": 5,
+        "nome": "Pistoleiro do submundo",
+        "fonte": "[Casa] conversão do Star Wars Edição Saga, cap. 16: Pistoleiro",
+        "status_dados": "ilustrativo",
+        "observacao": "Atira primeiro e pergunta depois.",
+        "ficha": {
+          "habilidades": {
+            "For": 1,
+            "Vig": 2,
+            "Agi": 2,
+            "Des": 3,
+            "Lut": 2,
+            "Int": 0,
+            "Pro": 1,
+            "Pre": 1
+          },
+          "defesas_compradas": {
+            "Esquiva": 2,
+            "Fortitude": 1,
+            "Vontade": 1
+          },
+          "pericias": {
+            "Combate à Distância: Blasters": 2,
+            "Intimidação": 4,
+            "Especialidade: Submundo": 4,
+            "Percepção": 2,
+            "Enganação": 2
+          },
+          "vantagens": {
+            "Equipamento": 2,
+            "Saque Rápido": 1
+          },
+          "equipamento": [
+            "pistola_blaster_pesada"
+          ],
+          "ataque_desarmado": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "cacador_npc",
+    "nome": "Caçador de recompensas",
+    "nomes": "humano",
+    "capanga": false,
+    "np_maximo": 10,
+    "descricao": "Profissional frio e bem equipado, que trabalha para quem pagar mais.",
+    "prioridades": [
+      "pericia:Combate à Distância: Blasters",
+      "defesa:Esquiva",
+      "pericia:Investigação",
+      "pericia:Percepção",
+      "defesa:Fortitude",
+      "habilidade:Des",
+      "pericia:Intimidação",
+      "habilidade:Agi"
+    ],
+    "faixas": [
+      {
+        "np": 7,
+        "nome": "Caçador de recompensas",
+        "fonte": "[Casa] conversão do Star Wars Edição Saga, cap. 16: Caçador de Recompensas",
+        "status_dados": "ilustrativo",
+        "observacao": "Armadura de batalha, rifle e um plano para cada alvo.",
+        "ficha": {
+          "habilidades": {
+            "For": 1,
+            "Vig": 3,
+            "Agi": 3,
+            "Des": 4,
+            "Lut": 3,
+            "Int": 1,
+            "Pro": 2,
+            "Pre": 1
+          },
+          "defesas_compradas": {
+            "Esquiva": 3,
+            "Fortitude": 2,
+            "Vontade": 3
+          },
+          "pericias": {
+            "Combate à Distância: Blasters": 4,
+            "Investigação": 6,
+            "Percepção": 6,
+            "Intimidação": 6,
+            "Especialidade: Submundo": 4,
+            "Furtividade": 4
+          },
+          "vantagens": {
+            "Equipamento": 7,
+            "Rastrear": 1,
+            "Mira Aprimorada": 1
+          },
+          "equipamento": [
+            "rifle_blaster",
+            "armadura_de_batalha",
+            "granada_de_atordoamento",
+            "propulsor_a_jato"
+          ],
+          "ataque_desarmado": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "sith",
+    "nome": "Agente do lado sombrio",
+    "nomes": "humano",
+    "capanga": false,
+    "np_maximo": 10,
+    "descricao": "Inquisidor ou aprendiz Sith: sabre de luz vermelho e o poder do lado sombrio.",
+    "prioridades": [
+      "pericia:Combate Corpo-a-Corpo: Sabres de Luz",
+      "habilidade:Lut",
+      "defesa:Aparar",
+      "pericia:Intimidação",
+      "defesa:Vontade",
+      "pericia:Combate à Distância: A Força",
+      "habilidade:Pro",
+      "defesa:Esquiva"
+    ],
+    "faixas": [
+      {
+        "np": 8,
+        "nome": "Inquisidor",
+        "fonte": "[Casa] conversão do Star Wars Edição Saga, cap. 16: Aprendiz Sith",
+        "status_dados": "ilustrativo",
+        "observacao": "Caçador de Jedi do Império, com sabre de luz e poderes do lado sombrio.",
+        "ficha": {
+          "habilidades": {
+            "For": 2,
+            "Vig": 3,
+            "Agi": 3,
+            "Des": 2,
+            "Lut": 5,
+            "Int": 1,
+            "Pro": 3,
+            "Pre": 3
+          },
+          "defesas_compradas": {
+            "Esquiva": 3,
+            "Aparar": 2,
+            "Fortitude": 3,
+            "Vontade": 4
+          },
+          "pericias": {
+            "Combate Corpo-a-Corpo: Sabres de Luz": 4,
+            "Combate à Distância: A Força": 6,
+            "Intimidação": 8,
+            "Especialidade: A Força": 6,
+            "Acrobacia": 4,
+            "Percepção": 4
+          },
+          "vantagens": {
+            "Equipamento": 1,
+            "Ataque Defensivo": 1,
+            "Iniciativa Aprimorada": 1
+          },
+          "equipamento": [
+            "sabre_de_luz"
+          ],
+          "ataque_desarmado": true,
+          "poderes": {
+            "empurrao_da_forca": {
+              "do_genero": "empurrao_da_forca"
+            },
+            "aperto_da_forca": {
+              "do_genero": "aperto_da_forca"
+            },
+            "defletir_disparos": {
+              "do_genero": "defletir_disparos"
+            }
+          }
+        }
+      }
+    ]
+  }
+]

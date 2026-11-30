@@ -1,6 +1,8 @@
 # Star Wars: preparação
 
-Nada implementado. Leia antes o passo a passo comum em `dados/generos/IDEIAS_DE_TEMAS.md`.
+**Estado (30/11/2026):** o **gerador está implementado**. A extração do Saga está em `fonte/saga/`, e
+`ferramentas/criar_star_wars_base.py` grava os JSON do gênero (edite o script, não os JSON). Os testes ficam em
+`tests/test_star_wars.py`. Faltam a tabela de naves, o Escudo do Mestre, o bestiário e os livros (veja `PENDENCIAS.md`).
 
 ## Premissa
 
@@ -25,28 +27,74 @@ kaiju (`dados/generos/kaiju/PREPARACAO_GENERO.md`): decidir o sistema de veícul
 começar como o cyberpunk fez com os carros: uma tabela de naves no livro e no escudo (Velocidade, Resistência, armas) e
 o combate espacial como regra [Casa] simplificada.
 
-## Decisões em aberto
+## Decisões tomadas (aprovadas em 30/11/2026)
 
-1. **Época:** Rebelião (trilogia clássica), Antiga República ou outra. Sugestão: Rebelião, a mais conhecida.
-2. **NP:** sugestão 6 a 8, padrão 6.
-3. **A Força:**
-   - quem pode ter: só arquétipos sensíveis (Jedi, místico) ou qualquer um com uma vantagem de "sensibilidade";
-   - teto: no máximo ~35% do orçamento em poderes da Força, como os implantes;
-   - lado sombrio: trilha como a Humanidade do cyberpunk (usar poderes de raiva desce um passo).
-4. **Sabre de luz:** arma com Dano alto e Penetrante, ou poder do Jedi. Sugestão: item caro e raro, só no kit do Jedi.
-5. **Espécies iniciais:** humano, twi'lek, wookiee (Grande), rodiano, zabrak, droide; definir o pacote de cada uma pelo
-   custo, como as raças da fantasia (halfling e gnomo pagam o saldo dos traços de tamanho).
-6. **Letalidade padrão:** Equilibrada (heroísmo de cinema).
+Toda conversão é **[Casa]**: não há livro de M&M para Star Wars. As regras de conversão estão no cabeçalho de
+`ferramentas/criar_star_wars_base.py`; o resumo:
 
-## Arquétipos sugeridos
-
-Contrabandista, Caçador de Recompensas, Soldado (rebelde ou imperial), Piloto, Jedi (ou místico da Força), Nobre ou
-diplomata, Técnico ou mecânico, Batedor. NPCs: soldado imperial (capanga), oficial, inquisidor, caçador de recompensas,
-criaturas.
+1. **Época:** a Era da Rebelião é o padrão (`genero.json`, chave `era`). O Levantar do Império e a Nova Ordem Jedi
+   entram como notas nos livros.
+2. **NP:** padrão 6, de 1 a 10.
+3. **A Força:** os 16 poderes do Saga viram efeitos do catálogo (Perfis de Poder), num arranjo "A Força" (o mais caro
+   paga cheio, cada outro custa 1 PP), dentro do teto de 35% do orçamento que vale para todos os gêneros. Só o Jedi tem
+   poderes da Força entre os PJs. *Sentir o perigo* e *Sentir a Força* ficam fora do arranjo. O Lado Sombrio
+   (*Relâmpago*, *Aperto*, *Fúria Sombria*) é só de NPC (`so_npc`). A trilha do Lado Sombrio, no molde da Humanidade do
+   cyberpunk, fica para o escudo e os livros.
+4. **Sabre de luz:** item raro (3.000 cr), Dano 4 + Força, crítico 19–20. Vem do Mestre (`de_origem`: o Jedi paga só
+   parte do preço). Cortar portas e blindagem fica como nota para o Mestre: o equipamento não aceita o extra Penetrante.
+5. **Espécies:** as 17 do Saga mais o Dróide, como pacotes pelo custo. Os modificadores viram graduações (+2 → +1,
+   –2 → –1). Rolagens repetidas viram +2 graduações na perícia. O Wookiee é Grande e o Ewok é Pequeno. O **dróide
+   jogável** paga Imunidade 10 (Suporte Vital) e **mantém o Vigor** (o chassi), porque o gerador de PJ ainda não aceita
+   habilidade ausente. Os dróides de NPC seguem a regra de Construto do livro básico (Vigor ausente e Imunidade a efeitos
+   de Fortitude).
+6. **Classes:** as 5 classes heróicas e o Caçador de Recompensa (classe de prestígio usada como classe). Cada uma tem 4
+   especializações, tiradas das árvores de aptidões do Saga.
+7. **Equipamento:** o Dano segue a média dos dados do Saga (3d6 → 4, 3d8 → 5, 3d10 → 6, 3d12 → 7). A Proteção é a
+   metade do bônus de armadura em Reflexo. Os preços são os do Saga em créditos. A faixa de riqueza mais pobre tem
+   1.100 cr, para caber a arma principal de qualquer classe.
+8. **Naves:** só os speeders pessoais entram no equipamento. As 18 naves e veículos do Saga vão para uma tabela no escudo
+   e no livro, convertidas com *Mecha & Mangá* e o conversor para a 3e.
+9. **Letalidade padrão:** Equilibrada.
 
 ## Fontes
 
-- Nenhum livro de Star Wars em `referencias/`. RPGs que serviriam: d6 (West End Games), d20 (Wizards) ou o da FFG.
-  Sem livro, tudo é [Casa].
+### Extraído: *Star Wars Edição Saga* (d20, tradução em português, 288 páginas)
+
+`referencias/star wars/star-wars-saga-edition-d20.pdf` (fora do git). Extração **fiel e sem conversão** em
+`dados/generos/star_wars/fonte/saga/`, um JSON por tema, cada um com `regras_gerais`, `duvidas` e `pagina` (do PDF):
+
+| Arquivo | Conteúdo |
+|----|----|
+| `especies.json` | 17 espécies (Humanos a Zabrak), Tabela 2-1, Notas da Era |
+| `classes_heroicas.json` | Jedi, Nobre, Vigarista, Batedor, Soldado: 20 níveis cada, 20 árvores, 83 aptidões |
+| `classes_de_prestigio.json` | 12 classes, 17 árvores, 83 aptidões |
+| `pericias.json` / `talentos.json` | 19 perícias com CDs; 64 talentos (feats) |
+| `a_forca.json` | 16 poderes, 6 árvores (24 aptidões), 7 técnicas, 5 segredos, 4 tradições, Lado Sombrio |
+| `tracos_heroicos.json` | Detalhes, Pontos de Destino, 6 Destinos |
+| `equipamento.json` | 23 armas físicas, 28 à distância, 3 explosivos, 11 armaduras, 53 itens, serviços |
+| `veiculos.json` / `droides.json` | 18 veículos e naves; dróides (11 traços, 64 sistemas, 11 exemplos) |
+| `bestiario.json` / `mestrando.json` | 7 bestas, 14 arquétipos, 4 espécies; encontros, ND, XP, 20 perigos |
+
+Vocabulário da tradução: **Aptidão** = o *talent* das árvores de classe; **Talento** = o *feat* do capítulo 5; o
+atributo Força (Strength) virou **Vigor**; **a Força** é o poder místico.
+
+**Antes de converter, leia o campo `duvidas` de cada arquivo.** O livro é um scan com OCR de tradução de fã e há erros
+conhecidos: Rancor (Fortitude 16 contra limiar 36), Wookiee (+2 ou +4 Con), Ataque Triplo (BBA +11 no texto, +9 na tabela),
+Empurrão da Força (texto cortado, sem tabela de CDs), tabelas 7-1, 8-3, 8-4, 8-8 e 11-5 com colunas reassociadas por ordem,
+só 7 técnicas da Força achadas. Números duvidosos devem ser conferidos no PDF antes de virarem regra.
+Ficam fora da extração, por serem só ambientação: a Gazeta Galáctica (planetas, cap. 13) e as Eras (cap. 15). Leia-os
+quando for escrever os livros.
+
+### Adiado: *Knights of the Old Republic Campaign Guide* (Saga Edition, inglês)
+
+`referencias/star wars/star-wars - velha-republica.pdf`, 226 páginas **escaneadas, sem camada de texto**. Decidido em
+30/11/2026 deixar para depois: é expansão (espécies, classes, aptidões e naves da Velha República), não o núcleo do sistema.
+O OCR (RapidOCR + PyMuPDF, em ambiente virtual temporário, ~20 s por página e com as colunas separadas) chegou a 34 das 226
+páginas e foi interrompido. Para retomar: refazer o ambiente (`pip install pymupdf rapidocr-onnxruntime`) e rodar o OCR em
+poucos processos, com as threads do ONNX limitadas, porque 4 processos com todas as threads disputaram os núcleos.
+
+### Material de M&M
+
 - `referencias/mm/mutantes malfeitores 3e perfis de poder.pdf` (poderes da Força), `guia de gadgets.pdf`,
   `mutantes e malfeitores mecha e manga.pdf` (veículos e naves).
+- Sem livro de M&M para Star Wars: **toda conversão é [Casa]** e precisa dizer isso nos livros.

@@ -1,0 +1,1507 @@
+[
+  {
+    "id": "faca",
+    "nome": "Faca",
+    "categoria": "Arma branca",
+    "comercio": "Loja de armas",
+    "custo": 2,
+    "preco": 25,
+    "notas": "",
+    "ataque": {
+      "tipo": "corpo",
+      "efeito": 1,
+      "critico": 19,
+      "pericia": "Combate Corpo-a-Corpo: Armas Simples",
+      "soma_forca": true
+    },
+    "peso": 1,
+    "restricao": null,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 1d4"
+  },
+  {
+    "id": "clava_bastao",
+    "nome": "Clava ou bastão",
+    "categoria": "Arma branca",
+    "comercio": "Loja de armas",
+    "custo": 2,
+    "preco": 15,
+    "notas": "",
+    "ataque": {
+      "tipo": "corpo",
+      "efeito": 2,
+      "critico": 20,
+      "pericia": "Combate Corpo-a-Corpo: Armas Simples",
+      "soma_forca": true
+    },
+    "peso": 0.5,
+    "restricao": null,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 1d6"
+  },
+  {
+    "id": "bastao_de_atordoamento",
+    "nome": "Bastão de atordoamento",
+    "categoria": "Arma branca",
+    "comercio": "Loja de armas",
+    "custo": 4,
+    "preco": 15,
+    "notas": "Tonto, atordoado, incapacitado.",
+    "ataque": {
+      "tipo": "corpo",
+      "efeito": 4,
+      "critico": 20,
+      "pericia": "Combate Corpo-a-Corpo: Armas Simples",
+      "efeito_nome": "Aflição",
+      "resistido_por": "Fortitude"
+    },
+    "peso": 0.5,
+    "restricao": null,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 2d6 de atordoamento"
+  },
+  {
+    "id": "lanca",
+    "nome": "Lança",
+    "categoria": "Arma branca",
+    "comercio": "Loja de armas",
+    "custo": 3,
+    "preco": 60,
+    "notas": "",
+    "ataque": {
+      "tipo": "corpo",
+      "efeito": 3,
+      "critico": 20,
+      "pericia": "Combate Corpo-a-Corpo: Armas Simples",
+      "soma_forca": true
+    },
+    "peso": 1.5,
+    "restricao": null,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 1d8"
+  },
+  {
+    "id": "bordao",
+    "nome": "Bordão",
+    "categoria": "Arma branca",
+    "comercio": "Loja de armas",
+    "custo": 2,
+    "preco": 65,
+    "notas": "Arma dupla.",
+    "ataque": {
+      "tipo": "corpo",
+      "efeito": 2,
+      "critico": 20,
+      "pericia": "Combate Corpo-a-Corpo: Armas Simples",
+      "soma_forca": true
+    },
+    "peso": 1.8,
+    "restricao": null,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 1d6/1d6"
+  },
+  {
+    "id": "luvas_de_combate",
+    "nome": "Luvas de combate",
+    "categoria": "Arma branca",
+    "comercio": "Loja de armas",
+    "custo": 1,
+    "preco": 250,
+    "notas": "",
+    "ataque": {
+      "tipo": "corpo",
+      "efeito": 1,
+      "critico": 20,
+      "pericia": "Combate Corpo-a-Corpo: Desarmado",
+      "soma_forca": true
+    },
+    "peso": 0.5,
+    "restricao": null,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: +1 no dano desarmado"
+  },
+  {
+    "id": "vibroadaga",
+    "nome": "Vibroadaga",
+    "categoria": "Vibroarma",
+    "comercio": "Loja de armas",
+    "custo": 3,
+    "preco": 200,
+    "notas": "",
+    "ataque": {
+      "tipo": "corpo",
+      "efeito": 2,
+      "critico": 19,
+      "pericia": "Combate Corpo-a-Corpo: Vibroarmas",
+      "soma_forca": true
+    },
+    "peso": 1,
+    "restricao": null,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 2d4"
+  },
+  {
+    "id": "vibrolamina",
+    "nome": "Vibrolâmina",
+    "categoria": "Vibroarma",
+    "comercio": "Loja de armas",
+    "custo": 4,
+    "preco": 250,
+    "notas": "",
+    "ataque": {
+      "tipo": "corpo",
+      "efeito": 3,
+      "critico": 19,
+      "pericia": "Combate Corpo-a-Corpo: Vibroarmas",
+      "soma_forca": true
+    },
+    "peso": 1.8,
+    "restricao": [
+      "Licenciada"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 2d6"
+  },
+  {
+    "id": "vibrobaioneta",
+    "nome": "Vibrobaioneta",
+    "categoria": "Vibroarma",
+    "comercio": "Loja de armas",
+    "custo": 3,
+    "preco": 350,
+    "notas": "",
+    "ataque": {
+      "tipo": "corpo",
+      "efeito": 3,
+      "critico": 20,
+      "pericia": "Combate Corpo-a-Corpo: Vibroarmas",
+      "soma_forca": true
+    },
+    "peso": 1,
+    "restricao": [
+      "Licenciada"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 2d6"
+  },
+  {
+    "id": "vibromachado",
+    "nome": "Vibromachado",
+    "categoria": "Vibroarma",
+    "comercio": "Loja de armas",
+    "custo": 5,
+    "preco": 500,
+    "notas": "Duas mãos.",
+    "ataque": {
+      "tipo": "corpo",
+      "efeito": 4,
+      "critico": 19,
+      "pericia": "Combate Corpo-a-Corpo: Vibroarmas",
+      "soma_forca": true
+    },
+    "peso": 6,
+    "restricao": [
+      "Restrita"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 2d10"
+  },
+  {
+    "id": "haste_de_forca",
+    "nome": "Haste de força",
+    "categoria": "Vibroarma",
+    "comercio": "Loja de armas",
+    "custo": 3,
+    "preco": 500,
+    "notas": "Tem modo atordoar (Aflição 3, resistida por Fortitude: tonto, atordoado, incapacitado), com alcance curto.",
+    "ataque": {
+      "tipo": "corpo",
+      "efeito": 3,
+      "critico": 20,
+      "pericia": "Combate Corpo-a-Corpo: Vibroarmas",
+      "soma_forca": true
+    },
+    "peso": 2,
+    "restricao": [
+      "Restrita"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 2d8, com modo atordoar"
+  },
+  {
+    "id": "eletrocajado",
+    "nome": "Eletrocajado",
+    "categoria": "Vibroarma",
+    "comercio": "Mercado negro",
+    "custo": 3,
+    "preco": 3000,
+    "notas": "Arma dupla; aguenta o golpe de um sabre de luz. Tem modo atordoar (Aflição 3, resistida por Fortitude: tonto, atordoado, incapacitado), com alcance curto.",
+    "ataque": {
+      "tipo": "corpo",
+      "efeito": 3,
+      "critico": 20,
+      "pericia": "Combate Corpo-a-Corpo: Vibroarmas",
+      "soma_forca": true
+    },
+    "peso": 2,
+    "restricao": [
+      "Restrita"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 2d6/2d6, com modo atordoar"
+  },
+  {
+    "id": "sabre_de_luz",
+    "nome": "Sabre de luz",
+    "categoria": "Sabre de luz",
+    "comercio": "Construído pelo próprio Jedi",
+    "custo": 5,
+    "preco": 3000,
+    "notas": "Lâmina de energia: corta portas, blindagem e quase qualquer objeto comum (o Mestre decide). O Jedi recebe o primeiro do seu Mestre (paga só parte do preço).",
+    "ataque": {
+      "tipo": "corpo",
+      "efeito": 4,
+      "critico": 19,
+      "pericia": "Combate Corpo-a-Corpo: Sabres de Luz",
+      "soma_forca": true
+    },
+    "peso": 1,
+    "restricao": [
+      "Rara"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 2d8",
+    "de_origem": true
+  },
+  {
+    "id": "sabre_de_luz_curto",
+    "nome": "Sabre de luz curto (shoto)",
+    "categoria": "Sabre de luz",
+    "comercio": "Construído pelo próprio Jedi",
+    "custo": 4,
+    "preco": 2500,
+    "notas": "",
+    "ataque": {
+      "tipo": "corpo",
+      "efeito": 3,
+      "critico": 19,
+      "pericia": "Combate Corpo-a-Corpo: Sabres de Luz",
+      "soma_forca": true
+    },
+    "peso": 0.5,
+    "restricao": [
+      "Rara"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 2d6"
+  },
+  {
+    "id": "sabre_de_luz_duplo",
+    "nome": "Sabre de luz duplo",
+    "categoria": "Sabre de luz",
+    "comercio": "Construído pelo próprio Jedi",
+    "custo": 5,
+    "preco": 7000,
+    "notas": "Arma dupla, de duas mãos.",
+    "ataque": {
+      "tipo": "corpo",
+      "efeito": 4,
+      "critico": 19,
+      "pericia": "Combate Corpo-a-Corpo: Sabres de Luz",
+      "soma_forca": true
+    },
+    "peso": 2,
+    "restricao": [
+      "Rara"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 2d8/2d8"
+  },
+  {
+    "id": "pistola_blaster_compacta",
+    "nome": "Pistola blaster compacta",
+    "categoria": "Pistola blaster",
+    "comercio": "Mercado negro",
+    "custo": 6,
+    "preco": 300,
+    "notas": "Fácil de esconder.",
+    "ataque": {
+      "tipo": "distancia",
+      "efeito": 3,
+      "critico": 20,
+      "pericia": "Combate à Distância: Blasters"
+    },
+    "peso": 0.5,
+    "restricao": [
+      "Ilegal"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 3d4"
+  },
+  {
+    "id": "pistola_blaster_esportiva",
+    "nome": "Pistola blaster esportiva",
+    "categoria": "Pistola blaster",
+    "comercio": "Loja de armas",
+    "custo": 6,
+    "preco": 300,
+    "notas": "Tem modo atordoar (Aflição 3, resistida por Fortitude: tonto, atordoado, incapacitado), com alcance curto.",
+    "ataque": {
+      "tipo": "distancia",
+      "efeito": 3,
+      "critico": 20,
+      "pericia": "Combate à Distância: Blasters"
+    },
+    "peso": 1,
+    "restricao": [
+      "Licenciada"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 3d4"
+  },
+  {
+    "id": "pistola_blaster",
+    "nome": "Pistola blaster",
+    "categoria": "Pistola blaster",
+    "comercio": "Loja de armas",
+    "custo": 8,
+    "preco": 500,
+    "notas": "Tem modo atordoar (Aflição 4, resistida por Fortitude: tonto, atordoado, incapacitado), com alcance curto.",
+    "ataque": {
+      "tipo": "distancia",
+      "efeito": 4,
+      "critico": 20,
+      "pericia": "Combate à Distância: Blasters"
+    },
+    "peso": 1,
+    "restricao": [
+      "Restrita"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 3d6"
+  },
+  {
+    "id": "pistola_blaster_pesada",
+    "nome": "Pistola blaster pesada",
+    "categoria": "Pistola blaster",
+    "comercio": "Mercado negro",
+    "custo": 10,
+    "preco": 750,
+    "notas": "Tem modo atordoar (Aflição 5, resistida por Fortitude: tonto, atordoado, incapacitado), com alcance curto.",
+    "ataque": {
+      "tipo": "distancia",
+      "efeito": 5,
+      "critico": 20,
+      "pericia": "Combate à Distância: Blasters"
+    },
+    "peso": 1.3,
+    "restricao": [
+      "Militar"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 3d8"
+  },
+  {
+    "id": "pistola_de_ion",
+    "nome": "Pistola de íon",
+    "categoria": "Pistola blaster",
+    "comercio": "Loja de armas",
+    "custo": 8,
+    "preco": 250,
+    "notas": "Íon: só causa dano a dróides, veículos e eletrônicos; contra seres vivos não tem efeito.",
+    "ataque": {
+      "tipo": "distancia",
+      "efeito": 4,
+      "critico": 20,
+      "pericia": "Combate à Distância: Blasters"
+    },
+    "peso": 1,
+    "restricao": [
+      "Licenciada"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 3d6 de íon"
+  },
+  {
+    "id": "pistola_lanca_lesma",
+    "nome": "Pistola lança-lesma",
+    "categoria": "Arma de projéteis",
+    "comercio": "Loja de armas",
+    "custo": 6,
+    "preco": 250,
+    "notas": "Dispara projéteis sólidos (não é energia).",
+    "ataque": {
+      "tipo": "distancia",
+      "efeito": 3,
+      "critico": 20,
+      "pericia": "Combate à Distância: Armas de Projéteis"
+    },
+    "peso": 1.4,
+    "restricao": [
+      "Licenciada"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 2d6"
+  },
+  {
+    "id": "carabina_blaster",
+    "nome": "Carabina blaster",
+    "categoria": "Rifle blaster",
+    "comercio": "Loja de armas",
+    "custo": 15,
+    "preco": 900,
+    "notas": "Tem modo atordoar (Aflição 5, resistida por Fortitude: tonto, atordoado, incapacitado), com alcance curto.",
+    "ataque": {
+      "tipo": "distancia",
+      "efeito": 5,
+      "critico": 20,
+      "pericia": "Combate à Distância: Blasters",
+      "multiataque": true
+    },
+    "peso": 2.2,
+    "restricao": [
+      "Restrita"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 3d8, tiro único ou automático"
+  },
+  {
+    "id": "rifle_blaster",
+    "nome": "Rifle blaster",
+    "categoria": "Rifle blaster",
+    "comercio": "Loja de armas",
+    "custo": 15,
+    "preco": 1000,
+    "notas": "Tem modo atordoar (Aflição 5, resistida por Fortitude: tonto, atordoado, incapacitado), com alcance curto.",
+    "ataque": {
+      "tipo": "distancia",
+      "efeito": 5,
+      "critico": 20,
+      "pericia": "Combate à Distância: Blasters",
+      "multiataque": true
+    },
+    "peso": 4.5,
+    "restricao": [
+      "Restrita"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 3d8, tiro único ou automático"
+  },
+  {
+    "id": "rifle_blaster_esportivo",
+    "nome": "Rifle blaster esportivo",
+    "categoria": "Rifle blaster",
+    "comercio": "Loja de armas",
+    "custo": 8,
+    "preco": 800,
+    "notas": "Tem modo atordoar (Aflição 4, resistida por Fortitude: tonto, atordoado, incapacitado), com alcance curto.",
+    "ataque": {
+      "tipo": "distancia",
+      "efeito": 4,
+      "critico": 20,
+      "pericia": "Combate à Distância: Blasters"
+    },
+    "peso": 4,
+    "restricao": [
+      "Licenciada"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 3d6"
+  },
+  {
+    "id": "rifle_blaster_pesado",
+    "nome": "Rifle blaster pesado",
+    "categoria": "Rifle blaster",
+    "comercio": "Mercado negro",
+    "custo": 18,
+    "preco": 2000,
+    "notas": "Tem modo atordoar (Aflição 6, resistida por Fortitude: tonto, atordoado, incapacitado), com alcance curto.",
+    "ataque": {
+      "tipo": "distancia",
+      "efeito": 6,
+      "critico": 20,
+      "pericia": "Combate à Distância: Blasters",
+      "multiataque": true
+    },
+    "peso": 6,
+    "restricao": [
+      "Militar"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 3d10, tiro único ou automático"
+  },
+  {
+    "id": "rifle_de_ion",
+    "nome": "Rifle de íon",
+    "categoria": "Rifle blaster",
+    "comercio": "Loja de armas",
+    "custo": 10,
+    "preco": 800,
+    "notas": "Íon: só causa dano a dróides, veículos e eletrônicos; contra seres vivos não tem efeito.",
+    "ataque": {
+      "tipo": "distancia",
+      "efeito": 5,
+      "critico": 20,
+      "pericia": "Combate à Distância: Blasters"
+    },
+    "peso": 3.1,
+    "restricao": [
+      "Restrita"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 3d8 de íon"
+  },
+  {
+    "id": "rifle_lanca_lesma",
+    "nome": "Rifle lança-lesma",
+    "categoria": "Arma de projéteis",
+    "comercio": "Loja de armas",
+    "custo": 12,
+    "preco": 300,
+    "notas": "",
+    "ataque": {
+      "tipo": "distancia",
+      "efeito": 4,
+      "critico": 20,
+      "pericia": "Combate à Distância: Armas de Projéteis",
+      "multiataque": true
+    },
+    "peso": 4,
+    "restricao": [
+      "Restrita"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 2d8, tiro único ou automático"
+  },
+  {
+    "id": "bowcaster",
+    "nome": "Bowcaster",
+    "categoria": "Rifle blaster",
+    "comercio": "Loja de armas",
+    "custo": 12,
+    "preco": 1500,
+    "notas": "Besta de energia dos Wookiees; pesada para outras espécies.",
+    "ataque": {
+      "tipo": "distancia",
+      "efeito": 6,
+      "critico": 20,
+      "pericia": "Combate à Distância: Blasters"
+    },
+    "peso": 8,
+    "restricao": [
+      "Licenciada",
+      "Rara"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 3d10"
+  },
+  {
+    "id": "blaster_repetidora_leve",
+    "nome": "Blaster repetidora leve",
+    "categoria": "Arma pesada",
+    "comercio": "Mercado negro",
+    "custo": 15,
+    "preco": 1200,
+    "notas": "",
+    "ataque": {
+      "tipo": "distancia",
+      "efeito": 5,
+      "critico": 20,
+      "pericia": "Combate à Distância: Armas Pesadas",
+      "multiataque": true
+    },
+    "peso": 6,
+    "restricao": [
+      "Militar"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 3d8, automático"
+  },
+  {
+    "id": "blaster_repetidora_pesada",
+    "nome": "Blaster repetidora pesada",
+    "categoria": "Arma pesada",
+    "comercio": "Mercado negro",
+    "custo": 18,
+    "preco": 4000,
+    "notas": "",
+    "ataque": {
+      "tipo": "distancia",
+      "efeito": 6,
+      "critico": 20,
+      "pericia": "Combate à Distância: Armas Pesadas",
+      "multiataque": true
+    },
+    "peso": 12,
+    "restricao": [
+      "Militar"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 3d10, automático"
+  },
+  {
+    "id": "blaster_repetidora_e_web",
+    "nome": "Blaster repetidora E-Web",
+    "categoria": "Arma pesada",
+    "comercio": "Mercado negro",
+    "custo": 21,
+    "preco": 8000,
+    "notas": "Precisa de tripé e gerador; montar leva uma rodada.",
+    "ataque": {
+      "tipo": "distancia",
+      "efeito": 7,
+      "critico": 20,
+      "pericia": "Combate à Distância: Armas Pesadas",
+      "multiataque": true
+    },
+    "peso": 38,
+    "restricao": [
+      "Militar"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 3d12, automático"
+  },
+  {
+    "id": "canhao_blaster",
+    "nome": "Canhão blaster",
+    "categoria": "Arma pesada",
+    "comercio": "Mercado negro",
+    "custo": 14,
+    "preco": 3000,
+    "notas": "",
+    "ataque": {
+      "tipo": "distancia",
+      "efeito": 7,
+      "critico": 20,
+      "pericia": "Combate à Distância: Armas Pesadas"
+    },
+    "peso": 18,
+    "restricao": [
+      "Militar"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 3d12"
+  },
+  {
+    "id": "lanca_chamas",
+    "nome": "Lança-chamas",
+    "categoria": "Arma pesada",
+    "comercio": "Mercado negro",
+    "custo": 12,
+    "preco": 1000,
+    "notas": "Área em cone.",
+    "ataque": {
+      "tipo": "area",
+      "efeito": 4,
+      "critico": 20
+    },
+    "peso": 7,
+    "restricao": [
+      "Militar"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 3d6 de fogo"
+  },
+  {
+    "id": "lanca_granadas",
+    "nome": "Lança-granadas",
+    "categoria": "Arma pesada",
+    "comercio": "Mercado negro",
+    "custo": 15,
+    "preco": 500,
+    "notas": "",
+    "ataque": {
+      "tipo": "area",
+      "efeito": 5,
+      "critico": 20
+    },
+    "peso": 5,
+    "restricao": [
+      "Militar"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: como a granada disparada"
+  },
+  {
+    "id": "lanca_misseis",
+    "nome": "Lança-mísseis",
+    "categoria": "Arma pesada",
+    "comercio": "Mercado negro",
+    "custo": 21,
+    "preco": 1500,
+    "notas": "",
+    "ataque": {
+      "tipo": "area",
+      "efeito": 7,
+      "critico": 20
+    },
+    "peso": 10,
+    "restricao": [
+      "Militar"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 6d6"
+  },
+  {
+    "id": "arco",
+    "nome": "Arco",
+    "categoria": "Arma primitiva",
+    "comercio": "Loja de armas",
+    "custo": 4,
+    "preco": 300,
+    "notas": "",
+    "ataque": {
+      "tipo": "distancia",
+      "efeito": 2,
+      "critico": 20,
+      "pericia": "Combate à Distância: Arcos"
+    },
+    "peso": 1.4,
+    "restricao": null,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 1d6"
+  },
+  {
+    "id": "funda",
+    "nome": "Funda",
+    "categoria": "Arma primitiva",
+    "comercio": "Loja de armas",
+    "custo": 2,
+    "preco": 35,
+    "notas": "",
+    "ataque": {
+      "tipo": "distancia",
+      "efeito": 1,
+      "critico": 20,
+      "pericia": "Combate à Distância: Arcos"
+    },
+    "peso": 0.3,
+    "restricao": null,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 1d4"
+  },
+  {
+    "id": "granada_de_fragmento",
+    "nome": "Granada de fragmento",
+    "categoria": "Granada",
+    "comercio": "Mercado negro",
+    "custo": 15,
+    "preco": 200,
+    "notas": "",
+    "ataque": {
+      "tipo": "area",
+      "efeito": 5,
+      "critico": 20
+    },
+    "peso": 0.5,
+    "restricao": [
+      "Militar"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 4d6"
+  },
+  {
+    "id": "granada_de_atordoamento",
+    "nome": "Granada de atordoamento",
+    "categoria": "Granada",
+    "comercio": "Loja de armas",
+    "custo": 15,
+    "preco": 250,
+    "notas": "Tonto, atordoado, incapacitado.",
+    "ataque": {
+      "tipo": "area",
+      "efeito": 5,
+      "critico": 20,
+      "efeito_nome": "Aflição",
+      "resistido_por": "Fortitude"
+    },
+    "peso": 0.5,
+    "restricao": [
+      "Restrita"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 4d6 de atordoamento"
+  },
+  {
+    "id": "granada_de_ion",
+    "nome": "Granada de íon",
+    "categoria": "Granada",
+    "comercio": "Loja de armas",
+    "custo": 15,
+    "preco": 250,
+    "notas": "Íon: só causa dano a dróides, veículos e eletrônicos; contra seres vivos não tem efeito.",
+    "ataque": {
+      "tipo": "area",
+      "efeito": 5,
+      "critico": 20
+    },
+    "peso": 0.5,
+    "restricao": [
+      "Restrita"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 4d6 de íon"
+  },
+  {
+    "id": "detonador_termal",
+    "nome": "Detonador termal",
+    "categoria": "Granada",
+    "comercio": "Mercado negro",
+    "custo": 27,
+    "preco": 2000,
+    "notas": "",
+    "ataque": {
+      "tipo": "area",
+      "efeito": 9,
+      "critico": 20
+    },
+    "peso": 1,
+    "restricao": [
+      "Ilegal"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 8d6"
+  },
+  {
+    "id": "detonita",
+    "nome": "Detonita (carga)",
+    "categoria": "Explosivo",
+    "comercio": "Mercado negro",
+    "custo": 18,
+    "preco": 500,
+    "notas": "Precisa de detonador ou timer.",
+    "ataque": {
+      "tipo": "area",
+      "efeito": 6,
+      "critico": 20
+    },
+    "peso": 0.1,
+    "restricao": [
+      "Restrita"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 5d6"
+  },
+  {
+    "id": "carga_explosiva",
+    "nome": "Carga explosiva",
+    "categoria": "Explosivo",
+    "comercio": "Mercado negro",
+    "custo": 30,
+    "preco": 1500,
+    "notas": "Precisa de detonador ou timer.",
+    "ataque": {
+      "tipo": "area",
+      "efeito": 10,
+      "critico": 20
+    },
+    "peso": 0.5,
+    "restricao": [
+      "Restrita"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: 10d6"
+  },
+  {
+    "id": "capacete_e_traje_blast",
+    "nome": "Capacete e traje blast",
+    "categoria": "Armadura",
+    "comercio": "Loja de armas",
+    "custo": 1,
+    "preco": 500,
+    "descricao": "Proteção 1. Colete acolchoado e capacete simples.",
+    "peso": 3,
+    "restricao": null,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: armadura leve, +2 em Reflexo no Saga → Proteção 1",
+    "protecao": 1
+  },
+  {
+    "id": "macacao_de_combate",
+    "nome": "Macacão de combate",
+    "categoria": "Armadura",
+    "comercio": "Loja de armas",
+    "custo": 2,
+    "preco": 1500,
+    "descricao": "Proteção 2. Roupa reforçada de mercenário.",
+    "peso": 8,
+    "restricao": [
+      "Licenciada"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: armadura leve, +4 em Reflexo no Saga → Proteção 2",
+    "protecao": 2
+  },
+  {
+    "id": "traje_de_voo_acolchoado",
+    "nome": "Traje de voo acolchoado",
+    "categoria": "Armadura",
+    "comercio": "Loja de armas",
+    "custo": 2,
+    "preco": 2000,
+    "descricao": "Proteção 2. Traje de piloto com capacete e suporte de vida por algumas horas.",
+    "peso": 5,
+    "restricao": null,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: armadura leve, +3 em Reflexo no Saga → Proteção 2",
+    "protecao": 2
+  },
+  {
+    "id": "traje_de_voo_blindado",
+    "nome": "Traje de voo blindado",
+    "categoria": "Armadura",
+    "comercio": "Loja de armas",
+    "custo": 3,
+    "preco": 4000,
+    "descricao": "Proteção 3. Traje de piloto blindado, com suporte de vida.",
+    "peso": 8,
+    "restricao": [
+      "Licenciada"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: armadura leve, +5 em Reflexo no Saga → Proteção 3",
+    "protecao": 3
+  },
+  {
+    "id": "armadura_de_stormtrooper",
+    "nome": "Armadura de stormtrooper",
+    "categoria": "Armadura",
+    "comercio": "Mercado negro",
+    "custo": 3,
+    "preco": 8000,
+    "descricao": "Proteção 3. Placas brancas com capacete de visão, filtros e comunicador.",
+    "peso": 12,
+    "restricao": [
+      "Militar",
+      "Rara"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: armadura leve, +6 em Reflexo no Saga → Proteção 3",
+    "protecao": 3
+  },
+  {
+    "id": "armadura_cerimonial",
+    "nome": "Armadura cerimonial",
+    "categoria": "Armadura",
+    "comercio": "Loja de armas",
+    "custo": 4,
+    "preco": 5000,
+    "descricao": "Proteção 4. Armadura de guarda de honra.",
+    "peso": 15,
+    "restricao": [
+      "Restrita"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: armadura média, +7 em Reflexo no Saga → Proteção 4",
+    "protecao": 4
+  },
+  {
+    "id": "armadura_de_batalha",
+    "nome": "Armadura de batalha",
+    "categoria": "Armadura",
+    "comercio": "Mercado negro",
+    "custo": 4,
+    "preco": 7000,
+    "descricao": "Proteção 4. Armadura militar completa (como a dos mandalorianos).",
+    "peso": 18,
+    "restricao": [
+      "Militar"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: armadura média, +8 em Reflexo no Saga → Proteção 4",
+    "protecao": 4
+  },
+  {
+    "id": "traje_de_forca_corelliano",
+    "nome": "Traje de força corelliano",
+    "categoria": "Armadura",
+    "comercio": "Loja de armas",
+    "custo": 4,
+    "preco": 10000,
+    "descricao": "Proteção 4. Armadura motorizada de segurança corporativa.",
+    "peso": 15,
+    "restricao": [
+      "Restrita"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: armadura média, +7 em Reflexo no Saga → Proteção 4",
+    "protecao": 4
+  },
+  {
+    "id": "traje_espacial_encouracado",
+    "nome": "Traje espacial encouraçado",
+    "categoria": "Armadura",
+    "comercio": "Loja de armas",
+    "custo": 5,
+    "preco": 12000,
+    "descricao": "Proteção 5. Traje blindado para o vácuo.",
+    "peso": 25,
+    "restricao": [
+      "Restrita"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: armadura pesada, +9 em Reflexo no Saga → Proteção 5",
+    "protecao": 5
+  },
+  {
+    "id": "armadura_de_batalha_pesada",
+    "nome": "Armadura de batalha pesada",
+    "categoria": "Armadura",
+    "comercio": "Mercado negro",
+    "custo": 5,
+    "preco": 15000,
+    "descricao": "Proteção 5. Armadura de assalto da linha de frente.",
+    "peso": 30,
+    "restricao": [
+      "Militar"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: armadura pesada, +10 em Reflexo no Saga → Proteção 5",
+    "protecao": 5
+  },
+  {
+    "id": "manto_jedi",
+    "nome": "Vestes e manto de Jedi",
+    "categoria": "Roupas",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 50,
+    "descricao": "Túnica, cinto de utilidades simples e manto com capuz.",
+    "peso": 2,
+    "restricao": null,
+    "fonte": "[Casa] (o Saga não dá preço para roupas comuns)"
+  },
+  {
+    "id": "traje_formal",
+    "nome": "Traje formal",
+    "categoria": "Roupas",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 300,
+    "descricao": "Roupa de corte, de senado ou de gala.",
+    "peso": 2,
+    "restricao": null,
+    "fonte": "[Casa] (o Saga não dá preço para roupas comuns)"
+  },
+  {
+    "id": "roupas_de_viajante",
+    "nome": "Roupas de viajante",
+    "categoria": "Roupas",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 30,
+    "descricao": "Jaqueta, botas e calças resistentes.",
+    "peso": 2,
+    "restricao": null,
+    "fonte": "[Casa] (o Saga não dá preço para roupas comuns)"
+  },
+  {
+    "id": "comlink_curto",
+    "nome": "Comlink de curta distância",
+    "categoria": "Comunicação",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 25,
+    "descricao": "Transmissor pessoal de voz, com alcance de cerca de 50 km.",
+    "peso": 0.1,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "comlink_longo",
+    "nome": "Comlink de longa distância",
+    "categoria": "Comunicação",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 250,
+    "descricao": "Alcança a órbita do planeta.",
+    "peso": 1,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "codificador_de_bolso",
+    "nome": "Codificador de bolso",
+    "categoria": "Comunicação",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 400,
+    "descricao": "Embaralha as transmissões de um comlink.",
+    "peso": 0.5,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "vox_box",
+    "nome": "Vox-box",
+    "categoria": "Comunicação",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 200,
+    "descricao": "Traduz as falas de quem não consegue pronunciar Básico (como Wookiees).",
+    "peso": 0.1,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "datapad_basico",
+    "nome": "Datapad básico",
+    "categoria": "Computadores",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 100,
+    "descricao": "Agenda, caderno e leitor de cartões.",
+    "peso": 0.3,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "datapad",
+    "nome": "Datapad",
+    "categoria": "Computadores",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 1000,
+    "descricao": "Computador de mão; usa Tecnologia para acessar redes e bancos de dados.",
+    "peso": 0.5,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "computador_portatil",
+    "nome": "Computador portátil",
+    "categoria": "Computadores",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 5000,
+    "descricao": "Computador potente que cabe numa mochila; +2 em Tecnologia para invadir sistemas.",
+    "peso": 2,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "holoprojetor_pessoal",
+    "nome": "Holoprojetor pessoal",
+    "categoria": "Computadores",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 1000,
+    "descricao": "Grava e projeta mensagens em holograma.",
+    "peso": 0.5,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "chip_de_creditos",
+    "nome": "Chip de créditos",
+    "categoria": "Computadores",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 100,
+    "descricao": "Cartão com o saldo em créditos do dono.",
+    "peso": 0.1,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "cilindro_de_codigos",
+    "nome": "Cilindro de códigos",
+    "categoria": "Computadores",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 500,
+    "descricao": "Chave de acesso de militares e oficiais.",
+    "peso": 0.1,
+    "restricao": [
+      "Restrita"
+    ],
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "bastao_brilhante",
+    "nome": "Bastão brilhante",
+    "categoria": "Detecção",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 10,
+    "descricao": "Lanterna de mão.",
+    "peso": 1,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "lanterna_de_fusao",
+    "nome": "Lanterna de fusão",
+    "categoria": "Detecção",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 25,
+    "descricao": "Ilumina e esquenta um acampamento.",
+    "peso": 2,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "eletrobinoculos",
+    "nome": "Eletrobinóculos",
+    "categoria": "Detecção",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 1000,
+    "descricao": "+5 em Percepção visual à distância; mostra distância e visão noturna.",
+    "peso": 1,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "mostrador_de_sensores",
+    "nome": "Mostrador de sensores",
+    "categoria": "Detecção",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 1500,
+    "descricao": "Rastreia formas de vida e emissões de energia por perto.",
+    "peso": 9,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "hologravador",
+    "nome": "Hologravador",
+    "categoria": "Detecção",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 100,
+    "descricao": "Grava som e imagem em holograma.",
+    "peso": 0.1,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "mascara_respiratoria",
+    "nome": "Máscara respiratória",
+    "categoria": "Suporte de vida",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 200,
+    "descricao": "Filtra atmosferas tóxicas por uma hora.",
+    "peso": 2,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "respirador_aquata",
+    "nome": "Respirador aquata",
+    "categoria": "Suporte de vida",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 350,
+    "descricao": "Até 2 horas de ar debaixo d'água.",
+    "peso": 0.2,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "traje_de_voo",
+    "nome": "Traje de voo",
+    "categoria": "Suporte de vida",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 1000,
+    "descricao": "Traje de piloto com capacete e suporte de vida.",
+    "peso": 3,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "traje_espacial",
+    "nome": "Traje espacial",
+    "categoria": "Suporte de vida",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 2000,
+    "descricao": "Suporte de vida no vácuo por 10 horas.",
+    "peso": 15,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "medpac",
+    "nome": "Medpac",
+    "categoria": "Médico",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 100,
+    "descricao": "Kit de uso único para primeiros socorros; Tratamento sem a penalidade de –5.",
+    "peso": 1,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "kit_medico",
+    "nome": "Kit médico",
+    "categoria": "Médico",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 600,
+    "descricao": "Equipamento completo de médico de campo.",
+    "peso": 20,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "kit_cirurgico",
+    "nome": "Kit cirúrgico",
+    "categoria": "Médico",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 1000,
+    "descricao": "Instrumentos para cirurgia.",
+    "peso": 10,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "bacta_1_litro",
+    "nome": "Bacta (1 litro)",
+    "categoria": "Médico",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 100,
+    "descricao": "Agente curativo; um tanque de bacta recupera ferimentos graves em horas.",
+    "peso": 2,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "capa_de_todas_as_temperaturas",
+    "nome": "Capa de todas as temperaturas",
+    "categoria": "Sobrevivência",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 100,
+    "descricao": "Protege do frio e do calor extremos.",
+    "peso": 1.5,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "corda_sintetica",
+    "nome": "Corda sintética (45 m)",
+    "categoria": "Sobrevivência",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 20,
+    "descricao": "Corda resistente.",
+    "peso": 2.5,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "reservatorio_de_cabo_liquido",
+    "nome": "Reservatório de cabo líquido (15 m)",
+    "categoria": "Sobrevivência",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 10,
+    "descricao": "Dispara um cabo que endurece no ar.",
+    "peso": 0.2,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "kit_de_campo",
+    "nome": "Kit de campo",
+    "categoria": "Sobrevivência",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 1000,
+    "descricao": "Barraca, rações, cantis, lanterna e ferramentas de acampamento.",
+    "peso": 10,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "pacote_de_racoes",
+    "nome": "Pacote de rações",
+    "categoria": "Sobrevivência",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 5,
+    "descricao": "Comida compacta para um dia.",
+    "peso": 0.1,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "propulsor_a_jato",
+    "nome": "Propulsor a jato",
+    "categoria": "Sobrevivência",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 300,
+    "descricao": "Mochila de voo de curta duração: Voo 2 por algumas rodadas.",
+    "peso": 30,
+    "restricao": [
+      "Licenciada"
+    ],
+    "fonte": "Star Wars Edição Saga, cap. 8 (o preço saiu embaralhado na extração; confira no PDF)"
+  },
+  {
+    "id": "algemas",
+    "nome": "Algemas",
+    "categoria": "Ferramentas",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 50,
+    "descricao": "Algemas de duraço.",
+    "peso": 0.5,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "cinto_de_utilidades",
+    "nome": "Cinto de utilidades",
+    "categoria": "Ferramentas",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 500,
+    "descricao": "Rações, medpac, bastão brilhante, comlink e ferramentas pequenas.",
+    "peso": 4,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "kit_de_ferramentas",
+    "nome": "Kit de ferramentas",
+    "categoria": "Ferramentas",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 250,
+    "descricao": "Para consertar e reprogramar dróides e máquinas sem a penalidade de –5 em Tecnologia.",
+    "peso": 1,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "kit_de_seguranca",
+    "nome": "Kit de segurança",
+    "categoria": "Ferramentas",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 750,
+    "descricao": "Ferramentas para abrir trancas eletrônicas sem a penalidade de –5.",
+    "peso": 1,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "coldre_quadril",
+    "nome": "Coldre de quadril",
+    "categoria": "Acessórios de armas",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 25,
+    "descricao": "Para pistolas.",
+    "peso": 0.5,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "coldre_escondido",
+    "nome": "Coldre escondido",
+    "categoria": "Acessórios de armas",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 50,
+    "descricao": "Esconde uma pistola pequena sob a roupa.",
+    "peso": 0.2,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "mira_telescopica",
+    "nome": "Mira telescópica",
+    "categoria": "Acessórios de armas",
+    "comercio": "Mercado",
+    "custo": 1,
+    "preco": 100,
+    "descricao": "Reduz a penalidade de distância de um rifle.",
+    "peso": 0.2,
+    "restricao": null,
+    "fonte": "Star Wars Edição Saga, cap. 8 (preço); M&M: equipamento geral é Característica 1 (1 ponto)"
+  },
+  {
+    "id": "moto_speeder_74z",
+    "nome": "Moto speeder 74-Z Aratech",
+    "categoria": "Veículo",
+    "comercio": "Concessionária",
+    "custo": 14,
+    "preco": 6750,
+    "descricao": "Tamanho Grande, Força 1, Velocidade 7 (cerca de 500 km/h), Defesa 10, Resistência 8; canhão laser leve. [Casa]",
+    "peso": null,
+    "restricao": null,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: preço e velocidade do Saga (cap. 10); ficha de veículo no molde do livro básico",
+    "velocidade": 7
+  },
+  {
+    "id": "landspeeder_x34",
+    "nome": "Landspeeder X-34 SoroSuub",
+    "categoria": "Veículo",
+    "comercio": "Concessionária",
+    "custo": 13,
+    "preco": 10550,
+    "descricao": "Tamanho Grande, Força 3, Velocidade 6 (cerca de 330 km/h), Defesa 8, Resistência 9; piloto e um passageiro. [Casa]",
+    "peso": null,
+    "restricao": null,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: preço e velocidade do Saga (cap. 10); ficha de veículo no molde do livro básico",
+    "velocidade": 6
+  }
+]

@@ -1,0 +1,625 @@
+{
+  "fonte": "Star Wars Edição Saga, páginas 110 a 116 do PDF (capítulo 7: Traços Heróicos)",
+  "duvidas": [
+    "Páginas: 'pagina' = PDF onde o item começa, margem de 1 (o texto por arquivo não casa exatamente com a numeração impressa). O capítulo 7 vai de 110 a 116 do PDF (109 é abertura).",
+    "Tabela 7-1 (Idade por Espécie): o OCR separou as colunas; as colunas Adulto/Meia idade/Velho/Venerável foram reassociadas às espécies pela ordem (17 espécies, 17 valores por coluna). Humano (16-40/41-59/60-79/80+) e Ithoriano (18-300/301-350/351-399/400+) conferem com o esperado; o resto depende do alinhamento por ordem. Conferir contra a imagem se importante.",
+    "Tabela 7-2: Adulto = 'Sem modificador'; os efeitos são cumulativos entre categorias (texto); 'ajustes' guarda o valor impresso por categoria. Nas linhas Velho/Venerável o livro escreve '-2 em Vig, Des, Con' etc.",
+    "Destino Redenção: bônus/penalidade/cumprido estavam em uma só linha no OCR e foram separados; 'Pontuação do lado sombrio' aparece em minúscula no livro.",
+    "Aparência, personalidade, histórico, objetivos e introdução foram resumidos (texto de conselho, sem regra); os exemplos de personagens (Deel, Vor'en, Sia-Lan) foram omitidos."
+  ],
+  "regras_gerais": {
+    "pagina": 110,
+    "texto": "Este capítulo cobre uma miscelânea de assuntos que se aplicam ao seu personagem: detalhes (nome, idade, aparência, altura e peso, personalidade, histórico, objetivos) e as regras opcionais de Destino e Pontos de Destino.",
+    "secoes": [
+      "detalhes",
+      "destino"
+    ]
+  },
+  "detalhes": {
+    "pagina": 110,
+    "introducao": {
+      "pagina": 110,
+      "nota": "Texto de apresentação resumido.",
+      "texto": "O capítulo cobre uma miscelânea de assuntos (nome, idade, aparência, personalidade, histórico, objetivos e destino) que ajudam a estabelecer a identidade do personagem no universo de Star Wars. É normal deixar alguns detalhes incompletos no primeiro jogo e desenvolvê-los ao longo das aventuras."
+    },
+    "nome": {
+      "pagina": 110,
+      "texto": "Invente ou escolha um nome que se encaixe na raça e na espécie do seu personagem. O Capítulo 2: Espécies contem alguns exemplos de nomes alienígenas. Um nome pode dizer muito sobre um personagem e ajudar a estabelecer uma imagem em sua mente e nas mentes dos outros jogadores. Não precisa ser descritivo, mas você vai querer que ele se encaixe no tipo de personagem que você vai interpretar."
+    },
+    "idade": {
+      "pagina": 110,
+      "texto": "A idade do seu personagem é quase totalmente sua escolha (sujeita a aprovação do mestre). Um personagem alcança o 1º nível de uma classe heróica no ponto onde ele sai se uma vida comum para dentro do drama de uma história, ou por escolha ou por circunstâncias além do controle do personagem. Poderia ser um adulto jovem para um aprendiz de Padawan, como um adulto de 20 anos (como no caso de Luke Skywalker em Uma Nova Esperança), ou como um personagem mais velho, dependendo do conceito do seu personagem.",
+      "tabela_7_1_idade_por_especie": [
+        {
+          "especie": "Humano",
+          "crianca": "1-11 anos",
+          "adulto_jovem": "12-15 anos",
+          "adulto": "16-40 anos",
+          "meia_idade": "41-59 anos",
+          "velho": "60-79 anos",
+          "veneravel": "80+ anos"
+        },
+        {
+          "especie": "Bothan",
+          "crianca": "1-11 anos",
+          "adulto_jovem": "12-16 anos",
+          "adulto": "17-45 anos",
+          "meia_idade": "46-65 anos",
+          "velho": "66-84 anos",
+          "veneravel": "85+ anos"
+        },
+        {
+          "especie": "Cereano",
+          "crianca": "1-10 anos",
+          "adulto_jovem": "11-15 anos",
+          "adulto": "16-35 anos",
+          "meia_idade": "36-53 anos",
+          "velho": "54-64 anos",
+          "veneravel": "65+ anos"
+        },
+        {
+          "especie": "Duros",
+          "crianca": "1-9 anos",
+          "adulto_jovem": "10-14 anos",
+          "adulto": "15-35 anos",
+          "meia_idade": "36-49 anos",
+          "velho": "50-69 anos",
+          "veneravel": "70+ anos"
+        },
+        {
+          "especie": "Ewok",
+          "crianca": "1-9 anos",
+          "adulto_jovem": "10-13 anos",
+          "adulto": "14-29 anos",
+          "meia_idade": "30-44 anos",
+          "velho": "45-59 anos",
+          "veneravel": "60+ anos"
+        },
+        {
+          "especie": "Gamorreano",
+          "crianca": "1-6 anos",
+          "adulto_jovem": "7-12 anos",
+          "adulto": "13-29 anos",
+          "meia_idade": "30-39 anos",
+          "velho": "40-44 anos",
+          "veneravel": "45+ anos"
+        },
+        {
+          "especie": "Gungan",
+          "crianca": "1-12 anos",
+          "adulto_jovem": "13-15 anos",
+          "adulto": "16-35 anos",
+          "meia_idade": "36-54 anos",
+          "velho": "55-64 anos",
+          "veneravel": "65+ anos"
+        },
+        {
+          "especie": "Ithoriano",
+          "crianca": "1-13 anos",
+          "adulto_jovem": "14-17 anos",
+          "adulto": "18-44 anos",
+          "meia_idade": "45-69 anos",
+          "velho": "70-84 anos",
+          "veneravel": "85+ anos"
+        },
+        {
+          "especie": "Kel Dor",
+          "crianca": "1-11 anos",
+          "adulto_jovem": "12-15 anos",
+          "adulto": "16-44 anos",
+          "meia_idade": "45-59 anos",
+          "velho": "60-69 anos",
+          "veneravel": "70+ anos"
+        },
+        {
+          "especie": "Mon Calamariano",
+          "crianca": "1-11 anos",
+          "adulto_jovem": "12-16 anos",
+          "adulto": "17-40 anos",
+          "meia_idade": "41-57 anos",
+          "velho": "58-79 anos",
+          "veneravel": "80+ anos"
+        },
+        {
+          "especie": "Quarren",
+          "crianca": "1-11 anos",
+          "adulto_jovem": "12-16 anos",
+          "adulto": "17-40 anos",
+          "meia_idade": "41-57 anos",
+          "velho": "58-79 anos",
+          "veneravel": "80+ anos"
+        },
+        {
+          "especie": "Rodiano",
+          "crianca": "1-12 anos",
+          "adulto_jovem": "13-15 anos",
+          "adulto": "16-35 anos",
+          "meia_idade": "36-49 anos",
+          "velho": "50-59 anos",
+          "veneravel": "60+ anos"
+        },
+        {
+          "especie": "Sullustano",
+          "crianca": "1-9 anos",
+          "adulto_jovem": "10-14 anos",
+          "adulto": "15-39 anos",
+          "meia_idade": "40-55 anos",
+          "velho": "56-69 anos",
+          "veneravel": "70+ anos"
+        },
+        {
+          "especie": "Trandoshano",
+          "crianca": "1-11 anos",
+          "adulto_jovem": "12-14 anos",
+          "adulto": "15-34 anos",
+          "meia_idade": "35-49 anos",
+          "velho": "50-59 anos",
+          "veneravel": "60+ anos"
+        },
+        {
+          "especie": "Twi'lek",
+          "crianca": "1-12 anos",
+          "adulto_jovem": "13-15 anos",
+          "adulto": "16-44 anos",
+          "meia_idade": "45-59 anos",
+          "velho": "60-79 anos",
+          "veneravel": "80+ anos"
+        },
+        {
+          "especie": "Wookiee",
+          "crianca": "1-12 anos",
+          "adulto_jovem": "13-17 anos",
+          "adulto": "18-300 anos",
+          "meia_idade": "301-350 anos",
+          "velho": "351-399 anos",
+          "veneravel": "400+ anos"
+        },
+        {
+          "especie": "Zabrak",
+          "crianca": "1-8 anos",
+          "adulto_jovem": "9-14 anos",
+          "adulto": "15-44 anos",
+          "meia_idade": "45-55 anos",
+          "velho": "56-69 anos",
+          "veneravel": "70+ anos"
+        }
+      ],
+      "texto_envelhecimento": "A Tabela 7-1: Idade por Espécie te mostra a expectativa de idade para muitas espécies apresentadas no Capítulo 2: Espécies. Conforme seu herói envelhece, seus valores de habilidades físicas (Vigor, Destreza, e Constituição) diminuem e seus valores de habilidades mentais (Inteligência, Sabedoria, e Carisma) aumentam, conforme mostrado na Tabela 7-2: Efeitos de Envelhecimento. Os efeitos de cada passo do envelhecimento são cumulativos. Entretanto, nenhum dos valores de habilidade de um personagem pode ser reduzido abaixo de 1 dessa maneira. Primeiro, gere seus valores de habilidade conforme definido no Capítulo 1. Então uma vez que a sua habilidade inicial é determinada, aplique os modificadores mostrados na Tabela 7-2: Efeitos do Envelhecimento. Note que os métodos descritos para determinar os valores de habilidade demonstram os valores de um personagem adulto. Por exemplo, quando um personagem alcança a meia idade, seu Vigor, Destreza e Constituição caem 1 ponto cada, enquanto sua Inteligência, Sabedoria e Carisma aumentam 1 ponto cada. Quando ele se torna velho, todos os seus valores de habilidade caem 2 pontos adicionais, enquanto seus valores de habilidade mentais aumentam em 1 novamente. Até aí ele já perdeu um total de 3 pontos dos seus valores de Vigor, Constituição, e Destreza e recebeu um total de 2 pontos em seus valores de Sabedoria, Inteligência, e Carisma devido ao envelhecimento. Por outro lado, uma criança começaria com uma penalidade total de -4 no Vigor e na Constituição e uma penalidade de -2 em todas as outras habilidades (os ajustes são cumulativos para as categorias criança e adulto). Conforme ele avança para a idade próxima a maturidade, estas penalidades seriam reduzidas para -1 para cada valor de habilidade. Ele, portanto \"receberia\" 3 pontos em seu Vigor e Constituição e um ponto em cada um dos seus outros valores de habilidade. Quando mais tarde ele se tornar um adulto, ele receberia 1 ponto em cada um dos seus valores de habilidade.",
+      "tabela_7_2_efeitos_de_envelhecimento": [
+        {
+          "categoria": "Criança",
+          "modificadores": "-3 em Vig e Con; -1 em Des, Int, Sab, e Car",
+          "ajustes": {
+            "Vig": -3,
+            "Con": -3,
+            "Des": -1,
+            "Int": -1,
+            "Sab": -1,
+            "Car": -1
+          }
+        },
+        {
+          "categoria": "Adulto jovem",
+          "modificadores": "-1 em Vig, Des, Con, Int, Sab, e Car",
+          "ajustes": {
+            "Vig": -1,
+            "Des": -1,
+            "Con": -1,
+            "Int": -1,
+            "Sab": -1,
+            "Car": -1
+          }
+        },
+        {
+          "categoria": "Adulto",
+          "modificadores": "Sem modificador",
+          "ajustes": {}
+        },
+        {
+          "categoria": "Meia idade",
+          "modificadores": "-1 em Vig, Des, Con, +1 em Int, Sab, e Car",
+          "ajustes": {
+            "Vig": -1,
+            "Des": -1,
+            "Con": -1,
+            "Int": 1,
+            "Sab": 1,
+            "Car": 1
+          }
+        },
+        {
+          "categoria": "Velho",
+          "modificadores": "-2 em Vig, Des, Con, +1 em Int, Sab, e Car",
+          "ajustes": {
+            "Vig": -2,
+            "Des": -2,
+            "Con": -2,
+            "Int": 1,
+            "Sab": 1,
+            "Car": 1
+          }
+        },
+        {
+          "categoria": "Venerável",
+          "modificadores": "-3 em Vig, Des, Con, +1 em Int, Sab, e Car",
+          "ajustes": {
+            "Vig": -3,
+            "Des": -3,
+            "Con": -3,
+            "Int": 1,
+            "Sab": 1,
+            "Car": 1
+          }
+        }
+      ],
+      "nota_tabela_7_2": "Os efeitos de cada passo são cumulativos (ver texto); a chave 'ajustes' mostra o modificador impresso para a categoria, não o acumulado.",
+      "jedi_e_longevidade": "Os Jedi vivem mais tempo que um membro comum de sua espécie. Enquanto um Humano vive bem até seus 80 anos, um Jedi Humano poderia viver bem até seus 100. O limite máximo para um personagem poderoso na Força pode ser o dobro ou até mais que o de um membro típico de sua espécie."
+    },
+    "aparencia": {
+      "pagina": 112,
+      "texto": "Decida como o seu personagem vai se parecer usando as descrições das varias espécies no Capítulo 2: Espécies como um ponto de partida. Personagens com altos valores de Carisma tendem a ser mais bonitos que aqueles com baixos valores de Carisma, embora um personagem com um alto Carisma possa ter uma aparência estranha, dando a ele ou ela um tipo de beleza exótica. Você pode usar a aparência do seu herói para dizer alguma coisa sobre sua personalidade e histórico (o livro dá exemplos com Deel Surool, Vor'en Kurn e Sia-Lan Wezz)."
+    },
+    "altura_e_peso": {
+      "pagina": 112,
+      "texto": "A Tabela 7-3: Altura e Peso apresenta as alturas e os pesos médios para as diferentes espécies apresentadas no Capítulo 2: Espécies. Seu personagem pode ser de tamanho e peso médio, ou você pode fazer seu personagem mais leve, mais pesado, mais baixo, ou mais alto. Pense sobre o que as habilidades do seu personagem pode dizer sobre sua altura e peso. Se ele é fraco, mas é ágil, ele pode ser magro. Se ele é forte e resistente, ele pode ser alto ou apenas pesado.",
+      "tabela_7_3_altura_e_peso_medio": [
+        {
+          "especie": "Humano",
+          "altura_media_m": 1.8,
+          "altura_media": "1,80 m",
+          "peso_medio_kg": 75,
+          "peso_medio": "75 kg"
+        },
+        {
+          "especie": "Humana",
+          "altura_media_m": 1.6,
+          "altura_media": "1,60 m",
+          "peso_medio_kg": 55,
+          "peso_medio": "55 kg"
+        },
+        {
+          "especie": "Bothan",
+          "altura_media_m": 1.6,
+          "altura_media": "1,60 m",
+          "peso_medio_kg": 55,
+          "peso_medio": "55 kg"
+        },
+        {
+          "especie": "Cereano",
+          "altura_media_m": 2.0,
+          "altura_media": "2,00 m",
+          "peso_medio_kg": 78,
+          "peso_medio": "78 kg"
+        },
+        {
+          "especie": "Cereana",
+          "altura_media_m": 1.8,
+          "altura_media": "1,80 m",
+          "peso_medio_kg": 58,
+          "peso_medio": "58 kg"
+        },
+        {
+          "especie": "Duros",
+          "altura_media_m": 1.8,
+          "altura_media": "1,80 m",
+          "peso_medio_kg": 70,
+          "peso_medio": "70 kg"
+        },
+        {
+          "especie": "Ewok",
+          "altura_media_m": 1.0,
+          "altura_media": "1,00 m",
+          "peso_medio_kg": 30,
+          "peso_medio": "30 kg"
+        },
+        {
+          "especie": "Gamorreano",
+          "altura_media_m": 1.8,
+          "altura_media": "1,80 m",
+          "peso_medio_kg": 140,
+          "peso_medio": "140 kg"
+        },
+        {
+          "especie": "Gungan",
+          "altura_media_m": 1.8,
+          "altura_media": "1,80 m",
+          "peso_medio_kg": 70,
+          "peso_medio": "70 kg"
+        },
+        {
+          "especie": "Ithoriano",
+          "altura_media_m": 2.0,
+          "altura_media": "2,00 m",
+          "peso_medio_kg": 90,
+          "peso_medio": "90 kg"
+        },
+        {
+          "especie": "Kel Dor",
+          "altura_media_m": 1.8,
+          "altura_media": "1,80 m",
+          "peso_medio_kg": 70,
+          "peso_medio": "70 kg"
+        },
+        {
+          "especie": "Mon Calamariano",
+          "altura_media_m": 1.8,
+          "altura_media": "1,80 m",
+          "peso_medio_kg": 72,
+          "peso_medio": "72 kg"
+        },
+        {
+          "especie": "Quarren",
+          "altura_media_m": 1.8,
+          "altura_media": "1,80 m",
+          "peso_medio_kg": 72,
+          "peso_medio": "72 kg"
+        },
+        {
+          "especie": "Rodiano",
+          "altura_media_m": 1.6,
+          "altura_media": "1,60 m",
+          "peso_medio_kg": 60,
+          "peso_medio": "60 kg"
+        },
+        {
+          "especie": "Sullustano",
+          "altura_media_m": 1.5,
+          "altura_media": "1,50 m",
+          "peso_medio_kg": 55,
+          "peso_medio": "55 kg"
+        },
+        {
+          "especie": "Trandoshano",
+          "altura_media_m": 2.0,
+          "altura_media": "2,00 m",
+          "peso_medio_kg": 80,
+          "peso_medio": "80 kg"
+        },
+        {
+          "especie": "Twi'lek, macho",
+          "altura_media_m": 1.8,
+          "altura_media": "1,80 m",
+          "peso_medio_kg": 55,
+          "peso_medio": "55 kg"
+        },
+        {
+          "especie": "Twi'lek, fêmea",
+          "altura_media_m": 1.6,
+          "altura_media": "1,60 m",
+          "peso_medio_kg": 55,
+          "peso_medio": "55 kg"
+        },
+        {
+          "especie": "Wookiee, macho",
+          "altura_media_m": 2.2,
+          "altura_media": "2,20 m",
+          "peso_medio_kg": 125,
+          "peso_medio": "125 kg"
+        },
+        {
+          "especie": "Wookiee, fêmea",
+          "altura_media_m": 2.0,
+          "altura_media": "2,00 m",
+          "peso_medio_kg": 100,
+          "peso_medio": "100 kg"
+        },
+        {
+          "especie": "Zabrak",
+          "altura_media_m": 1.8,
+          "altura_media": "1,80 m",
+          "peso_medio_kg": 75,
+          "peso_medio": "75 kg"
+        }
+      ]
+    },
+    "personalidade": {
+      "pagina": 112,
+      "texto": "Decida como seu personagem age, como se parece, o que ele quer da vida, o que o assusta, e o que o deixa nervoso. A espécie do seu personagem é um bom lugar pra começar quando você pensar sobre personalidade. Mas é um lugar ruim para terminar. Faça do seu Wookiee (ou o que quer que seja) diferente qualquer outro Wookiee. A personalidade é um sumário de como o seu personagem age normalmente. De ao seu personagem boas e más características. Seu personagem faz qualquer coisa pelo preço certo, ou existe alguma linha que ele não vai cruzar? Um macete para construir uma personalidade interessante é incluir algum tipo de conflito em sua natureza. A personalidade do seu personagem pode mudar com o decorrer do tempo."
+    },
+    "historico": {
+      "pagina": 113,
+      "texto": "Decida como foi a vida do seu personagem até agora. Perguntas sugeridas: como ele decidiu se tornar um herói e adquiriu sua classe; onde conseguiu seu equipamento inicial e se algum item tem significado especial; a pior e a melhor coisa que já lhe aconteceu; contato com a família; viagens pela galáxia e seu planeta; o que acha da República, da Rebelião ou do Império; se já conhecia outros personagens e qual sua conexão com o time. Somente seu GM precisa saber todos os detalhes do seu histórico."
+    },
+    "objetivos": {
+      "pagina": 113,
+      "texto": "Seu personagem pode ter um número de objetivos que ele ou ela espera completar. Existem coisas que motivam seu personagem. Objetivos podem ser imediatos ou à longo prazo. Eles também podem mudar durante o jogo, e novos objetivos podem ser adicionados todo o tempo."
+    }
+  },
+  "destino": {
+    "pagina": 112,
+    "texto_introdutorio": "O destino tem um grande papel no universo de Star Wars. A mecânica de destino ajuda os jogadores e GMs reconhece que todos os heróis – e até mesmo vilões mais importantes – possuem papéis significantes para interpretar o destino da galáxia. O destino recompensa jogadores por boa interpretação e concede aos GMs ganchos de novas tramas para usar quando desenhar aventuras. As regras apresentadas abaixo são opcionais. Um Gamemaster pode decidir usar os Pontos de Destino ou não; entretanto, a decisão de usá-las deveria se feita antes da campanha começar, para que então o personagem possa decidir se vai ou não incluir um destino para o seu personagem desde o início. Embora conceitualmente qualquer personagem – heróico ou não heróico – tem um destino para cumprir, somente personagens heróicos recebem Pontos de Destino e recebem benefícios de jogo para perseguir seus destinos. Personagens não heróicos não recebem Pontos de Destino; seus destinos, quaisquer que eles sejam, existem puramente em um nível de história.",
+    "opcional": true,
+    "escolhendo_um_destino": {
+      "pagina": 113,
+      "texto": "Os jogadores não precisam escolher destinos para os seus heróis desde o início da campanha – ou nem precisam, para esta questão. Nem todo herói tem um destino que deve ser cumprido antes do fim da campanha. Escolher um destino pode tratado em uma de duas maneiras; ou o jogador pode selecionar um destino apropriado para o herói (baseado no que está acontecendo com a campanha), ou o Gamemaster pode selecionar um destino secreto para o herói. Se o jogador escolher um destino para o seu personagem, o GM deveria desafiar o jogador a preencher seu destino apresentando situações conflitantes onde a decisão final mais inteligente e mais benéfica poderia escolher entre fazer o que é melhor para seus companheiros heróicos e escolher dar um passo em direção ao seu destino. Se o GM escolher secretamente o destino do herói, ele deve apresentar desafios que permitem que o personagem se mova mais para perto de atingir seu destino, comunicando os benefícios enquanto o personagem estiver se movendo na direção certa e impondo penalidades quando o personagem faz alguma coisa que o leva para longe do caminho destinado. Um personagem com um destino recebe benefícios a curto prazo toda vez que ele fizer um progresso significante em direção a completá-lo, enquanto um personagem que persegue objetivos que o movem para longe do seu destino sofre efeitos negativos a curto prazo. Conversamente, um personagem sem um destino não tem nada a ganhar e nada a perder."
+    },
+    "pontos_de_destino": {
+      "pagina": 113,
+      "texto": "Pontos de Destino são recursos que um jogador pode usar para ajudar a completar qualquer destino posto diante do seu personagem. Um personagem de 1º nível começa o jogo com 1 Ponto de Destino e recebe outro Ponto de Destino em cada nível. Um Ponto de Destino permite que um herói realize uma tarefa quase impossível ou sobreviver a rodas as complicações. Somente um personagem com um destino pode receber ou gastar Pontos de Destino.",
+      "pontos_no_1o_nivel": 1,
+      "pontos_por_nivel": 1,
+      "gastando": {
+        "pagina": 114,
+        "texto": "Não é necessário realizar uma ação para gastar um Ponto de Destino e garantir um dos seguintes benefícios:",
+        "beneficios": [
+          "Acerta um acerto crítico automaticamente (sem rolagem de ataque necessária).",
+          "Faz com que um ataque feito contra você falhe automaticamente (mesmo depois do ataque ter sido resolvido.",
+          "Agir fora do turno (desse modo mudando sua posição na ordem de iniciativa).",
+          "Sofrer dano que de outra maneira iria ferir outro personagem dentro da extensão do seu ataque.",
+          "Aumentar o efeito de alguns poderes da Força (como notado em suas descrições).",
+          "Usar algumas aplicações de Segredos da Força (como notado em suas descrições).",
+          "Recebe imediatamente 3 Pontos de Força (ver Pontos de Força, página 92)."
+        ]
+      },
+      "acumulo": "Um personagem pode acumular os Pontos de Destino conforme ele atinge novos níveis. Desse modo, um personagem de 5º nível pode ter até 5 Pontos de Destino se ele não tiver gasto nenhum deles.",
+      "ao_cumprir_o_destino": "Quando um personagem completa seu destino, ele pode escolher manter os Pontos de Destino restantes ou transferir alguns ou todos eles a personagens aliados. Um personagem que reter seus Pontos de Destino não poderá gastá-los até que ele escolha um novo destino. Um personagem que escolha passar alguns ou todos os seus Pontos de Destino não pode dar mais de 1 Ponto de Destino para um único aliado qualquer. Sob nenhuma outra circunstância um personagem pode transferir seus Pontos de Destino para outro personagem.",
+      "exemplo": "Sia-Lan completa seu destino redimindo um poderoso personagem do lado sombrio, depois disso, ela ainda tem 2 Pontos de Destino não gastos. Sia-Lan decide conceder a Vor'en e Rorworr – dois dos seus compatriotas – 1 Ponto de Destino a cada um, deixando-a com 0 Pontos de Destino."
+    },
+    "amostras_de_destino": {
+      "pagina": 114,
+      "texto": "As seguintes amostras de destino deveriam prover um ponto inicial para qualquer personagem desejando conseguir vantagens das regras de destino. Cada destino inclui uma breve descrição, com exemplos.",
+      "definicoes": {
+        "bonus_de_destino": "Quando um personagem um objetivo ou realiza uma tarefa que claramente o move em direção de cumprir seu objetivo (determinação do GM), ele recebe este benefício de curto prazo.",
+        "penalidade_de_destino": "Quando um personagem faz alguma coisa que claramente o afasta do seu destino (determinação do GM), ele sofre este efeito negativo de curto prazo.",
+        "destino_cumprido": "Quando um personagem cumpre seu destino, ele recebe estes benefícios permanentes. Algumas vezes cumprir um destino tem outros efeitos também; estes também são cumpridos aqui."
+      },
+      "destinos": [
+        {
+          "id": "corrupcao",
+          "nome": "Corrupção",
+          "pagina": 114,
+          "descricao": "Seu destino é corromper um indivíduo, organização, ou localidade. Você pode procurar levar uma pessoa para o lado sombrio ou doutrinar um grupo de pessoas no caminho do mal. Seu destino também pode se tornar corrupto você mesmo, através de outro personagem, uma organização, ou uma serie de eventos que mudam uma vida e que se revelam com o decorrer do tempo. A corrupção deveria ser um objetivo de longo prazo requerendo uma grande quantidade de tempo e de esforço. Adicionalmente, o destino de um personagem pode ser se permitir ser corrompido pelo lado sombrio; sua queda para as trevas se torna o caminho para atingir este destino.",
+          "exemplos": "Exemplos deste destino incluem a corrupção de Anakin Skywalker pelo Imperador, um usuário sombrio da Força transformando um santuário Jedi em um templo do mal, ou um oficial Imperial convencendo uma célula da Aliança a trair a Rebelião.",
+          "bonus_de_destino": "Por 24 horas, você e qualquer aliado dentro de 10 quadrados de distância recebem um bônus de destino de +1 em testes de perícia e testes de habilidade.",
+          "penalidade_de_destino": "Você sofre uma penalidade de -2 em todos os testes de perícia e testes de habilidade por 24 horas.",
+          "destino_cumprido": "Aumente dois valores de habilidade de sua escolha por +1 cada. Além disso, se a sua Pontuação do Lado Sombrio (ver página 94) for menor que seu valor de Sabedoria, sua Pontuação do Lado Sombrio aumenta até igualar seu valor de Sabedoria, significando que você passou par o lado sombrio (ver O Lado Sombrio, página 93).",
+          "mecanica": {
+            "bonus": {
+              "alcance_quadrados": 10,
+              "duracao": "24 horas",
+              "efeito": "+1 em testes de perícia e testes de habilidade",
+              "afeta_aliados": true
+            },
+            "penalidade": {
+              "duracao": "24 horas",
+              "efeito": "-2 em testes de perícia e testes de habilidade"
+            },
+            "cumprido": {
+              "aumento_de_habilidade": "+1 em duas habilidades à escolha",
+              "lado_sombrio": "Pontuação do Lado Sombrio sobe até igualar a Sabedoria (se menor)"
+            }
+          }
+        },
+        {
+          "id": "descoberta",
+          "nome": "Descoberta",
+          "pagina": 115,
+          "descricao": "Seu destino é descobrir uma pessoa, espécie, objeto, ou localidade que esteve perdida ou desconhecida pela galáxia civilizada. Poderia ser tão simples como procurar pelos restos de um herói morto há muito tempo, ou tão raro como encontrar uma fronteira da Força. O destino de um explorador poderia ser encontrar mundo que não estava nos mapas até agora e que ajude a resolver uma crise galáctica, enquanto o destino de um vigarista poderia ser fazer o mapa de uma nova rota através do Centro Profundo, permitindo que a Aliança Rebelde passe furtivamente pela rede de segurança do Império. A coisa a ser descoberta deveria ser algo que poderia somente ser encontrada como resultado de uma procura de longo prazo ou de eventos contínuos que somente ocorreriam por que o personagem há muito tempo começou a seguir o caminho que levaria a esta descoberta.",
+          "exemplos": "Exemplos deste destino incluem a descoberta de Anakin Skywalker por Qui-Gon Jinn em Tatooine ou a descoberta de Kyle Katarn do Vale dos Jedi.",
+          "bonus_de_destino": "Por 24 horas, você e qualquer aliado dentro de 10 quadrados de distância recebem um bônus de destino de +1 em todas as defesas (Reflexo, Fortitude, e Vontade).",
+          "penalidade_de_destino": "Você sofre uma penalidade de -1 em suas defesas (Reflexo, Fortitude, e Vontade) por 24 horas.",
+          "destino_cumprido": "Você recebe um bônus de destino permanente de +1 em suas defesas (Reflexo, Fortitude, e Vontade).",
+          "mecanica": {
+            "bonus": {
+              "alcance_quadrados": 10,
+              "duracao": "24 horas",
+              "efeito": "+1 em todas as defesas",
+              "afeta_aliados": true
+            },
+            "penalidade": {
+              "duracao": "24 horas",
+              "efeito": "-1 em todas as defesas"
+            },
+            "cumprido": {
+              "bonus_permanente": "+1 em todas as defesas"
+            }
+          }
+        },
+        {
+          "id": "destruicao",
+          "nome": "Destruição",
+          "pagina": 115,
+          "descricao": "Seu destino é destruir uma pessoa ou objeto, pelo bem ou pelo mal. O destino de um agente rebelde poderia ser destruir um tirânico Moff Imperial presidindo seu planeta natal, enquanto um personagem do lado sombrio pode estar destinado a destruir um poderoso local de treinamento Jedi usado para apoiar os postos da ordem dos Jedi. O alvo deste destino deveria ser algo bem difícil de realizar, ou por que ele está pesadamente protegido ou bem escondido.",
+          "exemplos": "Exemplos deste destino incluem a destruição do Imperador por Darth Vader, a destruição da Estrela da Morte II por Lando Calrissian, ou a destruição da Executor pelo piloto de A-wing Arvel Crynyd.",
+          "bonus_de_destino": "Por 24 horas, você e qualquer aliado dentro de 10 quadrados de distância recebem um bônus de destino de +2 em todas as rolagens de dano.",
+          "penalidade_de_destino": "Você sofre uma penalidade de -2 em todas as rolagens de dano por 24 horas.",
+          "destino_cumprido": "Aumente um valor de habilidade de sua escolha por +2.",
+          "mecanica": {
+            "bonus": {
+              "alcance_quadrados": 10,
+              "duracao": "24 horas",
+              "efeito": "+2 em rolagens de dano",
+              "afeta_aliados": true
+            },
+            "penalidade": {
+              "duracao": "24 horas",
+              "efeito": "-2 em rolagens de dano"
+            },
+            "cumprido": {
+              "aumento_de_habilidade": "+2 em uma habilidade à escolha"
+            }
+          }
+        },
+        {
+          "id": "educacao",
+          "nome": "Educação",
+          "pagina": 115,
+          "descricao": "Seu destino é treinar e educar outro ser ou grupo de seres de alguma maneira. Em alguns casos, isto poderia significar escolher um jovem aprendiz Padawan e moldá-lo em um eventual Mestre Jedi, ou poderia significar treinar recrutas novatos da Aliança Rebelde e moldá-los em um excelente time de operativos de Forças Especiais. Personagens com este destino não são meramente professores provendo um treinamento mundano. A educação que este destino demanda deve ser de grande importância para a galáxia, e deveria estabelecer as bases para os beneficiários da sua tutela concluírem seus próprios destinos. Somente quando o treinamento estiver completo este destino pode ser completado, e o processo deveria levar muitos meses ou anos para se completar.",
+          "exemplos": "Exemplos deste destino incluem o treinamento de Anakin Skywalker por Obi-Wan Kenobi, o treinamento de Luke Skywalker pelo Yoda, ou o treinamento do Capitão Pellaeon pelo Grande Almirante Thrawn.",
+          "bonus_de_destino": "Por 24 horas, você e qualquer aliado dentro de 10 quadrados de distância recebem um bônus de destino de +1 em testes de perícia e testes de habilidade.",
+          "penalidade_de_destino": "Você sofre uma penalidade de -2 em todos os testes de perícia e testes de habilidade por 24 horas.",
+          "destino_cumprido": "Você recebe um bônus de destino permanente de +5 em testes feitos com uma perícia de classe de sua escolha.",
+          "mecanica": {
+            "bonus": {
+              "alcance_quadrados": 10,
+              "duracao": "24 horas",
+              "efeito": "+1 em testes de perícia e testes de habilidade",
+              "afeta_aliados": true
+            },
+            "penalidade": {
+              "duracao": "24 horas",
+              "efeito": "-2 em testes de perícia e testes de habilidade"
+            },
+            "cumprido": {
+              "bonus_permanente": "+5 em testes de uma perícia de classe à escolha"
+            }
+          }
+        },
+        {
+          "id": "redencao",
+          "nome": "Redenção",
+          "pagina": 115,
+          "descricao": "Seu destino é redimir um personagem que foi corrompido ou de alguma outra forma tornado maligno. Muitos Jedi procuram trazer de volta do lado sombrio seus confrades caídos. Um agente rebelde poderia procurar trazer seu irmão, um oficial Imperial, para longe do Império maligno, redimindo-o de volta para o lado da justiça e da liberdade. O alvo deste destino deveria ser alguém que se perdeu da luz de alguma maneira, seja isso significando tornar para o lado sombrio ad Força ou simplesmente ficando ao lado do mal sobre o bem. Tirar alguém dos seus hábitos malignos é normalmente muito difícil e requer muito mais do que simples persuasão. Freqüentemente um personagem que cumpre este destino não sobrevive e algumas vezes nem o alvo redimido. Adicionalmente, você pode ser o próprio alvo deste destino, fazendo da sua própria redenção o meio de completar seu destino.",
+          "exemplos": "Exemplos deste destino incluem Luke Skywalker tirando Darth Vader do lado sombrio e a redenção de Revan de Bastila Shan na Star Forge (Forja Estelar).",
+          "bonus_de_destino": "Você recebe um Ponto de Força.",
+          "penalidade_de_destino": "Você perde um Ponto de Força. Se você não possuir Pontos de Força para perder, você sofre uma penalidade de -1 em rolagens de ataque até atingir um nível.",
+          "destino_cumprido": "A Pontuação do lado sombrio do personagem redimido é reduzida para 1, e ele perde qualquer Ponto de Força restante. Você recebe um número de Pontos de Força igual a 3 + o número de Pontos de Força que o personagem redimido perdeu.",
+          "mecanica": {
+            "bonus": {
+              "efeito": "+1 Ponto de Força"
+            },
+            "penalidade": {
+              "efeito": "-1 Ponto de Força; sem pontos, -1 em rolagens de ataque até atingir um nível"
+            },
+            "cumprido": {
+              "pontuacao_lado_sombrio_do_redimido": 1,
+              "pontos_de_forca": "3 + Pontos de Força perdidos pelo personagem redimido"
+            }
+          }
+        },
+        {
+          "id": "resgate",
+          "nome": "Resgate",
+          "pagina": 116,
+          "descricao": "Seu destino requer que você salve uma pessoa da morte ou um objeto da destruição. Freqüentemente personagens com este destino não saberão que pessoa ou objeto que eles deveriam salvar, além de quando ou como fazer. Eles simplesmente devem estar no lugar e na hora certa. Um herói deve gastar meses viajando com seus aliados antes de completar seu destino salvando uma de suas vidas. Inversamente, um agente Rebelde poderia passar anos de espionagem em seu planeta natal, somente para descobrir que se destino é salvar um magistrado Imperial local que trair o Império depois de ter sua vida salva.",
+          "exemplos": "Exemplos deste destino incluem Han Solo salvando a vida de Luke Skywalker na Batalha de Yavin e Wickett o Ewok resgatando Leia dos troopers batedores em Endor.",
+          "bonus_de_destino": "Por 24 horas, você e qualquer aliado dentro de 10 quadrados de distância recebem um bônus de destino de +1 em todas as rolagens de ataque.",
+          "penalidade_de_destino": "Você sofre uma penalidade de -2 em todas as rolagens de ataque por 24 horas.",
+          "destino_cumprido": "Aumente dois valores de habilidade de sua escolha por +1 cada.",
+          "mecanica": {
+            "bonus": {
+              "alcance_quadrados": 10,
+              "duracao": "24 horas",
+              "efeito": "+1 em rolagens de ataque",
+              "afeta_aliados": true
+            },
+            "penalidade": {
+              "duracao": "24 horas",
+              "efeito": "-2 em rolagens de ataque"
+            },
+            "cumprido": {
+              "aumento_de_habilidade": "+1 em duas habilidades à escolha"
+            }
+          }
+        }
+      ]
+    },
+    "morte_e_destino": {
+      "pagina": 116,
+      "texto": "Cumprir o destino pode resultar em grandes benefícios, mas o caminho do destino pode ser perigoso. Muitos personagens na saga de Star Wars perecem tentando completar seus destinos. Se um personagem sensitivo da Força morrer enquanto completa (ou tentando completar) seu destino, o Gamemaster pode permitir que o personagem morto manifeste-se como um espírito da Força. Se um personagem não usuário da Força perecer enquanto persegue ou atinge seu destino, o GM pode decidir que o sacrifício ou a morte prematura do personagem impõe algum benefício sobre seus aliados sobreviventes.",
+      "espirito_da_forca": "Um usuário da Força que morrer no processo de completar seu destino pode se manifestar como um espírito da Força. Para um Jedi ou outro usuário benigno da Força, isto significa se transformar em espírito azulado e transparente que aparece diante dos seus aliados. Para um personagem do lado sombrio, isto significa se tornar um espírito do lado sombrio maligno, que pode perdurar, continuando a espalhar a influência do lado sombrio. Se um personagem com o talento Sensitividade da Força morrer enquanto completa seu destino, este personagem pode se tornar um espírito da Força, mantendo sua consciência (e seus valores de Inteligência, Sabedoria e Carisma), mas se tornando completamente incorpóreo. O espírito da Força pode se manifestar a vontade e pode desaparecer facilmente. Ele também pode andar através de paredes e existir no vácuo do espaço. Adicionalmente, os espíritos da Força podem viajar a qualquer lugar da galáxia instantaneamente com um único pensamento. Entretanto, espíritos da Força não possuem substancia e não podem interagir fisicamente com criaturas ou objetos no universo. Quando um herói morre e se torna um espírito da Força, este espírito da Força se torna um personagem controlado pelo GM. Sob o controle do GM, um espírito da Força pode servir como um guia, aconselhando heróis em tempos de extrema necessidade e dividindo informações valiosas ou sabedorias que ele possuía em vida.",
+      "nobre_sacrificio": "Toda vez que um personagem se sacrificar por vontade própria por uma causa nobre, particularmente enquanto tenta completar seu destino, ele pode apoiar a resolução dos seus companheiros e aliados sobreviventes. Por exemplo, quando Arvel Crynyd jogou sua X-wing contra a ponte de comando da Executor, foi um ponto de virada na Batalha de Endor. Quando um personagem morre enquanto tenta completar seu destino de alguma maneira, todos os aliados dentro do mesmo sistema estelar recebem um bônus de destino de +1 em rolagens de ataque e um bônus de destino de +1 nas defesas (Reflexo, Fortitude e Vontade) por 24 horas.",
+      "vinganca": "Quando um aliado valoroso morre na perseguição do seu destino, ele pode ter poderosos efeitos naqueles presentes na hora de sua morte. Quando um personagem morre completando seu destino, qualquer aliado que testemunhe sua morte pode escolher ficar preenchido pelo desejo de vingar seu companheiro caído, recebendo um bônus de destino de +2 nas rolagens de ataque e nas rolagens de dano por 24 horas. Já que vingança leva ao lado sombrio, qualquer usuário da Força que escolhe receber estes bônus devem aumentar imediatamente sua Pontuação do Lado Sombrio por 1 (ver página 93)."
+    }
+  }
+}

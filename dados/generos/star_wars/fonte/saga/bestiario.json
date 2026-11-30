@@ -1,0 +1,3315 @@
+{
+  "fonte": "Star Wars Edição Saga, Capítulo 16: Aliados e Oponentes, páginas 273 a 286 do PDF (impressas 272 a 285), mais o índice (PDF 287)",
+  "duvidas": [
+    "Limites de página: o briefing pedia PDF 272-286, mas a página 272 do PDF é o fim do Capítulo 15 (General Grievous, fora do escopo); o Capítulo 16 começa no PDF 273 (página de título, sem texto extraído) e vai até 286 (Outras Espécies); o índice ocupa o PDF 287.",
+    "Contagem conferida: sumário e texto concordam: 7 bestas (acklay, dewback, nexu, rancor, reek, tauntaun, wampa; 'Exemplos de Bestas' lista as mesmas 7), 14 arquétipos de personagens (4 Império, 2 Aliança Rebelde, 3 República, 5 Marginais) e 4 outras espécies (Aqualish, Hutts, Neimoidianos, Yuuzhan Vong). O índice do livro não lista as fichas individuais de criaturas. Os arquétipos NÃO têm ficha por nível/ND: há uma única ficha por arquétipo.",
+    "A lista 'nao_heroicos' contém apenas referências (id, nome, página, ND) aos arquétipos de classe puramente não-heróica; as fichas completas ficam só em 'arquetipos' para não duplicar dados.",
+    "Chaves das fichas: 'pagina' = página do PDF do bloco de estatísticas. 'bonus_humano' em perícias e o sufixo ' [H]' em talentos/aptidões marcam o 'H' do livro (talento bônus ou perícia treinada dos Humanos).",
+    "Rancor: Defesa de Fortitude impressa 16, mas limiar 36 sugere Fort 26 (p. 277)."
+  ],
+  "regras_gerais": {
+    "introducao": {
+      "pagina": 274,
+      "texto": "O universo de Star Wars é lar de uma estonteante variedade de espécies inteligentes. Apesar do fato de que os humanos têm viajado pelas estrelas por dezenas de milhares de anos, e muitas espécies alienígenas têm feito a mesma coisa pela mesma quantidade de tempo, batedores descobrem novos mundos habitados o tempo todo.\nEste capítulo apresenta várias criaturas e personagens que o GM pode usar como aliados ou adversários em potencial para os heróis, de ferozes rancores a soldados clones. Cada aliado ou oponente vem com estatísticas prontas para o jogo para tornar o trabalho do GM um pouco mais fácil."
+    },
+    "como_ler_uma_ficha": {
+      "pagina": null,
+      "texto": null,
+      "legenda_do_proprio_livro": [
+        "Cada descrição de besta inclui estatísticas para um membro típico da espécie (p. 276).",
+        "As estatísticas dos personagens usam a espécie Humana como base (Humanos, p. 23) (p. 279).",
+        "H: talento bônus ou perícia treinada dos Humanos (nota impressa nas fichas, pp. 281-285).",
+        "*: nas bestas, o asterisco indica que o valor inclui os pontos de Ataque Poderoso (pp. 276-278).",
+        "'desprevenido' após a Defesa de Reflexo é o valor da Defesa de Reflexo quando o alvo está desprevenido."
+      ],
+      "duvidas": [
+        "O livro não traz uma seção explicando como ler um bloco de estatísticas; só as notas acima aparecem. Os campos das fichas foram normalizados nesta extração: iniciativa, defesas, pv, limiar, ataques, etc."
+      ]
+    },
+    "bestas": {
+      "pagina": 274,
+      "definicao": "Todos os animais e formas de vidas não inteligentes possuem níveis na classe besta (uma classe não-heróica). No universo de Star Wars, as bestas geralmente são designadas como ameaças (tal como os acklays, rancores e wampas) ou como montarias (tais como os dewbacks e tauntauns).",
+      "inteligencia_e_habilidades": "As bestas têm uma Inteligência de 1 ou 2. Elas rolam seus outros cinco valores de habilidades normalmente (ver Capítulo 1: Habilidades). As bestas que mostram esperteza acima da média geralmente possuem um bom valor de Sabedoria.",
+      "avanco_de_habilidade": "As bestas aumentam apenas um ponto em um valor de habilidade a cada quatro níveis (ao invés de aumentar dois valores em um ponto cada). Entretanto, elas recebem talentos normalmente conforme avançam de nível, como mostrado na Tabela 3-1: Benefícios Dependentes de Nível e de Experiência (página 37). Uma besta que recebe uma inteligência de 3 ou maior como resultado de um aumento de habilidade é qualificada à multiclasse (ver Tornando-se Multiclasse, abaixo).",
+      "restricoes": "As bestas não recebem aptidões ou talentos iniciais, não adicionam seu nível de classe besta aos seus valores de defesa, e não recebem Pontos de Força ou Pontos de Destino.",
+      "exemplos_em_star_wars": "Acklay, dewback, nexu, rancor, reek, tauntaun, wampa.",
+      "informacao_das_regras_de_jogo": {
+        "pontos_de_vida": "A cada nível, bestas recebem 1d8 pontos de vida + seu modificador de Constituição.",
+        "pontos_de_forca": "Bestas não recebem Pontos de Força."
+      },
+      "tabela_16_1_a_besta": {
+        "pagina": 275,
+        "colunas": [
+          "nivel",
+          "bonus_base_ataque"
+        ],
+        "linhas": [
+          {
+            "nivel": "1º",
+            "bonus_base_ataque": 0
+          },
+          {
+            "nivel": "2º",
+            "bonus_base_ataque": 1
+          },
+          {
+            "nivel": "3º",
+            "bonus_base_ataque": 2
+          },
+          {
+            "nivel": "4º",
+            "bonus_base_ataque": 3
+          },
+          {
+            "nivel": "5º",
+            "bonus_base_ataque": 3
+          },
+          {
+            "nivel": "6º",
+            "bonus_base_ataque": 4
+          },
+          {
+            "nivel": "7º",
+            "bonus_base_ataque": 5
+          },
+          {
+            "nivel": "8º",
+            "bonus_base_ataque": 6
+          },
+          {
+            "nivel": "9º",
+            "bonus_base_ataque": 6
+          },
+          {
+            "nivel": "10º",
+            "bonus_base_ataque": 7
+          },
+          {
+            "nivel": "11º",
+            "bonus_base_ataque": 8
+          },
+          {
+            "nivel": "12º",
+            "bonus_base_ataque": 9
+          },
+          {
+            "nivel": "13º",
+            "bonus_base_ataque": 9
+          },
+          {
+            "nivel": "14º",
+            "bonus_base_ataque": 10
+          },
+          {
+            "nivel": "15º",
+            "bonus_base_ataque": 11
+          },
+          {
+            "nivel": "16º",
+            "bonus_base_ataque": 12
+          },
+          {
+            "nivel": "17º",
+            "bonus_base_ataque": 12
+          },
+          {
+            "nivel": "18º",
+            "bonus_base_ataque": 13
+          },
+          {
+            "nivel": "19º",
+            "bonus_base_ataque": 14
+          },
+          {
+            "nivel": "20º",
+            "bonus_base_ataque": 15
+          }
+        ],
+        "pericias_de_classe": {
+          "treinado_em": "1 + modificador de Int, no mínimo 1",
+          "lista": [
+            "Acrobacia",
+            "Escalar",
+            "Furtividade",
+            "Iniciativa",
+            "Nadar",
+            "Tolerância",
+            "Percepção",
+            "Saltar",
+            "Sobrevivência"
+          ]
+        }
+      },
+      "caracteristicas_de_classe": {
+        "introducao": "As bestas recebem as seguintes características de classe no 1º nível.",
+        "armadura_natural": "Muitas bestas possuem peles grossas ou escamas que concedem um bônus de armadura natural em sua Defesa de Reflexo. A quantidade de armadura natural varia de criatura para criatura. O bônus de armadura natural de uma besta nunca é maior que seu nível de classe besta.",
+        "armas_naturais": {
+          "texto": "Uma besta tem um ou mais ataques de armas naturais (ver abaixo). Ela aplica seu bônus de Vigor nas rolagens de ataques físicos feitos com armas naturais e seu bônus de Destreza em rolagens de ataques à distâncias feitos com armas naturais. Se uma besta tem duas ou mais armas naturais, ela pode realizar ataques com todas elas sem penalidade quando usar a ação de ataque total.\nUma besta recebe um bônus em rolagens de dano feitos com suas armas naturais igual a um quarto do seu nível da classe besta, arredondado para baixo. Uma besta é proficiente nas suas próprias armas naturais, mas não com qualquer outro grupo de armas.\nOs ataques de armas naturais mais comuns para bestas estão listados aqui:",
+          "tipos": [
+            {
+              "nome": "Mordida",
+              "tipo_de_dano": "perfurante",
+              "texto": "Um ataque de mordida causa uma quantidade de dano perfurante determinado pelo tamanho da besta: Minúsculo, 1; Diminuto, 1d2; Miúdo, 1d3; Pequeno, 1d4; Médio, 1d6; Grande, 1d8; Enorme, 2d6; Imenso, 3d6; Colossal, 4d6.",
+              "dano_por_tamanho": {
+                "Minúsculo": "1",
+                "Diminuto": "1d2",
+                "Miúdo": "1d3",
+                "Pequeno": "1d4",
+                "Médio": "1d6",
+                "Grande": "1d8",
+                "Enorme": "2d6",
+                "Imenso": "3d6",
+                "Colossal": "4d6"
+              }
+            },
+            {
+              "nome": "Garra",
+              "tipo_de_dano": "cortante",
+              "texto": "Um ataque de garra causa uma quantidade de dano cortante determinada pelo tamanho da besta: Minúsculo ou Diminuto, 1; Miúdo, 1d2; Pequeno, 1d3; Médio, 1d4; Grande, 1d6; Enorme, 1d8; Imenso, 2d6; Colossal, 3d6.",
+              "dano_por_tamanho": {
+                "Minúsculo": "1",
+                "Diminuto": "1",
+                "Miúdo": "1d2",
+                "Pequeno": "1d3",
+                "Médio": "1d4",
+                "Grande": "1d6",
+                "Enorme": "1d8",
+                "Imenso": "2d6",
+                "Colossal": "3d6"
+              }
+            },
+            {
+              "nome": "Chifres",
+              "tipo_de_dano": "perfurante",
+              "texto": "A criatura empala oponentes com um chifre ou uma galhada, causando uma quantidade de dano perfurante determinada pelo tamanho da besta: Minúsculo, 1; Diminuto, 1d2; Miúdo, 1d3; Pequeno, 1d4; Médio, 1d6; Grande, 1d8; Enorme, 2d6; Imenso, 3d6; Colossal, 4d6.",
+              "dano_por_tamanho": {
+                "Minúsculo": "1",
+                "Diminuto": "1d2",
+                "Miúdo": "1d3",
+                "Pequeno": "1d4",
+                "Médio": "1d6",
+                "Grande": "1d8",
+                "Enorme": "2d6",
+                "Imenso": "3d6",
+                "Colossal": "4d6"
+              }
+            },
+            {
+              "nome": "Pancada",
+              "tipo_de_dano": "concussão",
+              "texto": "A criatura bate nos oponentes com um apêndice, causando uma quantidade dano por concussão determinada pelo tamanho da besta: Minúsculo ou Diminuto, 1; Miúdo, 1d2; Pequeno, 1d3; Médio, 1d4; Grande, 1d6; Enorme, 1d8; Imenso, 2d6; Colossal, 3d6.",
+              "dano_por_tamanho": {
+                "Minúsculo": "1",
+                "Diminuto": "1",
+                "Miúdo": "1d2",
+                "Pequeno": "1d3",
+                "Médio": "1d4",
+                "Grande": "1d6",
+                "Enorme": "1d8",
+                "Imenso": "2d6",
+                "Colossal": "3d6"
+              }
+            },
+            {
+              "nome": "Ferrão",
+              "tipo_de_dano": "perfurante",
+              "texto": "Um ferrão causa dano perfurante e também pode injetar um veneno (ver Veneno, página 255). O dano do ferrão é determinado pelo tamanho da besta: Minúsculo ou Diminuto, 1; Miúdo, 1d2; Pequeno, 1d3; Médio, 1d4; Grande, 1d6; Enorme, 1d8; Imenso, 2d6; Colossal, 3d6.",
+              "dano_por_tamanho": {
+                "Minúsculo": "1",
+                "Diminuto": "1",
+                "Miúdo": "1d2",
+                "Pequeno": "1d3",
+                "Médio": "1d4",
+                "Grande": "1d6",
+                "Enorme": "1d8",
+                "Imenso": "2d6",
+                "Colossal": "3d6"
+              }
+            }
+          ]
+        }
+      },
+      "tracos_de_especie": {
+        "introducao": "Algumas bestas se adaptaram a viver em ambientes extremos e recebem bônus e certas características especiais, conforme listado abaixo:",
+        "tracos": [
+          {
+            "nome": "Aérea",
+            "texto": "Pode re-rolar testes de Iniciativa, mas deve manter o segundo resultado, mesmo se for pior."
+          },
+          {
+            "nome": "Aquática",
+            "texto": "Não pode se afogar na água e não precisa fazer testes de Nadar; visão na penumbra (ver página 257)."
+          },
+          {
+            "nome": "Ártica",
+            "texto": "Pode re-rolar testes de Sobrevivência feitos para resistir a frio extremo, mantendo o melhor resultado."
+          },
+          {
+            "nome": "Desértica",
+            "texto": "Pode re-rolar testes de Sobrevivência feitos para resistir a calor extremo, mantendo o melhor resultado."
+          },
+          {
+            "nome": "Subterrânea",
+            "texto": "Pode re-rolar testes de Percepção, mas deve manter o segundo resultado, mesmo se for pior, visão no escuro (ver página 257)."
+          }
+        ]
+      },
+      "tornando_se_multiclasse": "Uma besta com uma inteligência 3 ou maior pode se tornar multiclasse adquirindo qualquer uma das classes heróicas (ver Capítulo 3: Classes Heróicas). As bestas com uma inteligência de 1 ou 2 não pode se tornar multiclasse.",
+      "modificador_de_tamanho": {
+        "texto": "Uma besta aplica um modificador de tamanho em seus testes de Defesa de Reflexo e Furtividade baseadas no seu tamanho. Uma besta de tamanho Grande ou maior também recebe um bônus de tamanho em seu limiar de dano. A Tabela 16-2: Modificadores de Tamanho das Bestas sumariza esta informação.",
+        "tabela_16_2": {
+          "pagina": 275,
+          "notas": [
+            "1 Um valor de habilidade nunca pode ser menor que 1.",
+            "2 Bestas com quatro ou mais pernas dobram sua capacidade de carga."
+          ],
+          "linhas": [
+            {
+              "tamanho": "Colossal",
+              "modificadores_de_habilidade": "+32 Vig, +32 Con, -4 Des",
+              "mod_defesa_reflexo": -10,
+              "mod_furtividade": -20,
+              "bonus_limiar_de_dano": 50,
+              "capacidade_de_carga": "×20",
+              "altura_ou_comprimento": "19,3 m ou mais"
+            },
+            {
+              "tamanho": "Imenso",
+              "modificadores_de_habilidade": "+24 Vig, +24 Con, -4 Des",
+              "mod_defesa_reflexo": -5,
+              "mod_furtividade": -15,
+              "bonus_limiar_de_dano": 20,
+              "capacidade_de_carga": "×10",
+              "altura_ou_comprimento": "9,7 m até 19,2 m"
+            },
+            {
+              "tamanho": "Enorme",
+              "modificadores_de_habilidade": "+16 Vig, +16 Con, -4 Des",
+              "mod_defesa_reflexo": -2,
+              "mod_furtividade": -10,
+              "bonus_limiar_de_dano": 10,
+              "capacidade_de_carga": "×5",
+              "altura_ou_comprimento": "4,9 m até 9,6 m"
+            },
+            {
+              "tamanho": "Grande",
+              "modificadores_de_habilidade": "+8 Vig, +8 Con, -2 Des",
+              "mod_defesa_reflexo": -1,
+              "mod_furtividade": -5,
+              "bonus_limiar_de_dano": 5,
+              "capacidade_de_carga": "×2",
+              "altura_ou_comprimento": "2,5 m até 4,8 m"
+            },
+            {
+              "tamanho": "Médio",
+              "modificadores_de_habilidade": "Nenhum",
+              "mod_defesa_reflexo": 0,
+              "mod_furtividade": 0,
+              "bonus_limiar_de_dano": null,
+              "capacidade_de_carga": "×1",
+              "altura_ou_comprimento": "1,3 m até 2,4 m"
+            },
+            {
+              "tamanho": "Pequeno",
+              "modificadores_de_habilidade": "-2 Vig, +2 Des",
+              "mod_defesa_reflexo": 1,
+              "mod_furtividade": 5,
+              "bonus_limiar_de_dano": null,
+              "capacidade_de_carga": "×0.75",
+              "altura_ou_comprimento": "0,7 m até 1,2 m"
+            },
+            {
+              "tamanho": "Miúdo",
+              "modificadores_de_habilidade": "-4 Vig, +4 Des",
+              "mod_defesa_reflexo": 2,
+              "mod_furtividade": 10,
+              "bonus_limiar_de_dano": null,
+              "capacidade_de_carga": "×0.5",
+              "altura_ou_comprimento": "0,4 m até 0,6 m"
+            },
+            {
+              "tamanho": "Diminuto",
+              "modificadores_de_habilidade": "-6 Vig, +6 Des",
+              "mod_defesa_reflexo": 5,
+              "mod_furtividade": 15,
+              "bonus_limiar_de_dano": null,
+              "capacidade_de_carga": "×0.25",
+              "altura_ou_comprimento": "0,2 m até 0,3 m"
+            },
+            {
+              "tamanho": "Minúsculo",
+              "modificadores_de_habilidade": "-8 Vig, +8 Des",
+              "mod_defesa_reflexo": 10,
+              "mod_furtividade": 20,
+              "bonus_limiar_de_dano": null,
+              "capacidade_de_carga": "×0.01",
+              "altura_ou_comprimento": "0,1 m ou menos"
+            }
+          ],
+          "duvidas": [
+            "O cabeçalho da tabela vem truncado ('BÔNUS DE NO LIMIAR' / 'TAMANHO DE DANO'): interpretado como 'bônus de tamanho no limiar de dano'. Valores '–' (Médio ou menor) ficaram null. A coluna da capacidade de carga ('×20' etc.) não tem cabeçalho legível mas segue a nota 2."
+          ]
+        }
+      },
+      "duvidas": []
+    },
+    "personagens_nao_heroicos": {
+      "pagina": 278,
+      "definicao": "Personagens não heróicos incluem todos, desde trabalhadores profissionais a bandidos insignificantes, oficiais de polícia a criminosos comuns. Falta neles a inclinação ou o treinamento para serem heróis, mas eles são competentes nos seus próprios campos. Engenheiros peritos, professores instruídos, e arquitetos mestres são todos personagens não-heróicos, assim como o governador local, o comerciante de especiarias, e o stormtrooper Imperial comum.",
+      "restricoes": "Personagens não-heróicos não recebem aptidões, não adicionam seu nível de classe não-heróica aos seus valores de defesa, e não recebem Pontos de Força ou Pontos de Destino. Eles apenas conseguem aumentar um valor de habilidade em um ponto a cada quatro níveis (ao invés de aumentar dois valores em um ponto cada). Entretanto, eles recebem talentos normalmente conforme eles avançam de nível, como mostrado na Tabela 3-1: Benefícios Dependentes de Nível e de Experiência (pág. 37).",
+      "exemplos_em_star_wars": "Dróides de batalha, soldados clones, cidadãos comuns, soldados Rebeldes, stormtroopers.",
+      "informacao_das_regras_de_jogo": {
+        "pontos_de_vida": "A cada nível, personagens não-heróicos recebem 1d4 pontos de vida + seu modificador de Constituição.",
+        "pontos_de_forca": "Personagens não-heróicos não recebem Pontos de Força."
+      },
+      "caracteristicas_de_classe": {
+        "introducao": "Os personagens não-heróicos não recebem características especiais de classe além de alguns talentos iniciais no 1º nível.",
+        "talentos_iniciais": {
+          "texto": "Um personagem não-heróico recebe três talentos iniciais no 1º nível, escolhidos da lista a seguir:",
+          "lista": [
+            "Proficiência em Armadura (leve)",
+            "Proficiência em Armadura (média)",
+            "Foco em Perícia*",
+            "Treinamento em Perícia*",
+            "Proficiência em Arma (armas de ataque físico avançadas)",
+            "Proficiência em Arma (armas pesadas)",
+            "Proficiência em Arma (pistolas)",
+            "Proficiência em Arma (rifles)",
+            "Proficiência em Arma (armas simples)"
+          ],
+          "nota": "*Este talento pode ser selecionado mais de uma vez. A cada vez que o talento é selecionado, ele se aplica uma perícia diferente (veja a descrição do talento relevante no Capítulo 5: Talentos)."
+        }
+      },
+      "tornando_se_multiclasse": "Uma personagem não-heróico pode se tornar multiclasse escolhendo uma classe heróica. As regras normais de multiclasse são aplicadas (ver Personagens Multiclasse, página 54).",
+      "tabela_nao_heroico": {
+        "pagina": 279,
+        "titulo_no_livro": "TABELA 3-3: A BESTA O PERSONAGEM NÃO-HERÓICO",
+        "colunas": [
+          "nivel",
+          "bonus_base_ataque"
+        ],
+        "linhas": [
+          {
+            "nivel": "1º",
+            "bonus_base_ataque": 0
+          },
+          {
+            "nivel": "2º",
+            "bonus_base_ataque": 1
+          },
+          {
+            "nivel": "3º",
+            "bonus_base_ataque": 2
+          },
+          {
+            "nivel": "4º",
+            "bonus_base_ataque": 3
+          },
+          {
+            "nivel": "5º",
+            "bonus_base_ataque": 3
+          },
+          {
+            "nivel": "6º",
+            "bonus_base_ataque": 4
+          },
+          {
+            "nivel": "7º",
+            "bonus_base_ataque": 5
+          },
+          {
+            "nivel": "8º",
+            "bonus_base_ataque": 6
+          },
+          {
+            "nivel": "9º",
+            "bonus_base_ataque": 6
+          },
+          {
+            "nivel": "10º",
+            "bonus_base_ataque": 7
+          },
+          {
+            "nivel": "11º",
+            "bonus_base_ataque": 8
+          },
+          {
+            "nivel": "12º",
+            "bonus_base_ataque": 9
+          },
+          {
+            "nivel": "13º",
+            "bonus_base_ataque": 9
+          },
+          {
+            "nivel": "14º",
+            "bonus_base_ataque": 10
+          },
+          {
+            "nivel": "15º",
+            "bonus_base_ataque": 11
+          },
+          {
+            "nivel": "16º",
+            "bonus_base_ataque": 12
+          },
+          {
+            "nivel": "17º",
+            "bonus_base_ataque": 12
+          },
+          {
+            "nivel": "18º",
+            "bonus_base_ataque": 13
+          },
+          {
+            "nivel": "19º",
+            "bonus_base_ataque": 14
+          },
+          {
+            "nivel": "20º",
+            "bonus_base_ataque": 15
+          }
+        ],
+        "pericias_de_classe": {
+          "treinado_em": "1 + modificador de Int, no mínimo 1",
+          "lista": [
+            "Acrobacia",
+            "Escalar",
+            "Enganar",
+            "Tolerância",
+            "Reunir Informação",
+            "Iniciativa",
+            "Saltar",
+            "Conhecimento (todas as perícias, escolhidas individualmente)",
+            "Mecânica",
+            "Percepção",
+            "Persuasão",
+            "Pilotar",
+            "Furtividade",
+            "Sobrevivência",
+            "Nadar",
+            "Tratar Ferimento",
+            "Usar Computador"
+          ]
+        }
+      },
+      "duvidas": [
+        "O título da tabela está truncado/fundido no OCR ('TABELA 3-3: A BESTA O PERSONAGEM NÃO-HERÓICO'); os valores de BBA são idênticos aos da Tabela 16-1 da besta."
+      ]
+    },
+    "arquetipos_de_personagens": {
+      "pagina": 279,
+      "introducao": "Os personagens pré-gerados a seguir são exemplos típicos de aliados e oponentes que você pode lançar em uma aventura ou campanha. Eles representam alguns dos personagens mais comuns vistos entre as várias eras de Star Wars. Adicione personalidades e histórias a estes arquétipos de personagens conforme achar adequado.",
+      "criando_personagens_nao_humanos": {
+        "texto": "As estatísticas fornecidas aqui usam a espécie Humana como base (ver Humanos, página 23). Se você desejar mudar a espécie do personagem, siga estas regras simples:",
+        "regras": [
+          "Remova um dos talentos do personagem. (Personagens Humanos recebem um talento bônus.)",
+          "Remova uma das perícias treinadas de Humano. (Personagens Humanos recebem uma perícia treinada bônus.)",
+          "Adicione os traços relevantes à espécie da espécie selecionada (ver Capítulo 2: Espécies ou ver Outras Espécies, página 284)."
+        ]
+      },
+      "grupos": [
+        {
+          "nome": "O Império Galáctico",
+          "descricao": "Governo vasto e altamente organizado sob o Imperador Palpatine, dividido em setores governados por Moffs; a presença imperial varia de uma simples guarnição a um stormtrooper em cada esquina.",
+          "arquetipos": [
+            "stormtrooper",
+            "stormtrooper_pesado",
+            "trooper_batedor",
+            "oficial_imperial"
+          ],
+          "regra_stormtroopers": "Os stormtroopers são uma força separada das tropas das Forças Imperiais e não respondem diretamente aos oficiais militares Imperiais. Eles são obedientes e devotos ao Imperador. Eles não podem ser subornados, chantageados, ou seduzidos. Qualquer tentativa disto falha automaticamente. O Imperador ordenou o desenvolvimento de mais tipos de stormtroopers, incluindo (mas não se limitado a estes) snowtroopers, sandtroopers e troopers batedores."
+        },
+        {
+          "nome": "Aliança Rebelde",
+          "descricao": "Luta contra o Império com táticas de guerrilha e ações secretas, organizada em células relativamente independentes.",
+          "arquetipos": [
+            "soldado_rebelde",
+            "soldado_rebelde_de_elite"
+          ]
+        },
+        {
+          "nome": "República Galáctica",
+          "descricao": "Antigo corpo governamental de milhares de mundos; enfrenta a Confederação de Sistemas Independentes com um exército de clones, levando às Guerras Clônicas.",
+          "arquetipos": [
+            "soldado_clone",
+            "soldado_clone_comandante",
+            "soldado_cra"
+          ],
+          "regra_soldados_clones": "Apesar de idênticos na aparência, os soldados clones possuem diferentes níveis de treinamento, os quais são responsáveis pela variação de níveis de habilidade. Os soldados clones não podem ser subornados, chantageados, ou seduzidos. Qualquer tentativa disto falha automaticamente."
+        },
+        {
+          "nome": "Os Marginais",
+          "descricao": "Bandidos, autônomos, comerciantes e mercenários que vivem às margens da sociedade, longe do poder galáctico ou fora da lei.",
+          "arquetipos": [
+            "assassino",
+            "cacador_de_recompensa",
+            "senhor_do_crime",
+            "arauto_do_lado_sombrio",
+            "bandido"
+          ]
+        }
+      ]
+    },
+    "outras_especies_introducao": {
+      "pagina": 285,
+      "texto": "Todos os blocos de estatísticas dos personagens neste capítulo usam o Humano como a espécie base. Entretanto, você também pode facilmente usar estes blocos de estatísticas para representar personagens nãoHumanos removendo os traços de espécie dos Humanos (uma perícia treinada bônus e um talento bônus) e aplicando os traços correspondentes da nova espécie. Você pode usar as espécies descritas no Capítulo 2: Espécies ou qualquer uma das espécies listadas abaixo."
+    }
+  },
+  "bestas": [
+    {
+      "id": "acklay",
+      "nome": "Acklay",
+      "pagina": 276,
+      "grupo": null,
+      "nd": 10,
+      "tamanho": "Enorme",
+      "tipo": "besta",
+      "especie": null,
+      "classe_e_nivel": "besta 11",
+      "traco_de_especie": null,
+      "destino": null,
+      "pontos_de_forca": null,
+      "lado_sombrio": null,
+      "iniciativa": 9,
+      "sentidos": [
+        "Percepção +10"
+      ],
+      "linguagens": null,
+      "defesa_reflexo": 15,
+      "defesa_reflexo_desprevenido": 15,
+      "defesa_fortitude": 19,
+      "defesa_vontade": 10,
+      "pontos_de_vida": 148,
+      "reducao_de_dano": null,
+      "cura_rapida": null,
+      "limiar_de_dano": 29,
+      "imunidades": "radiação branda, moderada e severa",
+      "deslocamento": "8 quadrados",
+      "ataques": [
+        {
+          "nome": "2 garras",
+          "tipo": "corpo a corpo",
+          "bonus": 11,
+          "dano": "1d8+18",
+          "condicao": null,
+          "area": null,
+          "observacao": "*Inclui os 5 pontos de Ataque Poderoso"
+        },
+        {
+          "nome": "mordida",
+          "tipo": "corpo a corpo",
+          "bonus": 11,
+          "dano": "2d6+18",
+          "condicao": "e (junto com as 2 garras)",
+          "area": null,
+          "observacao": "*Inclui os 5 pontos de Ataque Poderoso"
+        }
+      ],
+      "espaco_de_luta": "3×3",
+      "extensao": "2 quadrados",
+      "bonus_base_ataque": 8,
+      "agarrar": 26,
+      "opcoes_de_ataque": null,
+      "acoes_especiais": null,
+      "qualidades_especiais_lista": null,
+      "poderes_da_forca": null,
+      "habilidades": {
+        "vigor": 27,
+        "destreza": 9,
+        "constituicao": 29,
+        "inteligencia": 2,
+        "sabedoria": 11,
+        "carisma": 11
+      },
+      "aptidoes": null,
+      "talentos": [
+        "Trespassar",
+        "Ataque Poderoso",
+        "Treinamento em Perícia (Iniciativa, Percepção)"
+      ],
+      "pericias": [
+        {
+          "nome": "Escalar",
+          "bonus": 18,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Iniciativa",
+          "bonus": 9,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Percepção",
+          "bonus": 10,
+          "bonus_humano": false,
+          "observacao": null
+        }
+      ],
+      "equipamento": null,
+      "caracteristicas_especiais": [],
+      "notas": [
+        "*Inclui os 5 pontos de Ataque Poderoso"
+      ],
+      "descricao": "O mais perigoso predador nativo de Geonosis: artrópode monstruoso com exoesqueleto blindado e garras frontais cortantes.",
+      "duvidas": []
+    },
+    {
+      "id": "dewback",
+      "nome": "Dewback",
+      "pagina": 277,
+      "grupo": null,
+      "nd": 2,
+      "tamanho": "Grande",
+      "tipo": "besta",
+      "especie": null,
+      "classe_e_nivel": "besta 3",
+      "traco_de_especie": "desértica",
+      "destino": null,
+      "pontos_de_forca": null,
+      "lado_sombrio": null,
+      "iniciativa": 0,
+      "sentidos": [
+        "Percepção +0"
+      ],
+      "linguagens": null,
+      "defesa_reflexo": 12,
+      "defesa_reflexo_desprevenido": 12,
+      "defesa_fortitude": 18,
+      "defesa_vontade": 9,
+      "pontos_de_vida": 43,
+      "reducao_de_dano": null,
+      "cura_rapida": null,
+      "limiar_de_dano": 28,
+      "imunidades": null,
+      "deslocamento": "6 quadrados",
+      "ataques": [
+        {
+          "nome": "mordida",
+          "tipo": "corpo a corpo",
+          "bonus": 6,
+          "dano": "1d8+5",
+          "condicao": null,
+          "area": null,
+          "observacao": null
+        }
+      ],
+      "espaco_de_luta": "2×2",
+      "extensao": "1 quadrado",
+      "bonus_base_ataque": 2,
+      "agarrar": 11,
+      "opcoes_de_ataque": null,
+      "acoes_especiais": null,
+      "qualidades_especiais_lista": null,
+      "poderes_da_forca": null,
+      "habilidades": {
+        "vigor": 19,
+        "destreza": 8,
+        "constituicao": 26,
+        "inteligencia": 1,
+        "sabedoria": 8,
+        "carisma": 3
+      },
+      "aptidoes": null,
+      "talentos": [
+        "Limiar de Dano Aprimorado",
+        "Vitalidade"
+      ],
+      "pericias": [
+        {
+          "nome": "Sobrevivência",
+          "bonus": 5,
+          "bonus_humano": false,
+          "observacao": null
+        }
+      ],
+      "equipamento": null,
+      "caracteristicas_especiais": [],
+      "notas": null,
+      "descricao": "Criatura nativa dos desertos de Tatooine, muito respeitada por marchar através de tempestades de areia.",
+      "duvidas": []
+    },
+    {
+      "id": "nexu",
+      "nome": "Nexu",
+      "pagina": 277,
+      "grupo": null,
+      "nd": 5,
+      "tamanho": "Médio",
+      "tipo": "besta",
+      "especie": null,
+      "classe_e_nivel": "besta 6",
+      "traco_de_especie": null,
+      "destino": null,
+      "pontos_de_forca": null,
+      "lado_sombrio": null,
+      "iniciativa": 12,
+      "sentidos": [
+        "visão na penumbra",
+        "Percepção +10"
+      ],
+      "linguagens": null,
+      "defesa_reflexo": 16,
+      "defesa_reflexo_desprevenido": 12,
+      "defesa_fortitude": 13,
+      "defesa_vontade": 12,
+      "pontos_de_vida": 45,
+      "reducao_de_dano": null,
+      "cura_rapida": null,
+      "limiar_de_dano": 13,
+      "imunidades": null,
+      "deslocamento": "8 quadrados",
+      "ataques": [
+        {
+          "nome": "2 garras",
+          "tipo": "corpo a corpo",
+          "bonus": 8,
+          "dano": "1d4+7",
+          "condicao": null,
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "mordida",
+          "tipo": "corpo a corpo",
+          "bonus": 8,
+          "dano": "1d6+7",
+          "condicao": "e (junto com as 2 garras)",
+          "area": null,
+          "observacao": null
+        }
+      ],
+      "espaco_de_luta": "1 quadrado",
+      "extensao": "1 quadrado",
+      "bonus_base_ataque": 4,
+      "agarrar": 8,
+      "opcoes_de_ataque": [
+        "emboscada +2d6",
+        "Imobilizar"
+      ],
+      "acoes_especiais": null,
+      "qualidades_especiais_lista": null,
+      "poderes_da_forca": null,
+      "habilidades": {
+        "vigor": 18,
+        "destreza": 18,
+        "constituicao": 17,
+        "inteligencia": 2,
+        "sabedoria": 14,
+        "carisma": 12
+      },
+      "aptidoes": null,
+      "talentos": [
+        "Imobilizar",
+        "Treinamento em Perícia (Iniciativa, Percepção)"
+      ],
+      "pericias": [
+        {
+          "nome": "Iniciativa",
+          "bonus": 12,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Percepção",
+          "bonus": 10,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Furtividade",
+          "bonus": 12,
+          "bonus_humano": false,
+          "observacao": null
+        }
+      ],
+      "equipamento": null,
+      "caracteristicas_especiais": [
+        {
+          "nome": "Emboscada",
+          "texto": "Um nexu causa +2d6 pontos de dano com suas armas naturais contra um oponente desprevenido."
+        }
+      ],
+      "notas": null,
+      "descricao": "Predador furtivo e feroz das selvas de Indona e Cholganna, com pouco medo de oponentes maiores.",
+      "duvidas": []
+    },
+    {
+      "id": "rancor",
+      "nome": "Rancor",
+      "pagina": 277,
+      "grupo": null,
+      "nd": 11,
+      "tamanho": "Enorme",
+      "tipo": "besta",
+      "especie": null,
+      "classe_e_nivel": "besta 12",
+      "traco_de_especie": null,
+      "destino": null,
+      "pontos_de_forca": null,
+      "lado_sombrio": null,
+      "iniciativa": 5,
+      "sentidos": [
+        "visão na penumbra",
+        "Percepção +9"
+      ],
+      "linguagens": null,
+      "defesa_reflexo": 17,
+      "defesa_reflexo_desprevenido": 17,
+      "defesa_fortitude": 16,
+      "defesa_vontade": 8,
+      "pontos_de_vida": 138,
+      "reducao_de_dano": null,
+      "cura_rapida": 5,
+      "limiar_de_dano": 36,
+      "imunidades": null,
+      "deslocamento": "8 quadrados",
+      "ataques": [
+        {
+          "nome": "2 garras",
+          "tipo": "corpo a corpo",
+          "bonus": 11,
+          "dano": "1d8+20",
+          "condicao": null,
+          "area": null,
+          "observacao": "*Inclui os 6 pontos de Ataque Poderoso"
+        },
+        {
+          "nome": "mordida",
+          "tipo": "corpo a corpo",
+          "bonus": 11,
+          "dano": "2d6+20",
+          "condicao": "ou (em vez das garras)",
+          "area": null,
+          "observacao": "*Inclui os 6 pontos de Ataque Poderoso"
+        }
+      ],
+      "espaco_de_luta": "3×3",
+      "extensao": "2 quadrados",
+      "bonus_base_ataque": 9,
+      "agarrar": 27,
+      "opcoes_de_ataque": [
+        "Trespassar",
+        "Esmagar",
+        "Imobilizar",
+        "Ataque Poderoso"
+      ],
+      "acoes_especiais": null,
+      "qualidades_especiais_lista": [
+        "cura rápida 5"
+      ],
+      "poderes_da_forca": null,
+      "habilidades": {
+        "vigor": 26,
+        "destreza": 9,
+        "constituicao": 23,
+        "inteligencia": 2,
+        "sabedoria": 7,
+        "carisma": 15
+      },
+      "aptidoes": null,
+      "talentos": [
+        "Trespassar",
+        "Esmagar",
+        "Imobilizar",
+        "Ataque Poderoso",
+        "Vitalidade"
+      ],
+      "pericias": [
+        {
+          "nome": "Percepção",
+          "bonus": 9,
+          "bonus_humano": false,
+          "observacao": null
+        }
+      ],
+      "equipamento": null,
+      "caracteristicas_especiais": [
+        {
+          "nome": "Cura Rápida 5",
+          "texto": "Um rancor automaticamente recupera 5 pontos de vida a cada rodada ao término de seu turno, até o seu máximo normal, até ele ser morto."
+        }
+      ],
+      "notas": [
+        "*Inclui os 6 pontos de Ataque Poderoso"
+      ],
+      "descricao": "Criatura de vasta fúria e obcecada por carnificina, capturada por caçadores de animais e levada a novos mundos como animal exótico.",
+      "duvidas": [
+        "Defesa de Fortitude impressa 16, mas limiar de dano 36 (Fort + 10 de tamanho Enorme sugeriria Fort 26); possível erro de OCR/impressão. Mantido 16 (p. 277)."
+      ]
+    },
+    {
+      "id": "reek",
+      "nome": "Reek",
+      "pagina": 277,
+      "grupo": null,
+      "nd": 8,
+      "tamanho": "Enorme",
+      "tipo": "besta",
+      "especie": null,
+      "classe_e_nivel": "besta 8",
+      "traco_de_especie": null,
+      "destino": null,
+      "pontos_de_forca": null,
+      "lado_sombrio": null,
+      "iniciativa": 3,
+      "sentidos": [
+        "Percepção +3"
+      ],
+      "linguagens": null,
+      "defesa_reflexo": 15,
+      "defesa_reflexo_desprevenido": 15,
+      "defesa_fortitude": 20,
+      "defesa_vontade": 9,
+      "pontos_de_vida": 124,
+      "reducao_de_dano": null,
+      "cura_rapida": null,
+      "limiar_de_dano": 30,
+      "imunidades": null,
+      "deslocamento": "6 quadrados",
+      "ataques": [
+        {
+          "nome": "chifres",
+          "tipo": "corpo a corpo",
+          "bonus": 10,
+          "dano": "2d6+16",
+          "condicao": null,
+          "area": null,
+          "observacao": "*Inclui os 4 pontos de Ataque Poderoso"
+        },
+        {
+          "nome": "chifres",
+          "tipo": "corpo a corpo",
+          "bonus": 12,
+          "dano": "2d6+20",
+          "condicao": "com Investida Poderosa",
+          "area": null,
+          "observacao": "*Inclui os 4 pontos de Ataque Poderoso"
+        }
+      ],
+      "espaco_de_luta": "3×3",
+      "extensao": "1 quadrado",
+      "bonus_base_ataque": 6,
+      "agarrar": 24,
+      "opcoes_de_ataque": [
+        "Ataque Poderoso",
+        "Investida Poderosa"
+      ],
+      "acoes_especiais": [
+        "fúria"
+      ],
+      "qualidades_especiais_lista": null,
+      "poderes_da_forca": null,
+      "habilidades": {
+        "vigor": 27,
+        "destreza": 8,
+        "constituicao": 30,
+        "inteligencia": 2,
+        "sabedoria": 8,
+        "carisma": 2
+      },
+      "aptidoes": null,
+      "talentos": [
+        "Ataque Poderoso",
+        "Investida Poderosa",
+        "Vitalidade"
+      ],
+      "pericias": [
+        {
+          "nome": "Tolerância",
+          "bonus": 20,
+          "bonus_humano": false,
+          "observacao": null
+        }
+      ],
+      "equipamento": null,
+      "caracteristicas_especiais": [
+        {
+          "nome": "Fúria",
+          "texto": "Na primeira vez que um reek sofre um dano maior que sua Defesa de Vontade em um único ataque, ele entra em uma fúria terrível. Enquanto está em fúria, o reek recebe temporariamente um bônus de fúria de +2 em rolagens de ataque físico e rolagens de dano físico, uma utilização da fúria do reek dura por um número de rodadas igual a 5 + seu modificador de Constituição. Quando chegar ao fim da fúria, o reek se move -1 passo persistente ao longo do curso da condição (ver Condições, página 148). As penalidades impostas por esta condição persistem até o reek tomar pelo menos 10 minutos para se recuperar, durante este tempo ele não pode entrar em nenhuma atividade extenuante. Um reek pode ser retirado de seu estado de fúria se for tornado amistoso (ver a perícia Persuasão, página 71)."
+        }
+      ],
+      "notas": [
+        "*Inclui os 4 pontos de Ataque Poderoso",
+        "Texto de ambientação: ao atacar, abaixa a cabeça, corre e tenta chifrar; se erra o ataque inicial, balança a cabeça cegamente tentando outro ataque."
+      ],
+      "descricao": "Herbívoro das planícies de Ylesia, imensamente forte, que reserva a violência para a temporada de acasalamento.",
+      "duvidas": []
+    },
+    {
+      "id": "tauntaun",
+      "nome": "Tauntaun",
+      "pagina": 278,
+      "grupo": null,
+      "nd": 1,
+      "tamanho": "Grande",
+      "tipo": "besta",
+      "especie": null,
+      "classe_e_nivel": "besta 2",
+      "traco_de_especie": "ártica",
+      "destino": null,
+      "pontos_de_forca": null,
+      "lado_sombrio": null,
+      "iniciativa": 2,
+      "sentidos": [
+        "faro",
+        "Percepção +0"
+      ],
+      "linguagens": null,
+      "defesa_reflexo": 13,
+      "defesa_reflexo_desprevenido": 12,
+      "defesa_fortitude": 13,
+      "defesa_vontade": 9,
+      "pontos_de_vida": 17,
+      "reducao_de_dano": null,
+      "cura_rapida": null,
+      "limiar_de_dano": 18,
+      "imunidades": null,
+      "deslocamento": "8 quadrados",
+      "ataques": [
+        {
+          "nome": "garra",
+          "tipo": "corpo a corpo",
+          "bonus": 5,
+          "dano": "1d6+5",
+          "condicao": null,
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "mordida",
+          "tipo": "corpo a corpo",
+          "bonus": 5,
+          "dano": "1d8+5",
+          "condicao": "ou (em vez da garra)",
+          "area": null,
+          "observacao": null
+        }
+      ],
+      "espaco_de_luta": "2×2",
+      "extensao": "1 quadrado",
+      "bonus_base_ataque": 1,
+      "agarrar": 10,
+      "opcoes_de_ataque": null,
+      "acoes_especiais": null,
+      "qualidades_especiais_lista": null,
+      "poderes_da_forca": null,
+      "habilidades": {
+        "vigor": 18,
+        "destreza": 12,
+        "constituicao": 16,
+        "inteligencia": 2,
+        "sabedoria": 8,
+        "carisma": 6
+      },
+      "aptidoes": null,
+      "talentos": [
+        "Vitalidade"
+      ],
+      "pericias": [
+        {
+          "nome": "Sobrevivência",
+          "bonus": 5,
+          "bonus_humano": false,
+          "observacao": null
+        }
+      ],
+      "equipamento": null,
+      "caracteristicas_especiais": [
+        {
+          "nome": "Faro",
+          "texto": "Tauntauns ignoram encobrimento e cobertura quando fazem testes de Percepção para perceber oponentes dentro de 10 quadrados de distância, e eles não sofrem penalidade por visibilidade ruim quando estiverem rastreando (ver a perícia Sobrevivência, página 73)."
+        }
+      ],
+      "notas": null,
+      "descricao": "Reptiliano de Hoth, de pelagem grossa e gordura que o mantém aquecido de dia; precisa de abrigo à noite.",
+      "duvidas": []
+    },
+    {
+      "id": "wampa",
+      "nome": "Wampa",
+      "pagina": 278,
+      "grupo": null,
+      "nd": 4,
+      "tamanho": "Grande",
+      "tipo": "besta",
+      "especie": null,
+      "classe_e_nivel": "besta 5",
+      "traco_de_especie": "ártica",
+      "destino": null,
+      "pontos_de_forca": null,
+      "lado_sombrio": null,
+      "iniciativa": 2,
+      "sentidos": [
+        "visão no escuro",
+        "Percepção +2"
+      ],
+      "linguagens": null,
+      "defesa_reflexo": 15,
+      "defesa_reflexo_desprevenido": 15,
+      "defesa_fortitude": 16,
+      "defesa_vontade": 12,
+      "pontos_de_vida": 52,
+      "reducao_de_dano": null,
+      "cura_rapida": null,
+      "limiar_de_dano": 21,
+      "imunidades": null,
+      "deslocamento": "6 quadrados",
+      "ataques": [
+        {
+          "nome": "2 garras",
+          "tipo": "corpo a corpo",
+          "bonus": 7,
+          "dano": "1d6+8",
+          "condicao": null,
+          "area": null,
+          "observacao": "*Inclui o 1 ponto de Ataque Poderoso"
+        },
+        {
+          "nome": "mordida",
+          "tipo": "corpo a corpo",
+          "bonus": 7,
+          "dano": "1d8+8",
+          "condicao": "e (junto com as 2 garras)",
+          "area": null,
+          "observacao": "*Inclui o 1 ponto de Ataque Poderoso"
+        }
+      ],
+      "espaco_de_luta": "2×2",
+      "extensao": "2 quadrados",
+      "bonus_base_ataque": 3,
+      "agarrar": 13,
+      "opcoes_de_ataque": [
+        "dilacerar +2d6"
+      ],
+      "acoes_especiais": null,
+      "qualidades_especiais_lista": null,
+      "poderes_da_forca": null,
+      "habilidades": {
+        "vigor": 20,
+        "destreza": 10,
+        "constituicao": 22,
+        "inteligencia": 6,
+        "sabedoria": 15,
+        "carisma": 10
+      },
+      "aptidoes": null,
+      "talentos": [
+        "Ataque Poderoso",
+        "Treinamento em Perícia (Furtividade)"
+      ],
+      "pericias": [
+        {
+          "nome": "Furtividade",
+          "bonus": 7,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Sobrevivência",
+          "bonus": 9,
+          "bonus_humano": false,
+          "observacao": null
+        }
+      ],
+      "equipamento": null,
+      "caracteristicas_especiais": [
+        {
+          "nome": "Dilacerar",
+          "texto": "Se um wampa acertar com ambas as suas garras no mesmo turno, ele dilacera seu oponente por 2d6 pontos de dano adicionais."
+        }
+      ],
+      "notas": [
+        "*Inclui o 1 ponto de Ataque Poderoso"
+      ],
+      "descricao": "Predador ártico de Hoth, agressivo e sutil, de pelagem branca e furtividade incrível; arrasta vítimas para longe.",
+      "duvidas": []
+    }
+  ],
+  "nao_heroicos": [
+    {
+      "id": "stormtrooper",
+      "nome": "Stormtrooper",
+      "pagina": 280,
+      "nd": 1,
+      "ref": "ficha completa em 'arquetipos' (mesmo id)"
+    },
+    {
+      "id": "stormtrooper_pesado",
+      "nome": "Stormtrooper Pesado",
+      "pagina": 280,
+      "nd": 2,
+      "ref": "ficha completa em 'arquetipos' (mesmo id)"
+    },
+    {
+      "id": "trooper_batedor",
+      "nome": "Trooper Batedor",
+      "pagina": 280,
+      "nd": 2,
+      "ref": "ficha completa em 'arquetipos' (mesmo id)"
+    },
+    {
+      "id": "soldado_rebelde",
+      "nome": "Soldado Rebelde",
+      "pagina": 281,
+      "nd": 1,
+      "ref": "ficha completa em 'arquetipos' (mesmo id)"
+    },
+    {
+      "id": "soldado_rebelde_de_elite",
+      "nome": "Soldado Rebelde de Elite",
+      "pagina": 282,
+      "nd": 2,
+      "ref": "ficha completa em 'arquetipos' (mesmo id)"
+    },
+    {
+      "id": "soldado_clone",
+      "nome": "Soldado Clone",
+      "pagina": 282,
+      "nd": 2,
+      "ref": "ficha completa em 'arquetipos' (mesmo id)"
+    },
+    {
+      "id": "bandido",
+      "nome": "Bandido",
+      "pagina": 285,
+      "nd": 1,
+      "ref": "ficha completa em 'arquetipos' (mesmo id)"
+    }
+  ],
+  "arquetipos": [
+    {
+      "id": "stormtrooper",
+      "nome": "Stormtrooper",
+      "pagina": 280,
+      "grupo": "Império Galáctico",
+      "nd": 1,
+      "tamanho": "Médio",
+      "tipo": "não-heróico",
+      "especie": "Humano",
+      "classe_e_nivel": "não-heróico 4",
+      "traco_de_especie": null,
+      "destino": null,
+      "pontos_de_forca": null,
+      "lado_sombrio": 1,
+      "iniciativa": 2,
+      "sentidos": [
+        "visão na penumbra",
+        "Percepção +9"
+      ],
+      "linguagens": [
+        "Básico"
+      ],
+      "defesa_reflexo": 16,
+      "defesa_reflexo_desprevenido": 16,
+      "defesa_fortitude": 12,
+      "defesa_vontade": 10,
+      "pontos_de_vida": 10,
+      "reducao_de_dano": null,
+      "cura_rapida": null,
+      "limiar_de_dano": 12,
+      "imunidades": null,
+      "deslocamento": "6 quadrados",
+      "ataques": [
+        {
+          "nome": "desarmado",
+          "tipo": "corpo a corpo",
+          "bonus": 4,
+          "dano": "1d4+1",
+          "condicao": null,
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "rifle blaster",
+          "tipo": "à distância",
+          "bonus": 4,
+          "dano": "3d8",
+          "condicao": null,
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "granada de fragmentação",
+          "tipo": "à distância",
+          "bonus": 3,
+          "dano": "4d6",
+          "condicao": null,
+          "area": "2 quadrados de explosão",
+          "observacao": null
+        }
+      ],
+      "espaco_de_luta": null,
+      "extensao": null,
+      "bonus_base_ataque": 3,
+      "agarrar": 4,
+      "opcoes_de_ataque": [
+        "modo automático (rifle blaster)"
+      ],
+      "acoes_especiais": [
+        "Ataque Coordenado"
+      ],
+      "qualidades_especiais_lista": null,
+      "poderes_da_forca": null,
+      "habilidades": {
+        "vigor": 12,
+        "destreza": 11,
+        "constituicao": 11,
+        "inteligencia": 10,
+        "sabedoria": 10,
+        "carisma": 10
+      },
+      "aptidoes": null,
+      "talentos": [
+        "Proficiência em Armadura (leve)",
+        "Ataque Coordenado",
+        "Foco em Arma (rifles blaster)",
+        "Proficiência em Arma (pistolas, rifles, armas simples)"
+      ],
+      "pericias": [
+        {
+          "nome": "Tolerância",
+          "bonus": 7,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Percepção",
+          "bonus": 9,
+          "bonus_humano": false,
+          "observacao": null
+        }
+      ],
+      "equipamento": [
+        "armadura de stormtrooper (+6 de armadura, +2 de equipamento)",
+        "rifle blaster",
+        "granada de fragmentação",
+        "cinto de utilidades com medpac"
+      ],
+      "caracteristicas_especiais": [
+        {
+          "nome": "Devoção ao Imperador",
+          "texto": "Os stormtroopers são uma força separada das tropas das Forças Imperiais e não respondem diretamente aos oficiais militares Imperiais. Eles são obedientes e devotos ao Imperador. Eles não podem ser subornados, chantageados, ou seduzidos. Qualquer tentativa disto falha automaticamente."
+        }
+      ],
+      "notas": null,
+      "descricao": "Tropas de elite do Império, treinadas para lutar e morrer sem medo ou questionamentos; incutem terror nos civis da galáxia.",
+      "duvidas": []
+    },
+    {
+      "id": "stormtrooper_pesado",
+      "nome": "Stormtrooper Pesado",
+      "pagina": 280,
+      "grupo": "Império Galáctico",
+      "nd": 2,
+      "tamanho": "Médio",
+      "tipo": "não-heróico",
+      "especie": "Humano",
+      "classe_e_nivel": "não-heróico 8",
+      "traco_de_especie": null,
+      "destino": null,
+      "pontos_de_forca": null,
+      "lado_sombrio": 1,
+      "iniciativa": 4,
+      "sentidos": [
+        "visão na penumbra",
+        "Percepção +10"
+      ],
+      "linguagens": [
+        "Básico"
+      ],
+      "defesa_reflexo": 16,
+      "defesa_reflexo_desprevenido": 16,
+      "defesa_fortitude": 12,
+      "defesa_vontade": 9,
+      "pontos_de_vida": 20,
+      "reducao_de_dano": null,
+      "cura_rapida": null,
+      "limiar_de_dano": 12,
+      "imunidades": null,
+      "deslocamento": "6 quadrados",
+      "ataques": [
+        {
+          "nome": "desarmado",
+          "tipo": "corpo a corpo",
+          "bonus": 8,
+          "dano": "1d4+2",
+          "condicao": null,
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "blaster repetidora leve",
+          "tipo": "à distância",
+          "bonus": 2,
+          "dano": "3d8",
+          "condicao": "com modo automático",
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "blaster repetidora leve",
+          "tipo": "à distância",
+          "bonus": 5,
+          "dano": "3d8",
+          "condicao": "com modo automático com arma firmada",
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "granada de fragmentação",
+          "tipo": "à distância",
+          "bonus": 6,
+          "dano": "4d6",
+          "condicao": null,
+          "area": "2 quadrados de explosão",
+          "observacao": null
+        }
+      ],
+      "espaco_de_luta": null,
+      "extensao": null,
+      "bonus_base_ataque": 6,
+      "agarrar": 8,
+      "opcoes_de_ataque": [
+        "modo automático (blaster repetidora leve)",
+        "Rajada de Tiros",
+        "Tiro à Queima Roupa"
+      ],
+      "acoes_especiais": [
+        "firmar (blaster repetidora leve)"
+      ],
+      "qualidades_especiais_lista": null,
+      "poderes_da_forca": null,
+      "habilidades": {
+        "vigor": 15,
+        "destreza": 11,
+        "constituicao": 10,
+        "inteligencia": 12,
+        "sabedoria": 9,
+        "carisma": 8
+      },
+      "aptidoes": null,
+      "talentos": [
+        "Proficiência em Armadura (leve)",
+        "Rajada de Tiros",
+        "Tiro à Queima Roupa",
+        "Foco em Arma (rifles)",
+        "Proficiência em Arma (armas pesadas, rifles, armas simples)"
+      ],
+      "pericias": [
+        {
+          "nome": "Tolerância",
+          "bonus": 9,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Mecânica",
+          "bonus": 10,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Percepção",
+          "bonus": 10,
+          "bonus_humano": false,
+          "observacao": null
+        }
+      ],
+      "equipamento": [
+        "armadura de stormtrooper (+6 de armadura, +2 de equipamento)",
+        "blaster repetidora leve",
+        "3 cargas explosivas",
+        "granada de fragmentação",
+        "cinto de utilidades com medpac"
+      ],
+      "caracteristicas_especiais": [
+        {
+          "nome": "Devoção ao Imperador",
+          "texto": "Os stormtroopers (ver Stormtrooper, p. 279) não podem ser subornados, chantageados, ou seduzidos. Qualquer tentativa disto falha automaticamente."
+        }
+      ],
+      "notas": null,
+      "descricao": "Variante pesada do stormtrooper, armada com blaster repetidora leve.",
+      "duvidas": [
+        "Foco em Arma (rifles) impresso, embora a arma principal seja blaster repetidora leve (arma pesada); mantido como impresso."
+      ]
+    },
+    {
+      "id": "trooper_batedor",
+      "nome": "Trooper Batedor",
+      "pagina": 280,
+      "grupo": "Império Galáctico",
+      "nd": 2,
+      "tamanho": "Médio",
+      "tipo": "não-heróico",
+      "especie": "Humano",
+      "classe_e_nivel": "não-heróico 6",
+      "traco_de_especie": null,
+      "destino": null,
+      "pontos_de_forca": null,
+      "lado_sombrio": 1,
+      "iniciativa": 4,
+      "sentidos": [
+        "visão na penumbra",
+        "Percepção +10"
+      ],
+      "linguagens": [
+        "Básico"
+      ],
+      "defesa_reflexo": 15,
+      "defesa_reflexo_desprevenido": 14,
+      "defesa_fortitude": 11,
+      "defesa_vontade": 10,
+      "pontos_de_vida": 21,
+      "reducao_de_dano": null,
+      "cura_rapida": null,
+      "limiar_de_dano": 11,
+      "imunidades": null,
+      "deslocamento": "6 quadrados",
+      "ataques": [
+        {
+          "nome": "desarmado",
+          "tipo": "corpo a corpo",
+          "bonus": 4,
+          "dano": "1d4",
+          "condicao": null,
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "pistola blaster",
+          "tipo": "à distância",
+          "bonus": 5,
+          "dano": "3d6",
+          "condicao": null,
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "rifle blaster",
+          "tipo": "à distância",
+          "bonus": 5,
+          "dano": "3d8",
+          "condicao": null,
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "granada de fragmentação",
+          "tipo": "à distância",
+          "bonus": null,
+          "dano": "4d6",
+          "condicao": null,
+          "area": "2 quadrados de explosão",
+          "observacao": null
+        }
+      ],
+      "espaco_de_luta": null,
+      "extensao": null,
+      "bonus_base_ataque": 4,
+      "agarrar": 4,
+      "opcoes_de_ataque": [
+        "Rajada de Tiros"
+      ],
+      "acoes_especiais": null,
+      "qualidades_especiais_lista": null,
+      "poderes_da_forca": null,
+      "habilidades": {
+        "vigor": 10,
+        "destreza": 13,
+        "constituicao": 12,
+        "inteligencia": 10,
+        "sabedoria": 11,
+        "carisma": 8
+      },
+      "aptidoes": null,
+      "talentos": [
+        "Proficiência em Armadura (leve)",
+        "Tiro à Queima Roupa",
+        "Treinamento em Perícia (Furtividade)",
+        "Combate Veicular",
+        "Proficiência em Arma (pistolas, rifles, armas simples)"
+      ],
+      "pericias": [
+        {
+          "nome": "Percepção",
+          "bonus": 10,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Pilotar",
+          "bonus": 9,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Furtividade",
+          "bonus": 9,
+          "bonus_humano": false,
+          "observacao": null
+        }
+      ],
+      "equipamento": [
+        "armadura de trooper batedor (+4 de armadura; como macacão de combate com conjunto para capacete)",
+        "pistola blaster com mira telescópica padrão",
+        "granada de fragmentação",
+        "cinto de utilidades com medpac",
+        "moto speeder militar 74-Z Aratech"
+      ],
+      "caracteristicas_especiais": [
+        {
+          "nome": "Devoção ao Imperador",
+          "texto": "Os stormtroopers (ver Stormtrooper, p. 279) não podem ser subornados, chantageados, ou seduzidos. Qualquer tentativa disto falha automaticamente."
+        }
+      ],
+      "notas": null,
+      "descricao": "Trooper de reconhecimento do Império, montado em moto speeder.",
+      "duvidas": [
+        "Ataque de granada de fragmentação sem bônus de ataque impresso (4d6, 2 quadrados de explosão); bônus deixado null.",
+        "O texto diz que os stormtroopers incluem snowtroopers, sandtroopers e troopers batedores; a regra de não poder ser subornado foi copiada do Stormtrooper por extensão."
+      ]
+    },
+    {
+      "id": "oficial_imperial",
+      "nome": "Oficial Imperial",
+      "pagina": 281,
+      "grupo": "Império Galáctico",
+      "nd": 5,
+      "tamanho": "Médio",
+      "tipo": "não-heróico/nobre/oficial",
+      "especie": "Humano",
+      "classe_e_nivel": "não-heróico 4/nobre 3/oficial 1",
+      "traco_de_especie": null,
+      "destino": null,
+      "pontos_de_forca": 2,
+      "lado_sombrio": 5,
+      "iniciativa": 3,
+      "sentidos": [
+        "Percepção +10"
+      ],
+      "linguagens": [
+        "Básico",
+        "Bocce",
+        "Durês",
+        "Alto Galáctico"
+      ],
+      "defesa_reflexo": 15,
+      "defesa_reflexo_desprevenido": 15,
+      "defesa_fortitude": 14,
+      "defesa_vontade": 18,
+      "pontos_de_vida": 33,
+      "reducao_de_dano": null,
+      "cura_rapida": null,
+      "limiar_de_dano": 14,
+      "imunidades": null,
+      "deslocamento": "6 quadrados",
+      "ataques": [
+        {
+          "nome": "desarmado",
+          "tipo": "corpo a corpo",
+          "bonus": 6,
+          "dano": "1d4+2",
+          "condicao": null,
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "pistola blaster",
+          "tipo": "à distância",
+          "bonus": 5,
+          "dano": "3d6+2",
+          "condicao": null,
+          "area": null,
+          "observacao": null
+        }
+      ],
+      "espaco_de_luta": null,
+      "extensao": null,
+      "bonus_base_ataque": 6,
+      "agarrar": 6,
+      "opcoes_de_ataque": null,
+      "acoes_especiais": [
+        "Líder Nato",
+        "Coordenar",
+        "Confiança",
+        "Combate Veicular"
+      ],
+      "qualidades_especiais_lista": null,
+      "poderes_da_forca": null,
+      "habilidades": {
+        "vigor": 10,
+        "destreza": 8,
+        "constituicao": 10,
+        "inteligencia": 12,
+        "sabedoria": 12,
+        "carisma": 14
+      },
+      "aptidoes": [
+        "Líder Nato",
+        "Coordenar",
+        "Confiança"
+      ],
+      "talentos": [
+        "Proficiência em Armadura (leve)",
+        "Lingüística",
+        "Foco em Perícia (Persuasão)",
+        "Treinamento em Perícia (Enganar, Pilotar)",
+        "Vitalidade",
+        "Combate Veicular",
+        "Proficiência em Arma (pistolas, armas simples)"
+      ],
+      "pericias": [
+        {
+          "nome": "Enganar",
+          "bonus": 11,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Conhecimento (táticas)",
+          "bonus": 10,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Percepção",
+          "bonus": 10,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Persuasão",
+          "bonus": 16,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Pilotar",
+          "bonus": 8,
+          "bonus_humano": false,
+          "observacao": null
+        }
+      ],
+      "equipamento": [
+        "pistola blaster",
+        "cilindro de códigos",
+        "comlink (criptografado)",
+        "uniforme de oficial"
+      ],
+      "caracteristicas_especiais": [],
+      "notas": null,
+      "descricao": "Oficial do Exército ou da Armada Imperial, vindo de família prestigiosa ou promovido dos postos baixos; instruído em doutrina, liderança e táticas.",
+      "duvidas": []
+    },
+    {
+      "id": "soldado_rebelde",
+      "nome": "Soldado Rebelde",
+      "pagina": 281,
+      "grupo": "Aliança Rebelde",
+      "nd": 1,
+      "tamanho": "Médio",
+      "tipo": "não-heróico",
+      "especie": "Humano",
+      "classe_e_nivel": "não-heróico 3",
+      "traco_de_especie": null,
+      "destino": null,
+      "pontos_de_forca": null,
+      "lado_sombrio": null,
+      "iniciativa": 7,
+      "sentidos": [
+        "Percepção +6"
+      ],
+      "linguagens": [
+        "Básico"
+      ],
+      "defesa_reflexo": 13,
+      "defesa_reflexo_desprevenido": 12,
+      "defesa_fortitude": 11,
+      "defesa_vontade": 10,
+      "pontos_de_vida": 10,
+      "reducao_de_dano": null,
+      "cura_rapida": null,
+      "limiar_de_dano": 11,
+      "imunidades": null,
+      "deslocamento": "6 quadrados",
+      "ataques": [
+        {
+          "nome": "desarmado",
+          "tipo": "corpo a corpo",
+          "bonus": 2,
+          "dano": "1d4",
+          "condicao": null,
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "pistola blaster",
+          "tipo": "à distância",
+          "bonus": 4,
+          "dano": "3d6",
+          "condicao": null,
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "granada de fragmentação",
+          "tipo": "à distância",
+          "bonus": 3,
+          "dano": "4d6",
+          "condicao": null,
+          "area": "2 quadrados de explosão",
+          "observacao": null
+        }
+      ],
+      "espaco_de_luta": null,
+      "extensao": null,
+      "bonus_base_ataque": 2,
+      "agarrar": 3,
+      "opcoes_de_ataque": null,
+      "acoes_especiais": [
+        "Tiro à Queima Roupa [H]"
+      ],
+      "qualidades_especiais_lista": null,
+      "poderes_da_forca": null,
+      "habilidades": {
+        "vigor": 11,
+        "destreza": 13,
+        "constituicao": 12,
+        "inteligencia": 9,
+        "sabedoria": 10,
+        "carisma": 8
+      },
+      "aptidoes": null,
+      "talentos": [
+        "Proficiência em Armadura (leve)",
+        "Tiro à Queima Roupa [H]",
+        "Foco em Arma (pistolas)",
+        "Proficiência em Arma (pistolas, rifles, armas simples)"
+      ],
+      "pericias": [
+        {
+          "nome": "Iniciativa",
+          "bonus": 7,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Percepção",
+          "bonus": 6,
+          "bonus_humano": true,
+          "observacao": null
+        }
+      ],
+      "equipamento": [
+        "capacete e traje blast (+2 de armadura)",
+        "pistola blaster",
+        "comlink (criptografado)"
+      ],
+      "caracteristicas_especiais": [],
+      "notas": [
+        "H = talento bônus ou perícia treinada dos Humanos"
+      ],
+      "descricao": "Soldado básico da Aliança, primeira linha de defesa contra stormtroopers; também usado como batedor e sabotador.",
+      "duvidas": []
+    },
+    {
+      "id": "soldado_rebelde_de_elite",
+      "nome": "Soldado Rebelde de Elite",
+      "pagina": 282,
+      "grupo": "Aliança Rebelde",
+      "nd": 2,
+      "tamanho": "Médio",
+      "tipo": "não-heróico",
+      "especie": "Humano",
+      "classe_e_nivel": "não-heróico 6",
+      "traco_de_especie": null,
+      "destino": null,
+      "pontos_de_forca": null,
+      "lado_sombrio": null,
+      "iniciativa": 9,
+      "sentidos": [
+        "Percepção +8"
+      ],
+      "linguagens": [
+        "Básico"
+      ],
+      "defesa_reflexo": 13,
+      "defesa_reflexo_desprevenido": 12,
+      "defesa_fortitude": 11,
+      "defesa_vontade": 10,
+      "pontos_de_vida": 21,
+      "reducao_de_dano": null,
+      "cura_rapida": null,
+      "limiar_de_dano": 16,
+      "imunidades": null,
+      "deslocamento": "6 quadrados",
+      "ataques": [
+        {
+          "nome": "desarmado",
+          "tipo": "corpo a corpo",
+          "bonus": 5,
+          "dano": "1d4+1",
+          "condicao": null,
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "pistola blaster",
+          "tipo": "à distância",
+          "bonus": 6,
+          "dano": "3d6",
+          "condicao": null,
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "granada de fragmentação",
+          "tipo": "à distância",
+          "bonus": 5,
+          "dano": "4d6",
+          "condicao": null,
+          "area": "2 quadrados de explosão",
+          "observacao": null
+        }
+      ],
+      "espaco_de_luta": null,
+      "extensao": null,
+      "bonus_base_ataque": 4,
+      "agarrar": 5,
+      "opcoes_de_ataque": null,
+      "acoes_especiais": [
+        "Tiro à Queima Roupa [H]"
+      ],
+      "qualidades_especiais_lista": null,
+      "poderes_da_forca": null,
+      "habilidades": {
+        "vigor": 12,
+        "destreza": 13,
+        "constituicao": 12,
+        "inteligencia": 9,
+        "sabedoria": 10,
+        "carisma": 8
+      },
+      "aptidoes": null,
+      "talentos": [
+        "Proficiência em Armadura (leve)",
+        "Limiar de Dano Aprimorado",
+        "Tiro à Queima Roupa [H]",
+        "Foco em Arma (pistola)",
+        "Proficiência em Arma (pistolas, rifles, armas simples)"
+      ],
+      "pericias": [
+        {
+          "nome": "Iniciativa",
+          "bonus": 9,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Percepção",
+          "bonus": 8,
+          "bonus_humano": true,
+          "observacao": null
+        }
+      ],
+      "equipamento": [
+        "capacete e traje blast (+2 de armadura)",
+        "pistola blaster",
+        "2 granadas de fragmentação",
+        "comlink (criptografado)"
+      ],
+      "caracteristicas_especiais": [],
+      "notas": [
+        "H = talento bônus ou perícia treinada dos Humanos"
+      ],
+      "descricao": "Versão veterana do soldado rebelde.",
+      "duvidas": [
+        "O ND 2 aparece deslocado no texto (antes do bloco do Soldado Clone) e foi atribuído a este bloco, que não traz ND no cabeçalho (p. 282).",
+        "Foco em Arma impresso no singular '(pistola)'."
+      ]
+    },
+    {
+      "id": "soldado_clone",
+      "nome": "Soldado Clone",
+      "pagina": 282,
+      "grupo": "República Galáctica",
+      "nd": 2,
+      "tamanho": "Médio",
+      "tipo": "não-heróico",
+      "especie": "Humano",
+      "classe_e_nivel": "não-heróico 6",
+      "traco_de_especie": null,
+      "destino": null,
+      "pontos_de_forca": null,
+      "lado_sombrio": null,
+      "iniciativa": 9,
+      "sentidos": [
+        "Percepção +4"
+      ],
+      "linguagens": [
+        "Básico"
+      ],
+      "defesa_reflexo": 17,
+      "defesa_reflexo_desprevenido": 16,
+      "defesa_fortitude": 13,
+      "defesa_vontade": 9,
+      "pontos_de_vida": 21,
+      "reducao_de_dano": null,
+      "cura_rapida": null,
+      "limiar_de_dano": 13,
+      "imunidades": null,
+      "deslocamento": "6 quadrados",
+      "ataques": [
+        {
+          "nome": "pela arma",
+          "tipo": "corpo a corpo",
+          "bonus": 5,
+          "dano": null,
+          "condicao": null,
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "rifle blaster",
+          "tipo": "à distância",
+          "bonus": 5,
+          "dano": "3d8+3",
+          "condicao": null,
+          "area": null,
+          "observacao": null
+        }
+      ],
+      "espaco_de_luta": null,
+      "extensao": null,
+      "bonus_base_ataque": 4,
+      "agarrar": 5,
+      "opcoes_de_ataque": [
+        "Tiro Cuidadoso"
+      ],
+      "acoes_especiais": [
+        "Ataque Coordenado",
+        "Tiro à Queima Roupa"
+      ],
+      "qualidades_especiais_lista": null,
+      "poderes_da_forca": null,
+      "habilidades": {
+        "vigor": 12,
+        "destreza": 13,
+        "constituicao": 12,
+        "inteligencia": 10,
+        "sabedoria": 9,
+        "carisma": 8
+      },
+      "aptidoes": null,
+      "talentos": [
+        "Ataque Coordenado",
+        "Proficiência em Armadura (leve)",
+        "Tiro Cuidadoso",
+        "Tiro à Queima Roupa",
+        "Proficiência em Arma (pistolas)",
+        "Proficiência em Arma (rifles)",
+        "Proficiência em Arma (armas simples)"
+      ],
+      "pericias": [
+        {
+          "nome": "Iniciativa",
+          "bonus": 9,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Percepção",
+          "bonus": 9,
+          "bonus_humano": false,
+          "observacao": null
+        }
+      ],
+      "equipamento": [
+        "armadura de soldado clone (+6 de armadura, +2 de equipamento)",
+        "rifle blaster",
+        "comlink"
+      ],
+      "caracteristicas_especiais": [
+        {
+          "nome": "Lealdade Incorruptível",
+          "texto": "Os soldados clones não podem ser subornados, chantageados, ou seduzidos. Qualquer tentativa disto falha automaticamente."
+        }
+      ],
+      "notas": null,
+      "descricao": "Guerreiro clonado (base genética de Jango Fett) pelos Kaminoanos para a República; níveis de treinamento variam entre soldados.",
+      "duvidas": [
+        "Sentidos: Percepção +4 no cabeçalho, mas Perícias lista Percepção +9. Mantidos ambos como impressos (p. 282).",
+        "Ataque corpo a corpo 'pela arma +5' sem dano impresso."
+      ]
+    },
+    {
+      "id": "soldado_clone_comandante",
+      "nome": "Soldado Clone Comandante",
+      "pagina": 283,
+      "grupo": "República Galáctica",
+      "nd": 5,
+      "tamanho": "Médio",
+      "tipo": "não-heróico/soldado/oficial",
+      "especie": "Humano",
+      "classe_e_nivel": "não-heróico 6/soldado 2/oficial 1",
+      "traco_de_especie": null,
+      "destino": null,
+      "pontos_de_forca": 3,
+      "lado_sombrio": 5,
+      "iniciativa": 4,
+      "sentidos": [
+        "visão na penumbra",
+        "Percepção +11"
+      ],
+      "linguagens": [
+        "Básico",
+        "Alto Galáctico"
+      ],
+      "defesa_reflexo": 18,
+      "defesa_reflexo_desprevenido": 18,
+      "defesa_fortitude": 17,
+      "defesa_vontade": 17,
+      "pontos_de_vida": 30,
+      "reducao_de_dano": null,
+      "cura_rapida": null,
+      "limiar_de_dano": 17,
+      "imunidades": null,
+      "deslocamento": "6 quadrados",
+      "ataques": [
+        {
+          "nome": "desarmado",
+          "tipo": "corpo a corpo",
+          "bonus": 7,
+          "dano": "1d4+1",
+          "condicao": null,
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "rifle blaster pesado",
+          "tipo": "à distância",
+          "bonus": 8,
+          "dano": "3d10+1",
+          "condicao": null,
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "granada de fragmentação",
+          "tipo": "à distância",
+          "bonus": 7,
+          "dano": "4d6+1",
+          "condicao": null,
+          "area": "2 quadrados de explosão",
+          "observacao": null
+        },
+        {
+          "nome": "granada de íon",
+          "tipo": "à distância",
+          "bonus": 7,
+          "dano": "4d6+1 íon",
+          "condicao": null,
+          "area": "2 quadrados de explosão",
+          "observacao": null
+        }
+      ],
+      "espaco_de_luta": null,
+      "extensao": null,
+      "bonus_base_ataque": 7,
+      "agarrar": 7,
+      "opcoes_de_ataque": [
+        "modo automático (rifle blaster pesado)"
+      ],
+      "acoes_especiais": [
+        "Táticas de Assalto",
+        "Análise da Batalha",
+        "Ataque Coordenado",
+        "Combate Veicular"
+      ],
+      "qualidades_especiais_lista": null,
+      "poderes_da_forca": null,
+      "habilidades": {
+        "vigor": 11,
+        "destreza": 10,
+        "constituicao": 10,
+        "inteligencia": 13,
+        "sabedoria": 10,
+        "carisma": 12
+      },
+      "aptidoes": [
+        "Táticas de Assalto",
+        "Análise da Batalha"
+      ],
+      "talentos": [
+        "Proficiência em Armadura (leve)",
+        "Ataque Coordenado",
+        "Tiro à Queima Roupa",
+        "Treinamento em Perícia (Percepção, Pilotar)",
+        "Combate Veicular",
+        "Foco em Arma (rifles)",
+        "Proficiência em Arma (pistolas, rifles, armas simples)"
+      ],
+      "pericias": [
+        {
+          "nome": "Tolerância",
+          "bonus": 9,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Conhecimento (táticas)",
+          "bonus": 10,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Percepção",
+          "bonus": 11,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Persuasão",
+          "bonus": 10,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Pilotar",
+          "bonus": 9,
+          "bonus_humano": false,
+          "observacao": null
+        }
+      ],
+      "equipamento": [
+        "armadura de soldado clone (+6 de armadura, +2 de equipamento)",
+        "rifle blaster pesado",
+        "granada de fragmentação",
+        "granada de íon",
+        "comlink (criptografado, longo alcance [miniaturizado], capacitado para holo)",
+        "cinto de utilidades com medpac"
+      ],
+      "caracteristicas_especiais": [
+        {
+          "nome": "Lealdade Incorruptível",
+          "texto": "Os soldados clones (ver Soldado Clone, p. 281) não podem ser subornados, chantageados, ou seduzidos. Qualquer tentativa disto falha automaticamente."
+        }
+      ],
+      "notas": null,
+      "descricao": "Oficial clone de comando, com treino de soldado e oficial.",
+      "duvidas": []
+    },
+    {
+      "id": "soldado_cra",
+      "nome": "Soldado CRA (ARC)",
+      "pagina": 283,
+      "grupo": "República Galáctica",
+      "nd": 8,
+      "tamanho": "Médio",
+      "tipo": "não-heróico/soldado/soldado de elite",
+      "especie": "Humano",
+      "classe_e_nivel": "não-heróico 6/soldado 3/soldado de elite 3",
+      "traco_de_especie": null,
+      "destino": 1,
+      "pontos_de_forca": 4,
+      "lado_sombrio": 2,
+      "iniciativa": 12,
+      "sentidos": [
+        "visão na penumbra",
+        "Percepção +13"
+      ],
+      "linguagens": [
+        "Básico",
+        "Mando'a"
+      ],
+      "defesa_reflexo": 21,
+      "defesa_reflexo_desprevenido": 20,
+      "defesa_fortitude": 24,
+      "defesa_vontade": 16,
+      "pontos_de_vida": 57,
+      "reducao_de_dano": 1,
+      "cura_rapida": null,
+      "limiar_de_dano": 24,
+      "imunidades": null,
+      "deslocamento": "6 quadrados",
+      "ataques": [
+        {
+          "nome": "desarmado",
+          "tipo": "corpo a corpo",
+          "bonus": 12,
+          "dano": "1d4+5",
+          "condicao": null,
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "blaster repetidora pesada",
+          "tipo": "à distância",
+          "bonus": 10,
+          "dano": "5d10+5",
+          "condicao": "com Rajada de Tiros",
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "blaster repetidora pesada",
+          "tipo": "à distância",
+          "bonus": 10,
+          "dano": "3d10+5",
+          "condicao": "com modo automático",
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "lança-mísseis",
+          "tipo": "à distância",
+          "bonus": 12,
+          "dano": "6d6+5",
+          "condicao": null,
+          "area": "2 quadrados de dispersão",
+          "observacao": null
+        },
+        {
+          "nome": "2 pistolas blaster pesadas",
+          "tipo": "à distância",
+          "bonus": 6,
+          "dano": "3d8+3",
+          "condicao": "duas armas (pistola blaster pesada +6 e pistola blaster pesada +6)",
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "granada de fragmentação",
+          "tipo": "à distância",
+          "bonus": 11,
+          "dano": "4d6+3",
+          "condicao": null,
+          "area": "2 quadrados de explosão",
+          "observacao": null
+        },
+        {
+          "nome": "granada de atordoamento",
+          "tipo": "à distância",
+          "bonus": 12,
+          "dano": "4d6+3 íon",
+          "condicao": null,
+          "area": "2 quadrados de explosão",
+          "observacao": null
+        }
+      ],
+      "espaco_de_luta": null,
+      "extensao": null,
+      "bonus_base_ataque": 10,
+      "agarrar": 12,
+      "opcoes_de_ataque": [
+        "modo automático (blaster repetidora pesada)",
+        "firmar (blaster repetidora pesada)",
+        "Rajada de Tiros (blaster repetidora pesada)"
+      ],
+      "acoes_especiais": [
+        "Tiro à Queima Roupa"
+      ],
+      "qualidades_especiais_lista": null,
+      "poderes_da_forca": null,
+      "habilidades": {
+        "vigor": 15,
+        "destreza": 13,
+        "constituicao": 10,
+        "inteligencia": 12,
+        "sabedoria": 10,
+        "carisma": 8
+      },
+      "aptidoes": [
+        "Defesa Blindada",
+        "Rajada Controlada",
+        "Defesa Blindada Aprimorada",
+        "Especialização em Arma (armas pesadas)"
+      ],
+      "talentos": [
+        "Proficiência em Armadura (leve, média)",
+        "Rajada de Tiros",
+        "Domínio de Armas Duplas I",
+        "Artes Marciais I",
+        "Tiro à Queima Roupa",
+        "Foco em Arma (armas pesadas)",
+        "Proficiência em Arma (armas pesadas, pistolas, rifles, armas simples)"
+      ],
+      "pericias": [
+        {
+          "nome": "Iniciativa",
+          "bonus": 12,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Percepção",
+          "bonus": 13,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Furtividade",
+          "bonus": 10,
+          "bonus_humano": false,
+          "observacao": null
+        }
+      ],
+      "equipamento": [
+        "armadura de soldado CRA (+6 de armadura, +2 de equipamento)",
+        "blaster repetidora pesada",
+        "lança-mísseis",
+        "4 mísseis",
+        "2 pistolas blaster pesadas",
+        "2 granadas de fragmentação",
+        "2 granadas de íon",
+        "cinto de utilidades com medpac"
+      ],
+      "caracteristicas_especiais": [
+        {
+          "nome": "Lealdade Incorruptível",
+          "texto": "Os soldados clones (ver Soldado Clone, p. 281) não podem ser subornados, chantageados, ou seduzidos. Qualquer tentativa disto falha automaticamente."
+        }
+      ],
+      "notas": null,
+      "descricao": "Comando de Reconhecimento Avançado (Advanced Recon Commando): clone de elite treinado por Jango Fett, que atua melhor individualmente.",
+      "duvidas": [
+        "O equipamento lista '2 granadas de íon' mas o ataque lista granada de atordoamento (4d6+3 íon); mantido como impresso.",
+        "A regra de não-suborno dos soldados clones não é repetida na ficha do CRA; foi copiada por extensão do texto do Soldado Clone."
+      ]
+    },
+    {
+      "id": "assassino",
+      "nome": "Assassino",
+      "pagina": 283,
+      "grupo": "Os Marginais",
+      "nd": 5,
+      "tamanho": "Médio",
+      "tipo": "vigarista",
+      "especie": "Humano",
+      "classe_e_nivel": "vigarista 5",
+      "traco_de_especie": null,
+      "destino": null,
+      "pontos_de_forca": 1,
+      "lado_sombrio": 12,
+      "iniciativa": 10,
+      "sentidos": [
+        "Percepção +8"
+      ],
+      "linguagens": [
+        "Básico",
+        "mais duas outras linguagens"
+      ],
+      "defesa_reflexo": 20,
+      "defesa_reflexo_desprevenido": 17,
+      "defesa_fortitude": 14,
+      "defesa_vontade": 17,
+      "pontos_de_vida": 27,
+      "reducao_de_dano": null,
+      "cura_rapida": null,
+      "limiar_de_dano": 14,
+      "imunidades": null,
+      "deslocamento": "6 quadrados",
+      "ataques": [
+        {
+          "nome": "vibrolâmina",
+          "tipo": "corpo a corpo",
+          "bonus": 6,
+          "dano": "2d6+2",
+          "condicao": null,
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "vibrolâmina",
+          "tipo": "corpo a corpo",
+          "bonus": 4,
+          "dano": "3d6+2",
+          "condicao": "com Ataque Rápido",
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "rifle blaster",
+          "tipo": "à distância",
+          "bonus": 6,
+          "dano": "3d8+2",
+          "condicao": null,
+          "area": null,
+          "observacao": null
+        }
+      ],
+      "espaco_de_luta": null,
+      "extensao": null,
+      "bonus_base_ataque": 3,
+      "agarrar": 6,
+      "opcoes_de_ataque": [
+        "Tiro Cuidadoso [H]",
+        "Ataque Traiçoeiro",
+        "Ataque Rápido",
+        "Ataque Furtivo +2d6"
+      ],
+      "acoes_especiais": [
+        "Tiro à Queima Roupa",
+        "Tiro Preciso"
+      ],
+      "qualidades_especiais_lista": null,
+      "poderes_da_forca": null,
+      "habilidades": {
+        "vigor": 10,
+        "destreza": 16,
+        "constituicao": 8,
+        "inteligencia": 14,
+        "sabedoria": 12,
+        "carisma": 13
+      },
+      "aptidoes": [
+        "Ataque Traiçoeiro",
+        "Ataque Furtivo +2d6"
+      ],
+      "talentos": [
+        "Tiro Cuidadoso [H]",
+        "Tiro à Queima Roupa",
+        "Tiro Preciso",
+        "Ataque Rápido",
+        "Acuidade com Arma",
+        "Proficiência em Arma (armas de ataque físico avançadas, pistolas, armas simples)"
+      ],
+      "pericias": [
+        {
+          "nome": "Acrobacia",
+          "bonus": 10,
+          "bonus_humano": true,
+          "observacao": null
+        },
+        {
+          "nome": "Enganar",
+          "bonus": 8,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Reunir Informação",
+          "bonus": 8,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Iniciativa",
+          "bonus": 10,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Percepção",
+          "bonus": 8,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Persuasão",
+          "bonus": 8,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Furtividade",
+          "bonus": 10,
+          "bonus_humano": false,
+          "observacao": null
+        }
+      ],
+      "equipamento": [
+        "rifle blaster com mira telescópica melhorada",
+        "blaster compacta",
+        "vibrolâmina",
+        "vibroadaga",
+        "comlink (criptografado)",
+        "cinto de utilidades com medpac"
+      ],
+      "caracteristicas_especiais": [],
+      "notas": [
+        "H = talento bônus ou perícia treinada dos Humanos"
+      ],
+      "descricao": "Mantém um disfarce (comerciante, representante, diplomata) para viajar livremente; assassinos perversos têm uma 'assinatura'.",
+      "duvidas": []
+    },
+    {
+      "id": "cacador_de_recompensa",
+      "nome": "Caçador de Recompensa",
+      "pagina": 284,
+      "grupo": "Os Marginais",
+      "nd": 7,
+      "tamanho": "Médio",
+      "tipo": "não-heróico/batedor/caçador de recompensa",
+      "especie": "Humano",
+      "classe_e_nivel": "não-heróico 4/batedor 3/caçador de recompensa 3",
+      "traco_de_especie": null,
+      "destino": null,
+      "pontos_de_forca": 2,
+      "lado_sombrio": 4,
+      "iniciativa": 13,
+      "sentidos": [
+        "visão na penumbra",
+        "Percepção +14"
+      ],
+      "linguagens": [
+        "Básico"
+      ],
+      "defesa_reflexo": 23,
+      "defesa_reflexo_desprevenido": 21,
+      "defesa_fortitude": 20,
+      "defesa_vontade": 18,
+      "pontos_de_vida": 64,
+      "reducao_de_dano": null,
+      "cura_rapida": null,
+      "limiar_de_dano": 20,
+      "imunidades": null,
+      "deslocamento": "4 quadrados",
+      "ataques": [
+        {
+          "nome": "vibrobaioneta",
+          "tipo": "corpo a corpo",
+          "bonus": 10,
+          "dano": "2d6+7",
+          "condicao": null,
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "vibrobaioneta",
+          "tipo": "corpo a corpo",
+          "bonus": 10,
+          "dano": "3d6+7",
+          "condicao": "com Golpe Impetuoso",
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "carabina blaster",
+          "tipo": "à distância",
+          "bonus": 11,
+          "dano": "3d8+3",
+          "condicao": null,
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "carabina blaster",
+          "tipo": "à distância",
+          "bonus": 9,
+          "dano": "4d8+3",
+          "condicao": "com Tiro Rápido",
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "granada de atordoamento",
+          "tipo": "à distância",
+          "bonus": 9,
+          "dano": "4d6+3",
+          "condicao": null,
+          "area": "2 quadrados de explosão",
+          "observacao": null
+        }
+      ],
+      "espaco_de_luta": null,
+      "extensao": null,
+      "bonus_base_ataque": 8,
+      "agarrar": 11,
+      "opcoes_de_ataque": [
+        "Marca do Caçador",
+        "Golpe Impetuoso",
+        "Tiro Rápido"
+      ],
+      "acoes_especiais": [
+        "inimigo predileto +1",
+        "Alvo do Caçador",
+        "Tiro à Queima Roupa",
+        "Tiro Preciso [H]"
+      ],
+      "qualidades_especiais_lista": null,
+      "poderes_da_forca": null,
+      "habilidades": {
+        "vigor": 15,
+        "destreza": 16,
+        "constituicao": 14,
+        "inteligencia": 8,
+        "sabedoria": 14,
+        "carisma": 10
+      },
+      "aptidoes": [
+        "Sentidos Aguçados",
+        "Rastreador Especialista",
+        "Marca do Caçador",
+        "Alvo do Caçador"
+      ],
+      "talentos": [
+        "Proficiência em Armadura (leve, média)",
+        "Golpe Impetuoso",
+        "Tiro à Queima Roupa",
+        "Tiro Preciso [H]",
+        "Tiro Rápido",
+        "Proficiência em Arma (armas de ataque físico avançadas, pistolas, rifles, armas simples)"
+      ],
+      "pericias": [
+        {
+          "nome": "Percepção",
+          "bonus": 14,
+          "bonus_humano": true,
+          "observacao": null
+        },
+        {
+          "nome": "Sobrevivência",
+          "bonus": 12,
+          "bonus_humano": false,
+          "observacao": null
+        }
+      ],
+      "equipamento": [
+        "traje de força Corelliano (+7 de armadura) com conjunto para capacete",
+        "carabina blaster",
+        "vibrobaioneta",
+        "2 granadas de atordoamento",
+        "cinto de utilidades com medpac",
+        "licença de caçador de recompensa",
+        "datapad"
+      ],
+      "caracteristicas_especiais": [],
+      "notas": [
+        "H = talento bônus ou perícia treinada dos Humanos"
+      ],
+      "descricao": "Rastreia e captura seres para entregá-los à 'justiça'; no Império, a guilda se fragmentou e a maioria trabalha sozinha.",
+      "duvidas": [
+        "No cabeçalho de perícias, 'PercepçãoH +14' tem o marcador H colado ao nome (bônus humano)."
+      ]
+    },
+    {
+      "id": "senhor_do_crime",
+      "nome": "Senhor do Crime",
+      "pagina": 284,
+      "grupo": "Os Marginais",
+      "nd": 8,
+      "tamanho": "Médio",
+      "tipo": "vigarista/nobre/senhor do crime",
+      "especie": "Humano",
+      "classe_e_nivel": "vigarista 4/nobre 3/senhor do crime 1",
+      "traco_de_especie": null,
+      "destino": null,
+      "pontos_de_forca": 2,
+      "lado_sombrio": 9,
+      "iniciativa": 6,
+      "sentidos": [
+        "Percepção +10"
+      ],
+      "linguagens": [
+        "Básico",
+        "Alto Galáctico",
+        "Huttês",
+        "mais 5 outras linguagens"
+      ],
+      "defesa_reflexo": 22,
+      "defesa_reflexo_desprevenido": 20,
+      "defesa_fortitude": 18,
+      "defesa_vontade": 23,
+      "pontos_de_vida": 51,
+      "reducao_de_dano": null,
+      "cura_rapida": null,
+      "limiar_de_dano": 18,
+      "imunidades": null,
+      "deslocamento": "6 quadrados; Ataque em Corrida",
+      "ataques": [
+        {
+          "nome": "desarmado",
+          "tipo": "corpo a corpo",
+          "bonus": 4,
+          "dano": "1d4+3",
+          "condicao": null,
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "pistola blaster pesada",
+          "tipo": "à distância",
+          "bonus": 7,
+          "dano": "3d8+4",
+          "condicao": null,
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "2 pistolas blaster pesadas",
+          "tipo": "à distância",
+          "bonus": 5,
+          "dano": "3d8+4",
+          "condicao": "pistola blaster pesada +5 e pistola blaster pesada +5",
+          "area": null,
+          "observacao": null
+        }
+      ],
+      "espaco_de_luta": null,
+      "extensao": null,
+      "bonus_base_ataque": 5,
+      "agarrar": 7,
+      "opcoes_de_ataque": [
+        "Ataque Acrobático",
+        "Ataque Traiçoeiro",
+        "Domínio de Armas Duplas II",
+        "Ataque Furtivo +1d6"
+      ],
+      "acoes_especiais": [
+        "Tiro à Queima Roupa",
+        "Presença"
+      ],
+      "qualidades_especiais_lista": [
+        "Esquiva"
+      ],
+      "poderes_da_forca": null,
+      "habilidades": {
+        "vigor": 8,
+        "destreza": 14,
+        "constituicao": 10,
+        "inteligencia": 17,
+        "sabedoria": 12,
+        "carisma": 15
+      },
+      "aptidoes": [
+        "Conexões",
+        "Ataque Traiçoeiro",
+        "Atrair Seguidor",
+        "Presença",
+        "Ataque Furtivo +1d6"
+      ],
+      "talentos": [
+        "Ataque Acrobático",
+        "Esquiva",
+        "Domínio de Armas Duplas I",
+        "Domínio de Armas Duplas II",
+        "Lingüística",
+        "Tiro à Queima Roupa",
+        "Ataque em Corrida",
+        "Foco em Perícia (Enganar)",
+        "Vitalidade [H]",
+        "Proficiência em Arma (pistolas, armas simples)"
+      ],
+      "pericias": [
+        {
+          "nome": "Acrobacia",
+          "bonus": 11,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Enganar",
+          "bonus": 16,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Reunir Informação",
+          "bonus": 11,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Conhecimento (burocracia)",
+          "bonus": 12,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Conhecimento (tradições galácticas)",
+          "bonus": 12,
+          "bonus_humano": true,
+          "observacao": null
+        },
+        {
+          "nome": "Percepção",
+          "bonus": 10,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Persuasão",
+          "bonus": 11,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Furtividade",
+          "bonus": 11,
+          "bonus_humano": false,
+          "observacao": null
+        }
+      ],
+      "equipamento": [
+        "2 pistolas blaster pesadas",
+        "datapad",
+        "comlink (criptografado)",
+        "capangas (incluindo muitos bandidos e um seguidor de 6º nível)",
+        "1.000 créditos"
+      ],
+      "caracteristicas_especiais": [],
+      "notas": [
+        "H = talento bônus ou perícia treinada dos Humanos"
+      ],
+      "descricao": "Chefe do submundo, de origem humilde ou nobre, que usa dinheiro e influência para apoiar seu sindicato.",
+      "duvidas": [
+        "A lista de Posses termina sem fechar o parêntese: '...um seguidor de 6º nível, 1,000 créditos'; interpretado como capangas (...) e 1.000 créditos (p. 284).",
+        "'Acorbacia +11' no original = Acrobacia (OCR).",
+        "Perícia 'Conhecimento (tradições galácticas) +12H' é o bônus humano."
+      ]
+    },
+    {
+      "id": "arauto_do_lado_sombrio",
+      "nome": "Arauto do Lado Sombrio",
+      "pagina": 285,
+      "grupo": "Os Marginais",
+      "nd": 4,
+      "tamanho": "Médio",
+      "tipo": "soldado",
+      "especie": "Humano",
+      "classe_e_nivel": "soldado 4",
+      "traco_de_especie": null,
+      "destino": null,
+      "pontos_de_forca": 1,
+      "lado_sombrio": 14,
+      "iniciativa": 7,
+      "sentidos": [
+        "Percepção +4"
+      ],
+      "linguagens": [
+        "Básico"
+      ],
+      "defesa_reflexo": 19,
+      "defesa_reflexo_desprevenido": 19,
+      "defesa_fortitude": 19,
+      "defesa_vontade": 16,
+      "pontos_de_vida": 50,
+      "reducao_de_dano": null,
+      "cura_rapida": null,
+      "limiar_de_dano": 24,
+      "imunidades": null,
+      "deslocamento": "4 quadrados",
+      "ataques": [
+        {
+          "nome": "vibromachado",
+          "tipo": "corpo a corpo",
+          "bonus": 7,
+          "dano": "2d10+10",
+          "condicao": null,
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "vibromachado",
+          "tipo": "corpo a corpo",
+          "bonus": 7,
+          "dano": "3d10+10",
+          "condicao": "com Golpe Impetuoso",
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "blaster compacta",
+          "tipo": "à distância",
+          "bonus": 4,
+          "dano": "3d4+2",
+          "condicao": null,
+          "area": null,
+          "observacao": null
+        }
+      ],
+      "espaco_de_luta": null,
+      "extensao": null,
+      "bonus_base_ataque": 4,
+      "agarrar": 7,
+      "opcoes_de_ataque": [
+        "Golpe Impetuoso"
+      ],
+      "acoes_especiais": [
+        "Indomável"
+      ],
+      "qualidades_especiais_lista": null,
+      "poderes_da_forca": "Poderes da Força Conhecidos (Usar a Força +8): fúria sombria (2), arremeter",
+      "habilidades": {
+        "vigor": 16,
+        "destreza": 10,
+        "constituicao": 13,
+        "inteligencia": 8,
+        "sabedoria": 14,
+        "carisma": 12
+      },
+      "aptidoes": [
+        "Indomável",
+        "Especialização em Arma (armas de ataque físico avançadas)"
+      ],
+      "talentos": [
+        "Proficiência em Armadura (leve, média)",
+        "Sensitividade da Força",
+        "Treinamento da Força",
+        "Limiar de Dano Aprimorado [H]",
+        "Golpe Impetuoso",
+        "Proficiência em Arma (armas de ataque físico avançadas, pistolas, rifles, armas simples)"
+      ],
+      "pericias": [
+        {
+          "nome": "Tolerância",
+          "bonus": 8,
+          "bonus_humano": true,
+          "observacao": null
+        },
+        {
+          "nome": "Iniciativa",
+          "bonus": 7,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Usar a Força",
+          "bonus": 8,
+          "bonus_humano": false,
+          "observacao": null
+        }
+      ],
+      "equipamento": [
+        "armadura de batalha (+8 de armadura, +2 de equipamento)",
+        "vibromachado",
+        "blaster compacta",
+        "comlink",
+        "100 créditos"
+      ],
+      "caracteristicas_especiais": [],
+      "notas": [
+        "H = talento bônus ou perícia treinada dos Humanos"
+      ],
+      "descricao": "Sensitivo da Força consumido por fúria, ódio ou sede de poder.",
+      "duvidas": [
+        "Nas Posses falta uma vírgula/ponto e vírgula entre 'armadura de batalha (+8 de armadura, +2 de equipamento)' e 'vibromachado'; tratados como itens separados."
+      ]
+    },
+    {
+      "id": "bandido",
+      "nome": "Bandido",
+      "pagina": 285,
+      "grupo": "Os Marginais",
+      "nd": 1,
+      "tamanho": "Médio",
+      "tipo": "não-heróico",
+      "especie": "Humano",
+      "classe_e_nivel": "não-heróico 2",
+      "traco_de_especie": null,
+      "destino": null,
+      "pontos_de_forca": null,
+      "lado_sombrio": 3,
+      "iniciativa": 6,
+      "sentidos": [
+        "Percepção +5"
+      ],
+      "linguagens": [
+        "Básico"
+      ],
+      "defesa_reflexo": 10,
+      "defesa_reflexo_desprevenido": 10,
+      "defesa_fortitude": 11,
+      "defesa_vontade": 9,
+      "pontos_de_vida": 9,
+      "reducao_de_dano": null,
+      "cura_rapida": null,
+      "limiar_de_dano": 11,
+      "imunidades": null,
+      "deslocamento": "6 quadrados",
+      "ataques": [
+        {
+          "nome": "vibromachado",
+          "tipo": "corpo a corpo",
+          "bonus": 2,
+          "dano": "2d10+2",
+          "condicao": null,
+          "area": null,
+          "observacao": null
+        },
+        {
+          "nome": "pistola blaster",
+          "tipo": "à distância",
+          "bonus": 1,
+          "dano": "3d6",
+          "condicao": null,
+          "area": null,
+          "observacao": null
+        }
+      ],
+      "espaco_de_luta": null,
+      "extensao": null,
+      "bonus_base_ataque": 1,
+      "agarrar": 2,
+      "opcoes_de_ataque": null,
+      "acoes_especiais": [
+        "Trespassar [H]"
+      ],
+      "qualidades_especiais_lista": null,
+      "poderes_da_forca": null,
+      "habilidades": {
+        "vigor": 13,
+        "destreza": 11,
+        "constituicao": 12,
+        "inteligencia": 8,
+        "sabedoria": 9,
+        "carisma": 10
+      },
+      "aptidoes": null,
+      "talentos": [
+        "Trespassar [H]",
+        "Vitalidade",
+        "Proficiência em Arma (armas de ataque físico avançadas, pistolas, armas simples)"
+      ],
+      "pericias": [
+        {
+          "nome": "Iniciativa",
+          "bonus": 6,
+          "bonus_humano": false,
+          "observacao": null
+        },
+        {
+          "nome": "Percepção",
+          "bonus": 5,
+          "bonus_humano": true,
+          "observacao": null
+        }
+      ],
+      "equipamento": [
+        "pistola blaster",
+        "vibromachado"
+      ],
+      "caracteristicas_especiais": [],
+      "notas": [
+        "H = talento bônus ou perícia treinada dos Humanos"
+      ],
+      "descricao": "Valentão básico: criminoso de rua, capanga de senhor do crime, guarda de segurança ou policial corrupto.",
+      "duvidas": []
+    }
+  ],
+  "outras_especies": [
+    {
+      "id": "aqualish",
+      "nome": "Aqualish",
+      "pagina": 285,
+      "descricao": "Humanóides com rostos semelhantes a morsas, de pele verde ou azul escuro a marrom dourado ou preta; admiram a força e são hostis com os fracos.",
+      "modificadores_de_habilidade": "+2 de Constituição, -2 de Sabedoria, 2 de Carisma",
+      "tamanho": "Médio",
+      "velocidade": "6 quadrados",
+      "tracos": [
+        {
+          "nome": "Respiração Subaquática",
+          "texto": "Como criaturas anfíbias, Aqualish não se afogam na água."
+        },
+        {
+          "nome": "Nadador Especialista",
+          "texto": "Um Aqualish pode escolher re-rolar qualquer teste de Nadar, mas o resultado da re-rolagem deve ser aceito mesmo se for pior. Além disso, um Aqualish pode escolher 10 em testes de Nadar mesmo quando distraído ou ameaçado."
+        }
+      ],
+      "talento_bonus": "Vitalidade",
+      "linguagens": [
+        "Básico",
+        "Aqualish"
+      ],
+      "duvidas": [
+        "Modificadores de habilidade impressos '+2 de Constituição, -2 de Sabedoria, 2 de Carisma': o sinal do Carisma está ausente no texto (provável -2 por OCR); mantido como impresso (p. 285)."
+      ]
+    },
+    {
+      "id": "hutts",
+      "nome": "Hutts",
+      "pagina": 285,
+      "descricao": "Criaturas imensas, parecidas com lesmas, de cabeças bulbosas; muitos são megalomaníacos cruéis com talento inato para manipular os outros.",
+      "modificadores_de_habilidade": "+2 de Vigor, +2 de Constituição, +2 de Inteligência, -6 de Destreza",
+      "tamanho": "Grande",
+      "velocidade": "2 quadrados",
+      "tracos": [
+        {
+          "nome": "Tamanho Grande",
+          "texto": "Um Hutt sofre uma penalidade de tamanho de -1 em sua Defesa de Reflexo, uma penalidade de tamanho de -5 em seus testes de Furtividade, e um bônus de +5 em seu limiar de dano. Seus limites de erguer e carregar são o dobro daquele dos personagens Médios."
+        },
+        {
+          "nome": "Resistência a Força",
+          "texto": "+5 de bônus de espécie na Defesa de Vontade contra qualquer teste de Usar a Força."
+        },
+        {
+          "nome": "Estabilidade Suprema",
+          "texto": "Hutts não podem levar banda e nem serem derrubados."
+        },
+        {
+          "nome": "Perícias",
+          "texto": "Um Hutt pode re-rolar um teste de Persuasão, mantendo o melhor resultado."
+        }
+      ],
+      "talento_bonus": null,
+      "linguagens": [
+        "Básico",
+        "Huttês"
+      ],
+      "duvidas": [
+        "O traço 'Tamanho: Grande' traz o texto de tamanho junto (penalidades/limiar) na mesma linha (pp. 285-286). 'levar banda' mantido como impresso (possível erro de tradução)."
+      ]
+    },
+    {
+      "id": "neimoidianos",
+      "nome": "Neimoidianos",
+      "pagina": 286,
+      "descricao": "Esguios, de 1,6 a 2 m, pele do verde matizado ao cinza e olhos vermelhos; movidos por controle e riqueza, formaram a Confederação do Comércio.",
+      "modificadores_de_habilidade": "+2 de Inteligência, +2 de Sabedoria, -2 de Vigor",
+      "tamanho": "Médio",
+      "velocidade": "6 quadrados",
+      "tracos": [
+        {
+          "nome": "Talento Bônus Condicional",
+          "texto": "Neimoidianos com Enganar como uma perícia treinada recebe Foco em Perícia (Enganar) como um talento bônus."
+        },
+        {
+          "nome": "Perícias",
+          "texto": "Um Neimoidiano pode re-rolar um teste de Enganar, mas deve manter o segundo resultado."
+        }
+      ],
+      "talento_bonus": "Foco em Perícia (Enganar), condicional: se tiver Enganar como perícia treinada",
+      "linguagens": [
+        "Básico",
+        "Neimoidiano",
+        "Pak Pak"
+      ],
+      "duvidas": []
+    },
+    {
+      "id": "yuuzhan_vong",
+      "nome": "Yuuzhan Vong",
+      "pagina": 286,
+      "descricao": "Conquistadores de além da orla galáctica, guerreiros ritualísticos mestres da biotecnologia que desprezam a tecnologia mecânica e vivem desconectados da Força.",
+      "modificadores_de_habilidade": "+2 de Vigor, -2 de Sabedoria",
+      "tamanho": "Médio",
+      "velocidade": "6 quadrados",
+      "tracos": [
+        {
+          "nome": "Imunidade a Força",
+          "texto": "Os Yuuzhan Vong não podem escolher o talento Sensitividade da Força, não podem fazer testes de Usar a Força, e nunca recebem Pontos de Força. Além disso, eles são imunes a qualquer efeito da Força que tenha como alvo sua Defesa de Vontade (incluindo poderes da Força e aspectos da perícia Usar a Força)."
+        },
+        {
+          "nome": "Tecnofóbico",
+          "texto": "Os Yuuzhan Vong sofrem uma penalidade de -5 em rolagens de ataque e testes de perícia feitos quando usar armas ou ferramentas mecânicas."
+        },
+        {
+          "nome": "Familiaridade com Arma",
+          "texto": "Yuuzhan Vong com o talento Proficiência em Arma (armas simples) são considerados proficientes no anficajado"
+        }
+      ],
+      "talento_bonus": null,
+      "linguagens": [
+        "Yuuzhan Vong"
+      ],
+      "duvidas": [
+        "Texto da Familiaridade com Arma termina sem ponto final no original."
+      ]
+    }
+  ]
+}

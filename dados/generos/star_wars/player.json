@@ -1,0 +1,1367 @@
+{
+  "_fonte": "Star Wars Edição Saga: espécies (cap. 2), as cinco classes heróicas e as árvores de aptidões como especializações (cap. 3) e o Caçador de Recompensa (cap. 12). Dinheiro inicial: a faixa padrão é a média dos 3d4 × 250 créditos do Saga, arredondada; as outras seguem a escada de Riqueza/Benefício dos outros gêneros. Vantagens, prioridades e itens são do gerador [Casa].",
+  "riqueza": [
+    {
+      "id": "trabalhador",
+      "nome": "Pé-rapado (Riqueza 4)",
+      "riqueza": 4,
+      "dinheiro": 1100,
+      "beneficio": 0,
+      "ajuste_de_pontos": 1,
+      "descricao": "Só a arma da classe e pouco mais. Riqueza abaixo da média devolve 1 PP."
+    },
+    {
+      "id": "classe_media",
+      "nome": "Viajante (Riqueza 8)",
+      "riqueza": 8,
+      "dinheiro": 2000,
+      "beneficio": 0,
+      "ajuste_de_pontos": 0,
+      "descricao": "Padrão: os cerca de 1.900 créditos iniciais de uma classe do Saga."
+    },
+    {
+      "id": "em_ascensao",
+      "nome": "Bem de vida (Benefício: Riqueza 1)",
+      "riqueza": 12,
+      "dinheiro": 6000,
+      "beneficio": 1,
+      "ajuste_de_pontos": 0,
+      "descricao": "Custa 1 PP. O dinheiro inicial de um Nobre do Saga, folgado."
+    },
+    {
+      "id": "prospero",
+      "nome": "Próspero (Benefício: Riqueza 2)",
+      "riqueza": 16,
+      "dinheiro": 20000,
+      "beneficio": 2,
+      "ajuste_de_pontos": 0,
+      "descricao": "Custa 2 PP. Dá para uma armadura de batalha ou um speeder."
+    },
+    {
+      "id": "rico",
+      "nome": "Rico (Benefício: Riqueza 4)",
+      "riqueza": 24,
+      "dinheiro": 100000,
+      "beneficio": 4,
+      "ajuste_de_pontos": 0,
+      "descricao": "Custa 4 PP. O preço de um cargueiro YT-1300 usado."
+    },
+    {
+      "id": "muito_rico",
+      "nome": "Magnata (Benefício: Riqueza 6)",
+      "riqueza": 32,
+      "dinheiro": 500000,
+      "beneficio": 6,
+      "ajuste_de_pontos": 0,
+      "descricao": "Custa 6 PP. Fortuna de senador ou de senhor do crime."
+    }
+  ],
+  "racas": [
+    {
+      "id": "humano",
+      "nome": "Humano",
+      "descricao": "Dominam os Mundos Centrais e estão em todo canto da galáxia. Sem traços: todos os pontos ficam livres para a classe.",
+      "nomes": "humano",
+      "habilidades": {},
+      "vantagens": {},
+      "pericias": {},
+      "poderes": [],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga, cap. 2: talento e perícia bônus, livres no M&M"
+    },
+    {
+      "id": "bothan",
+      "nome": "Bothan",
+      "descricao": "Baixos e peludos; espiões natos, medem riqueza em informação.",
+      "nomes": "bothan",
+      "habilidades": {
+        "Agi": 1,
+        "Vig": -1
+      },
+      "vantagens": {},
+      "pericias": {
+        "Investigação": 2
+      },
+      "poderes": [
+        "vontade_de_ferro"
+      ],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga, cap. 2: +2 Des, –2 Con; Vontade de Ferro; Foco em Reunir Informação"
+    },
+    {
+      "id": "cereano",
+      "nome": "Cereano",
+      "descricao": "Cabeça alongada com dois cérebros: brilhantes e intuitivos.",
+      "nomes": "alienigena",
+      "habilidades": {
+        "Int": 1,
+        "Pro": 1,
+        "Agi": -1
+      },
+      "vantagens": {
+        "Iniciativa Aprimorada": 1
+      },
+      "pericias": {},
+      "poderes": [],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga, cap. 2: +2 Int, +2 Sab, –2 Des; Iniciativa Intuitiva"
+    },
+    {
+      "id": "duros",
+      "nome": "Duros",
+      "descricao": "Pele azul e olhos vermelhos; os maiores pilotos e navegadores da galáxia.",
+      "nomes": "alienigena",
+      "habilidades": {
+        "Agi": 1,
+        "Int": 1,
+        "Vig": -1
+      },
+      "vantagens": {},
+      "pericias": {
+        "Veículos": 2
+      },
+      "poderes": [],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga, cap. 2: +2 Des, +2 Int, –2 Con; Piloto Especialista"
+    },
+    {
+      "id": "ewok",
+      "nome": "Ewok",
+      "descricao": "Pequenos, peludos e espertos, das florestas de Endor.",
+      "nomes": "ewok",
+      "habilidades": {
+        "Agi": 1
+      },
+      "vantagens": {},
+      "pericias": {
+        "Especialidade: Sobrevivência": 2
+      },
+      "poderes": [
+        "faro"
+      ],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga, cap. 2: +2 Des, –2 Vigor (o tamanho Pequeno já dá Força –1); Rastro; Furtivo; primitivos",
+      "tamanho": "pequeno"
+    },
+    {
+      "id": "gamorreano",
+      "nome": "Gamorreano",
+      "descricao": "Brutamontes de cara de porco, guardas de palácios do submundo.",
+      "nomes": "gamorreano",
+      "habilidades": {
+        "For": 1,
+        "Agi": -1,
+        "Int": -1
+      },
+      "vantagens": {
+        "Duro de Matar": 1
+      },
+      "pericias": {
+        "Intimidação": 2
+      },
+      "poderes": [],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga, cap. 2: +2 Vigor, –2 Des, –2 Int; Grande Fortitude; Limiar de Dano Aprimorado"
+    },
+    {
+      "id": "gungan",
+      "nome": "Gungan",
+      "descricao": "Anfíbios desajeitados de Naboo, mais ágeis do que parecem.",
+      "nomes": "alienigena",
+      "habilidades": {
+        "Agi": 1,
+        "Int": -1,
+        "Pre": -1
+      },
+      "vantagens": {},
+      "pericias": {},
+      "poderes": [
+        "nadador",
+        "visao_na_penumbra"
+      ],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga, cap. 2: +2 Des, –2 Int, –2 Car; Nadador Especialista; Reflexo Relâmpago; Visão na Penumbra"
+    },
+    {
+      "id": "ithoriano",
+      "nome": "Ithoriano",
+      "descricao": "\"Cabeças-de-martelo\" pacíficos e sábios, ligados à natureza.",
+      "nomes": "alienigena",
+      "habilidades": {
+        "Pro": 1,
+        "Agi": -1
+      },
+      "vantagens": {},
+      "pericias": {
+        "Especialidade: Sobrevivência": 2
+      },
+      "poderes": [
+        "vontade_de_ferro",
+        "berro"
+      ],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga, cap. 2: +2 Sab, –2 Des; Vontade de Ferro; Berro; Instinto de Sobrevivência"
+    },
+    {
+      "id": "kel_dor",
+      "nome": "Kel Dor",
+      "descricao": "Usam máscara e óculos fora de Dorin; percebem bem a Força.",
+      "nomes": "alienigena",
+      "habilidades": {
+        "Agi": 1,
+        "Pro": 1,
+        "Vig": -1
+      },
+      "vantagens": {},
+      "pericias": {
+        "Especialidade: A Força": 2
+      },
+      "poderes": [
+        "visao_na_penumbra"
+      ],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga, cap. 2: +2 Des, +2 Sab, –2 Con; Percepção da Força Apurada; Visão na Penumbra; precisam de máscara"
+    },
+    {
+      "id": "mon_calamari",
+      "nome": "Mon Calamari",
+      "descricao": "Anfíbios de Mon Cala, engenheiros de naves e almirantes da Rebelião.",
+      "nomes": "alienigena",
+      "habilidades": {
+        "Int": 1,
+        "Pro": 1,
+        "Vig": -1
+      },
+      "vantagens": {},
+      "pericias": {},
+      "poderes": [
+        "anfibio"
+      ],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga, cap. 2: +2 Int, +2 Sab, –2 Con; Respiração Subaquática; Nadador; Visão na Penumbra"
+    },
+    {
+      "id": "quarren",
+      "nome": "Quarren",
+      "descricao": "Anfíbios de rosto de lula, vizinhos e rivais dos Mon Calamari.",
+      "nomes": "alienigena",
+      "habilidades": {
+        "Vig": 1,
+        "Pro": -1,
+        "Pre": -1
+      },
+      "vantagens": {},
+      "pericias": {
+        "Persuasão": 2
+      },
+      "poderes": [
+        "anfibio"
+      ],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga, cap. 2: +2 Con, –2 Sab, –2 Car; Respiração Subaquática; Nadador; Visão na Penumbra"
+    },
+    {
+      "id": "rodiano",
+      "nome": "Rodiano",
+      "descricao": "Caçadores de olhos grandes e focinho, famosos como caçadores de recompensas.",
+      "nomes": "rodiano",
+      "habilidades": {
+        "Agi": 1,
+        "Pro": -1,
+        "Pre": -1
+      },
+      "vantagens": {},
+      "pericias": {
+        "Percepção": 2
+      },
+      "poderes": [
+        "visao_na_penumbra"
+      ],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga, cap. 2: +2 Des, –2 Sab, –2 Car; Consciência Aumentada; Visão na Penumbra"
+    },
+    {
+      "id": "sullustano",
+      "nome": "Sullustano",
+      "descricao": "Pequenos de bochechas grandes, das cavernas de Sullust.",
+      "nomes": "alienigena",
+      "habilidades": {
+        "Agi": 1,
+        "Vig": -1
+      },
+      "vantagens": {},
+      "pericias": {
+        "Percepção": 2,
+        "Atletismo": 2
+      },
+      "poderes": [
+        "visao_no_escuro"
+      ],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga, cap. 2: +2 Des, –2 Con; Visão no Escuro; Escalador Especialista; Consciência Aumentada"
+    },
+    {
+      "id": "trandoshano",
+      "nome": "Trandoshano",
+      "descricao": "Répteis caçadores e mercenários, inimigos jurados dos Wookiees.",
+      "nomes": "trandoshano",
+      "habilidades": {
+        "For": 1,
+        "Agi": -1
+      },
+      "vantagens": {},
+      "pericias": {},
+      "poderes": [
+        "visao_no_escuro",
+        "escamas",
+        "regeneracao_de_membros"
+      ],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga, cap. 2: +2 Vigor, –2 Des; Visão no Escuro; Armadura Natural; Regeneração de Membros"
+    },
+    {
+      "id": "twilek",
+      "nome": "Twi'lek",
+      "descricao": "Com dois lekku na cabeça; diplomatas, dançarinos e trapaceiros de Ryloth.",
+      "nomes": "twilek",
+      "habilidades": {
+        "Pre": 1,
+        "Pro": -1
+      },
+      "vantagens": {},
+      "pericias": {
+        "Enganação": 2
+      },
+      "poderes": [
+        "resistencia_a_toxinas",
+        "visao_na_penumbra"
+      ],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga, cap. 2: +2 Car, –2 Sab; Enganador; Grande Fortitude; Visão na Penumbra"
+    },
+    {
+      "id": "wookiee",
+      "nome": "Wookiee",
+      "descricao": "Gigantes peludos de Kashyyyk: fortes, leais e de pavio curto.",
+      "nomes": "wookiee",
+      "habilidades": {
+        "Agi": -1,
+        "Pro": -1,
+        "Pre": -1
+      },
+      "vantagens": {
+        "Ataque Poderoso": 1
+      },
+      "pericias": {
+        "Atletismo": 2
+      },
+      "poderes": [
+        "recuperacao_extraordinaria"
+      ],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga, cap. 2: +4 Vigor e +4 Con (o tamanho Grande), –2 Des, –2 Sab, –2 Car; Fúria (Ataque Poderoso); Recuperação Extraordinária; não falam Básico",
+      "tamanho": "grande"
+    },
+    {
+      "id": "zabrak",
+      "nome": "Zabrak",
+      "descricao": "Chifres na cabeça e tatuagens; teimosos e difíceis de abater.",
+      "nomes": "alienigena",
+      "habilidades": {},
+      "vantagens": {
+        "Destemido": 1
+      },
+      "pericias": {
+        "Percepção": 2
+      },
+      "poderes": [],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga, cap. 2: Consciência Aumentada; Defesas Superiores (+1 em todas, viram Destemido)"
+    },
+    {
+      "id": "droide",
+      "nome": "Dróide",
+      "descricao": "Máquina consciente: protocolo, astromecânico ou de combate. Não respira, não come e é consertado, não curado.",
+      "nomes": "droide",
+      "habilidades": {},
+      "vantagens": {
+        "Memória Eidética": 1
+      },
+      "pericias": {
+        "Tecnologia": 2
+      },
+      "poderes": [
+        "nao_vivo"
+      ],
+      "fonte": "[Casa] conversão do Star Wars Edição Saga, cap. 2: Criando um Herói Dróide (cap. 11); [Casa] mantém o Vigor como o chassi"
+    }
+  ],
+  "arquetipos": [
+    {
+      "id": "jedi",
+      "nome": "Jedi",
+      "conceito": "Guardião da paz treinado pela Ordem Jedi, guiado pela Força e armado com um sabre de luz.",
+      "vantagens_essenciais": [
+        "Ataque Defensivo",
+        "Iniciativa Aprimorada"
+      ],
+      "vantagens_opcionais": [
+        "Esquiva Fabulosa",
+        "Destemido",
+        "Ataque Acurado",
+        "Rolamento Defensivo",
+        "Transe",
+        "Trabalho em Equipe"
+      ],
+      "prioridades": [
+        "habilidade:Lut",
+        "pericia:Combate Corpo-a-Corpo: Sabres de Luz",
+        "habilidade:Pro",
+        "pericia:Especialidade: A Força",
+        "defesa:Aparar",
+        "defesa:Vontade",
+        "habilidade:Agi",
+        "pericia:Intuição",
+        "pericia:Acrobacia",
+        "pericia:Percepção"
+      ],
+      "armas": {
+        "principais": [
+          "sabre_de_luz"
+        ],
+        "secundarias": []
+      },
+      "itens": {
+        "essenciais": [
+          "manto_jedi"
+        ],
+        "opcionais": [
+          "medpac",
+          "bastao_brilhante",
+          "respirador_aquata",
+          "datapad_basico"
+        ]
+      },
+      "implantes": {
+        "essenciais": [
+          "sentido_do_perigo",
+          "mover_objeto"
+        ],
+        "opcionais": [
+          "empurrao_da_forca",
+          "negar_energia",
+          "sentir_a_forca",
+          "arremeter",
+          "transferencia_vital",
+          "truque_mental"
+        ]
+      },
+      "sugestoes": {
+        "motivacoes": [
+          "Fazer o Bem",
+          "Justiça",
+          "Responsabilidade",
+          "Equilíbrio da Força"
+        ],
+        "complicacoes": [
+          {
+            "nome": "Código Jedi",
+            "detalhe": "Não age por raiva, não mata quem se rende e serve à Ordem."
+          },
+          {
+            "nome": "Tentação do Lado Sombrio",
+            "detalhe": "O medo de perder alguém o aproxima da raiva."
+          },
+          {
+            "nome": "Inimigo",
+            "detalhe": "Um Inquisidor do Império caça os Jedi que sobreviveram."
+          },
+          {
+            "nome": "Segredo",
+            "detalhe": "Esconde que é um Jedi: o Império os quer mortos."
+          }
+        ]
+      },
+      "focos": [
+        {
+          "id": "consul",
+          "nome": "Cônsul Jedi",
+          "descricao": "Negociador e embaixador: resolve com palavras e com a sabedoria da Força.",
+          "vantagens": [
+            "Bem Relacionado"
+          ],
+          "prioridades": [
+            "pericia:Persuasão",
+            "pericia:Intuição",
+            "habilidade:Pre"
+          ],
+          "armas": [],
+          "itens": [],
+          "implantes": [
+            "truque_mental"
+          ],
+          "implantes_opcionais": [
+            "transferencia_vital",
+            "ver_a_distancia",
+            "romper_a_forca"
+          ],
+          "fonte": "Star Wars Edição Saga: Árvore de Aptidões do Cônsul Jedi"
+        },
+        {
+          "id": "guardiao",
+          "nome": "Guardião Jedi",
+          "descricao": "Combatente da Ordem: o sabre de luz na linha de frente.",
+          "vantagens": [
+            "Ataque Poderoso"
+          ],
+          "prioridades": [
+            "pericia:Combate Corpo-a-Corpo: Sabres de Luz",
+            "defesa:Aparar",
+            "habilidade:Lut"
+          ],
+          "armas": [],
+          "itens": [],
+          "implantes": [
+            "defletir_disparos"
+          ],
+          "implantes_opcionais": [
+            "arremeter",
+            "empurrao_da_forca",
+            "pancada_da_forca"
+          ],
+          "fonte": "Star Wars Edição Saga: Árvore de Aptidões do Guardião Jedi"
+        },
+        {
+          "id": "sentinela",
+          "nome": "Sentinela Jedi",
+          "descricao": "Caça o lado sombrio onde ele se esconde, com sutileza e investigação.",
+          "vantagens": [],
+          "prioridades": [
+            "pericia:Furtividade",
+            "pericia:Investigação",
+            "pericia:Tecnologia"
+          ],
+          "armas": [],
+          "itens": [],
+          "implantes": [
+            "sentir_a_forca"
+          ],
+          "implantes_opcionais": [
+            "desarme_da_forca",
+            "atordoamento_da_forca",
+            "repreender"
+          ],
+          "fonte": "Star Wars Edição Saga: Árvore de Aptidões do Sentinela Jedi"
+        },
+        {
+          "id": "mestre_do_sabre",
+          "nome": "Combate com sabre de luz",
+          "descricao": "Estuda as formas de combate com o sabre de luz.",
+          "vantagens": [
+            "Ataque Acurado"
+          ],
+          "prioridades": [
+            "pericia:Combate Corpo-a-Corpo: Sabres de Luz",
+            "pericia:Acrobacia",
+            "habilidade:Agi"
+          ],
+          "armas": [],
+          "itens": [],
+          "implantes": [
+            "negar_energia"
+          ],
+          "implantes_opcionais": [
+            "defletir_disparos",
+            "desarme_da_forca",
+            "arremeter"
+          ],
+          "fonte": "Star Wars Edição Saga: Árvore de Aptidões do Combate com Sabre de Luz"
+        }
+      ],
+      "habilidades_de_reserva": [
+        "Pro",
+        "Lut",
+        "Agi",
+        "Vig",
+        "Pre",
+        "Des"
+      ],
+      "fonte": "Star Wars Edição Saga, cap. 3: Jedi"
+    },
+    {
+      "id": "nobre",
+      "nome": "Nobre",
+      "conceito": "Diplomata, aristocrata, senador ou líder da Rebelião que vence com palavras, contatos e créditos.",
+      "vantagens_essenciais": [
+        "Bem Relacionado",
+        "Inspirar"
+      ],
+      "vantagens_opcionais": [
+        "Liderança",
+        "Contatos",
+        "Atraente",
+        "Bem Informado",
+        "Idiomas",
+        "Fascinar",
+        "Trabalho em Equipe"
+      ],
+      "prioridades": [
+        "habilidade:Pre",
+        "pericia:Persuasão",
+        "pericia:Intuição",
+        "habilidade:Int",
+        "defesa:Vontade",
+        "pericia:Enganação",
+        "pericia:Especialidade: Política",
+        "pericia:Investigação",
+        "defesa:Esquiva",
+        "pericia:Combate à Distância: Blasters"
+      ],
+      "armas": {
+        "principais": [
+          "pistola_blaster_esportiva",
+          "pistola_blaster"
+        ],
+        "secundarias": [
+          "pistola_blaster_compacta"
+        ]
+      },
+      "itens": {
+        "essenciais": [
+          "traje_formal",
+          "datapad"
+        ],
+        "opcionais": [
+          "holoprojetor_pessoal",
+          "codificador_de_bolso",
+          "chip_de_creditos",
+          "cilindro_de_codigos"
+        ]
+      },
+      "implantes": {
+        "essenciais": [],
+        "opcionais": []
+      },
+      "sugestoes": {
+        "motivacoes": [
+          "Liberdade",
+          "Responsabilidade",
+          "Justiça",
+          "Reconhecimento"
+        ],
+        "complicacoes": [
+          {
+            "nome": "Responsabilidade",
+            "detalhe": "Representa um planeta inteiro no Senado."
+          },
+          {
+            "nome": "Procurado pelo Império",
+            "detalhe": "Ajuda a Rebelião às escondidas e o Império desconfia."
+          },
+          {
+            "nome": "Reputação",
+            "detalhe": "A família é conhecida por ter servido ao Imperador."
+          },
+          {
+            "nome": "Relacionamento",
+            "detalhe": "Um parente é oficial do Império."
+          }
+        ]
+      },
+      "focos": [
+        {
+          "id": "influencia",
+          "nome": "Influência",
+          "descricao": "Dobra a decisão dos outros com a palavra certa.",
+          "vantagens": [
+            "Fascinar"
+          ],
+          "prioridades": [
+            "pericia:Persuasão",
+            "pericia:Enganação"
+          ],
+          "armas": [],
+          "itens": [],
+          "fonte": "Star Wars Edição Saga: Árvore de Aptidões da Influência"
+        },
+        {
+          "id": "inspiracao",
+          "nome": "Inspiração",
+          "descricao": "Faz os aliados darem o melhor de si.",
+          "vantagens": [
+            "Trabalho em Equipe"
+          ],
+          "prioridades": [
+            "habilidade:Pre",
+            "pericia:Persuasão"
+          ],
+          "armas": [],
+          "itens": [],
+          "fonte": "Star Wars Edição Saga: Árvore de Aptidões da Inspiração"
+        },
+        {
+          "id": "lideranca",
+          "nome": "Liderança",
+          "descricao": "Líder nato no campo de batalha.",
+          "vantagens": [
+            "Liderança"
+          ],
+          "prioridades": [
+            "pericia:Especialidade: Táticas",
+            "pericia:Intuição"
+          ],
+          "armas": [],
+          "itens": [],
+          "fonte": "Star Wars Edição Saga: Árvore de Aptidões da Liderança"
+        },
+        {
+          "id": "linhagem",
+          "nome": "Linhagem",
+          "descricao": "Berço de ouro: educação, contatos e dinheiro da família.",
+          "vantagens": [
+            "Contatos"
+          ],
+          "prioridades": [
+            "pericia:Especialidade: Política",
+            "habilidade:Int"
+          ],
+          "armas": [],
+          "itens": [
+            "holoprojetor_pessoal"
+          ],
+          "fonte": "Star Wars Edição Saga: Árvore de Aptidões da Linhagem"
+        }
+      ],
+      "habilidades_de_reserva": [
+        "Pre",
+        "Int",
+        "Pro",
+        "Agi",
+        "Des",
+        "Vig"
+      ],
+      "fonte": "Star Wars Edição Saga, cap. 3: Nobre"
+    },
+    {
+      "id": "vigarista",
+      "nome": "Vigarista",
+      "conceito": "Contrabandista, ladrão, jogador ou invasor de sistemas: vive de sorte, lábia e um blaster no coldre.",
+      "vantagens_essenciais": [
+        "Sorte",
+        "Saque Rápido"
+      ],
+      "vantagens_opcionais": [
+        "Esconder-se à Plena Vista",
+        "Finta Ágil",
+        "Tontear",
+        "Zombar",
+        "Contatos",
+        "Esquiva Fabulosa",
+        "Iniciativa Aprimorada"
+      ],
+      "prioridades": [
+        "habilidade:Agi",
+        "pericia:Combate à Distância: Blasters",
+        "pericia:Enganação",
+        "habilidade:Des",
+        "defesa:Esquiva",
+        "pericia:Prestidigitação",
+        "pericia:Furtividade",
+        "pericia:Veículos",
+        "pericia:Percepção",
+        "pericia:Tecnologia"
+      ],
+      "armas": {
+        "principais": [
+          "pistola_blaster_pesada",
+          "pistola_blaster"
+        ],
+        "secundarias": [
+          "vibroadaga",
+          "pistola_blaster_compacta"
+        ]
+      },
+      "itens": {
+        "essenciais": [
+          "coldre_quadril",
+          "roupas_de_viajante"
+        ],
+        "opcionais": [
+          "kit_de_seguranca",
+          "datapad_basico",
+          "codificador_de_bolso",
+          "medpac",
+          "kit_de_ferramentas"
+        ]
+      },
+      "implantes": {
+        "essenciais": [],
+        "opcionais": []
+      },
+      "sugestoes": {
+        "motivacoes": [
+          "Cobiça",
+          "Liberdade",
+          "Adrenalina",
+          "Lealdade"
+        ],
+        "complicacoes": [
+          {
+            "nome": "Dívida",
+            "detalhe": "Deve uma fortuna a um Hutt, que já mandou cobradores."
+          },
+          {
+            "nome": "Recompensa pela cabeça",
+            "detalhe": "Caçadores de recompensas estão atrás dele."
+          },
+          {
+            "nome": "Rivalidade",
+            "detalhe": "Outro contrabandista quer roubar suas rotas e sua nave."
+          },
+          {
+            "nome": "Vício",
+            "detalhe": "Não resiste a uma mesa de sabacc."
+          }
+        ]
+      },
+      "focos": [
+        {
+          "id": "fortuna",
+          "nome": "Fortuna",
+          "descricao": "Joga com a sorte e confia no destino.",
+          "vantagens": [
+            "Segunda Chance"
+          ],
+          "prioridades": [
+            "pericia:Intuição",
+            "pericia:Enganação"
+          ],
+          "armas": [],
+          "itens": [],
+          "fonte": "Star Wars Edição Saga: Árvore de Aptidões da Fortuna"
+        },
+        {
+          "id": "azar",
+          "nome": "Azar (golpes baixos)",
+          "descricao": "Problema para os inimigos: ataques traiçoeiros e confusão.",
+          "vantagens": [
+            "Tontear"
+          ],
+          "prioridades": [
+            "pericia:Furtividade",
+            "pericia:Enganação"
+          ],
+          "armas": [],
+          "itens": [
+            "vibroadaga"
+          ],
+          "fonte": "Star Wars Edição Saga: Árvore de Aptidões do Azar"
+        },
+        {
+          "id": "invasor",
+          "nome": "Invasor de sistemas",
+          "descricao": "Fatiador de computadores: abre portas e cofres pela rede.",
+          "vantagens": [],
+          "prioridades": [
+            "pericia:Tecnologia",
+            "pericia:Investigação",
+            "habilidade:Int"
+          ],
+          "armas": [],
+          "itens": [
+            "datapad",
+            "kit_de_seguranca"
+          ],
+          "fonte": "Star Wars Edição Saga: Árvore de Aptidões do Invasor de Sistemas"
+        },
+        {
+          "id": "viajante_espacial",
+          "nome": "Viajante espacial",
+          "descricao": "Piloto e contrabandista das rotas do Anel Exterior.",
+          "vantagens": [],
+          "prioridades": [
+            "pericia:Veículos",
+            "pericia:Especialidade: Astronavegação",
+            "pericia:Tecnologia"
+          ],
+          "armas": [],
+          "itens": [
+            "kit_de_ferramentas"
+          ],
+          "fonte": "Star Wars Edição Saga: Árvore de Aptidões do Viajante Espacial"
+        }
+      ],
+      "habilidades_de_reserva": [
+        "Agi",
+        "Des",
+        "Pre",
+        "Int",
+        "Pro",
+        "Vig"
+      ],
+      "fonte": "Star Wars Edição Saga, cap. 3: Vigarista"
+    },
+    {
+      "id": "batedor",
+      "nome": "Batedor",
+      "conceito": "Explorador e rastreador dos mundos selvagens do Anel Exterior, acostumado a sobreviver sozinho.",
+      "vantagens_essenciais": [
+        "Rastrear",
+        "Iniciativa Aprimorada"
+      ],
+      "vantagens_opcionais": [
+        "Ambiente Favorito",
+        "Evasão",
+        "Esquiva Fabulosa",
+        "Empatia com Animais",
+        "Mira Aprimorada",
+        "Faz Tudo"
+      ],
+      "prioridades": [
+        "habilidade:Pro",
+        "pericia:Percepção",
+        "pericia:Especialidade: Sobrevivência",
+        "pericia:Furtividade",
+        "pericia:Combate à Distância: Blasters",
+        "habilidade:Agi",
+        "pericia:Atletismo",
+        "defesa:Esquiva",
+        "habilidade:Des",
+        "pericia:Veículos"
+      ],
+      "armas": {
+        "principais": [
+          "rifle_blaster_esportivo",
+          "carabina_blaster",
+          "pistola_blaster"
+        ],
+        "secundarias": [
+          "pistola_blaster",
+          "vibroadaga",
+          "faca"
+        ]
+      },
+      "itens": {
+        "essenciais": [
+          "roupas_de_viajante"
+        ],
+        "opcionais": [
+          "eletrobinoculos",
+          "kit_de_campo",
+          "corda_sintetica",
+          "bastao_brilhante",
+          "medpac",
+          "capa_de_todas_as_temperaturas",
+          "respirador_aquata",
+          "mascara_respiratoria"
+        ]
+      },
+      "implantes": {
+        "essenciais": [],
+        "opcionais": []
+      },
+      "sugestoes": {
+        "motivacoes": [
+          "Liberdade",
+          "Conhecimento",
+          "Adrenalina",
+          "Fazer o Bem"
+        ],
+        "complicacoes": [
+          {
+            "nome": "Obsessão",
+            "detalhe": "Procura um planeta que só aparece em mapas antigos."
+          },
+          {
+            "nome": "Inimigo",
+            "detalhe": "Um caçador rival está sempre um passo atrás."
+          },
+          {
+            "nome": "Preconceito",
+            "detalhe": "Nos Mundos Centrais é tratado como caipira do Anel Exterior."
+          },
+          {
+            "nome": "Responsabilidade",
+            "detalhe": "Guia de uma colônia isolada que depende dele."
+          }
+        ]
+      },
+      "focos": [
+        {
+          "id": "consciencia",
+          "nome": "Consciência",
+          "descricao": "Percebe tudo e raramente é pego de surpresa.",
+          "vantagens": [
+            "Esquiva Fabulosa"
+          ],
+          "prioridades": [
+            "pericia:Percepção",
+            "pericia:Intuição"
+          ],
+          "armas": [],
+          "itens": [],
+          "fonte": "Star Wars Edição Saga: Árvore de Aptidões da Consciência"
+        },
+        {
+          "id": "camuflagem",
+          "nome": "Camuflagem",
+          "descricao": "Some no ambiente.",
+          "vantagens": [
+            "Esconder-se à Plena Vista"
+          ],
+          "prioridades": [
+            "pericia:Furtividade",
+            "habilidade:Agi"
+          ],
+          "armas": [],
+          "itens": [],
+          "fonte": "Star Wars Edição Saga: Árvore de Aptidões da Camuflagem"
+        },
+        {
+          "id": "marginal",
+          "nome": "Marginal",
+          "descricao": "Faz tudo funcionar nos mundos atrasados: conserta, improvisa, pilota.",
+          "vantagens": [
+            "Faz Tudo"
+          ],
+          "prioridades": [
+            "pericia:Tecnologia",
+            "pericia:Veículos"
+          ],
+          "armas": [],
+          "itens": [
+            "kit_de_ferramentas"
+          ],
+          "fonte": "Star Wars Edição Saga: Árvore de Aptidões do Marginal"
+        },
+        {
+          "id": "sobrevivente",
+          "nome": "Sobrevivente",
+          "descricao": "Atravessa terrenos mortais e aguenta o que vier.",
+          "vantagens": [
+            "Ambiente Favorito",
+            "Evasão"
+          ],
+          "prioridades": [
+            "pericia:Especialidade: Sobrevivência",
+            "defesa:Fortitude"
+          ],
+          "armas": [],
+          "itens": [
+            "kit_de_campo"
+          ],
+          "fonte": "Star Wars Edição Saga: Árvore de Aptidões do Sobrevivente"
+        }
+      ],
+      "habilidades_de_reserva": [
+        "Pro",
+        "Agi",
+        "Des",
+        "Vig",
+        "Int",
+        "Lut"
+      ],
+      "fonte": "Star Wars Edição Saga, cap. 3: Batedor"
+    },
+    {
+      "id": "soldado",
+      "nome": "Soldado",
+      "conceito": "Combatente treinado: soldado rebelde, ex-soldado imperial, mercenário ou guarda-costas.",
+      "vantagens_essenciais": [
+        "Ataque à Distância",
+        "Rolamento Defensivo"
+      ],
+      "vantagens_opcionais": [
+        "Ataque Poderoso",
+        "Mira Aprimorada",
+        "Saque Rápido",
+        "Duro de Matar",
+        "Interpor-se",
+        "Tolerância Maior",
+        "Trabalho em Equipe"
+      ],
+      "prioridades": [
+        "habilidade:Des",
+        "pericia:Combate à Distância: Blasters",
+        "habilidade:Vig",
+        "defesa:Fortitude",
+        "defesa:Esquiva",
+        "pericia:Atletismo",
+        "pericia:Percepção",
+        "defesa:Aparar",
+        "habilidade:Lut",
+        "pericia:Intimidação"
+      ],
+      "armas": {
+        "principais": [
+          "rifle_blaster",
+          "carabina_blaster"
+        ],
+        "secundarias": [
+          "pistola_blaster",
+          "vibrobaioneta",
+          "granada_de_fragmento"
+        ]
+      },
+      "itens": {
+        "essenciais": [],
+        "opcionais": [
+          "capacete_e_traje_blast",
+          "medpac",
+          "pacote_de_racoes",
+          "eletrobinoculos",
+          "cinto_de_utilidades"
+        ]
+      },
+      "implantes": {
+        "essenciais": [],
+        "opcionais": []
+      },
+      "sugestoes": {
+        "motivacoes": [
+          "Liberdade",
+          "Lealdade",
+          "Justiça",
+          "Vingança"
+        ],
+        "complicacoes": [
+          {
+            "nome": "Inimigo",
+            "detalhe": "Desertou do Império e seu antigo comandante quer vê-lo morto."
+          },
+          {
+            "nome": "Responsabilidade",
+            "detalhe": "Responde à cadeia de comando da Aliança Rebelde."
+          },
+          {
+            "nome": "Ódio",
+            "detalhe": "O Império destruiu seu planeta natal."
+          },
+          {
+            "nome": "Honra",
+            "detalhe": "Nunca abandona um companheiro de esquadrão."
+          }
+        ]
+      },
+      "focos": [
+        {
+          "id": "especialista_em_armadura",
+          "nome": "Especialista em armadura",
+          "descricao": "Aguenta o fogo cruzado dentro da armadura.",
+          "vantagens": [
+            "Tolerância Maior"
+          ],
+          "prioridades": [
+            "defesa:Fortitude",
+            "habilidade:Vig"
+          ],
+          "armas": [],
+          "itens": [
+            "macacao_de_combate"
+          ],
+          "fonte": "Star Wars Edição Saga: Árvore de Aptidões do Especialista em Armadura"
+        },
+        {
+          "id": "brigao",
+          "nome": "Brigão",
+          "descricao": "Gosta de ficar cara a cara com o inimigo.",
+          "vantagens": [
+            "Ataque Poderoso"
+          ],
+          "prioridades": [
+            "pericia:Combate Corpo-a-Corpo: Vibroarmas",
+            "habilidade:Lut",
+            "habilidade:For"
+          ],
+          "armas": [
+            "vibromachado"
+          ],
+          "itens": [],
+          "fonte": "Star Wars Edição Saga: Árvore de Aptidões do Brigão"
+        },
+        {
+          "id": "comando",
+          "nome": "Comando",
+          "descricao": "Táticas avançadas para acabar rápido com o inimigo e proteger o esquadrão.",
+          "vantagens": [
+            "Trabalho em Equipe"
+          ],
+          "prioridades": [
+            "pericia:Especialidade: Táticas",
+            "pericia:Percepção"
+          ],
+          "armas": [],
+          "itens": [
+            "granada_de_fragmento"
+          ],
+          "fonte": "Star Wars Edição Saga: Árvore de Aptidões do Comando"
+        },
+        {
+          "id": "especialista_em_arma",
+          "nome": "Especialista em arma",
+          "descricao": "Domina uma arma pesada ou um rifle.",
+          "vantagens": [
+            "Mira Aprimorada"
+          ],
+          "prioridades": [
+            "pericia:Combate à Distância: Armas Pesadas",
+            "pericia:Combate à Distância: Blasters"
+          ],
+          "armas": [],
+          "itens": [
+            "blaster_repetidora_leve"
+          ],
+          "fonte": "Star Wars Edição Saga: Árvore de Aptidões do Especialista em Arma"
+        }
+      ],
+      "habilidades_de_reserva": [
+        "Des",
+        "Vig",
+        "Lut",
+        "Agi",
+        "For",
+        "Pro"
+      ],
+      "fonte": "Star Wars Edição Saga, cap. 3: Soldado"
+    },
+    {
+      "id": "cacador_de_recompensas",
+      "nome": "Caçador de recompensas",
+      "conceito": "Rastreia e captura (ou elimina) quem tem a cabeça a prêmio, pelo preço certo.",
+      "vantagens_essenciais": [
+        "Rastrear",
+        "Mira Aprimorada"
+      ],
+      "vantagens_opcionais": [
+        "Saque Rápido",
+        "Contatos",
+        "Iniciativa Aprimorada",
+        "Agarrar Aprimorado",
+        "Assustar",
+        "Rolamento Defensivo"
+      ],
+      "prioridades": [
+        "pericia:Combate à Distância: Blasters",
+        "habilidade:Des",
+        "pericia:Investigação",
+        "pericia:Percepção",
+        "pericia:Intimidação",
+        "defesa:Esquiva",
+        "defesa:Fortitude",
+        "habilidade:Agi",
+        "pericia:Furtividade",
+        "pericia:Especialidade: Submundo"
+      ],
+      "armas": {
+        "principais": [
+          "rifle_blaster",
+          "pistola_blaster_pesada"
+        ],
+        "secundarias": [
+          "vibrolamina",
+          "granada_de_atordoamento"
+        ]
+      },
+      "itens": {
+        "essenciais": [
+          "algemas"
+        ],
+        "opcionais": [
+          "capacete_e_traje_blast",
+          "eletrobinoculos",
+          "mostrador_de_sensores",
+          "propulsor_a_jato",
+          "reservatorio_de_cabo_liquido"
+        ]
+      },
+      "implantes": {
+        "essenciais": [],
+        "opcionais": []
+      },
+      "sugestoes": {
+        "motivacoes": [
+          "Cobiça",
+          "Reconhecimento",
+          "Adrenalina",
+          "Vingança"
+        ],
+        "complicacoes": [
+          {
+            "nome": "Reputação",
+            "detalhe": "Conhecido por nunca deixar um alvo vivo."
+          },
+          {
+            "nome": "Honra",
+            "detalhe": "Cumpre todo contrato que aceita, custe o que custar."
+          },
+          {
+            "nome": "Rivalidade",
+            "detalhe": "Outro caçador disputa as mesmas recompensas."
+          },
+          {
+            "nome": "Dívida",
+            "detalhe": "Trabalha para pagar a nave a um Hutt."
+          }
+        ]
+      },
+      "focos": [
+        {
+          "id": "rastreador",
+          "nome": "Rastreador",
+          "descricao": "Encontra qualquer um, em qualquer buraco da galáxia.",
+          "vantagens": [],
+          "prioridades": [
+            "pericia:Investigação",
+            "pericia:Especialidade: Sobrevivência"
+          ],
+          "armas": [],
+          "itens": [],
+          "fonte": "Star Wars Edição Saga: Caçador de Recompensa (classe de prestígio)"
+        },
+        {
+          "id": "mercenario_blindado",
+          "nome": "Mercenário blindado",
+          "descricao": "Armadura, propulsor a jato e um arsenal no corpo.",
+          "vantagens": [
+            "Rolamento Defensivo"
+          ],
+          "prioridades": [
+            "defesa:Fortitude",
+            "habilidade:Vig"
+          ],
+          "armas": [],
+          "itens": [
+            "propulsor_a_jato"
+          ],
+          "fonte": "Star Wars Edição Saga: Caçador de Recompensa e Soldado de Elite (classes de prestígio)"
+        },
+        {
+          "id": "captor",
+          "nome": "Captor",
+          "descricao": "Traz o alvo vivo: atordoa, prende e entrega.",
+          "vantagens": [
+            "Agarrar Aprimorado"
+          ],
+          "prioridades": [
+            "pericia:Atletismo",
+            "habilidade:Lut"
+          ],
+          "armas": [],
+          "itens": [
+            "granada_de_atordoamento"
+          ],
+          "fonte": "Star Wars Edição Saga: Caçador de Recompensa (classe de prestígio)"
+        },
+        {
+          "id": "atirador_de_elite",
+          "nome": "Atirador de elite",
+          "descricao": "Acaba o trabalho de longe, com um tiro só.",
+          "vantagens": [
+            "Ataque Acurado"
+          ],
+          "prioridades": [
+            "pericia:Combate à Distância: Blasters",
+            "pericia:Furtividade"
+          ],
+          "armas": [],
+          "itens": [
+            "mira_telescopica"
+          ],
+          "fonte": "Star Wars Edição Saga: Pistoleiro (classe de prestígio)"
+        }
+      ],
+      "habilidades_de_reserva": [
+        "Des",
+        "Agi",
+        "Pro",
+        "Vig",
+        "Int",
+        "Lut"
+      ],
+      "fonte": "Star Wars Edição Saga, cap. 3: Caçador de Recompensa (cap. 12, classe de prestígio, usada aqui como classe)"
+    }
+  ]
+}

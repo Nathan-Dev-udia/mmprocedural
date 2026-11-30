@@ -1,0 +1,2004 @@
+{
+  "fonte": "Star Wars Edição Saga, Capítulo 10 (Veículos), páginas 166 a 184 do PDF (a página 165 do PDF é só a abertura ilustrada do capítulo, sem texto extraído)",
+  "duvidas": [
+    "A página 165 do PDF não tem texto extraído (abertura do capítulo); a página impressa é a do PDF menos 1 e as remissões do texto ('página 173') usam a numeração impressa.",
+    "Na extração, parágrafos de algumas páginas (170-172, 174-175) saem fora de ordem; foram reordenados pela sequência lógica do texto (ex.: o fim de 'Perseguição' e 'Ataque de Oportunidade' na pg. 172; 'Casualidades Móveis', impressa depois de 'Veículos Descontrolados' na pg. 174, foi posta dentro de 'Colisões').",
+    "O livro não traz o alcance por arma nos blocos dos veículos: cada arma tem alcance dado pela Tabela 10-2 conforme o tipo (canhão blaster, canhão de íon, canhão de laser, míssil/torpedo, point-defense, raio trator, turbolaser); por isso 'alcance' das armas fica null.",
+    "Os campos de ataque trazem o bônus de ataque em 'ataque' e o ajuste entre parênteses, quando existe, em 'modificador_modo_automatico' (ex.: '+7 (+2 no modo automático)' vira ataque 7 e modificador 2). Armas de nave capital trazem a penalidade contra alvos pequenos em 'observacao'.",
+    "A tabela de tamanho (Tabela 10-1) traz -10 de modificador de Defesa de Reflexo para todas as categorias Colossal, e o texto confirma que o AT-AT e o YT-1300 são Colossal e o X-wing, Imenso; ver também a dúvida do caça TIE (Imenso no bloco, Enorme na Tabela 10-1).",
+    "A lista de veículos do capítulo vem do corpo do texto (18 veículos). Não há outros na paginação do PDF até a 184; o capítulo 11 começa na 185 (impressa 184). Cruzador MC80, Nebulon-B, Executor e Estrela da Morte só aparecem como exemplos na Tabela 10-1, sem ficha."
+  ],
+  "regras_gerais": {
+    "introducao": [
+      "Veículos no universo de Star Wars variam dos pesados walkers blindados e naves capitais até os ágeis airspeeders e caças estelares. A despeito da variedade, a proposta básica de todos os veículos permanece similar: mover passageiros de um lugar para o outro. É claro, os lugares envolvidos nesta jornada podem afetar grandemente a forma e função do veículo.",
+      "Estas regras entram em jogo todas as vezes que veículos aparecem bem à vista no campo de batalha – seja o campo de batalha na superfície de um planeta ou na escuridão vazia do espaço. As regras de movimento e combate apresentadas aqui cobrem todos os tipos de veículo, de veículos planetários às naves interestelares.",
+      "Em muitas considerações, os veículos seguem as mesmas regras que os personagens, desde que eles tenham movimento, ações, e a capacidade de sofrer dano."
+    ],
+    "escala": {
+      "texto": "Estas regras usam duas escalas: escala do personagem e escala de nave interestelar. Se o encontro envolver ambos os veículos e os personagens a pé, use a escala de personagem. Se a cena envolver somente veículos, use a escala de nave interestelar.",
+      "escala_de_personagem": "A escala de personagem é idêntica a escala de movimento padrão. O combate é realizado em uma grade em que cada quadrado é igual a 1.5 metros (cerca de 5 pés, ninguém liga pra essa informação).\nNa escala de personagem, muitos veículos são grandes o bastante para ocupar múltiplos quadrados na grade de batalha. Quantos quadrados um veículo ocupa é determinado pelo tamanho do veículo (e o mesmo é verdade para personagens e criaturas). Veículos de tamanho Colossal (fragata) ou maior não são colocados na grade de batalha; eles ou estão fora do mapa (talvez concedendo suporte de fogo), ou a batalha toma lugar dentro deles.\nNa escala de personagens, mais de um veículo de superfície não pode ocupar o mesmo espaço na grade de batalha, e uma colisão ocorre toda vez que um veículo entra em um quadrado ocupado por uma criatura, obstáculo, ou outro veículo (ver Colisões, página 173).",
+      "escala_de_nave_interestelar": "Na escala de nave interestelar, cada quadrado da grade é abstrato, representando uma quantidade de espaço variável dependendo dos veículos envolvidos. Em muitos casos, um quadrado tem centenas ou mesmo milhares de metros de largura. Na escala de nave interestelar, a grade em si mesma representa o movimento relativo, não o movimento absoluto, então muitas naves interestelares em órbita podem estar juntas no mesmo rumo em muitos quilômetros por segundo mesmo que elas estejam se movimentando ao redor de umas as outras.\nNa escala de nave interestelar, um veículo pode passar através de quadrados ocupados por aliados, mas não por quadrados ocupados por inimigos."
+    },
+    "batalhas_de_naves_interestelares": "Você pode interpretar as batalhas de naves interestelares usando o starter set do Star Wars Miniatures: Starships Battles, (não existe em português), que vem com um tapete de batalha, um livro de regras, e muitas miniaturas de naves interestelares plásticas pré-pintadas. Além disso, você pode comprar booster packs do Starship Battles e adicionando mais naves as suas esquadras.\nAs regras de Starships Battles são fáceis de aprender, e se você quiser jogar uma batalha de naves interestelares como cenário de fundo para sua campanha de interpretação, você pode fazer isso. Entretanto, as regras de Starship Battles não permitem que você modifique as estatísticas da nave para contar a presença dos heróis do jogo de interpretação, e nem permitem que você realize batalhas que envolvam nada além de naves interestelares. Se você quer representar uma batalha de naves interestelares que depende da participação dos heróis ou outros personagens, usem as regras neste capítulo.",
+    "tipos_de_veiculo": {
+      "texto": "O termo de “veículo” engloba desde os veículos planetários (como airspeeders, landspeeders, e walkers) até as naves interestelares (como caças estelares, transportes espaciais, e naves capitais). A maior diferença entre os veículos planetários e naves interestelares é que os veículos planetários geralmente não viajam no vácuo do espaço. As regras que dizem respeito apenas a veículos planetários ou naves interestelares são explicadas especificamente.",
+      "veiculos_planetarios": {
+        "texto": "Veículos planetários são adicionalmente subdivididos em veículos terrestres e veículos aéreos.",
+        "veiculos_terrestres": [
+          {
+            "nome": "Veículos Terrestres",
+            "texto": "Os veículos mais básicos no universo de Star Wars, os veículos somente operam sobre (ou muito perto) a superfície planetária."
+          },
+          {
+            "nome": "Speeder",
+            "texto": "Os speeders são muito comuns em mundo avançados tecnologicamente. Equipados com uma tecnologia de direção flutuante, eles pairam sobre o chão de uma altura de qualquer lugar entre poucos centímetros à muitos metros e podem atingir velocidades notáveis. Speeders ignoram as penalidades para terrenos difíceis."
+          },
+          {
+            "nome": "Com Esteiras",
+            "texto": "Veículos com esteiras possuem trilhos ou esteiras postas em volta de um grande número de rodas, provendo uma ótima tração, mas tornando-os menos manobráveis em altas velocidades – e extremamente barulhentos em qualquer velocidade. Veículos com esteiras ignoram penalidades para terrenos difíceis e sofrem metade do dano de colisões com obstáculos de ao menos uma categoria de tamanho menor que eles."
+          },
+          {
+            "nome": "Walker",
+            "texto": "Walkers se movem sobre duas ou quatro penas, literalmente andando (walking) sobre o terreno. Walkers mantêm seu equilíbrio através de uma regulagem fina dos giroscópios e oferecendo um passeio razoavelmente suave. Eles dependem de um caminhar regular, no entanto, e quando eles tombam, os resultados podem ser desastrosos. Os walkers ignoram obstáculos que são de três ou mais categorias de tamanho menores que eles."
+          },
+          {
+            "nome": "Com Rodas",
+            "texto": "Veículos com rodas se movem sobre uma ou mais rodas (mais comumente de duas a quatro). Mais rápido e mais manobrável que veículos com esteiras ou walkers, as rodas são uma alternativa barata à tecnologia de flutuantes para veículos leves e rápidos."
+          }
+        ],
+        "veiculos_aereos": [
+          {
+            "nome": "Veículo Aéreo",
+            "texto": "Veículos aéreos geralmente operam sobre uma superfície planetária, mas dentro da atmosfera do planeta."
+          },
+          {
+            "nome": "Airspeeders",
+            "texto": "Airspeeders são veículos flutuantes que podem viajar a qualquer lugar até 300 quilômetros acima do nível do chão, mas eles são incapazes de verdadeiro vôo espacial. Pelo motivo de eles voarem tão alto acima do chão, eles ignoram as penalidades para terreno ou obstruções. De todos os veículos planetários, os airpeeders são os mais manobráveis."
+          }
+        ]
+      },
+      "naves_interestelares": {
+        "texto": "Naves interestelares são veículos capazes de viagens interplanetárias e interestelares. Eles são adicionalmente subdivididos em caças estelares, transportes espaciais, naves capitais, e estações espaciais.",
+        "tipos": [
+          {
+            "nome": "Caça Estelar",
+            "texto": "Caças estelares são naves interestelares pequenas e ágeis de tamanho Imenso ou menor. Embora eles possam viajar na atmosfera, eles são excelentes em combate espacial. Caças estelares podem funcionar com tão poucos tripulantes quanto um (o piloto)."
+          },
+          {
+            "nome": "Transporte Espacial",
+            "texto": "Transportes espaciais são naves interestelares médias e de tamanho Colossal ou Colossal (fragata) com menos de 200 pontos de vida. Muitos transportes espaciais são desenhados para mover passageiros ou carga, mas alguns são usados como naves de apoio, naves de lançamento de soldados, ou naves de assalto."
+          },
+          {
+            "nome": "Nave Capital",
+            "texto": "Naves capitais incluem todas as naves interestelares de tamanho Colossal (fragata) ou maior. Naves capitais normalmente transportam centenas se não milhares de tripulantes e passageiros, e algumas são grandes o bastante para guardar outras naves capitais dentro de seus hangares. Alguns transportes muito grandes e naves de colonização caem nesta categoria apesar de não serem desenhadas para o combate."
+          },
+          {
+            "nome": "Estação Espacial",
+            "texto": "Embora não sejam tecnicamente modos de transporte, estações espaciais possuem estatísticas como outras naves interestelares. Uma estação espacial pode possuir uma população de centenas de milhões, dependendo do seu tamanho. Muitas estações espaciais são imóveis, a Estrela da Morte sendo uma exceção notável."
+          }
+        ]
+      }
+    },
+    "tabela_10_1_tamanhos_de_veiculos": {
+      "titulo": "Tabela 10-1: Tamanhos de Veículos",
+      "nota": "Aplique este modificador de tamanho na Defesa de Reflexo, e também em testes de Iniciativa e Pilotar feitos pelos ocupantes do veículo.",
+      "linhas": [
+        {
+          "tamanho": "Colossal (estação)",
+          "modificador_de_tamanho": -10,
+          "exemplos": "Dreadnought Estelar classe-Executor, Estrela da Morte"
+        },
+        {
+          "tamanho": "Colossal (cruzador)",
+          "modificador_de_tamanho": -10,
+          "exemplos": "Destróier Estelar classe-Imperial, Cruzador Mon Calamariano MC 80"
+        },
+        {
+          "tamanho": "Colossal (fragata)",
+          "modificador_de_tamanho": -10,
+          "exemplos": "Corveta Corelliana (Tantive IV), Fragata Nebulon-B"
+        },
+        {
+          "tamanho": "Colossal",
+          "modificador_de_tamanho": -10,
+          "exemplos": "AT-AT, cargueiro leve YT-1300 (Millenium Falcon)"
+        },
+        {
+          "tamanho": "Imenso",
+          "modificador_de_tamanho": -5,
+          "exemplos": "Tanque flutuante AAT-1, caça estelar X-wing"
+        },
+        {
+          "tamanho": "Enorme",
+          "modificador_de_tamanho": -2,
+          "exemplos": "Walker AT-ST, caça TIE"
+        },
+        {
+          "tamanho": "Grande",
+          "modificador_de_tamanho": -1,
+          "exemplos": "Moto speeder, landspeeder X-34"
+        }
+      ]
+    },
+    "estatisticas_de_combate_dos_veiculos": {
+      "texto": "Todas as estatísticas dos veículos que são relevantes ao combate são descritos abaixo.",
+      "tamanho_de_veiculos": "Veículos usam categorias de tamanho similares as das criaturas, como mostrado na Tabela 10-1: Tamanhos de Veículos. A categoria de tamanho Colossal é adicionalmente subdivida para diferenciar naves interestelares e estações espaciais particularmente massivas.\nUm modificador de tamanho dos veículos se aplica a Defesa de Reflexo do veículo, e também nos testes de Iniciativa e Pilotar feitos pelos ocupantes dos veículos.",
+      "ataques": {
+        "texto": "Qualquer veículo equipado com armas pode fazer ataques contra inimigos dentro do alcance. Uma rolagem de ataque com uma arma de veículo é calculado da seguinte forma:\n1d20 + bônus base de ataque + modificador de Inteligência do veículo + modificador de alcance\nBônus Base de Ataque: Use o bônus base de ataque do artilheiro (que em alguns casos, pode ser o piloto).\nModificador de Inteligência: O computador de um veículo melhora a exatidão dos sistemas de arma do veículo, e o valor de Inteligência do veículo mede a qualidade do computador.\nModificador de Alcance: A arma de um veículo pode atacar um alvo à queima roupa, curto, médio, ou longo alcance. Se você fizer um ataque à distância contra um alvo dentro do alcance de queima à roupa da arma, você não sofre penalidade na rolagem de ataque. Sua penalidade em rolagens de ataque aumenta em -2 a curta distância, -5 a média distância, e -10 a longa distância (ver Tabela 10-2: Alcance de Arma dos Veículos).",
+        "acertos_criticos": "Como no combate de personagens, quando você rola um 20 natural no seu ataque, você acerta automaticamente e causa o dobro do dano.",
+        "falhas_automaticas": "Se você rolar um 1 natural no seu ataque, você falha automaticamente."
+      },
+      "tabela_10_2_alcance_das_armas_dos_veiculos": {
+        "titulo": "Tabela 10-2: Alcance das Armas dos Veículos",
+        "colunas": [
+          "tipo_de_arma",
+          "escala_de_personagem_em_quadrados{queima_roupa,curta,media,longa}",
+          "escala_de_nave_interestelar_em_quadrados{queima_roupa,curta,media,longa}"
+        ],
+        "nota": "1 Esta arma somente pode ser instalada sobre um veículo de tamanho Colossal (fragata) ou maior.",
+        "linhas": [
+          {
+            "tipo_de_arma": "Canhão blaster",
+            "somente_colossal_fragata_ou_maior": false,
+            "escala_de_personagem": {
+              "queima_roupa": "0-120",
+              "curta": "121-240",
+              "media": "241-600",
+              "longa": "601-1.200"
+            },
+            "escala_de_nave_interestelar": {
+              "queima_roupa": "0-1",
+              "curta": "2",
+              "media": "3-4",
+              "longa": "5-8"
+            }
+          },
+          {
+            "tipo_de_arma": "Canhão de íon",
+            "somente_colossal_fragata_ou_maior": false,
+            "escala_de_personagem": {
+              "queima_roupa": "0-300",
+              "curta": "301-600",
+              "media": "601-1.500",
+              "longa": "1.501-3.000"
+            },
+            "escala_de_nave_interestelar": {
+              "queima_roupa": "0-2",
+              "curta": "3-4",
+              "media": "5-10",
+              "longa": "11-20"
+            }
+          },
+          {
+            "tipo_de_arma": "Canhão de laser",
+            "somente_colossal_fragata_ou_maior": false,
+            "escala_de_personagem": {
+              "queima_roupa": "0-150",
+              "curta": "151-300",
+              "media": "301-750",
+              "longa": "751-1.500"
+            },
+            "escala_de_nave_interestelar": {
+              "queima_roupa": "0-1",
+              "curta": "2",
+              "media": "3-5",
+              "longa": "6-10"
+            }
+          },
+          {
+            "tipo_de_arma": "Míssil ou torpedo",
+            "somente_colossal_fragata_ou_maior": false,
+            "escala_de_personagem": {
+              "queima_roupa": "0-450",
+              "curta": "451-900",
+              "media": "901-2.250",
+              "longa": "2.251-4.500"
+            },
+            "escala_de_nave_interestelar": {
+              "queima_roupa": "0-3",
+              "curta": "4-6",
+              "media": "7-15",
+              "longa": "16-30"
+            }
+          },
+          {
+            "tipo_de_arma": "Point-defense",
+            "somente_colossal_fragata_ou_maior": true,
+            "escala_de_personagem": {
+              "queima_roupa": "0-150",
+              "curta": "151-300",
+              "media": "301-750",
+              "longa": "751-1.500"
+            },
+            "escala_de_nave_interestelar": {
+              "queima_roupa": "0-1",
+              "curta": "2",
+              "media": "3-5",
+              "longa": "6-10"
+            }
+          },
+          {
+            "tipo_de_arma": "Raio trator",
+            "somente_colossal_fragata_ou_maior": true,
+            "escala_de_personagem": {
+              "queima_roupa": "0-150",
+              "curta": "151-300",
+              "media": "301-750",
+              "longa": "751-1.500"
+            },
+            "escala_de_nave_interestelar": {
+              "queima_roupa": "0-1",
+              "curta": "2",
+              "media": "3-5",
+              "longa": "6-10"
+            }
+          },
+          {
+            "tipo_de_arma": "Turbolaser",
+            "somente_colossal_fragata_ou_maior": true,
+            "escala_de_personagem": {
+              "queima_roupa": "0-600",
+              "curta": "601-1.200",
+              "media": "1.201-3.000",
+              "longa": "3.001-6.000"
+            },
+            "escala_de_nave_interestelar": {
+              "queima_roupa": "0-4",
+              "curta": "5-8",
+              "media": "9-20",
+              "longa": "21-40"
+            }
+          }
+        ]
+      },
+      "dano": "Quando você acertar um ataque com uma arma de veículo, você causa dano de acordo com o tipo de arma (listado nas estatísticas de cada veículo). O dano causado por uma arma de veículo é calculado da seguinte forma:\nDano da arma × multiplicador do dano\nMultiplicador do Dano: Depois de rolar os dados de dano da arma, multiplique o resultado pelo multiplicador de dano listado. Por exemplo, quando você disparar com uma arma de veículo que cause 6d10×2 de dano, role 6d10 e multiplique o resultado por 2.",
+      "defesas": {
+        "texto": "As defesas de um veículo representam o quão difícil é acertar ou sobrecarregar seus sistemas. Diferentemente de personagens, veículos não possuem uma Defesa de Vontade. Entretanto, os veículos possuem uma Defesa de Reflexo e uma Defesa de Fortitude que são calculadas da seguinte forma:\nDefesa de Reflexo = 10 + modificador de Destreza do veículo + mod. de tamanho + bônus de armadura ou nível heróico do piloto\nDefesa de Fortitude = 10 + modificador de Vigor do veículo",
+        "defesa_de_reflexo": {
+          "texto": "Toda vez que você fizer um ataque contra um veículo, compare sua rolagem de ataque com a Defesa de Reflexo (abreviado “Ref”). Se você igualar ou exceder a Defesa de Reflexo do alvo (abreviado “Ref”). Se você igualar ou exceder a Defesa de Reflexo do veículo, você acerta-o e causa dano.",
+          "modificador_de_tamanho": "Modificador de Tamanho: Use o modificador de tamanho do veículo ao invés do seu próprio quando calcular a Defesa de Reflexo do veículo (ver a Tabela 10-1: Tamanho dos Veículos).",
+          "bonus_de_armadura": "Bônus de Armadura: Use o bônus de armadura do veículo ao invés do seu próprio quando calcular a Defesa de Reflexo do veículo. Você pode adicionar seu nível heróico ao invés deste bônus de armadura.",
+          "modificador_de_destreza": "Modificador de Destreza: O modificador de Destreza de um veículo representa o quão bem ele se sai do caminho do perigo. Se o piloto está desprevenido, ou se o veículo está fora de controle ou atacado por um oponente não detectado, o veículo perde seu bônus de Destreza em sua Defesa de Reflexo. Se o veículo estiver totalmente parado, sem energia, ou desativado, ele é tratado como se tivesse um valor de Destreza de 0 (-5 de penalidade na Defesa de Reflexo)."
+        },
+        "defesa_de_fortitude": {
+          "texto": "Veículos usam sua Defesa de Fortitude (abreviado “Fort”) para determinar seu limiar de dano (ver abaixo).",
+          "bonus_de_vigor": "Bônus de Vigor: O bônus de Vigor de um veículo representa sua resistência e durabilidade geral."
+        }
+      },
+      "pontos_de_vida": {
+        "texto": "Veículos possuem pontos de vida, exatamente como os personagens. Os pontos de vida são uma maneira abstrata de representar não somente a massa física de um veículo, mas também a robustez ou fragilidade dos seus sistemas.",
+        "limiar_de_dano": {
+          "texto": "Como as criaturas, os veículos possuem um limiar de dano, calculado da seguinte maneira:\nLimiar de dano = Defesa de Fortitude + modificador de dano",
+          "modificador_de_tamanho": "Modificador de Tamanho: Aplique os seguintes modificadores de tamanho ao limiar de dano de um veículo: Grande, +5; Enorme, +10; Imenso, +20; Colossal, +50; Colossal (fragata), +100; Colossal (cruzador), +200; Colossal (estação), +500.\nSe um veículo sofrer dano de um único ataque que iguale ou exceda seu limiar de dano, o veículo de move -1 passo no curso da condição (ver Condições, página 148). Um veículo empurrado até o fundo do curso da condição é desativado e para completamente imediatamente. Se o veículo estava voando em um campo gravitacional na hora em que ele ficou desativado, ele imediatamente cai 150 metros (100 quadrados) mais outros 300 metros (200 quadrados) a cada rodada até ele acertar a superfície ou até ser reativado. Aplique o dano por queda normalmente (ver Dano por Queda, página 255).\nSe um veículo tem seus pontos de vida reduzidos a 0 por um ataque que cause dano igual ou maior que seu limiar de dano, ele é destruído. Além disso. Todos os ocupantes do veículo sofrem metade do dano do ataque.",
+          "modificador_de_tamanho_ao_limiar": {
+            "Grande": 5,
+            "Enorme": 10,
+            "Imenso": 20,
+            "Colossal": 50,
+            "Colossal (fragata)": 100,
+            "Colossal (cruzador)": 200,
+            "Colossal (estação)": 500
+          }
+        }
+      },
+      "arcos_de_fogo": "ARCOS QUE REPRESENTAM PARA ONDE A FRENTE E O FOGO\nESTÃO DIRECIONADOS\nExatamente como no combate dos personagens, os arcos que representam para onde a frente do veículo e seus disparos estão virados não são usados. Assume-se que o piloto está orientando a nave da maneira mais vantajosa possível durante o combate, e muitos veículos no universo Star Wars são bastante manobráveis em qualquer evento.",
+      "cobertura_para_a_tripulacao": "Muitos veículos concedem ao menos alguma cobertura aos seus passageiros. Os passageiros recebem um bônus de cobertura em suas Defesas de Reflexo contra qualquer ataque que tenha como alvo eles ao invés do veículo. Um veículo pode não conceder cobertura, cobertura normal (+5 de bônus de cobertura), cobertura aprimorada (+10 de bônus de cobertura), ou cobertura total. Você não pode atacar um alvo que tenha cobertura total.\nA cobertura que um veículo concede aos seus passageiros está incluída nas suas estatísticas (ver Descrição dos Veículos, página 174).",
+      "velocidade": "Cada veículo tem uma velocidade, determinada em quadrados. O piloto pode mover um veículo até a sua velocidade listada como uma ação de movimento, e até quatro vezes sua velocidade com a ação de movimento total (ver página 172).\nNaves interestelares e airspeeders possuem uma listagem separada para sua velocidade em escala de nave interestelar.\nVelocidade Máxima: Esta é a velocidade máxima que um veículo pode se mover na escala de personagem. Isto é raramente relevante em combate por que tais velocidades rapidamente movem o veículo para fora do mapa de batalha e para fora de alcance.",
+      "valor_de_escudo": {
+        "pagina": 164,
+        "texto": "Alguns dróides, dispositivos, e veículos possuem um valor de escudo (VE). Toda vez que um alvo com VE sofre dano de um ataque, reduza o dano pelo valor de escudo, o dano restante (se houver) é causado aos pontos de vida do alvo, subtraindo a redução de dano normalmente.",
+        "observacao": "Regra impressa no fim do Capítulo 9 (PDF 164); os veículos e dróides usam-na."
+      }
+    },
+    "personagens_em_veiculos": {
+      "texto": [
+        "Um personagem em um veículo assume um de muitos papéis possíveis, que determina o que o personagem pode fazer. Um personagem pode assumir vários papéis de uma vez, mas muitos papéis só podem ser assumidos por um personagem de cada vez. Por exemplo, um piloto de Xwing também age como o comandante e o artilheiro do veículo, enquanto seu dróide astromecânico normalmente age como o co-piloto, operador de escudo, e engenheiro. Por outro lado, um Destróier Estelar classe-Imperial com milhares de tripulantes ainda tem somente um piloto, um comandante, e daí por diante. Você pode trocar papéis de rodada a rodada, mas você só pode preencher um papel em particular se nenhum outro tripulante tiver preenchido esse papel desde o seu último turno."
+      ],
+      "papeis": [
+        {
+          "papel": "Piloto",
+          "texto": "O piloto de um veículo controla seu movimento. Muitos veículos possuem somente uma posição de onde o veículo pode ser pilotado. Pilotar um veículo é, no mínimo, uma ação de movimento, que significa que o piloto pode fazer alguma coisa a mais com sua ação padrão e ação rápida. Um veículo pode ter apenas um piloto de cada vez. O piloto adiciona o modificador de tamanho e o modificador de Destreza do veículo em todos os testes de Iniciativa e Pilotar."
+        },
+        {
+          "papel": "Co-Piloto",
+          "texto": "Um co-piloto pode ajudar o piloto usando a ação prestar auxílio (ver Prestar Auxílio, página 170). O co-piloto deve estar sentado em um local onde ele possa ver na frente do veículo e aconselhar o piloto (em muitos casos, este local é o cockpit). Auxiliar o piloto é uma ação padrão, deixando o co-piloto com uma ação de movimento e uma ação rápida a cada rodada para fazer alguma outra coisa. Um veículo pode ter somente um co-piloto de cada vez."
+        },
+        {
+          "papel": "Artilheiro",
+          "texto": "Muitos veículos militares e alguns veículos civis possuem armas incorporadas. Qualquer arma não controlada pelo piloto ou co-piloto requer um artilheiro para funcionar. Um veículo pode ter tantos artilheiros quanto posições de artilharia."
+        },
+        {
+          "papel": "Comandante",
+          "texto": "O comandante coordena os vários tripulantes e estações a bordo do veículo, analisar a batalha conforme ela se desenrola, e procura pelas fraquezas nos veículos e nas táticas do inimigo. Um veículo pode ter somente um comandante de cada vez."
+        },
+        {
+          "papel": "Operador de Sistemas",
+          "texto": "O operador de sistemas controla os escudos do veículo, sensores, e comunicações. Um veículo pode ter apenas um operador de sistemas de cada vez."
+        },
+        {
+          "papel": "Engenheiro",
+          "texto": "O engenheiro chefe mantém a nave funcionando mesmo se ela sofrer danos debilitantes em seus sistemas, desviando energia dos circuitos sobrecarregados para manter a nave funcional. O engenheiro também lidera os esforços para reparar danos no casco entre as batalhas. Um veículo pode ter apenas um engenheiro chefe de cada vez."
+        },
+        {
+          "papel": "Outros Tripulantes",
+          "texto": "Os outros tripulantes podem realizar diversos papéis, coordenando tropas ou caças estelares, administrando cuidados médicos, protegendo áreas sensíveis, e fazendo manutenções gerais. Estes tripulantes podem ajudar outros em alguns testes de perícia; por exemplo, os membros de um time de reparos podem ajudar o engenheiro chefe em seus deveres em naves capitais."
+        },
+        {
+          "papel": "Passageiro",
+          "texto": "Todas as outras pessoas a bordo de um veículo são consideradas passageiras. Passageiros não possuem um papel específico na operação de um veículo, mas podem realizar ações a bordo do veículo ou substituir os tripulantes conforme for necessário."
+        }
+      ]
+    },
+    "comecando_a_batalha": {
+      "texto": "A menos que esteja descrito de outra forma, subir em um veículo é uma ação de movimento, e ligar um veículo requer uma segunda ação de movimento.",
+      "iniciativa": "Existem duas opções para determinar a iniciativa em combates de veículos. Primeiro, cada personagem pode fazer um teste de Iniciativa em separado. Este é provavelmente o melhor método se a maioria ou todos os personagens estiverem a bordo do mesmo veículo, mas ele pode resultar em uma porção de ações atrasadas ou adiantadas conforme os passageiros esperam pelo piloto realizar as manobras. Uma alternativa é fazer um teste de Iniciativa para cada veículo, usando o modificador de testes de Iniciativa do piloto. Isso é particularmente apropriado quando os personagens estão em veículos separados, já que isso permite que todos a bordo do mesmo veículo ajam mais ou menos simultaneamente.\nEspecial: Se você é treinado na perícia Pilotar (ver página 71), você pode escolher fazer um teste de Pilotar ao invés de um teste de Iniciativa para determinar seu lugar na ordem de iniciativa. Em qualquer evento, você deve aplicar o modificador de tamanho do veículo em seu teste (ver Tabela 10-1: Tamanho de Veículos, página 166)."
+    },
+    "baterias_de_armas": "Uma bateria de armas é um grupo de até seis armas idênticas. Se uma nave interestelar tiver baterias de armas, algumas regras especiais se aplicam quando um artilheiro auxilia outro artilheiro na mesma bateria. Primeiro, o artilheiro auxiliar automaticamente concede um bônus de +2 na rolagem de ataque; não sendo necessária uma rolagem de ataque para determinar se a tentativa de prestar auxílio foi bem sucedida. Segundo, para cada três pontos em que a rolagem de ataque exceder a Defesa de Reflexo do alvo, o alvo é acertado por outra arma na bateria, adicionando +1 dado ao dano da arma. (Aplique este dano extra antes de aplicar o multiplicador de dano da arma, se houver.) Se uma nave interestelar possuir baterias de armas, suas estatísticas incluem o bônus de ataque modificado porque estas armas são normalmente disparadas como um grupo. Entretanto, as armas ainda podem disparar independentemente sem este bônus, se você desejar.\nAlém disso, uma bateria de armas pode também auxiliar outra bateria de armas. Neste caso, somente um artilheiro na bateria auxiliar precisa fazer uma rolagem de ataque contra Defesa de Reflexo 10. Se for bem sucedido, adicione um bônus de +2 na rolagem de ataque para cada arma na bateria auxiliar. Diferentemente de armas na mesma bateria, não existe chance destas armas acertarem o alvo, não importando o quanto a rolagem de ataque exceda a Defesa de Reflexo do alvo.",
+    "acoes_de_combate_com_veiculos": {
+      "texto": [
+        "Os tipos de ações que você pode realizar durante um único turno não mudam quando você está a bordo de um veículo.",
+        "Algumas das ações descritas abaixo somente podem ser realizadas por tripulantes específicos. Neste caso, os tripulantes permitidos estão listados em parênteses seguindo o nome da ação."
+      ],
+      "acoes_padrao_introducao": "Uma ação padrão poderia ser qualquer uma das seguintes:",
+      "acoes_padrao": [
+        {
+          "nome": "Prestar Auxílio",
+          "texto": "Como uma ação padrão, você pode prestar auxílio no próximo teste de perícia, teste de habilidade, ou rolagem de ataque de um aliado.\nPrestar Auxílio em Teste de Perícia ou Teste de Habilidade: Você pode ajudar outro personagem a obter sucesso em seu teste de perícia ou teste de habilidade fazendo o mesmo tipo de teste de perícia ou teste de habilidade em um esforço cooperativo. Se você rolar um 10 ou mais em seu teste, o personagem que você está ajudando recebe um bônus de +2 em seu teste. Você não pode escolher 10 em um teste de perícia ou teste de habilidade para prestar auxílio. Somente o co-piloto pode ajudar em testes de Pilotar, e somente o comandante pode ajudar em testes de Usar Computador. Qualquer tripulante pode ajudar em qualquer outro teste de perícia.\nPrestar Auxílio em uma Rolagem de Ataque: Em combate, você pode auxiliar o ataque de outro personagem concedendo dados detalhados do alvo e mira ou coordenando este ataque com outras ações do veículo. Um artilheiro pode garantir um bônus de +2 na rolagem de ataque de outro personagem fazendo um ataque contra uma Defesa de Reflexo de 10.\nUm operador de sensores pode conceder um bônus de +2 na rolagem de ataque de outro personagem fazendo um teste de Usar Computador CD 10.\nO comandante de um veículo pode garantir um bônus de +2 na rolagem de ataque de outro personagem fazendo um teste de Conhecimento (táticas) CD 10."
+        },
+        {
+          "nome": "Ataque com uma Arma de Ataque Físico",
+          "texto": "Com uma arma de ataque físico, você pode atacar qualquer inimigo em um quadrado que você possa ameaçar. Você pode ameaçar somente quadrados dentro da sua extensão a partir do espaço do veículo, e de forma alguma você ameaça espaços em volta do veículo se ele conceder cobertura total. Por exemplo, um Jedi em uma moto speeder não poderia atacar alvos adjacentes a moto com seu sabre de luz, mas o mesmo Jedi não poderia fazer tal coisa enquanto estiver dentro de um AT-AT.\nVocê não pode fazer um ataque físico em escala de nave interestelar, exceto dentro dos limites do veículo que você ocupa."
+        },
+        {
+          "nome": "Ataque com uma Arma de Ataque à Distância",
+          "texto": "Com uma arma de ataque à distância, você pode arremessar ou atirar em qualquer alvo dentro da sua linha de visão, desde que o seu veículo não conceda cobertura total a você. Por exemplo, soldados clone podem disparar suas blasters em alvos para fora de uma nave de apoio LAAT/i enquanto as portas da nave estiverem abertas. Os modificadores de alcance se aplicam normalmente para sua arma.\nVocê não pode fazer um ataque à distância pessoal na escala de nave interestelar, exceto dentro dos limites do veículo que você ocupa."
+        },
+        {
+          "nome": "Ataque com Arma de Veículo",
+          "restricao": "Artilheiro",
+          "texto": "Quaisquer artilheiros (incluindo o piloto, se houver armas operadas por piloto no veículo) podem fazer um ataque com suas armas de veículo como uma ação padrão. O alcance máximo e os modificadores de alcance do ataque de uma arma de veículo dependem da arma usada (ver a Tabela 10-2: Alcance das Armas dos Veículos).\nNaves Capitais: As armas de naves capitais são desenhadas para bombardeio contra alvos grandes ou imóveis, e elas têm dificuldade em rastrear inimigos muito pequenos. Quando atacar um alvo de tamanho menor que Colossal, um veículo que é de tamanho Colossal (fragata) ou maior sofre uma penalidade de -20 em suas rolagens de ataque. Armas de Point-defense são desenhadas especificamente para atacar alvos menores e não sofrem estas penalidades.\nPiloto Treinado: Se você é treinado na perícia Pilotar, você recebe um bônus de +2 em todos os ataques feitos com qualquer arma de veículo identificada como sendo operada pelo piloto."
+        },
+        {
+          "nome": "Corrida de Ataque",
+          "texto": "Como uma ação padrão, você pode se mover até a velocidade do seu veículo (mínimo de 2 quadrados) em uma linha reta através de terreno desobstruído diretamente em direção ao seu alvo, e então fazer um ataque com uma arma de veículo neste alvo ao fim do seu movimento. Você recebe um bônus de +2 em sua rolagem de ataque e sofre uma penalidade de -2 na Defesa de Reflexo do seu veículo até o início do seu próximo turno. Na escala da nave interestelar, você não pode fazer uma corrida de ataque através de quadrados ocupados por inimigos, mas aliados não impedem sua corrida de ataque."
+        },
+        {
+          "nome": "Perseguição",
+          "restricao": "Piloto",
+          "texto": "Como uma ação padrão, o piloto de um airspeeder ou nave interestelar pode iniciar uma perseguição contra um airspeeder ou nave interestelar inimiga em um quadrado adjacente (escala de nave interestelar). Faça um teste de Pilotar com uma penalidade de -5, resistida pelo teste de Pilotar do inimigo. Se você for bem sucedido, você e o veículo alvo se envolvem em uma perseguição.\nConseqüências da Perseguição: Um veículo envolvido em uma perseguição deve selecionar a ação de perseguição em todo turno, e ele não pode se mover para fora do seu quadrado atual até que saia da perseguição (ver abaixo). Enquanto estiver envolvido em uma perseguição, você não pode atacar qualquer alvo fora da perseguição.\nDisparando para dentro de uma Perseguição: Se outro veículo disparar dentro de uma perseguição, ele sofre uma penalidade de -5 em sua rolagem de ataque a menos que o artilheiro tenha o talento Tiro Preciso.\nAtacando em uma Perseguição: Faça um teste de Pilotar resistido como uma ação padrão. Se você vencer o teste resistido, você pode fazer um único ataque com uma arma de veículo como uma ação rápida. Se você falhar, você não pode atacar o alvo, e todos os artilheiros no seu veículo sofrem uma penalidade de -5 em todas as rolagens de ataque que eles fizerem até o próximo turno.\nSaindo de uma Perseguição: Faça um teste de Pilotar resistido como uma ação de movimento. Se você vencer o teste resistido você é bem sucedido em sair da perseguição e pode se mover um número de quadrados igual a sua velocidade. Se você falhar, você permanece na perseguição, e todos os artilheiros em seu veículo sofrem uma penalidade de -5 em qualquer rolagem de ataque que eles fizerem até o seu próximo turno.\nAtaque de Oportunidade: Se um caça estelar inimigo tentar se mover através do seu quadrado ou de um quadrado adjacente, você pode tentar iniciar uma perseguição como um ataque de oportunidade. Se for bem sucedido, o caça estelar inimigo deve parar de se mover."
+        },
+        {
+          "nome": "Lutar Defensivamente",
+          "restricao": "Piloto",
+          "texto": "Como uma ação padrão, você pode concentrar-se mais em proteger seu veículo do que em ferir seus inimigos. Você e todos os artilheiros no seu veículo sofrem uma penalidade de -5 em suas rolagens de ataque e seu veículo recebe um bônus de esquiva de +2 em sua Defesa de Reflexo até o início do seu próximo turno. Se você escolher não fazer ataques, seu veículo recebe um bônus de esquiva de +5 em sua Defesa de Reflexo e todos os artilheiros sofrem uma penalidade de -10 em suas rolagens de ataque até o início do seu próximo turno.\nPiloto Treinado: Se você é treinado na perícia Pilotar, seu veículo recebe então um bônus de esquiva de +5 em sua Defesa de Reflexo quando você e seus artilheiros sofrerem uma penalidade de -5 nas rolagens de ataque, ou um bônus de esquiva de +10 se você escolher não fazer ataques no seu turno."
+        }
+      ],
+      "acoes_de_movimento": [
+        {
+          "nome": "Movimento",
+          "restricao": "Piloto",
+          "texto": "Você pode se mover até o limite da velocidade do seu veículo. A única restrição de movimento para o movimento de veículos é de que você não pode reentrar em um quadrado que você acabou de sair."
+        }
+      ],
+      "acoes_rapidas": [
+        {
+          "nome": "Mirar",
+          "restricao": "Artilheiro",
+          "texto": "Exatamente com no combate de personagem, você pode mirar antes de fazer um ataque à distância (ver Mirar, página 154)."
+        },
+        {
+          "nome": "Parada Total",
+          "restricao": "Piloto",
+          "texto": "Se você ainda não usou uma ação de movimento ou ação de rodada completa para mover seu veículo neste turno, você pode gastar uma ação rápida para fazer seu veículo parar completamente. Depois disso, o veículo é considerado estacionário.\nVocê não pode fazer um veículo realizar uma parada total se você usou movimento total (ver abaixo) no seu último turno."
+        },
+        {
+          "nome": "Aumentar Velocidade do Veículo",
+          "restricao": "Piloto",
+          "texto": "Se você é treinado na perícia Pilotar, você pode fazer um teste de Pilotar CD 20 como uma ação rápida para fazer seu veículo funcionar além dos seus limites. (Você não pode escolher 10 neste teste.) Se o teste falhar, a velocidade do veículo não aumenta, e o seu veículo se move -1 passo no curso da condição (ver Condições, página 148). Se você for bem sucedido, a velocidade do seu veículo aumenta em 1 quadrado até o início do seu próximo turno. Para cada 5 pontos em que você exceder a CD, a velocidade do veículo aumenta 1 quadrado adicional. Você pode tentar aumentar a velocidade do veículo uma vez por rodada com uma ação livre quando usar a ação de movimento total."
+        },
+        {
+          "nome": "Levantar ou Baixar Escudos",
+          "restricao": "Operador de Sistemas",
+          "texto": "Gastando uma ação rápida, você pode ativar ou desativar os escudos do seu veículo. Escudos são geralmente mantidos inativos em situações que não sejam de combate para reduzir a pressão nos sistemas do veículo, e levantar escudos é freqüentemente percebido como evidência de intenção hostil, então muitos combatentes preferem manter seus escudos abaixados a menos que eles estejam esperando encrenca."
+        },
+        {
+          "nome": "Recarregar Escudos",
+          "restricao": "Engenheiro; 3 ações rápidas",
+          "texto": "Gastando três ações rápidas durante o mesmo turno ou em turnos consecutivos, você pode fazer um teste de Mecânica CD 20 para aumentar seu valor de escudo atual por 5, até o do valor máximo normal do veículo."
+        },
+        {
+          "nome": "Realocar Potência",
+          "restricao": "Engenheiro; 3 ações rápidas",
+          "texto": "Gastando três ações rápidas durante o mesmo turno ou em turnos consecutivos, você pode fazer um teste de Mecânica CD 20 para mover +1 seu veículo +1 passo no curso da condição (ver Condições, página 148)."
+        }
+      ],
+      "acoes_de_rodada_completa": [
+        {
+          "nome": "Movimento Total",
+          "restricao": "Piloto",
+          "texto": "Como uma ação de rodada completa, Você pode se mover a até quatro vezes a velocidade do seu veículo. Todo este movimento deve ser em uma linha reta, e você não pode evitar colisões enquanto fizer isso (ver Evitar Colisão, página 173). Seu veículo perde o bônus de Destreza na Defesa de Reflexo até o início do seu próximo turno.\nVocê não pode usar movimento total a menos que você tenha se movido no seu último turno.\nPelo motivo de que muita energia é desviada para os motores enquanto é usado o movimento total, os artilheiros a bordo do seu veículo não podem atacar até o início do seu próximo turno.\nVelocidade Máxima (somente na escala de personagem): Se você usar seu movimento total no seu turno, você pode se mover até a velocidade máxima do seu veículo com o movimento total no seu próximo turno. Se você se mover na velocidade máxima do seu veículo, você deve ou continuar se movendo na velocidade máxima do veículo ou usar o movimento total como sua ação no turno seguinte."
+        },
+        {
+          "nome": "Ataque Total",
+          "restricao": "Artilheiro",
+          "texto": "Se você é capaz de fazer mais de um ataque (por que você tem o talento Ataque Duplo ou habilidade similar), você deve fazer um ataque total para conseguir realizar esses ataques extras. Um piloto que gastar ao menos uma ação de movimento a toda rodada movendo seu veículo não pode fazer uma ação de rodada completa a menos que o veículo já tenha realizado uma parada total."
+        },
+        {
+          "nome": "Bater",
+          "restricao": "Piloto",
+          "texto": "Como uma ação de rodada completa, você pode tentar bater contra um alvo movendo seu veículo para dentro do espaço de luta do alvo. Você deve ter movimento o suficiente para alcançar o espaço de luta do alvo, e a batida é tratada como um efeito de área. Você pode usar seu veículo para bater em quase qualquer coisa, incluindo outro veículo, uma criatura, ou uma estrutura.\nFaça um teste de Pilotar com uma penalidade de -10 contra a Defesa de Reflexo do alvo. Se o teste for bem sucedido, seu veículo, o alvo, e todos os passageiros a bordo dos veículos envolvidos na colisão (incluindo você) sofrem a quantidade de dano listado na Tabela 10-3: Dano por Colisão. Assumindo que você está vivo e consciente, você pode continuar se movendo através do espaço de luta do alvo. Se o seu veículo ainda tiver algum movimento restante. De outra forma, seu veículo é empurrado para fora do espaço de luta do alvo para dentro dos quadrados mais próximos possíveis, e seu turno termina.\nSe o seu teste de Pilotar falhar, seu veículo, o alvo, e todos os passageiros a bordo dos veículos envolvidos na colisão (incluindo você) sofrem metade do dano. Além disso, seu veículo é empurrado para fora do espaço de luta do alvo para dentro dos quadrados mais próximos possíveis, e neste ponto seu turno termina.\nMovimento Total: Se o veículo que bater estiver fazendo movimento total ou estiver se movendo na velocidade máxima (ver Movimento Total, acima), dobre o dano causado pela colisão.\nEvasão Veicular: Se você possuir a aptidão Evasão Veicular (página 207), você pode reduzir ou negar o dano que o seu veículo e seus passageiros sofrem quando batidos por outro veículo."
+        }
+      ],
+      "reacoes_introducao": "Como sempre, um personagem pode realizar qualquer número de reações durante uma rodada. Reações incluem as seguintes:",
+      "reacoes": [
+        {
+          "nome": "Evitar Colisão",
+          "restricao": "Piloto",
+          "texto": "A qualquer hora que o seu veículo estiver sujeito a uma colisão, você pode fazer um teste de Pilotar CD 15 como uma reação. Se você for bem sucedido no teste, todos os alvos envolvidos na colisão sofrem metade do dano (ver Colisões, abaixo, para mais informações).\nVocê não pode tentar evitar uma colisão quando você tenta intencionalmente bater contra um alvo (ver Bater, acima).\nEscala de Nave Interestelar: Colisões são mais fáceis de serem evitada em escala de nave interestelar. Se você for bem sucedido no teste de Pilotar para evitar uma colisão em escala interestelar, nenhuma colisão ocorre."
+        }
+      ]
+    },
+    "regras_especiais_de_combate_com_veiculos": {
+      "texto": "Veículos possuem algumas poucas regras adicionais durante o combate que são diferentes daquelas usadas com personagens.",
+      "ataques_de_area": "Exceto como descrito aqui, os ataques de área funcionam para veículos da mesma maneira que funcionam com para personagens.\nEscala de Nave Interestelar: Por causa do tamanho de cada quadrado comparado ao tamanho das naves interestelares, ataques de área (incluindo o modo automático, armas de raio de explosão, e armas de dispersão) são resolvidos como ataques feitos contra um único alvo na escala de nave interestelar, a menos que esteja especificamente listado que a arma possui um ataque de área em escala de nave interestelar.",
+      "colisoes": {
+        "texto": "Uma colisão ocorre toda vez que o seu veículo se move para dentro do espaço ocupado por uma criatura, estrutura, outro veículo, ou uma casualidade (como com um asteróide), ou toda vez que essas coisas se moverem para dentro do espaço de luta do seu veículo. Uma colisão é tratada como um ataque de área (ver Ataques de Área, página 155). Você pode reduzir ou negar o dano de uma colisão como uma reação sendo em sucedido em um teste de Pilotar CD 15 (ver Evitar Colisão, acima). A menos que o veículo não conceda cobertura àqueles a bordo, qualquer dano causado a passageiros e tripulação em uma colisão é reduzido por uma quantidade igual ao limiar de dano do veículo.",
+        "batendo_em_veiculos": "Quando a fonte da colisão é um veículo realizando a manobra bater, o piloto do veículo com a intenção de bater faz um teste de Pilotar (ao invés de uma rolagem de ataque) e compara o resultado com a Defesa de Reflexo do alvo. Se o teste for bem sucedido, o veículo realizando a manobra, o alvo, e todos os passageiros a bordo dos veículos envolvidos na colisão sofrem a quantidade de dano listado na Tabela 10-3: Dano por Colisão. Se o teste falhar, o dano é reduzido pela metade.",
+        "casualidades_moveis": "Quando a fonte da colisão é uma casualidade móvel de tamanho Grande ou maior (como um asteróide ou um veículo sem direção), a casualidade que colide faz uma rolagem de ataque contra a Defesa de Reflexo do alvo. A rolagem de ataque da casualidade é resolvida rolando 1d20 e adicionando um modificador invariável baseado no seu tamanho: Grande, +1; Enorme, +2; Imenso, +5; Colossal ou maior, +10. Se o ataque acertar, a casualidade que colide, o alvo, e todos os passageiros a bordo dos veículos envolvidos na colisão sofrem a quantidade de dano listado na Tabela 10-3: Dano por Colisão. Se o ataque falhar, reduza o dano pela metade.",
+        "tabela_10_3_dano_por_colisao": {
+          "titulo": "Tabela 10-3: Dano por Colisão",
+          "nota": "Dobre o dano se o veículo que colide está usando movimento total (ver página 172).",
+          "linhas": [
+            {
+              "tamanho_do_veiculo_ou_casualidade_que_colide": "Colossal (estação)",
+              "dano": "20d6 + modificador de Vig"
+            },
+            {
+              "tamanho_do_veiculo_ou_casualidade_que_colide": "Colossal (cruzador)",
+              "dano": "15d6 + modificador de Vig"
+            },
+            {
+              "tamanho_do_veiculo_ou_casualidade_que_colide": "Colossal (fragata)",
+              "dano": "10d6 + modificador de Vig"
+            },
+            {
+              "tamanho_do_veiculo_ou_casualidade_que_colide": "Colossal",
+              "dano": "8d6 + modificador de Vig"
+            },
+            {
+              "tamanho_do_veiculo_ou_casualidade_que_colide": "Imenso",
+              "dano": "6d6 + modificador de Vig"
+            },
+            {
+              "tamanho_do_veiculo_ou_casualidade_que_colide": "Enorme",
+              "dano": "4d6 + modificador de Vig"
+            },
+            {
+              "tamanho_do_veiculo_ou_casualidade_que_colide": "Grande",
+              "dano": "2d6 + modificador de Vig"
+            }
+          ]
+        }
+      },
+      "veiculos_descontrolados": "Em uma situação em que o piloto está incapacitado ou abandona o veículo antes de usar a ação de parada completa, os sistemas de emergência do veículo automaticamente são acionados. No valor de Iniciativa do piloto, o veículo se move em uma linha reta por um número de quadrados igual a sua velocidade e então para completamente. Um veículo sem um piloto não pode aterrissar sozinho enquanto voa, entoa depois de uma parada completa, ele vai cair como se tivesse sido desativado.",
+      "misseis_e_torpedos": "Alguns veículos carregam armas de projeteis guiados como os torpedos de próton ou mísseis de concussão. Ataques com estas armas são resolvidos exatamente como com qualquer outra arma.\nSe você mirar antes de fazer um ataque com um míssil ou torpedo, ele trava a mira no alvo e pode rastrear seu alvo independentemente. Faça sua rolagem de ataque normalmente, mas se você errar, o míssil ou torpedo pode tentar atacar novamente em seu próximo turno. Este próximo ataque é feito usando o mesmo bônus de ataque, mas com uma penalidade de -5. (Você não precisa gastar uma ação para fazer este ataque.) se o míssil ou torpedo errar seu alvo uma segunda vez, ele se alto destrói inofensivamente.\nAtacando um Míssil ou Torpedo: Se um míssil ou torpedo errar seu alvo inicialmente, é possível derrubá-lo antes que ele ataque novamente. Um míssil ou torpedo tem uma Defesa de Reflexo de 30 e 10 pontos de vida, e considera-se que ele ocupa o mesmo quadrado que o seu alvo para propósitos de determinar as penalidades de alcance.\nTambém é possível atacar um míssil ou torpedo antes do seu primeiro ataque, mas você deve ter preparado uma ação especificamente para este propósito (ver Preparar, página 162).",
+      "modo_automatico": "Se a arma do seu veículo é capaz do modo automático, você pode usá-lo para fazer um ataque de área na escala de personagem, exatamente como no combate de personagens.\nAtaques Diretos: Ao invés de atacar uma área de 2 quadrados por 2 quadrados, airspeeders, e caças estelares podem atacar um número de quadrados em uma linha reta conforme eles voam sobre eles. Fazer isso requer uma ação de corrida de ataque (ver página 171), e o ataque de área se aplica a uma linha reta de 1 quadrado de largura e de 5 à 10 quadrados de comprimento. Você sofre uma penalidade em sua rolagem de ataque igual ao número de quadrados incluídos no ataque de área.\nVocê não pode fazer um ataque direto em escala de nave interestelar.",
+      "raios_tratores": "Ao invés de causar dano aos pontos de vida de um veículo, os raios tratores impedem que outro veículo escape. Quando atacar com um raio trator, seu ataque é bem sucedido se você igualar ou exceder a Defesa de Reflexo do alvo. Se você acertar, faça um teste resistido de agarrar. Se você vencer o teste resistido de agarrar, o alvo está agarrado.\nSe um alvo agarrado é do tamanho do seu veículo ou menor, então ele não pode se mover e ele perde seu bônus de Destreza em sua Defesa de Reflexo. A cada rodada no seu turno, você deve fazer outro teste resistido de agarrar; se você vencer o teste resistido, você pode puxar o alvo até 10 quadrados para mais perto de você (ou 1 quadrado mais perto de você na escala de nave interestelar) ou mantê-lo no lugar em seu quadrado atual. Se você perder o teste resistido, o alvo consegue escapar do raio trator.\nSe o alvo agarrado é maior que o seu veículo, o alvo mantém seu bônus de Destreza em sua Defesa de Reflexo e pode se mover livremente, mas você pode mover seu veículo até 10 quadrados para mais perto do alvo (ou 1 quadrado mais perto de você na escala de nave interestelar). Se o veículo agarrado se mover para além do alcance do seu raio trator, o controle do raio trator é quebrado automaticamente.\nSe você puxar seu alvo para dentro do seu quadrado (ou empurrar seu veículo para dentro do quadrado de um veículo maior), seu veículo pode usar braçadeiras de docas para se conectar ao alvo. Uma vez que isso estiver feito, é possível ir à bordo da nave alvo explodindo ou irrompendo através de uma câmara de ar ou pelo casco (ver Atacar um Objeto, página 151)."
+    },
+    "qualidade_da_tripulacao": {
+      "texto": [
+        "Ao invés de prover estatísticas para cada membro da tripulação de um veículo, muitas descrições de veículos providenciam um descritor geral da “qualidade da tripulação”.",
+        "A tabela seguinte lista os cinco níveis de qualidade da tripulação para tripulações de veículos controlados pelo GM, juntamente com o modificador do teste apropriado. Use o número na coluna Bônus de Ataque para todas as rolagens de ataque realizadas pela tripulação. Use o número na coluna Modificador de Testes para todos os testes de perícia relacionados a operação do veículo (incluindo testes de Mecânica, Pilotar, e Usar Computador). A qualidade da tripulação modifica o ND de um veículo, como mostrado na coluna Modificador de ND. Estes modificadores já estão incluídos nas estatísticas do veículo.",
+        "Para alguns veículos únicos onde as estatísticas da tripulação estão incluídas, está tabela é desnecessária. Considera-se que todos os tripulantes de uma qualidade de tripulação comum têm somente níveis não heróicos."
+      ],
+      "tabela": {
+        "titulo": "Qualidade da Tripulação",
+        "linhas": [
+          {
+            "qualidade": "Destreinado",
+            "bonus_de_ataque": -5,
+            "modificador_do_teste": 0,
+            "modificador_de_nd": -1
+          },
+          {
+            "qualidade": "Normal",
+            "bonus_de_ataque": 0,
+            "modificador_do_teste": 5,
+            "modificador_de_nd": 0
+          },
+          {
+            "qualidade": "Habilidoso",
+            "bonus_de_ataque": 2,
+            "modificador_do_teste": 6,
+            "modificador_de_nd": 1
+          },
+          {
+            "qualidade": "Especialista",
+            "bonus_de_ataque": 5,
+            "modificador_do_teste": 8,
+            "modificador_de_nd": 2
+          },
+          {
+            "qualidade": "Ás",
+            "bonus_de_ataque": 10,
+            "modificador_do_teste": 12,
+            "modificador_de_nd": 4
+          }
+        ]
+      }
+    },
+    "descricao_dos_veiculos_legenda": {
+      "texto": [
+        "Esta seção apresenta muitos veículos comuns que você pode incluir na sua campanha de Star Wars. Cada descrição de veículos vem com um conjunto de estatísticas de combate. Algumas estatísticas são exclusivas à certos veículos ou requerem mais elaboração:"
+      ],
+      "campos": [
+        {
+          "nome": "Nível de Desafio (ND)",
+          "texto": "Heróis recebem pontos de experiência (XP) por destruir, desativar, ou de alguma outra forma superando o veículo baseado no ND do veículo (ver Premiação por Pontos de Experiência, página 248). Entretanto, eles não recebem XP adicional para mortes acidentais de tripulantes ou passageiros como resultado da destruição de veículos. Por exemplo, heróis que explodirem uma nave também não recebem XP por sua tripulação; entretanto, se a nave estivesse transportando um Moff Imperial que os heróis foram contratados para eliminar, eles deveriam receber XP pelo Moff Imperial também."
+        },
+        {
+          "nome": "Velocidade Máxima",
+          "texto": "A velocidade máxima que o veículo pode atingir depois de usar o movimento total por ao menos uma rodada total. A velocidade máxima nunca é usada em escala de nave interestelar."
+        },
+        {
+          "nome": "Agarrar (Agr)",
+          "texto": "O modificador de agarrar do veículo é principalmente usado para resistir às tentativas de controlar o veículo fisicamente (normalmente via raio trator)."
+        },
+        {
+          "nome": "Espaço de Luta",
+          "texto": "O espaço de luta que o veículo ocupa na escala de personagem, escala de nave interestelar, ou ambas (ver Espaço de Luta, página 159)."
+        },
+        {
+          "nome": "Cobertura",
+          "texto": "A quantidade de cobertura que o veículo concede aos seus tripulantes e passageiros, listados como nenhum, +5 (cobertura normal), +10 (cobertura aprimorada), ou total."
+        },
+        {
+          "nome": "Tripulação",
+          "texto": "O número e a qualidade da tripulação (ver o Box Qualidade da Tripulação). Os modificadores da tripulação já estão incluídos em todas as outras estatísticas na descrição do veículo."
+        },
+        {
+          "nome": "Passageiros",
+          "texto": "O número de passageiros (incluindo tropas que o veículo pode carregar, em adição a sua tripulação."
+        },
+        {
+          "nome": "Capacidade de Carga",
+          "texto": "A quantidade de carga que o veículo pode carregar."
+        },
+        {
+          "nome": "Veículos Carregados",
+          "texto": "Outros veículos que normalmente são carregados a bordo deste veículo."
+        },
+        {
+          "nome": "Armamento",
+          "texto": "O complemento de granadas, foguetes, mísseis, e torpedos do veículo. Se o veículo não possuir armamento, está linha é ausente."
+        },
+        {
+          "nome": "Hiperdrive",
+          "texto": "O multiplicador usado quando forem calculados os tempos de viagem de hiperespaço (ver Astronavegação, página 237). Se a nave interestelar possuir um hiperdrive de apoio, seu multiplicador é listado em parênteses. O hiperdrive nunca é usado em escala de personagem. Se o veículo não possuir hiperdrive, esta linha é ausente."
+        },
+        {
+          "nome": "Disponibilidade",
+          "texto": "Ver Itens Restritos, página 118."
+        }
+      ]
+    },
+    "categorias_de_veiculos": {
+      "Walkers": "Muitos walkers são usados como veículos de assalto blindados. Sua altura e força permite que eles carreguem mais armadura e armas do que um veículo flutuante de tamanho similar, e eles podem passar por cima de obstáculos menores.",
+      "Speeders": "Veículos flutuantes baseados no chão, coletivamente conhecidos como landspeeders, são comuns em planetas através da galáxia. Eles são largamente usados por forças militares, autoridades civis, homens de negócio, e cidadãos particulares. Muitas famílias possuem pelo menos um landspeeder, particularmente em planetas com urbanização escassa e pouco transporte público. Landspeeders são propulsionados por motores flutuantes, embora alguns modelos de corrida e militares usem motores de íon para velocidades máximas maiores.",
+      "Motos Speeder": "Estes pequenos e ágeis transportes pessoais atraem adolescentes procurando por emoções, forças militares que requerem veículos de exploração efetivos e agentes aplicadores da lei necessitando veículos de perseguição rápidos. Corridas de motos speeders são populares nos sistemas Centrais, onde elas são vistas como mais refinadas que as extremamente perigosas Corridas de Pod. Ainda assim, motos speeder enfatizam a velocidade e dirigibilidade sobre a segurança e proteção.",
+      "Tanques de Assalto Blindados (AATs)": "Estes veículos pesadamente blindados usam rodas, esteiras, pernas de propulsão, ou motores flutuantes para se mover por sobre o campo de batalha. Embora não sejam de boa dirigibilidade, eles possuem incrível poder de fogo e podem transportar com segurança pequenas equipes de soldados em território hostil. A Federação de Comércio usa AAT-1s propulsionados por pesados motores flutuantes em território hostil nas linhas de frente de um campo de batalha para enfraquecer o inimigo antes de lançar ondas de dróides de batalha.",
+      "Airspeeders": "Airspeeders são velozes veículos voadores que podem atingir altitudes de algumas centenas de quilômetros; entretanto, eles não foram criados para viagem espacial.",
+      "Caças Estelares": "Caças estelares, algumas vezes conhecidos como “caças esnobes,” são as naves escolhidas por pilotos de boa mira. Equipados com motores leves porém potentes e com controles de resposta rápida, caças estelares podem entrar e sair de situações ruins antes que muitos veículos mais pesados possam reagir. Seu armamento é leve, e sua blindagem e escudos são mínimos comparados aos daqueles das naves maiores, mas um bom piloto em um caça estelar pode causar tanto dano quanto uma nave capital cheia de torres de canhões.",
+      "Transportadores Espaciais": "Uma variedade vertiginosa de transportadores comerciais transita pelas rotas espaciais da galáxia, carregando mercadorias e passageiros de sistema a sistema e de mundo a mundo por um preço razoável. Muitos são controlados por operadores independentes ou interesses de corporação, embora os governos empreguem uma quantidade regular de transportadores, algumas vezes para propósitos pacíficos… e muito freqüentemente não. Transportadores espaciais são quase sempre armados, protegidos por escudos, e com motores de hiperdrive, permitindo que os mercadores sobrevivam a ataques piratas – e contrabandistas a evitar autoridades – enquanto viajam de lugar para lugar.",
+      "Naves Capitais": "As naves capitais são a espinha dorsal de qualquer esquadra estelar, mais que compensando sua falta de velocidade e dirigibilidade com suas armas, armaduras, e poderosos escudos. Os maiores carregam hangares cheios de caças estelares para suplementar seus próprios impressionantes bancos de blasters e de canhões de íon, projetores de campos gravitacionais para impedir que oponentes em fuga entrem no hiperespaço, ou milhares de tropas terrestres e seus veículos de suporte. Comandantes de naves capitais têm grande orgulho de saber que eles podem fazer diferença somente mostrando suas armas, o que dirá quando eles as disparam."
+    }
+  },
+  "veiculos": [
+    {
+      "id": "at_at",
+      "nome": "Transporte Blindado de Todos os Terrenos (AT-AT)",
+      "pagina": 176,
+      "tipo": "Veículo terrestre",
+      "subtipo": "walker",
+      "categoria": "Walkers",
+      "tamanho": "Colossal",
+      "nd": 14,
+      "custo": null,
+      "custo_usado": null,
+      "custo_texto": "não está disponível para venda",
+      "iniciativa": -2,
+      "percepcao": 8,
+      "defesa_reflexo": 16,
+      "defesa_reflexo_desprevenido": 16,
+      "defesa_fortitude": 29,
+      "bonus_de_armadura": 16,
+      "pontos_de_vida": 300,
+      "limiar_de_dano": 79,
+      "reducao_de_dano": 20,
+      "valor_de_escudo": null,
+      "fraqueza": null,
+      "imunidade": null,
+      "deslocamento": "4 quadrados (velocidade max. 60 km/h)",
+      "velocidade_maxima_kmh": 60,
+      "ataques_a_distancia_texto": "canhões pesados laser +7 (ver abaixo) e canhões blaster +7 (ver abaixo)",
+      "espaco_de_luta": "6×12",
+      "cobertura": "total",
+      "ataque_base": 5,
+      "agarrar": 42,
+      "opcoes_de_ataque": "modo automático (canhões blaster médios)",
+      "acoes_especiais": null,
+      "habilidades": {
+        "vigor": 48,
+        "destreza": 10,
+        "constituicao": null,
+        "inteligencia": 14
+      },
+      "pericias": "Iniciativa -2, Mecânica +8, Percepção +8, Pilotar -2",
+      "tripulacao": "5 (especialista)",
+      "passageiros": "40",
+      "carga": "1 ton",
+      "suprimentos": "1 semana",
+      "veiculos_carregados": "5 motos speeder ou 2 AT-STs",
+      "armamento": null,
+      "hiperpropulsor": null,
+      "disponibilidade": "Militar",
+      "armas": [
+        {
+          "nome": "Canhões de laser pesados",
+          "operador": "artilheiro",
+          "ataque": 7,
+          "modificador_modo_automatico": null,
+          "dano": "6d10×2",
+          "area": "2 quadrados de dispersão",
+          "alcance": null
+        },
+        {
+          "nome": "Canhões blaster",
+          "operador": "artilheiro",
+          "ataque": 7,
+          "modificador_modo_automatico": 2,
+          "dano": "3d10×2",
+          "area": null,
+          "alcance": null
+        }
+      ],
+      "sistemas": [],
+      "descricao": "Quadrúpede imponente de 15,5 m de altura usado pelo Império para sobrepujar fortificações (Hoth, Episódio V).",
+      "regras_proprias": [],
+      "duvidas": [
+        "O cabeçalho chama a arma de 'canhões pesados laser' e a lista de 'Canhões de laser pesados'; mantidos os dois nomes como impressos."
+      ]
+    },
+    {
+      "id": "at_st",
+      "nome": "Transporte de Exploração de Todos os Terrenos (AT-ST)",
+      "pagina": 176,
+      "tipo": "Veículo terrestre",
+      "subtipo": "walker",
+      "categoria": "Walkers",
+      "tamanho": "Enorme",
+      "nd": 8,
+      "custo": null,
+      "custo_usado": null,
+      "custo_texto": "não está disponível para venda",
+      "iniciativa": 8,
+      "percepcao": 8,
+      "defesa_reflexo": 14,
+      "defesa_reflexo_desprevenido": 12,
+      "defesa_fortitude": 20,
+      "bonus_de_armadura": 4,
+      "pontos_de_vida": 120,
+      "limiar_de_dano": 30,
+      "reducao_de_dano": 10,
+      "valor_de_escudo": null,
+      "fraqueza": null,
+      "imunidade": null,
+      "deslocamento": "6 quadrados (velocidade max. 90 km/h)",
+      "velocidade_maxima_kmh": 90,
+      "ataques_a_distancia_texto": "canhões blaster gêmeos +6 (ver abaixo) e canhão blaster leve gêmeo +6 (ver abaixo) ou canhões blaster gêmeos +6 (ver abaixo) e Lança-granadas +6 (ver abaixo)",
+      "espaco_de_luta": "3×3",
+      "cobertura": "total",
+      "ataque_base": 5,
+      "agarrar": 25,
+      "opcoes_de_ataque": "modo automático (canhões blaster leve gêmeos)",
+      "acoes_especiais": null,
+      "habilidades": {
+        "vigor": 30,
+        "destreza": 14,
+        "constituicao": null,
+        "inteligencia": 12
+      },
+      "pericias": "Iniciativa +8, Mecânica +8, Percepção +8, Pilotar +8",
+      "tripulacao": "2 (especialista)",
+      "passageiros": "nenhum",
+      "carga": "nenhuma",
+      "suprimentos": "2 dias",
+      "veiculos_carregados": "nenhum",
+      "armamento": "12 granadas de fragmentação",
+      "hiperpropulsor": null,
+      "disponibilidade": "Militar",
+      "armas": [
+        {
+          "nome": "Canhões blaster gêmeos",
+          "operador": "piloto",
+          "ataque": 6,
+          "modificador_modo_automatico": null,
+          "dano": "4d10×2",
+          "area": null,
+          "alcance": null
+        },
+        {
+          "nome": "Canhão blaster leve gêmeo",
+          "operador": "co-piloto",
+          "ataque": 6,
+          "modificador_modo_automatico": 1,
+          "dano": "3d10×2",
+          "area": null,
+          "alcance": null
+        },
+        {
+          "nome": "Lança-granadas",
+          "operador": "co-piloto",
+          "ataque": 6,
+          "modificador_modo_automatico": null,
+          "dano": "4d6",
+          "area": "2 quadrados de explosão",
+          "alcance": null
+        }
+      ],
+      "sistemas": [],
+      "descricao": "Plataforma de armas bípede de 8,5 m, ágil, para reconhecimento e fogo de apoio rápido.",
+      "regras_proprias": [],
+      "duvidas": []
+    },
+    {
+      "id": "landspeeder_x34",
+      "nome": "Landspeeder X-34 SoroSuub",
+      "pagina": 177,
+      "tipo": "Veículo terrestre",
+      "subtipo": "speeder",
+      "categoria": "Speeders",
+      "tamanho": "Grande",
+      "nd": 1,
+      "custo": 10550,
+      "custo_usado": 2500,
+      "custo_texto": "10.550 (2.500 usado)",
+      "iniciativa": 8,
+      "percepcao": 5,
+      "defesa_reflexo": 14,
+      "defesa_reflexo_desprevenido": 10,
+      "defesa_fortitude": 14,
+      "bonus_de_armadura": 1,
+      "pontos_de_vida": 40,
+      "limiar_de_dano": 19,
+      "reducao_de_dano": 5,
+      "valor_de_escudo": null,
+      "fraqueza": null,
+      "imunidade": null,
+      "deslocamento": "12 quadrados (velocidade max. 330 km/h)",
+      "velocidade_maxima_kmh": 330,
+      "ataques_a_distancia_texto": null,
+      "espaco_de_luta": "2×2",
+      "cobertura": "+5",
+      "ataque_base": 0,
+      "agarrar": 15,
+      "opcoes_de_ataque": "modo automático (canhões blaster médios)",
+      "acoes_especiais": null,
+      "habilidades": {
+        "vigor": 18,
+        "destreza": 18,
+        "constituicao": null,
+        "inteligencia": 12
+      },
+      "pericias": "Iniciativa +8, Mecânica +5, Percepção +5, Pilotar +8",
+      "tripulacao": "1 (normal)",
+      "passageiros": "1",
+      "carga": "30 kg",
+      "suprimentos": "1 dia",
+      "veiculos_carregados": "nenhum",
+      "armamento": null,
+      "hiperpropulsor": null,
+      "disponibilidade": "Licenciada",
+      "armas": [],
+      "sistemas": [],
+      "descricao": "Speeder civil popular para duas pessoas, altitude máxima de 1,5 m (usado por Luke em Tatooine, Episódio IV).",
+      "regras_proprias": [],
+      "duvidas": [
+        "O bloco lista 'modo automático (canhões blaster médios)' mas o veículo não traz nenhuma arma; copiado como impresso."
+      ]
+    },
+    {
+      "id": "moto_speeder_74z",
+      "nome": "Moto Speeder 74-Z Aratech",
+      "pagina": 177,
+      "tipo": "Veículo terrestre",
+      "subtipo": "speeder",
+      "categoria": "Motos Speeder",
+      "tamanho": "Grande",
+      "nd": 4,
+      "custo": 6750,
+      "custo_usado": 1200,
+      "custo_texto": "6.750 (1.200 usado)",
+      "iniciativa": 14,
+      "percepcao": 8,
+      "defesa_reflexo": 16,
+      "defesa_reflexo_desprevenido": 10,
+      "defesa_fortitude": 14,
+      "bonus_de_armadura": 1,
+      "pontos_de_vida": 40,
+      "limiar_de_dano": 19,
+      "reducao_de_dano": 5,
+      "valor_de_escudo": null,
+      "fraqueza": null,
+      "imunidade": null,
+      "deslocamento": "12 quadrados (velocidade max. 550 km/h)",
+      "velocidade_maxima_kmh": 550,
+      "ataques_a_distancia_texto": "canhão laser +7 (4d10, piloto)",
+      "espaco_de_luta": "2×2",
+      "cobertura": "nenhuma",
+      "ataque_base": 5,
+      "agarrar": 14,
+      "opcoes_de_ataque": "modo automático (canhão laser)",
+      "acoes_especiais": null,
+      "habilidades": {
+        "vigor": 18,
+        "destreza": 24,
+        "constituicao": null,
+        "inteligencia": 14
+      },
+      "pericias": "Iniciativa +14, Mecânica +8, Percepção +8, Pilotar +14",
+      "tripulacao": "1 (especialista)",
+      "passageiros": "1",
+      "carga": "3 kg",
+      "suprimentos": "1 dia",
+      "veiculos_carregados": "nenhum",
+      "armamento": null,
+      "hiperpropulsor": null,
+      "disponibilidade": "Restrita",
+      "armas": [
+        {
+          "nome": "Canhão laser",
+          "operador": "piloto",
+          "ataque": 7,
+          "modificador_modo_automatico": 2,
+          "dano": "4d10",
+          "area": null,
+          "alcance": null
+        }
+      ],
+      "sistemas": [],
+      "descricao": "Moto speeder básica para exploração militar e patrulha urbana, com canhão giratório frontal e lugar para um passageiro.",
+      "regras_proprias": [],
+      "duvidas": []
+    },
+    {
+      "id": "aat_1",
+      "nome": "AAT-1",
+      "pagina": 177,
+      "tipo": "Veículo terrestre",
+      "subtipo": "speeder",
+      "categoria": "Tanques de Assalto Blindados (AATs)",
+      "tamanho": "Enorme",
+      "nd": 8,
+      "custo": null,
+      "custo_usado": null,
+      "custo_texto": "não está disponível para venda",
+      "iniciativa": 7,
+      "percepcao": 6,
+      "defesa_reflexo": 16,
+      "defesa_reflexo_desprevenido": 13,
+      "defesa_fortitude": 23,
+      "bonus_de_armadura": 5,
+      "pontos_de_vida": 180,
+      "limiar_de_dano": 33,
+      "reducao_de_dano": 15,
+      "valor_de_escudo": null,
+      "fraqueza": "vulnerabilidade a íon",
+      "imunidade": null,
+      "deslocamento": "6 quadrados (velocidade max. 55 km/h)",
+      "velocidade_maxima_kmh": 55,
+      "ataques_a_distancia_texto": "canhões laser pesados +4 (ver abaixo) e canhões blaster leves +4 (ver abaixo) e canhões blaster de repetição +4 (ver abaixo) ou canhão laser pesado +4 (ver abaixo) e canhões blaster leves +4 (ver abaixo) e lança mísseis +4 (ver abaixo)",
+      "espaco_de_luta": "3×3",
+      "cobertura": "total (tripulação), nenhuma (passageiros)",
+      "ataque_base": 2,
+      "agarrar": 25,
+      "opcoes_de_ataque": "modo automático (canhões blaster repetidores)",
+      "acoes_especiais": null,
+      "habilidades": {
+        "vigor": 18,
+        "destreza": 18,
+        "constituicao": null,
+        "inteligencia": 12
+      },
+      "pericias": "Iniciativa +8, Mecânica +5, Percepção +5, Pilotar +8",
+      "tripulacao": "4 (habilidosos)",
+      "passageiros": "6 (externos)",
+      "carga": "500 kg",
+      "suprimentos": "1 semana",
+      "veiculos_carregados": "nenhum",
+      "armamento": "12 mísseis",
+      "hiperpropulsor": null,
+      "disponibilidade": "Militar",
+      "armas": [
+        {
+          "nome": "Canhão laser pesado",
+          "operador": "artilheiro",
+          "ataque": 4,
+          "modificador_modo_automatico": null,
+          "dano": "6d10×2",
+          "area": "2 quadrados de dispersão",
+          "alcance": null
+        },
+        {
+          "nome": "Canhões blaster leves",
+          "operador": "artilheiro",
+          "ataque": 4,
+          "modificador_modo_automatico": null,
+          "dano": "2d10×2",
+          "area": null,
+          "alcance": null
+        },
+        {
+          "nome": "Canhões blaster de repetição",
+          "operador": "piloto",
+          "ataque": 4,
+          "modificador_modo_automatico": -1,
+          "dano": "3d10×2",
+          "area": null,
+          "alcance": null
+        },
+        {
+          "nome": "Lança míssil",
+          "operador": "piloto",
+          "ataque": 4,
+          "modificador_modo_automatico": null,
+          "dano": "6d6",
+          "area": "2 quadrados de dispersão",
+          "alcance": null
+        }
+      ],
+      "sistemas": [],
+      "descricao": "Tanque flutuante pesado da Federação de Comércio, de baixa manobrabilidade e grande poder de fogo, que também leva tropas.",
+      "regras_proprias": [
+        {
+          "nome": "Vulnerabilidade a Íon",
+          "texto": "Devido ao seu design imperfeito, o AAT sofre o dobro do dano de armas de íon."
+        }
+      ],
+      "duvidas": [
+        "Bloco principal traz Inic +7 e Percepção +6, mas a linha de Perícias traz Iniciativa +8 e Percepção +5 (pg. 177); Vig 18 também parece baixo para Fort 23 e Agr +25. Copiado como impresso."
+      ]
+    },
+    {
+      "id": "airspeeder_t47",
+      "nome": "Airspeeder Modificado T-47 Incom",
+      "pagina": 178,
+      "tipo": "Veículo aéreo",
+      "subtipo": "airspeeder",
+      "categoria": "Airspeeders",
+      "tamanho": "Enorme",
+      "nd": 6,
+      "custo": null,
+      "custo_usado": 50000,
+      "custo_texto": "50.000 usado",
+      "iniciativa": 10,
+      "percepcao": 7,
+      "defesa_reflexo": 16,
+      "defesa_reflexo_desprevenido": 10,
+      "defesa_fortitude": 16,
+      "bonus_de_armadura": 2,
+      "pontos_de_vida": 60,
+      "limiar_de_dano": 26,
+      "reducao_de_dano": 10,
+      "valor_de_escudo": null,
+      "fraqueza": null,
+      "imunidade": null,
+      "deslocamento": "vôo 16 quadrados (velocidade max. 1.100 km/h); vôo 4 quadrados (escala de nave interestelar)",
+      "velocidade_maxima_kmh": 1100,
+      "ataques_a_distancia_texto": "canhão laser duplo +4 (ver abaixo) e canhão blaster +4 (ver abaixo) ou canhão laser duplo +4 (ver abaixo) e arpão +4 (ver abaixo)",
+      "espaco_de_luta": "3×3 ou 1 quadrado (escala de nave interestelar)",
+      "cobertura": "total (tripulação)",
+      "ataque_base": 2,
+      "agarrar": 18,
+      "opcoes_de_ataque": "modo automático (canhão laser duplo, canhão blaster), arpão",
+      "acoes_especiais": null,
+      "habilidades": {
+        "vigor": 22,
+        "destreza": 22,
+        "constituicao": null,
+        "inteligencia": 14
+      },
+      "pericias": "Iniciativa +10, Mecânica +6, Percepção +6, Pilotar +10",
+      "tripulacao": "2 (habilidosos)",
+      "passageiros": "nenhum",
+      "carga": "50 kg",
+      "suprimentos": "1 dia",
+      "veiculos_carregados": "nenhum",
+      "armamento": null,
+      "hiperpropulsor": null,
+      "disponibilidade": "Militar",
+      "armas": [
+        {
+          "nome": "Canhão laser duplo",
+          "operador": "piloto",
+          "ataque": 4,
+          "modificador_modo_automatico": -1,
+          "dano": "5d10",
+          "area": null,
+          "alcance": null
+        },
+        {
+          "nome": "Canhão blaster",
+          "operador": "artilheiro",
+          "ataque": 4,
+          "modificador_modo_automatico": -1,
+          "dano": "3d10",
+          "area": null,
+          "alcance": null
+        },
+        {
+          "nome": "Arpão",
+          "operador": "artilheiro",
+          "ataque": 4,
+          "modificador_modo_automatico": null,
+          "dano": null,
+          "area": null,
+          "alcance": null,
+          "observacao": "Dano – (agarrar +27)"
+        }
+      ],
+      "sistemas": [],
+      "descricao": "Airspeeder de ataque terrestre fortemente modificado, preferido da Aliança Rebelde (Batalha de Hoth); leva um arpão contra walkers.",
+      "regras_proprias": [
+        {
+          "nome": "Arpão",
+          "texto": "Um artilheiro usa o arpão para fazer um teste de agarrar contra um walker inimigo. O artilheiro deve fazer um teste de agarrar contra o walker; se for bem sucedido, o piloto deve fazer um teste resistido de agarrar. Se o teste de agarrar for bem sucedido, o walker alvo não pode se mover sem fazer primeiro um teste de Pilotar (CD = resultado do teste de agarrar do arpão). Se este teste de Pilotar falhar, o walker sofre uma colisão automática, sofrendo o dobro do dano na sua colisão."
+        }
+      ],
+      "duvidas": [
+        "Percepção +7 no bloco principal e +6 na linha de Perícias (pg. 178)."
+      ]
+    },
+    {
+      "id": "laat_i",
+      "nome": "Nave de Apoio LAAT/i",
+      "pagina": 178,
+      "tipo": "Veículo aéreo",
+      "subtipo": "airspeeder",
+      "categoria": "Airspeeders",
+      "tamanho": "Colossal",
+      "nd": 12,
+      "custo": 65000,
+      "custo_usado": 40000,
+      "custo_texto": "65.000 (40.000 usado)",
+      "iniciativa": 0,
+      "percepcao": 8,
+      "defesa_reflexo": 15,
+      "defesa_reflexo_desprevenido": 13,
+      "defesa_fortitude": 26,
+      "bonus_de_armadura": 13,
+      "pontos_de_vida": 160,
+      "limiar_de_dano": 76,
+      "reducao_de_dano": 15,
+      "valor_de_escudo": 15,
+      "fraqueza": null,
+      "imunidade": null,
+      "deslocamento": "vôo 12 quadrados (velocidade max. 620 km/h); vôo 3 quadrados (escala de nave interestelar)",
+      "velocidade_maxima_kmh": 620,
+      "ataques_a_distancia_texto": "lança mísseis condutor de massa +7 (ver abaixo) e canhões laser anti pessoal +7 (ver abaixo) e 4 lasers de precisão de raio composto +7 (ver abaixo) ou lança foguetes +7 (ver abaixo) e canhões laser anti pessoais +7 (ver abaixo) e 4 lasers de raio composto +7 (ver abaixo)",
+      "espaco_de_luta": "6×6 ou 1 quadrado (escala de nave interestelar)",
+      "cobertura": "total (nenhuma para passageiros se portas estiverem abertas)",
+      "ataque_base": 5,
+      "agarrar": 38,
+      "opcoes_de_ataque": "modo automático (canhões laser anti pessoais)",
+      "acoes_especiais": "penetração 10 (lasers de raio composto)",
+      "habilidades": {
+        "vigor": 42,
+        "destreza": 14,
+        "constituicao": null,
+        "inteligencia": 14
+      },
+      "pericias": "Iniciativa +0, Mecânica +8, Percepção +8, Pilotar +0",
+      "tripulacao": "6 (especialistas)",
+      "passageiros": "30",
+      "carga": "2 tons",
+      "suprimentos": "2 dia",
+      "veiculos_carregados": "nenhum",
+      "armamento": "24 mísseis, 6 foguetes",
+      "hiperpropulsor": null,
+      "disponibilidade": "Militar",
+      "armas": [
+        {
+          "nome": "Lança mísseis condutor de massa",
+          "operador": "piloto",
+          "ataque": 7,
+          "modificador_modo_automatico": null,
+          "dano": "6d10×2",
+          "area": "2 quadrados de dispersão",
+          "alcance": null
+        },
+        {
+          "nome": "Lança foguetes",
+          "operador": "piloto",
+          "ataque": 7,
+          "modificador_modo_automatico": null,
+          "dano": "5d10×2",
+          "area": "2 quadrados de explosão",
+          "alcance": null
+        },
+        {
+          "nome": "Canhões laser anti pessoais",
+          "operador": "co-piloto",
+          "ataque": 7,
+          "modificador_modo_automatico": 2,
+          "dano": "4d10",
+          "area": null,
+          "alcance": null
+        },
+        {
+          "nome": "Laser de raio composto",
+          "operador": "artilheiro",
+          "ataque": 7,
+          "modificador_modo_automatico": null,
+          "dano": "3d10",
+          "area": null,
+          "alcance": null
+        }
+      ],
+      "sistemas": [],
+      "descricao": "Transporte de combate de tropas (estreia em Geonosis) que limpa a zona de aterrissagem e dá fogo de apoio.",
+      "regras_proprias": [
+        {
+          "nome": "Penetração 10",
+          "texto": "Os lasers de raio composto da nave de apoio ignoram os primeiros 10 pontos da redução de dano de um inimigo."
+        }
+      ],
+      "duvidas": [
+        "'Consumíveis 2 dia' impresso assim no livro (pg. 178)."
+      ]
+    },
+    {
+      "id": "x_wing_t65b",
+      "nome": "Caça Estelar X-wing T-65B Incom",
+      "pagina": 179,
+      "tipo": "Caça estelar",
+      "subtipo": null,
+      "categoria": "Caças Estelares",
+      "tamanho": "Imenso",
+      "nd": 10,
+      "custo": 150000,
+      "custo_usado": 65000,
+      "custo_texto": "150.000 (65.000 usado)",
+      "iniciativa": 7,
+      "percepcao": 6,
+      "defesa_reflexo": 18,
+      "defesa_reflexo_desprevenido": 12,
+      "defesa_fortitude": 26,
+      "bonus_de_armadura": 7,
+      "pontos_de_vida": 120,
+      "limiar_de_dano": 46,
+      "reducao_de_dano": 10,
+      "valor_de_escudo": 15,
+      "fraqueza": null,
+      "imunidade": null,
+      "deslocamento": "vôo 16 quadrados (velocidade max. 1.050 km/h); vôo 4 quadrados (escala de nave interestelar)",
+      "velocidade_maxima_kmh": 1050,
+      "ataques_a_distancia_texto": "canhões laser +5 (ver abaixo) ou torpedos de próton +5 (ver abaixo)",
+      "espaco_de_luta": "4×4 ou 1 quadrado (escala de nave interestelar)",
+      "cobertura": "total (piloto), +5 (dróide astromecânico)",
+      "ataque_base": 2,
+      "agarrar": 33,
+      "opcoes_de_ataque": "modo automático (canhões laser)",
+      "acoes_especiais": null,
+      "habilidades": {
+        "vigor": 42,
+        "destreza": 22,
+        "constituicao": null,
+        "inteligencia": 16
+      },
+      "pericias": "Iniciativa +7, Mecânica +6 (+13*), Percepção +6 (+3*), Pilotar +7, Usar Computador +6 (+13*)  *Se a nave tiver um dróide astromecânico, então use estes modificadores de perícia.",
+      "tripulacao": "1 mais dróide astromecânico (habilidoso)",
+      "passageiros": "nenhum",
+      "carga": "110 kg",
+      "suprimentos": "1 semana",
+      "veiculos_carregados": "nenhum",
+      "armamento": "6 torpedos de próton",
+      "hiperpropulsor": "Hiperdrive ×1, memória de salto-10 (dróide astromecânico)",
+      "disponibilidade": "Militar",
+      "armas": [
+        {
+          "nome": "Canhões laser",
+          "operador": "piloto",
+          "ataque": 5,
+          "modificador_modo_automatico": 1,
+          "dano": "6d10×2",
+          "area": null,
+          "alcance": null
+        },
+        {
+          "nome": "Torpedos de próton",
+          "operador": "piloto",
+          "ataque": 5,
+          "modificador_modo_automatico": null,
+          "dano": "9d10×2",
+          "area": "4 quadrados de dispersão",
+          "alcance": null
+        }
+      ],
+      "sistemas": [],
+      "descricao": "Caça estelar rebelde com bom poder de fogo, escudos e hiperdrive, com baia para dróide R2.",
+      "regras_proprias": [],
+      "duvidas": [
+        "'Percepção +6 (+3*)': o valor com astromecânico (+3) é menor que o base, provável erro do livro; copiado como impresso."
+      ]
+    },
+    {
+      "id": "y_wing",
+      "nome": "Caça Estelar Y-wing Koensayr",
+      "pagina": 179,
+      "tipo": "Caça estelar",
+      "subtipo": null,
+      "categoria": "Caças Estelares",
+      "tamanho": "Imenso",
+      "nd": 10,
+      "custo": 135000,
+      "custo_usado": 60000,
+      "custo_texto": "135.000 (60.000 usado)",
+      "iniciativa": 5,
+      "percepcao": 6,
+      "defesa_reflexo": 16,
+      "defesa_reflexo_desprevenido": 12,
+      "defesa_fortitude": 26,
+      "bonus_de_armadura": 7,
+      "pontos_de_vida": 120,
+      "limiar_de_dano": 46,
+      "reducao_de_dano": 10,
+      "valor_de_escudo": 25,
+      "fraqueza": null,
+      "imunidade": null,
+      "deslocamento": "vôo 16 quadrados (velocidade max. 1.000 km/h); vôo 4 quadrados (escala de nave interestelar)",
+      "velocidade_maxima_kmh": 1000,
+      "ataques_a_distancia_texto": "canhões laser +5 (ver abaixo) e ou torpedos de próton +5 (ver abaixo) e canhões de íon +5 (ver abaixo)",
+      "espaco_de_luta": "4×4 ou 1 quadrado (escala de nave interestelar)",
+      "cobertura": "total (tripulação), +5 (dróide astromecânico)",
+      "ataque_base": 2,
+      "agarrar": 33,
+      "opcoes_de_ataque": "modo automático (canhões laser, canhões de íon)",
+      "acoes_especiais": null,
+      "habilidades": {
+        "vigor": 42,
+        "destreza": 18,
+        "constituicao": null,
+        "inteligencia": 16
+      },
+      "pericias": "Iniciativa +5, Mecânica +6 (+13*), Percepção +6, Pilotar +5, Usar Computador +6 (+13*)  *Se a nave tiver um dróide astromecânico, então use estes modificadores de perícia.",
+      "tripulacao": "2 mais dróide astromecânico (habilidosos)",
+      "passageiros": "nenhum",
+      "carga": "110 kg",
+      "suprimentos": "1 semana",
+      "veiculos_carregados": "nenhum",
+      "armamento": "8 torpedos de próton",
+      "hiperpropulsor": "Hiperdrive ×1, memória de salto-10 (dróide astromecânico)",
+      "disponibilidade": "Militar",
+      "armas": [
+        {
+          "nome": "Canhões laser",
+          "operador": "piloto",
+          "ataque": 5,
+          "modificador_modo_automatico": 0,
+          "dano": "4d10×2",
+          "area": null,
+          "alcance": null
+        },
+        {
+          "nome": "Canhões de íon",
+          "operador": "artilheiro",
+          "ataque": 5,
+          "modificador_modo_automatico": 0,
+          "dano": "4d10×2 íon",
+          "area": null,
+          "alcance": null
+        },
+        {
+          "nome": "Torpedos de próton",
+          "operador": "artilheiro",
+          "ataque": 5,
+          "modificador_modo_automatico": null,
+          "dano": "9d10×2",
+          "area": "4 quadrados de dispersão",
+          "alcance": null
+        }
+      ],
+      "sistemas": [],
+      "descricao": "Caça tipo 'pau pra toda obra' da Aliança Rebelde: lento, mas com escudos e armamento impressionantes e baia para astromecânico.",
+      "regras_proprias": [],
+      "duvidas": [
+        "A linha 'À Distância' traz 'canhões laser ... e ou ...' com um 'e' solto (OCR/tradução)."
+      ]
+    },
+    {
+      "id": "tie",
+      "nome": "Caça TIE",
+      "pagina": 180,
+      "tipo": "Caça estelar",
+      "subtipo": null,
+      "categoria": "Caças Estelares",
+      "tamanho": "Imenso",
+      "nd": 7,
+      "custo": 60000,
+      "custo_usado": 25000,
+      "custo_texto": "60.000 (25.000 usado)",
+      "iniciativa": 8,
+      "percepcao": 6,
+      "defesa_reflexo": 15,
+      "defesa_reflexo_desprevenido": 11,
+      "defesa_fortitude": 22,
+      "bonus_de_armadura": 3,
+      "pontos_de_vida": 60,
+      "limiar_de_dano": 32,
+      "reducao_de_dano": 10,
+      "valor_de_escudo": 25,
+      "fraqueza": null,
+      "imunidade": null,
+      "deslocamento": "vôo 16 quadrados (velocidade max. 1.200 km/h); vôo 5 quadrados (escala de nave interestelar)",
+      "velocidade_maxima_kmh": 1200,
+      "ataques_a_distancia_texto": "canhões laser +4 (ver abaixo)",
+      "espaco_de_luta": "3×3 ou 1 quadrado (escala de nave interestelar)",
+      "cobertura": "total",
+      "ataque_base": 2,
+      "agarrar": 24,
+      "opcoes_de_ataque": "modo automático (canhões laser)",
+      "acoes_especiais": null,
+      "habilidades": {
+        "vigor": 34,
+        "destreza": 18,
+        "constituicao": null,
+        "inteligencia": 14
+      },
+      "pericias": "Iniciativa +8, Mecânica +6, Percepção +6, Pilotar +8",
+      "tripulacao": "1 (habilidoso)",
+      "passageiros": "nenhum",
+      "carga": "65 kg",
+      "suprimentos": "2 dias",
+      "veiculos_carregados": "nenhum",
+      "armamento": null,
+      "hiperpropulsor": null,
+      "disponibilidade": "Militar",
+      "armas": [
+        {
+          "nome": "Canhões laser",
+          "operador": "piloto",
+          "ataque": 4,
+          "modificador_modo_automatico": -1,
+          "dano": "4d10×2",
+          "area": null,
+          "alcance": null
+        }
+      ],
+      "sistemas": [],
+      "descricao": "Caça imperial barato, produzido em massa, sem hiperdrive nem suporte de vida (a descrição diz que não tem escudos).",
+      "regras_proprias": [],
+      "duvidas": [
+        "O texto diz que o caça TIE não possui escudos, mas o bloco traz VE 25 (pg. 180); copiado como impresso. O livro o classifica como Imenso (Tabela 10-1 o cita como Enorme)."
+      ]
+    },
+    {
+      "id": "interceptador_tie",
+      "nome": "Interceptador TIE",
+      "pagina": 181,
+      "tipo": "Caça estelar",
+      "subtipo": null,
+      "categoria": "Caças Estelares",
+      "tamanho": "Enorme",
+      "nd": 8,
+      "custo": 120000,
+      "custo_usado": 50000,
+      "custo_texto": "120.000 (50.000 usado)",
+      "iniciativa": 11,
+      "percepcao": 6,
+      "defesa_reflexo": 18,
+      "defesa_reflexo_desprevenido": 11,
+      "defesa_fortitude": 24,
+      "bonus_de_armadura": 3,
+      "pontos_de_vida": 90,
+      "limiar_de_dano": 34,
+      "reducao_de_dano": 10,
+      "valor_de_escudo": null,
+      "fraqueza": null,
+      "imunidade": null,
+      "deslocamento": "vôo 16 quadrados (velocidade max. 1.250 km/h); vôo 5 quadrados (escala de nave interestelar)",
+      "velocidade_maxima_kmh": 1250,
+      "ataques_a_distancia_texto": "canhões laser +5 (ver abaixo)",
+      "espaco_de_luta": "3×3 ou 1 quadrado (escala de nave interestelar)",
+      "cobertura": "total",
+      "ataque_base": 2,
+      "agarrar": 26,
+      "opcoes_de_ataque": "modo automático (canhões laser)",
+      "acoes_especiais": null,
+      "habilidades": {
+        "vigor": 38,
+        "destreza": 24,
+        "constituicao": null,
+        "inteligencia": 16
+      },
+      "pericias": "Iniciativa +11, Mecânica +6, Percepção +6, Pilotar +11",
+      "tripulacao": "1 (habilidoso)",
+      "passageiros": "nenhum",
+      "carga": "75 kg",
+      "suprimentos": "2 dias",
+      "veiculos_carregados": "nenhum",
+      "armamento": null,
+      "hiperpropulsor": null,
+      "disponibilidade": "Militar",
+      "armas": [
+        {
+          "nome": "Canhões laser",
+          "operador": "piloto",
+          "ataque": 5,
+          "modificador_modo_automatico": 0,
+          "dano": "6d10×2",
+          "area": null,
+          "alcance": null
+        }
+      ],
+      "sistemas": [],
+      "descricao": "Caça da Sienar feito para contra-atacar o X-wing, com motores maiores e quatro canhões laser de fogo conjunto.",
+      "regras_proprias": [],
+      "duvidas": []
+    },
+    {
+      "id": "interceptador_actis_eta2",
+      "nome": "Interceptador Actis Eta-2",
+      "pagina": 181,
+      "tipo": "Caça estelar",
+      "subtipo": null,
+      "categoria": "Caças Estelares",
+      "tamanho": "Enorme",
+      "nd": 11,
+      "custo": null,
+      "custo_usado": 140000,
+      "custo_texto": "140.000 usado",
+      "iniciativa": 18,
+      "percepcao": 12,
+      "defesa_reflexo": 19,
+      "defesa_reflexo_desprevenido": 11,
+      "defesa_fortitude": 24,
+      "bonus_de_armadura": 3,
+      "pontos_de_vida": 70,
+      "limiar_de_dano": 32,
+      "reducao_de_dano": 10,
+      "valor_de_escudo": null,
+      "fraqueza": null,
+      "imunidade": null,
+      "deslocamento": "vôo 16 quadrados (velocidade max. 1.500 km/h); vôo 6 quadrados (escala de nave interestelar)",
+      "velocidade_maxima_kmh": 1500,
+      "ataques_a_distancia_texto": "canhões laser +12 (ver abaixo) ou canhões de íon +12 (ver abaixo)",
+      "espaco_de_luta": "3×3 ou 1 quadrado (escala de nave interestelar)",
+      "cobertura": "total (piloto), +5 (dróide astromecânico)",
+      "ataque_base": 10,
+      "agarrar": 32,
+      "opcoes_de_ataque": "modo automático (canhões laser, canhões de íon)",
+      "acoes_especiais": null,
+      "habilidades": {
+        "vigor": 34,
+        "destreza": 26,
+        "constituicao": null,
+        "inteligencia": 14
+      },
+      "pericias": "Iniciativa +18, Mecânica +12 (+13*), Percepção +12, Pilotar +18, Usar Computador +12 (+13*)  *Se a nave tiver um dróide astromecânico, então use estes modificadores de perícia.",
+      "tripulacao": "1 mais dróide astromecânico (ás)",
+      "passageiros": "nenhum",
+      "carga": "60 kg",
+      "suprimentos": "2 dias (1 semana com anel de reforço;",
+      "veiculos_carregados": "nenhum",
+      "armamento": null,
+      "hiperpropulsor": "Hiperdrive ×1 (com anel de booster), memória de salto-10 (dróide astromecânico)",
+      "disponibilidade": "Militar",
+      "armas": [
+        {
+          "nome": "Canhões laser",
+          "operador": "piloto",
+          "ataque": 12,
+          "modificador_modo_automatico": 7,
+          "dano": "4d10×2",
+          "area": null,
+          "alcance": null
+        },
+        {
+          "nome": "Canhões de íon",
+          "operador": "piloto",
+          "ataque": 12,
+          "modificador_modo_automatico": 7,
+          "dano": "4d10×2 íon",
+          "area": null,
+          "alcance": null
+        }
+      ],
+      "sistemas": [],
+      "descricao": "Caça sem escudos desenhado para os reflexos dos Jedi, o mais famoso deles nas Guerras Clônicas.",
+      "regras_proprias": [],
+      "duvidas": [
+        "Consumíveis: o parêntese '(1 semana com anel de reforço;' não é fechado no livro (pg. 181).",
+        "O livro grafa 'anel de reforço' em Consumíveis e 'anel de booster' em Hiperdrive; mantido como impresso."
+      ]
+    },
+    {
+      "id": "arc_170",
+      "nome": "Caça Estelar ARC-170",
+      "pagina": 181,
+      "tipo": "Caça estelar",
+      "subtipo": null,
+      "categoria": "Caças Estelares",
+      "tamanho": "Enorme",
+      "nd": 12,
+      "custo": 155000,
+      "custo_usado": 70000,
+      "custo_texto": "155.000 (70.000 usado)",
+      "iniciativa": 6,
+      "percepcao": 8,
+      "defesa_reflexo": 16,
+      "defesa_reflexo_desprevenido": 13,
+      "defesa_fortitude": 28,
+      "bonus_de_armadura": 8,
+      "pontos_de_vida": 150,
+      "limiar_de_dano": 48,
+      "reducao_de_dano": 10,
+      "valor_de_escudo": 25,
+      "fraqueza": null,
+      "imunidade": null,
+      "deslocamento": "vôo 16 quadrados (velocidade max. 1.050 km/h); vôo 4 quadrados (escala de nave interestelar)",
+      "velocidade_maxima_kmh": 1050,
+      "ataques_a_distancia_texto": "canhões laser pesados +7 (ver abaixo) e torpedos de prótons +7 (ver abaixo) e canhões laser +7 (ver abaixo)",
+      "espaco_de_luta": "4×4 ou 1 quadrado (escala de nave interestelar)",
+      "cobertura": "total (tripulação), +5 (dróide astromecânico)",
+      "ataque_base": 5,
+      "agarrar": 38,
+      "opcoes_de_ataque": "modo automático (canhões laser médios, canhões laser)",
+      "acoes_especiais": null,
+      "habilidades": {
+        "vigor": 46,
+        "destreza": 16,
+        "constituicao": null,
+        "inteligencia": 14
+      },
+      "pericias": "Iniciativa +6, Mecânica +8 (+13*), Percepção +8, Pilotar +6, Usar Computador +8 (+13*)  *Se a nave tiver um dróide astromecânico, então use estes modificadores de perícia.",
+      "tripulacao": "3 mais dróide astromecânico (especialista)",
+      "passageiros": "nenhum",
+      "carga": "110 kg",
+      "suprimentos": "1 semana",
+      "veiculos_carregados": "nenhum",
+      "armamento": "8 torpedos de próton",
+      "hiperpropulsor": "Hiperdrive ×1.5, memória de salto-10 (dróide astromecânico)",
+      "disponibilidade": "Militar",
+      "armas": [
+        {
+          "nome": "Canhões laser pesados",
+          "operador": "piloto",
+          "ataque": 7,
+          "modificador_modo_automatico": 2,
+          "dano": "6d10×2",
+          "area": null,
+          "alcance": null
+        },
+        {
+          "nome": "Torpedos de próton",
+          "operador": "co-piloto",
+          "ataque": 7,
+          "modificador_modo_automatico": null,
+          "dano": "9d10×2",
+          "area": "4 quadrados de dispersão",
+          "alcance": null
+        },
+        {
+          "nome": "Canhões laser",
+          "operador": "artilheiro",
+          "ataque": 7,
+          "modificador_modo_automatico": 2,
+          "dano": "4d10×2",
+          "area": null,
+          "alcance": null
+        }
+      ],
+      "sistemas": [],
+      "descricao": "Caça de ataque robusto, com escudos fortes e um artilheiro traseiro, capaz de ataques independentes e de assaltar naves capitais.",
+      "regras_proprias": [],
+      "duvidas": []
+    },
+    {
+      "id": "caca_droide_abutre",
+      "nome": "Caça Estelar Dróide \"Abutre\"",
+      "pagina": 182,
+      "tipo": "Caça estelar / veículo terrestre",
+      "subtipo": "walker",
+      "categoria": "Caças Estelares",
+      "tamanho": "Enorme",
+      "nd": 7,
+      "custo": 19000,
+      "custo_usado": null,
+      "custo_texto": "19.000",
+      "iniciativa": 9,
+      "percepcao": 8,
+      "defesa_reflexo": 14,
+      "defesa_reflexo_desprevenido": 11,
+      "defesa_fortitude": 22,
+      "bonus_de_armadura": 3,
+      "pontos_de_vida": 60,
+      "limiar_de_dano": 32,
+      "reducao_de_dano": 10,
+      "valor_de_escudo": null,
+      "fraqueza": null,
+      "imunidade": "traços de dróide (ver página 187)",
+      "deslocamento": "6 quadrados, vôo 16 quadrados (velocidade max. 1.180 km/h); vôo 4 quadrados (escala de nave interestelar)",
+      "velocidade_maxima_kmh": 1180,
+      "ataques_a_distancia_texto": "canhões laser +7 (ver abaixo) ou mísseis de concussão +7 (ver abaixo)",
+      "espaco_de_luta": "3×3 ou 1 quadrado (escala de nave interestelar)",
+      "cobertura": "–",
+      "ataque_base": 5,
+      "agarrar": 27,
+      "opcoes_de_ataque": "modo automático (canhões laser)",
+      "acoes_especiais": null,
+      "habilidades": {
+        "vigor": 34,
+        "destreza": 16,
+        "constituicao": null,
+        "inteligencia": 14
+      },
+      "pericias": "Iniciativa +9, Mecânica +8, Pilotar +9, Usar Computador +8",
+      "tripulacao": "0 (especialista)",
+      "passageiros": "nenhum",
+      "carga": "nenhuma",
+      "suprimentos": "2 dias",
+      "veiculos_carregados": "nenhum",
+      "armamento": "6 mísseis de concussão",
+      "hiperpropulsor": null,
+      "disponibilidade": "Restrita",
+      "armas": [
+        {
+          "nome": "Canhões laser",
+          "operador": null,
+          "ataque": 7,
+          "modificador_modo_automatico": 2,
+          "dano": "4d10×2",
+          "area": null,
+          "alcance": null
+        },
+        {
+          "nome": "Mísseis de concussão",
+          "operador": null,
+          "ataque": 7,
+          "modificador_modo_automatico": null,
+          "dano": "8d10×2",
+          "area": "4 quadrados de dispersão",
+          "alcance": null
+        }
+      ],
+      "sistemas": [],
+      "descricao": "Caça totalmente mecanizado, 'tripulado' por um cérebro dróide controlado por processador remoto, que também anda em modo de passeio.",
+      "regras_proprias": [
+        {
+          "nome": "Modo de passeio",
+          "texto": "Diferentemente de caças convencionais, eles podem se reconfigurar em “modo de passeio,” permitindo que eles patrulhem o chão tão bem como no espaço. Trocar entre modo de combate e modo de passeio requer uma ação padrão."
+        }
+      ],
+      "duvidas": [
+        "Os blocos de arma do Abutre e do Tri-Caça não indicam o operador (o veículo não tem tripulação). Cobertura impressa como '–'. Percepção +8 sem linha de perícia correspondente."
+      ]
+    },
+    {
+      "id": "tri_caca_droide",
+      "nome": "Tri-Caça Dróide",
+      "pagina": 182,
+      "tipo": "Caça estelar",
+      "subtipo": null,
+      "categoria": "Caças Estelares",
+      "tamanho": "Enorme",
+      "nd": 9,
+      "custo": 40000,
+      "custo_usado": null,
+      "custo_texto": "40.000",
+      "iniciativa": 10,
+      "percepcao": 8,
+      "defesa_reflexo": 16,
+      "defesa_reflexo_desprevenido": 12,
+      "defesa_fortitude": 24,
+      "bonus_de_armadura": 4,
+      "pontos_de_vida": 100,
+      "limiar_de_dano": 34,
+      "reducao_de_dano": 10,
+      "valor_de_escudo": null,
+      "fraqueza": null,
+      "imunidade": "traços de dróide (ver página 187)",
+      "deslocamento": "vôo 16 quadrados (velocidade max. 1.050 km/h); vôo 4 quadrados (escala de nave interestelar)",
+      "velocidade_maxima_kmh": 1050,
+      "ataques_a_distancia_texto": "canhão laser +7 (ver abaixo) e 3 canhões laser leves +7 (ver abaixo) e mísseis de concussão +7 (ver abaixo)",
+      "espaco_de_luta": "3×3 ou 1 quadrado (escala de nave interestelar)",
+      "cobertura": "–",
+      "ataque_base": 5,
+      "agarrar": 29,
+      "opcoes_de_ataque": "modo automático (canhões laser médios, canhões laser leves)",
+      "acoes_especiais": null,
+      "habilidades": {
+        "vigor": 38,
+        "destreza": 18,
+        "constituicao": null,
+        "inteligencia": 14
+      },
+      "pericias": "Iniciativa +10, Mecânica +8, Pilotar +10, Usar Computador +8",
+      "tripulacao": "0 (especialista)",
+      "passageiros": "nenhum",
+      "carga": "nenhuma",
+      "suprimentos": "2 dias",
+      "veiculos_carregados": "nenhum",
+      "armamento": "6 mísseis de concussão",
+      "hiperpropulsor": null,
+      "disponibilidade": "Restrita",
+      "armas": [
+        {
+          "nome": "Canhões laser",
+          "operador": null,
+          "ataque": 7,
+          "modificador_modo_automatico": 2,
+          "dano": "4d10×2",
+          "area": null,
+          "alcance": null
+        },
+        {
+          "nome": "Canhões laser leves",
+          "operador": null,
+          "ataque": 7,
+          "modificador_modo_automatico": 2,
+          "dano": "3d10×2",
+          "area": null,
+          "alcance": null
+        },
+        {
+          "nome": "Mísseis de concussão",
+          "operador": null,
+          "ataque": 7,
+          "modificador_modo_automatico": null,
+          "dano": "8d10×2",
+          "area": "4 quadrados de dispersão",
+          "alcance": null
+        }
+      ],
+      "sistemas": [],
+      "descricao": "Caça dróide mais avançado que o Abutre, da esquadra Separatista, cujas armas podem atirar no mesmo alvo ou em alvos diferentes.",
+      "regras_proprias": [],
+      "duvidas": []
+    },
+    {
+      "id": "yt_1300",
+      "nome": "Transportador YT-1300 Corelliano",
+      "pagina": 183,
+      "tipo": "Transportador espacial",
+      "subtipo": null,
+      "categoria": "Transportadores Espaciais",
+      "tamanho": "Colossal",
+      "nd": 6,
+      "custo": 100000,
+      "custo_usado": 25000,
+      "custo_texto": "100.000 (25.000 usado)",
+      "iniciativa": -5,
+      "percepcao": 5,
+      "defesa_reflexo": 12,
+      "defesa_reflexo_desprevenido": 12,
+      "defesa_fortitude": 26,
+      "bonus_de_armadura": 12,
+      "pontos_de_vida": 120,
+      "limiar_de_dano": 76,
+      "reducao_de_dano": 15,
+      "valor_de_escudo": null,
+      "fraqueza": null,
+      "imunidade": null,
+      "deslocamento": "vôo 12 quadrados (velocidade max. 800 km/h); vôo 2 quadrados (escala de nave interestelar)",
+      "velocidade_maxima_kmh": 800,
+      "ataques_a_distancia_texto": "canhões laser +2 (ver abaixo)",
+      "espaco_de_luta": "12×12 ou 1 quadrado (escala de nave interestelar)",
+      "cobertura": "total",
+      "ataque_base": 0,
+      "agarrar": 36,
+      "opcoes_de_ataque": null,
+      "acoes_especiais": null,
+      "habilidades": {
+        "vigor": 42,
+        "destreza": 10,
+        "constituicao": null,
+        "inteligencia": 14
+      },
+      "pericias": "Iniciativa -5, Mecânica +5, Percepção +5, Pilotar -5, Usar Computador +5",
+      "tripulacao": "2 (normal)",
+      "passageiros": "6",
+      "carga": "100 tons",
+      "suprimentos": "2 meses",
+      "veiculos_carregados": "nenhum",
+      "armamento": "6 torpedos de próton",
+      "hiperpropulsor": "Hiperdrive ×2 (apoio ×12)",
+      "disponibilidade": "Licenciada",
+      "armas": [
+        {
+          "nome": "Canhão laser",
+          "operador": "artilheiro",
+          "ataque": 2,
+          "modificador_modo_automatico": null,
+          "dano": "4d10×2",
+          "area": null,
+          "alcance": null
+        }
+      ],
+      "sistemas": [
+        "computador de navegação"
+      ],
+      "descricao": "Cargueiro leve corelliano para todos os propósitos, adaptável e muito modificado (o Millennium Falcon é um YT-1300).",
+      "regras_proprias": [],
+      "duvidas": [
+        "O cabeçalho diz 'canhões laser' (plural) e a lista traz um só 'Canhão laser'; o armamento lista 6 torpedos de próton mas nenhuma arma de torpedo é descrita."
+      ]
+    },
+    {
+      "id": "corveta_corelliana",
+      "nome": "Corveta Corelliana",
+      "pagina": 184,
+      "tipo": "Nave capital",
+      "subtipo": null,
+      "categoria": "Naves Capitais",
+      "tamanho": "Colossal (fragata)",
+      "nd": 16,
+      "custo": 3500000,
+      "custo_usado": 1500000,
+      "custo_texto": "3.5 milhões (1.5 milhão usado)",
+      "iniciativa": 0,
+      "percepcao": 6,
+      "defesa_reflexo": 16,
+      "defesa_reflexo_desprevenido": 12,
+      "defesa_fortitude": 38,
+      "bonus_de_armadura": 12,
+      "pontos_de_vida": 1200,
+      "limiar_de_dano": 138,
+      "reducao_de_dano": 15,
+      "valor_de_escudo": 100,
+      "fraqueza": null,
+      "imunidade": null,
+      "deslocamento": "vôo 3 quadrados (escala de nave interestelar)",
+      "velocidade_maxima_kmh": null,
+      "ataques_a_distancia_texto": "3 baterias de turbolaser +12* (ver abaixo)",
+      "espaco_de_luta": "1 quadrado (escala de nave interestelar)",
+      "cobertura": "total",
+      "ataque_base": 2,
+      "agarrar": 50,
+      "opcoes_de_ataque": null,
+      "acoes_especiais": null,
+      "habilidades": {
+        "vigor": 66,
+        "destreza": 18,
+        "constituicao": null,
+        "inteligencia": 18
+      },
+      "pericias": "Iniciativa +0, Mecânica +10, Percepção +6, Pilotar +0, Usar Computador +10",
+      "tripulacao": "30 a 165 (habilidosos)",
+      "passageiros": "600",
+      "carga": "3.000 tons",
+      "suprimentos": "1 ano",
+      "veiculos_carregados": "nenhum",
+      "armamento": null,
+      "hiperpropulsor": "Hiperdrive ×2",
+      "disponibilidade": "Licenciada",
+      "armas": [
+        {
+          "nome": "Bateria de turbolaser (4 artilheiros)",
+          "operador": "4 artilheiros",
+          "ataque": 12,
+          "modificador_modo_automatico": null,
+          "dano": "5d10×5",
+          "area": null,
+          "alcance": null,
+          "observacao": "Atq +12 (-8 contra alvos menores que Colossal); *Aplique uma penalidade de -20 em ataques contra alvos menores que o tamanho Colossal."
+        }
+      ],
+      "sistemas": [
+        "computador de navegação (+3)"
+      ],
+      "descricao": "Nave configurável maior que o YT-1300: cargueiro, transporte de passageiros, nave de tropas ou escolta (a Tantive IV é uma corveta).",
+      "regras_proprias": [],
+      "duvidas": []
+    },
+    {
+      "id": "destroier_estelar_imperial_i",
+      "nome": "Destróier Estelar classe-Imperial I",
+      "pagina": 184,
+      "tipo": "Nave capital",
+      "subtipo": null,
+      "categoria": "Naves Capitais",
+      "tamanho": "Colossal (cruzador)",
+      "nd": 20,
+      "custo": null,
+      "custo_usado": null,
+      "custo_texto": "não disponível para venda",
+      "iniciativa": -2,
+      "percepcao": 6,
+      "defesa_reflexo": 18,
+      "defesa_reflexo_desprevenido": 16,
+      "defesa_fortitude": 56,
+      "bonus_de_armadura": 16,
+      "pontos_de_vida": 2100,
+      "limiar_de_dano": 256,
+      "reducao_de_dano": 20,
+      "valor_de_escudo": 150,
+      "fraqueza": null,
+      "imunidade": null,
+      "deslocamento": "vôo 3 quadrados (escala de nave interestelar)",
+      "velocidade_maxima_kmh": null,
+      "ataques_a_distancia_texto": "5 baterias de turbolaser +17* (ver abaixo) e 5 baterias de canhão de íon +17* (ver abaixo) e 10 baterias de laser point-defense +13 (ver abaixo) e 10 raios tratores +7* (ver abaixo)",
+      "espaco_de_luta": "2×2 (escala de nave interestelar)",
+      "cobertura": "total",
+      "ataque_base": 2,
+      "agarrar": 68,
+      "opcoes_de_ataque": null,
+      "acoes_especiais": null,
+      "habilidades": {
+        "vigor": 102,
+        "destreza": 14,
+        "constituicao": null,
+        "inteligencia": 20
+      },
+      "pericias": "Iniciativa -2, Mecânica +6, Percepção +6, Pilotar -2, Usar Computador +6",
+      "tripulacao": "37.085 (habilidosos)",
+      "passageiros": "9.700 (tropas)",
+      "carga": "36.000 tons",
+      "suprimentos": "6 ano",
+      "veiculos_carregados": "72 caças TIE (qualquer variante), oito naves classe-Lambda, 20 AT-ATs, 30 AT-STs, vários veículos de suporte",
+      "armamento": null,
+      "hiperpropulsor": "Hiperdrive ×2 (apoio ×8)",
+      "disponibilidade": "Militar",
+      "armas": [
+        {
+          "nome": "Bateria de turbolaser (6 artilheiros)",
+          "operador": "6 artilheiros",
+          "ataque": 17,
+          "modificador_modo_automatico": null,
+          "dano": "5d10×5",
+          "area": null,
+          "alcance": null,
+          "observacao": "Atq +17 (-3 contra alvos menores que Colossal)"
+        },
+        {
+          "nome": "Bateria de canhão de íon (6 artilheiros)",
+          "operador": "6 artilheiros",
+          "ataque": 17,
+          "modificador_modo_automatico": null,
+          "dano": "3d10×5 íon",
+          "area": null,
+          "alcance": null,
+          "observacao": "Atq +17 (-3 contra alvos menores que Colossal)"
+        },
+        {
+          "nome": "Bateria de laser point-defense (4 artilheiros)",
+          "operador": "4 artilheiros",
+          "ataque": 13,
+          "modificador_modo_automatico": null,
+          "dano": "2d10×2",
+          "area": null,
+          "alcance": null
+        },
+        {
+          "nome": "Raio trator (2 artilheiros)",
+          "operador": "2 artilheiros",
+          "ataque": 7,
+          "modificador_modo_automatico": null,
+          "dano": null,
+          "area": null,
+          "alcance": null,
+          "observacao": "Atq +7 (-13 contra alvos menores que Colossal), Dano – (agarrar +68)"
+        }
+      ],
+      "sistemas": [
+        "computador de navegação"
+      ],
+      "descricao": "Símbolo do poderio militar do Império: rápido, resistente e armado até os dentes, capaz de reduzir esquadras a escombros.",
+      "regras_proprias": [],
+      "duvidas": [
+        "*Aplique uma penalidade de -20 em ataques contra alvos menores que o tamanho Colossal (nota do bloco, pg. 183 e 184).",
+        "'Consumíveis 6 ano' impresso assim (provável '6 anos'). Computador de navegação sem bônus indicado."
+      ]
+    }
+  ]
+}

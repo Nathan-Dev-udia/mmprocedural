@@ -1,0 +1,127 @@
+"""Testes do gênero Star Wars (Star Wars Edição Saga convertido para M&M 3e [Casa])."""
+
+import json
+import random
+from pathlib import Path
+
+import pytest
+
+import app
+from nucleo import data_loader, generator, player, poderes as poderes_mod
+
+FONTE = Path(__file__).resolve().parent.parent / "dados" / "generos" / "star_wars" / "fonte" / "saga"
+
+
+@pytest.fixture(scope="module")
+def dados():
+    return data_loader.carregar_genero("star_wars")
+
+
+def test_genero_carrega_e_todo_poder_tem_custo(dados):
+    assert "star_wars" in data_loader.generos_disponiveis()
+    for poder_id in dados["poderes_do_genero"]:
+        assert player.poder_do_genero(dados, poder_id, 6)["custo_informado"] is not None, poder_id
+
+
+def test_extracao_do_saga_esta_completa():
+    """Os JSON de fonte/saga batem com as contagens do sumário do livro (fonte da conversão)."""
+    def lista(arquivo, chave):
+        return json.loads((FONTE / arquivo).read_text(encoding="utf-8"))[chave]
+
+    assert len(lista("especies.json", "especies")) == 17
+    assert [c["nome"] for c in lista("classes_heroicas.json", "classes")] == ["Jedi", "Nobre", "Vigarista", "Batedor",
+                                                                             "Soldado"]
+    assert len(lista("classes_de_prestigio.json", "classes")) == 12
+    assert len(lista("pericias.json", "pericias")) == 19
+    assert len(lista("talentos.json", "talentos")) == 64
+    assert len(lista("a_forca.json", "poderes")) == 16
+    assert len(lista("veiculos.json", "veiculos")) == 18
+
+
+def test_toda_especie_do_saga_tem_pacote_e_o_droide_tambem(dados):
+    fonte = json.loads((FONTE / "especies.json").read_text(encoding="utf-8"))["especies"]
+    especies = {r["id"] for r in player.racas(dados)}
+    assert len(especies) == len(fonte) + 1
+    assert "droide" in especies
+    racas = dados["jogador"]["racas"]
+    assert racas["wookiee"]["tamanho"] == "grande"
+    assert racas["ewok"]["tamanho"] == "pequeno"
+    assert "nao_vivo" in racas["droide"]["poderes"]
+
+
+def test_cada_classe_heroica_tem_as_quatro_arvores_de_aptidoes_como_especializacoes(dados):
+    fonte = json.loads((FONTE / "classes_heroicas.json").read_text(encoding="utf-8"))["classes"]
+    for classe in fonte:
+        arquetipo = dados["jogador"]["arquetipos"][player._arquetipo(dados, classe["id"])["id"]]
+        assert len(arquetipo["focos"]) == 4, classe["id"]
+
+
+def test_todas_as_classes_especializacoes_e_especies_geram_fichas_validas(dados):
+    especies = [r["id"] for r in player.racas(dados)]
+    for arquetipo in dados["jogador"]["arquetipos"].values():
+        for foco in arquetipo["focos"]:
+            for especie in especies:
+                rng = random.Random(42)
+                complicacoes = player.sortear_complicacoes(dados, arquetipo["id"], rng, foco_id=foco["id"])
+                ficha = player.gerar_personagem(dados, arquetipo["id"], 6, foco_id=foco["id"],
+                                                riqueza_id="classe_media", complicacoes=complicacoes, raca=especie,
+                                                rng=rng)
+                validacao = ficha["validacao"]
+                rotulo = (arquetipo["id"], foco["id"], especie)
+                assert not validacao.get("problemas"), (rotulo, validacao["problemas"])
+                assert validacao["total_pp"] == validacao["orcamento"], rotulo
+                assert ficha["dinheiro"]["inicial"] > 0
+
+
+def test_o_jedi_tem_sabre_e_poderes_da_forca_e_o_lado_sombrio_fica_com_os_npcs(dados):
+    rng = random.Random(1)
+    complicacoes = player.sortear_complicacoes(dados, "jedi", rng, foco_id="guardiao")
+    ficha = player.gerar_personagem(dados, "jedi", 6, foco_id="guardiao", riqueza_id="classe_media",
+                                    complicacoes=complicacoes, raca="humano", rng=rng)
+    assert "sabre_de_luz" in ficha["ficha"]["equipamento"]
+    poderes = ficha["ficha"]["poderes"]
+    assert {"sentido_do_perigo", "mover_objeto", "defletir_disparos"} <= set(poderes)
+    assert all(p.get("arranjo") in (None, "A Força") for p in poderes.values())
+    # O sabre vem do Mestre: paga só parte do preço.
+    compra = next(c for c in ficha["dinheiro"]["compras"] if c["id"] == "sabre_de_luz")
+    assert compra["preco"] < compra["preco_normal"]
+
+    do_jogador = {p["id"] for p in player.implantes_do_jogador(dados)}
+    assert not {"relampago_da_forca", "aperto_da_forca", "furia_sombria"} & do_jogador
+
+
+def test_arranjo_da_forca_cobra_1_pp_por_poder_adicional(dados):
+    p1 = player.poder_do_genero(dados, "mover_objeto", 6)
+    p2 = player.poder_do_genero(dados, "empurrao_da_forca", 6)
+    p3 = player.poder_do_genero(dados, "negar_energia", 6)
+    dois = poderes_mod.custo_total({"mover_objeto": p1, "empurrao_da_forca": p2})
+    tres = poderes_mod.custo_total({"mover_objeto": p1, "empurrao_da_forca": p2, "negar_energia": p3})
+    assert tres - dois == 1
+
+
+def test_armas_convertem_o_dano_do_saga_pela_media_dos_dados(dados):
+    equipamentos = dados["equipamentos"]
+    assert equipamentos["pistola_blaster"]["ataque"]["efeito"] == 4       # 3d6
+    assert equipamentos["rifle_blaster"]["ataque"]["efeito"] == 5         # 3d8
+    assert equipamentos["rifle_blaster_pesado"]["ataque"]["efeito"] == 6  # 3d10
+    assert equipamentos["blaster_repetidora_e_web"]["ataque"]["efeito"] == 7  # 3d12
+    assert equipamentos["pistola_blaster"]["preco"] == 500
+    assert equipamentos["rifle_blaster"]["custo"] == 15  # Dano 5 à distância, Multiataque
+    assert equipamentos["armadura_de_stormtrooper"]["protecao"] == 3  # +6 em Reflexo no Saga
+
+
+def test_todos_os_npcs_e_modulos_geram_grupos_validos(dados):
+    for arquetipo_id, arquetipo in dados["arquetipos"].items():
+        np_minimo = min(f["np"] for f in arquetipo["faixas"])
+        for np in range(np_minimo, arquetipo["np_maximo"] + 1):
+            for estilo_id in dados["estilos"]:
+                grupo = generator.gerar_grupo(dados, arquetipo_id, np, estilo_id, 2, random.Random(1))
+                assert len(grupo["npcs"]) == 2, (arquetipo_id, np, estilo_id, grupo.get("avisos"))
+                for npc in grupo["npcs"]:
+                    assert not npc["validacao"].get("problemas"), (arquetipo_id, np, estilo_id)
+
+
+def test_pagina_do_genero_abre():
+    resposta = app.app.test_client().get("/?genero=star_wars")
+    assert resposta.status_code == 200
+    assert "Star Wars" in resposta.get_data(as_text=True)

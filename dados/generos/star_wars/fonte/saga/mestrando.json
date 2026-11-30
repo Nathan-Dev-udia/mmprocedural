@@ -1,0 +1,829 @@
+{
+  "fonte": "Star Wars Edição Saga, Capítulo 14: Mestrando o Jogo (regras), páginas 242 a 258 do PDF (impressas 241 a 257); inclui a tabela de NDs/XP, perigos, gravidade e visibilidade",
+  "duvidas": [
+    "Limites de página: o briefing indicava PDF 238-257; o Capítulo 14 começa no PDF 239 (página de título, sem texto) e termina no PDF 258 (Visibilidade, impressa 257); o PDF 259 é o título do Capítulo 15. A página 238 do PDF é o fim do Capítulo 13 (Astronavegação).",
+    "As páginas do PDF citadas em 'pagina' são as do PDF (impressa +1). Ex.: Construindo um Encontro aparece como p. 247 impressa = 248 PDF.",
+    "Tabela 14-3 (radiação), linha 'Extrema', com valores suspeitos (ver perigos).",
+    "O texto do Vírus Krytos veio embaralhado entre as colunas (pp. 254-255); foi reordenado."
+  ],
+  "regras_gerais": {
+    "bonus_cumulativos": {
+      "pagina": 242,
+      "texto": "O termo “acumular” significa combinação para um efeito cumulativo. Ele se refere aos modificadores (bônus ou penalidades) que se combinam ao invés de substituir um ao outro.\nGeralmente, fatores que aplicam modificadores em uma estatística, rolagem, ou teste se combinam se eles tiverem descritores diferentes. Por exemplo, um bônus de competência irá se combinar com um bônus de moral, mas dois bônus de competência não irão se combinar.\nModificadores com o mesmo descritor se aplicam apenas os melhores bônus. Por exemplo, um bônus de competência de +2 é usado ao invés de um bônus de competência de +1 quando ambos os bônus são aplicados a mesma estatística, rolagem, ou teste.\nQualquer bônus sem um descritor (algumas vezes chamados de “bônus sem nome”) se acumula com todos os outros bônus, incluindo bônus sem um descritor.\nO único bônus com descritor que se acumula com outros do mesmo tipo são os bônus de circunstância e os bônus de esquiva. (Mesmo nestes casos, bônus de circunstância se acumulam apenas se eles não são concedidos essencialmente pela mesma circunstância.) Outros bônus com descritor não se acumulam com outros do mesmo tipo a não ser que seja especificamente notado de outra forma.\nTodas as penalidades se acumulam independente da origem."
+    },
+    "situacoes_nao_cobertas_pelas_regras": {
+      "pagina": 242,
+      "texto": "Freqüentemente uma situação surge que não é explicitamente coberta pelas regras. Em tal situação é o GM que precisa indicar uma direção de como resolvê-la. Quando você encontrar uma situação que não parece ser coberta pelas regras, considere o seguinte:",
+      "orientacoes": [
+        "Procure por qualquer situação similar coberta pelas regras. Tente extrapolar o que você ver apresentado lá e aplique isso a circunstância atual.",
+        "Se você tiver que inventar alguma coisa, mantenha isso pelo resto da campanha. (Isto é chamado de “regra da casa”.) Consistência mantêm os jogadores satisfeitos e dá a eles a sensação de que eles estão se aventurando em universo previsível e estável, não em algum lugar aleatório e sem sentido sujeito somente aos caprichos do GM.",
+        "Quando estiver em dúvida, lembre-se desta regra útil: Circunstâncias favoráveis concedem um bônus de circunstância de +2 em qualquer rolagem de d20; circunstâncias não favoráveis impõem uma penalidade de -2. Você ficará surpreso como freqüentemente esta “regra secreta do GM” resolverá problemas."
+      ],
+      "regra_secreta_do_gm": {
+        "circunstancias_favoraveis": "+2 de bônus de circunstância em qualquer rolagem de d20",
+        "circunstancias_nao_favoraveis": "-2 de penalidade em qualquer rolagem de d20"
+      }
+    },
+    "atitudes_de_personagens_do_gm": {
+      "pagina": 251,
+      "texto": "Quando um personagem do GM interage com os heróis, o GM determina a atitude inicial do personagem dele (hostil, pouco amistosa, indiferente, amistosa, ou prestativa). Um herói pode tentar influenciar esta atitude com um teste de Persuasão. Entretanto, nem todas as interações requerem um teste. Chamar um Wookiee de “carpete ambulante” pode mudar o comportamento do Wookiee de indiferente para hostil. Isto não exige uma rolagem – apenas as palavras e ações certas – para deixar alguém mais hostil. Em geral, um herói não pode repetir as tentativas de influenciar alguém.\nEmbora um personagem do GM possa usar a perícia Persuasão para influenciar outro personagem do GM, as atitudes dos heróis nunca são influenciadas por um teste de perícia – os jogadores sempre as decidem.",
+      "atitudes": [
+        "hostil",
+        "pouco amistosa",
+        "indiferente",
+        "amistosa",
+        "prestativa"
+      ]
+    },
+    "quando_conceder_xp": {
+      "pagina": 247,
+      "texto": "Você pode querer premiar com pontos de experiência no final de cada sessão, ou pode esperar até o fim de cada aventura. A decisão é sua. No entanto, a abordagem padrão é distribuir pontos de experiência no fim de cada aventura, para que os jogadores cujos heróis subiram de nível tenham um tempo entre as aventuras para escolher novas perícias, talentos e daí por diante."
+    },
+    "equipamento_como_recompensa": {
+      "pagina": 250,
+      "texto": "Se seus jogadores ainda gastam muito tempo saqueando, você deveria ressaltar rigidamente as regras de carga (ver página 140) e subtrair o valor do equipamento resgatado das recompensas que você der para eles."
+    },
+    "duvidas": [
+      "Os demais trechos do capítulo (ensinar o jogo, estilos de jogo, regras da mesa, ritmo, trapaça, construção de aventuras e campanhas, tipos de cenas) são conselhos de narração e foram omitidos conforme o briefing."
+    ]
+  },
+  "construindo_um_encontro": {
+    "pagina": 248,
+    "definicao": "No RPG Star Wars, um encontro é definido como um obstáculo, ameaça, ou situação (seja um oponente, vários oponentes, ou um perigo) que impede o herói de alcançar um objetivo específico importante para a aventura. Um obstáculo, ameaça, ou situação pode ser superada através de uma interpretação inteligente, e do combate, ou uso de perícias de uma maneira inteligente também. Persuadir um discípulo da Força fanático a se render pode requerer que os heróis entrem em negociações difíceis e que talvez envolvam um risco de vida, enquanto capturar um senhor do crime pode requerer que o herói enfrente um esquadrão de bandidos ou se infiltre no quartel general do senhor do crime sem ativar o sistema de segurança.",
+    "niveis_de_desafio": {
+      "texto": "Cada oponente ou perigo que o herói encarar tem um Nível de Desafio (ND), que diz ao GM o quão difícil ele é de se superar. Por exemplo, cada stormtrooper tem um ND, como também cada wampa ou compactador de lixo. Quanto mais oponentes e perigos os heróis encararem de uma vez, mais difícil o encontro e mais pontos de experiência (XP) os heróis recebem por superá-lo (veja Premiação em Pontos de Experiência, abaixo).\nUm encontro desafiador é aquele que os heróis devem superar com um dano recebido de mínimo a moderado e alguma perda de seus recursos. Um simples obstáculo, ameaça, ou uma situação de Nível de Desafio n é desafiador para um grupo de 4 de nível similar. Por exemplo, um grupo de heróis de 1º nível deveria achar um stormtrooper de ND 1 desafiador. Um único inimigo é um encontro difícil para um personagem de um nível igual ao ND do inimigo.\nUm desafio difícil é aquele que consome gravemente os recursos dos heróis e pode ser necessário que eles recuem e se recuperem, enquanto um desafio injusto poderia facilmente levar a morte total do grupo. Desafios difíceis e injustos são discutidos abaixo (veja Medindo a Dificuldade do Encontro).",
+      "resumo_estruturado": {
+        "desafiador": "ND n é desafiador para um grupo de 4 heróis de nível similar (n)",
+        "unico_inimigo": "Um único inimigo é um encontro difícil para um personagem de nível igual ao ND do inimigo"
+      }
+    },
+    "complicacoes": "Um encontro ficará mais difícil acrescentando complicações que dificultem a superação de obstáculos, ameaças, e situações. No geral, adicionar uma complicação a um encontro aumenta o ND de cada obstáculo, ameaça ou situação afetada por 1. Por exemplo, se os heróis confrontarem quatro dróides de batalha de ND 1 e dois deles possuírem o benefício de cobertura aprimorada (e os heróis não), o GM deveria tratar os dois dróides de batalha com cobertura como ameaças de ND 2 e premiar a experiência de acordo com isto. Entretanto, os dois dróides de batalha sem cobertura ainda seriam contados com ameaças de ND 1.",
+    "complicacao_aumenta_nd": 1,
+    "circunstancias_beneficas": "Algumas vezes um encontro pode ficar mais fácil por circunstâncias além do controle dos heróis. Nesses casos, você pode reduzir pela metade a quantidade de XP que os heróis ganham por realizar os objetivos do encontro. Por exemplo, se os heróis se depararem com dois caçadores de recompensa que estão moderadamente feridos de uma batalha anterior, o GM pode decidir premiar apenas metade do XP normal por superá-los. Um GM deve evitar reduzir as premiações de XP quando as circunstâncias benéficas são o resultado direto ou indireto de um bom planejamento ou boa interpretação por parte dos heróis. Por exemplo, se os heróis usam de perfídia ou suborno para voltar um caçador de recompensa contra o outro, eles deveriam receber XP completo por ambos os caçadores de recompensas mesmo embora o encontro tenha sido facilitado por suas ações.",
+    "circunstancias_beneficas_reducao_de_xp": "metade",
+    "medindo_a_dificuldade": {
+      "introducao": "Criar encontros divertidos e balanceados é mais uma arte do que ciência. Entretanto, as diretrizes a seguir irão ajudá-lo a construir encontros que nem serão tão fáceis que os jogadores irão se entediar e nem tão difíceis que os heróis não possam sobreviver:",
+      "multiplos_oponentes": "Encontros com dois a seis oponentes funcionam melhor. Deixe o encontro com um só oponente para os “chefes” de ND maior como o rancor ou Darth Vader. Evite encontros com mais de uma dúzia de oponentes a menos que você queira que os heróis se sintam em desvantagem numérica.",
+      "variedade": "Os melhores encontros combinam diferentes tipos de obstáculos, ameaças, e situações. Lutar contra quatro soldados Rodianos em um corredor é muito menos interessante que lutar contra um nobre Rodiano, dois soldados Rodianos, e o nexu treinado do nobre em uma baia de armazenamento cheia de containeres de carga.",
+      "combinando_diferentes_nds": {
+        "texto": "Quando construir encontros que envolvam múltiplas ameaças, obstáculos, ou situações de diferentes Níveis de Desafio, some os vários NDs e divida esta soma por 3 (arredondado para baixo). Se o resultado estiver dentro de um nível de diferença do nível médio dos heróis, provavelmente é um desafio duro, porém justo para os heróis. Se o resultado estiver de 2 a 3 níveis acima do nível dos heróis, espere um encontro difícil que consome seriamente as habilidades e os recursos dos heróis. Se o resultado for de 4 ou mais níveis acima do nível dos heróis, espere que eles tenham uma verdadeira batalha em suas mãos, e espere também por um ou mais heróis mortos. Perceba que estes cálculos são baseados na suposição de que há quatro heróis no grupo. Para cada herói adicional, subtraia 1 do resultado. Para cada herói a menos, adicione 1 ao resultado. O ND combinado para o encontro é, ou este resultado, ou o maior único ND +2, o que for maior.",
+        "formula": {
+          "passo_1": "somar os NDs de todos os oponentes/perigos",
+          "passo_2": "dividir a soma por 3, arredondando para baixo",
+          "passo_3_ajuste_por_tamanho_do_grupo": "base de 4 heróis; -1 ao resultado para cada herói adicional; +1 ao resultado para cada herói a menos",
+          "nd_combinado": "o maior entre o resultado e (maior ND individual + 2)"
+        },
+        "faixas_de_dificuldade": [
+          {
+            "resultado_versus_nivel_medio_dos_herois": "dentro de 1 nível de diferença",
+            "dificuldade": "desafio duro, porém justo"
+          },
+          {
+            "resultado_versus_nivel_medio_dos_herois": "2 a 3 níveis acima",
+            "dificuldade": "encontro difícil que consome seriamente as habilidades e os recursos dos heróis"
+          },
+          {
+            "resultado_versus_nivel_medio_dos_herois": "4 ou mais níveis acima",
+            "dificuldade": "verdadeira batalha; espere um ou mais heróis mortos (desafio injusto)"
+          }
+        ],
+        "regra_do_chefe": "A maioria dos encontros não deveria incluir um único inimigo cujo ND é maior do que 3 níveis do nível médio do grupo.",
+        "exemplos": [
+          {
+            "texto": "Um encontro com quatro soldados clone de ND 2 e um soldado clone de elite de ND 3 tem um ND combinado de 11. Dividido 11 por 3 e arredondando para baixo, você tem 3. Baseado neste resultado, você pode esperar que este encontro seja um desafio para quatro heróis de 2º, 3º ou 4º nível e um encontro menos desafiador para heróis de níveis mais altos."
+          },
+          {
+            "texto": "Um encontro com dois soldados de elite de ND 15 tem um ND combinado de 30. Dividindo 30 por 3, você tem 10. Baseado neste resultado, você pode esperar que este encontro seja um desafio para quatro heróis de 9º, 10º ou 11º nível; um desafio para cinco heróis de 8º, 9º ou 10º nível; ou um desafio para seis heróis de 7º, 8º ou 9º nível."
+          },
+          {
+            "texto": "Um encontro com um senhor do crime de ND 8 e cinco assassinos de ND 5 tem um ND combinado de 33. Dividindo 33 por 3, você tem 11. Este encontro é um desafio para quatro heróis de 10º, 11º e 12º nível e um desafio difícil para quatro heróis de 8º e 9º nível. É um desafio injusto para heróis de 7º nível ou menos. A maioria dos encontros não deveria incluir um único inimigo cujo ND é maior do que 3 níveis do nível médio do grupo."
+          }
+        ],
+        "duvidas": [
+          "O primeiro exemplo diz 'soldado clone de elite de ND 3', mas o Soldado Clone do cap. 16 é ND 2 e o CRA é ND 8; mantido como impresso (p. 247)."
+        ]
+      }
+    },
+    "encontros_compostos": {
+      "pagina": 251,
+      "texto": "É importante lembrar o Nível do Encontro geral de um encontro composto. Os heróis não tiveram a chance para se recuperarem e se curarem desde o início de um encontro, então qualquer coisa que eles encararem é parte do mesmo encontro, e deveria ser somada para determinar o Nível do Encontro. É um pouco mais fácil lidar com inimigos que atacam algumas rodadas depois (desde que nem todos os inimigos possam atacar os heróis logo no início), mas no geral você não quer jogar mais desafios para os heróis apenas porque eles estão atrasados."
+    }
+  },
+  "premiacao_de_xp": {
+    "pagina": 248,
+    "texto": "Heróis recebem pontos de experiência (XP) por superar oponentes, perigos e outros obstáculos que ficam no caminho da realização dos objetivos de uma aventura. Cada oponente e perigo têm um Nível de Desafio (ND) que determina quantos XP os heróis recebem por superá-lo, como mostrado na Tabela 14-1: Premiação em Pontos de Experiência. Perceba que superar um obstáculo nem sempre significa derrotá-lo. Heróis que enganarem ou subornarem um guarda Gamorreano para deixá-los passar devem receber XP completo, da mesma forma que eles receberiam se eles tivessem derrotado ele em combate.\nO GM tem o direito de ajustar as premiações de XP dependendo de quão rapidamente ele quer que os heróis ganhem níveis e quão facilmente os heróis atinjam seus objetivos. Sempre que possível, o GM deveria dividir as premiações em XP igualmente entre os heróis para que eles ganhem níveis no mesmo ritmo. Uma vez que os heróis acumularem XP suficiente para ganharem um nível (ver Tabela 3-1: Benefícios Dependentes de Nível e de Experiência, página 37), é hora de aumentar a dificuldade dos desafios que eles devem superar.\nComeçando no 6º nível, os heróis recebem premiações menores em XP para obstáculos com NDs significantemente menores que seus níveis de personagem. Em algum ponto, ameaças de baixo nível se tornam insignificantes, e pouca experiência pode ser obtida ao superá-los. Os heróis recebem um décimo do XP por qualquer coisa com Nível de Desafio igual ou menor que a média do nível dos heróis -5. Por exemplo, um grupo de heróis de 6º nível recebe 20 XP por derrotar um stormtrooper de ND 1 (ao invés de 200 XP).",
+    "tabela_14_1": {
+      "pagina": 249,
+      "titulo": "Premiação em Pontos de Experiência",
+      "nota": "Divida a premiação em XP pelo número de heróis no grupo para determinar quanto XP cada herói recebe. Os heróis recebem um décimo do XP para qualquer coisa com um Nível de Desafio igual ou menor que seus níveis de personagens -5.",
+      "linhas": [
+        {
+          "nd": 0,
+          "xp": 0
+        },
+        {
+          "nd": 1,
+          "xp": 200
+        },
+        {
+          "nd": 2,
+          "xp": 400
+        },
+        {
+          "nd": 3,
+          "xp": 600
+        },
+        {
+          "nd": 4,
+          "xp": 800
+        },
+        {
+          "nd": 5,
+          "xp": 1000
+        },
+        {
+          "nd": 6,
+          "xp": 1200
+        },
+        {
+          "nd": 7,
+          "xp": 1400
+        },
+        {
+          "nd": 8,
+          "xp": 1600
+        },
+        {
+          "nd": 9,
+          "xp": 1800
+        },
+        {
+          "nd": 10,
+          "xp": 2000
+        },
+        {
+          "nd": 11,
+          "xp": 2200
+        },
+        {
+          "nd": 12,
+          "xp": 2400
+        },
+        {
+          "nd": 13,
+          "xp": 2600
+        },
+        {
+          "nd": 14,
+          "xp": 2800
+        },
+        {
+          "nd": 15,
+          "xp": 3000
+        },
+        {
+          "nd": 16,
+          "xp": 3200
+        },
+        {
+          "nd": 17,
+          "xp": 3400
+        },
+        {
+          "nd": 18,
+          "xp": 3600
+        },
+        {
+          "nd": 19,
+          "xp": 3800
+        },
+        {
+          "nd": 20,
+          "xp": 4000
+        }
+      ]
+    },
+    "regras_estruturadas": {
+      "xp_por_nd": "200 × ND (ND 0 = 0 XP)",
+      "divisao": "dividir a premiação pelo número de heróis do grupo",
+      "nd_insignificante": "ND ≤ (nível médio dos heróis - 5): um décimo do XP",
+      "circunstancias_beneficas": "metade do XP (ver construindo_um_encontro)"
+    },
+    "outras_recompensas": {
+      "pagina": 248,
+      "texto": "Além dos pontos de experiência, os heróis podem obter outras recompensas pelas suas ações. Como regra geral, um encontro justo, mas ainda assim desafiador, deve render aos heróis recursos iguais a média dos seus níveis × 2.000 créditos, para serem divididos igualmente entre eles. Encontros fáceis podem resultar na metade desses recursos ou até mesmo em nenhum, e encontros difíceis devem dar pelo menos 50% a mais de recursos no mínimo. Você não tem que distribuir os recursos no fim de cada encontro; geralmente é melhor guardar a recompensa dos heróis até o fim da aventura, na forma de um pagamento total dado a eles por completar os objetivos da aventura.\nOs recursos podem ter várias formas diferentes, como detalhado abaixo. Para propósitos de comparação, todos os recursos são medidos em créditos.\nCréditos: Para muitos personagens, não há recompensa melhor do que o dinheiro vivo. Esta categoria inclui títulos de crédito, depósitos eletrônicos de créditos na conta de um personagem (se o personagem possuir um chip de crédito), moedas de crédito, ou bens comerciais (geralmente metais preciosos).",
+      "regras_estruturadas": {
+        "encontro_justo": "nível médio dos heróis × 2.000 créditos, divididos igualmente",
+        "encontro_facil": "metade desses recursos ou nenhum",
+        "encontro_dificil": "pelo menos 50% a mais"
+      },
+      "duvidas": [
+        "Só a categoria 'Créditos' do detalhamento de recompensas está na faixa de páginas coberta (p. 248-249); a seção continua em 'Equipamento' (p. 250, conselho de narração/regra de carga, ver regras_gerais)."
+      ]
+    }
+  },
+  "perigos_introducao": {
+    "pagina": 253,
+    "texto": "Um perigo inclui qualquer efeito que possa causar dano, mas que não possui um bloco de estatísticas. Muitos perigos são riscos em si próprios que afetam qualquer um ou qualquer coisa que vier a ter contato com eles. Um deserto escaldante, uma atmosfera tóxica ou corrosiva, e uma doença viral são todos exemplos de perigos.\nOs perigos afetam criaturas orgânicas, máquinas ou ambos. Um perigo determina seu efeito realizando uma rolagem de ataque contra um dos valores de defesa do alvo; se o ataque for bem sucedido, o alvo sobre os efeitos do perigo, incluindo o dano que pode requerer ações especiais para serem tratados. Um perigo pode afetar todos os alvos dentro de uma área ou um alvo único, dependendo da sua natureza e do seu alcance."
+  },
+  "categorias_de_perigos": [
+    {
+      "nome": "Doenças",
+      "pagina": 254,
+      "texto": "Doenças são vírus e outros organismos que atacam o sistema imunológico de criaturas vivas. Perigos de doenças sempre atacam a Defesa de Fortitude de um alvo, ignorando bônus de equipamento na Defesa de Fortitude, redução de dano, e valor de escudo. Eles causam condições persistentes se eles moverem você para baixo no curso da condição (ver Condições, página 148). A condição persistente não pode ser removida até que a doença seja curada (ver a perícia Tratar Ferimento, página 74) ou até a doença falhar duas vezes na rolagem de ataque contra você. Diferentemente de outros perigos, algumas doenças podem requerer equipamentos ou medicamentos especiais para serem tratadas. As doenças afetam somente criaturas vivas; dróides e veículos são imunes. Doenças aéreas são consideradas perigos atmosféricos.",
+      "perigos": [
+        "resfriado_de_cardooine",
+        "virus_krytos"
+      ]
+    },
+    {
+      "nome": "Perigos Atmosféricos",
+      "pagina": 255,
+      "texto": "Perigos atmosféricos não podem ser evitados, embora determinados equipamentos possam algumas vezes proteger o personagem deles. Perigos atmosféricos não são considerados efeitos de área.",
+      "perigos": [
+        "fumaca",
+        "atmosfera_corrosiva",
+        "atmosfera_toxica",
+        "vacuo"
+      ]
+    },
+    {
+      "nome": "Perigos por Esmagamento",
+      "pagina": 256,
+      "texto": "Alguns perigos, tais como portas ou paredes hidráulicas, podem causar dano por esmagamento contínuo para qualquer um ou qualquer coisa que fique preso dentro delas. Os perigos por esmagamento não requerem uma rolagens de ataque enquanto o alvo estiver completamente cercado pelo perigo.",
+      "perigos": [
+        "compactador_de_lixo"
+      ]
+    },
+    {
+      "nome": "Radiação",
+      "pagina": 256,
+      "texto": "Perigos radioativos sempre atacam a Defesa de Fortitude de um alvo, ignoram redução de dano e valor de escudo, e causam condições persistentes se eles fizerem você se mover pra baixo no curso da condição (ver Condições, página 148). A condição persistente não pode removida até a radiação ser curada (ver a perícia Tratar Ferimento, página 74).",
+      "perigos": [
+        "radiacao"
+      ]
+    },
+    {
+      "nome": "Temperaturas Extremas",
+      "pagina": 256,
+      "texto": "O escaldante deserto de Tatooine ou os ventos frios de Hoth podem rapidamente superar até mesmo os heróis mais fortes, e as criaturas malequipadas para lidarem com tais condições rapidamente sucumbem a insolação ou hipotermia. Temperaturas extremas não são consideradas efeito de área.",
+      "perigos": [
+        "calor_ou_frio_extremo"
+      ]
+    },
+    {
+      "nome": "Veneno",
+      "pagina": 256,
+      "texto": "Perigos de venenos são toxinas que podem ser ingeridas, inaladas ou contraídas através de contato. Eles sempre atacam a Defesa de Fortitude de um alvo, ignorando bônus de equipamento na Defesa de Fortitude, redução de dano, e valor de escudo. Eles causam condições persistentes se lhe moverem para baixo no curso da condição (ver Condições, página 148). A condição persistente não pode ser removida até que o veneno seja curado (ver a perícia Tratar Ferimento, página 74) ou até o veneno falhar uma vez na rolagem de ataque dele contra você. Venenos de contato podem ser aplicados a armas; quando uma arma envenenada causa dano ao alvo, o veneno então faz seu ataque contra a Defesa de Fortitude do alvo.\nUma criatura que morre por dano por envenenamento pode ser revivida (ver a habilidade revivificar da perícia Tratar Ferimento, página 74). Entretanto, reviver uma criatura não remove o veneno do seu sistema; o veneno deve ser tratado separadamente.\nUm personagem usando uma máscara respiratória funcional (ver página 136) é imune a venenos inaláveis, incluindo gases e atmosferas tóxicas. Os venenos afetam apenas criaturas vivas; dróides e veículos são imunes.",
+      "perigos": [
+        "dioxis",
+        "pastilhas_nocauteantes",
+        "veneno_paralisante"
+      ]
+    },
+    {
+      "nome": "Armadilhas e Sistemas de Segurança",
+      "pagina": 257,
+      "texto": "Bases militares, esconderijos de criminosos, e outras instalações geralmente possuem sistemas de segurança designados para deter intrusos. O Bloco de Detenção da Estrela da Morte é um exemplo de uma localidade cheia de armadilhas colocadas para deter incursões não autorizadas.",
+      "perigos": [
+        "explosivo_armado",
+        "torre_blaster",
+        "torre_de_rifle_blaster"
+      ]
+    }
+  ],
+  "perigos": [
+    {
+      "id": "acido",
+      "nome": "Ácido",
+      "pagina": 253,
+      "categoria": "ácido",
+      "nd": 2,
+      "defesa_alvo": "Fortitude",
+      "bonus_ataque": 5,
+      "dano": "2d6 (ácido)",
+      "frequencia": "a cada rodada, até o ácido ser lavado ou tratado",
+      "condicao": null,
+      "tratamento": "Tratar Ferimento CD 15 e um kit médico",
+      "texto": "Ácido corrosivo causa dano no contato. Ácido (ND 2): Quando um alvo entrar em contato com ácido, faça uma rolagem de ataque (1d20+5) contra a Defesa de Fortitude do alvo. Se o ataque for bem sucedido, o personagem sofre 2d6 pontos de dano por ácido. Se o ataque falhar, o alvo sofre metade do dano naquela rodada. Este ataque ocorre novamente a cada rodada até que o ácido seja lavado ou tratado (requerendo um teste de Tratar Ferimento CD 15 e um kit médico).",
+      "duvidas": [],
+      "efeito_falha": "metade do dano naquela rodada"
+    },
+    {
+      "id": "cegueira",
+      "nome": "Cegueira",
+      "pagina": 254,
+      "categoria": "condição",
+      "nd": null,
+      "defesa_alvo": null,
+      "bonus_ataque": null,
+      "dano": null,
+      "frequencia": null,
+      "condicao": null,
+      "tratamento": null,
+      "texto": "Uma criatura cega não pode ver e sofre uma penalidade de -2 na Defesa de Reflexo, perde seu bônus de Destreza na Defesa de Reflexo (se houver), se move na metade da velocidade, e sofre uma penalidade de -5 em testes de Percepção. Considera-se que todos os oponentes possuem encobrimento total (página 156) em relação à criatura cega. Todos os testes e ações que dependem da visão (tal como ler) falham automaticamente.",
+      "duvidas": [],
+      "efeitos": {
+        "defesa_reflexo": -2,
+        "perde_bonus_de_destreza_na_reflexo": true,
+        "velocidade": "metade",
+        "percepcao": -5,
+        "oponentes": "encobrimento total",
+        "testes_que_dependem_da_visao": "falham automaticamente"
+      }
+    },
+    {
+      "id": "resfriado_de_cardooine",
+      "nome": "Resfriado de Cardooine",
+      "pagina": 254,
+      "categoria": "doença",
+      "nd": 2,
+      "defesa_alvo": "Fortitude",
+      "bonus_ataque": 2,
+      "dano": "1d6",
+      "frequencia": "na primeira exposição e a cada dia sem tratamento",
+      "condicao": "-1 passo persistente",
+      "tratamento": "Tratar Ferimento CD 15",
+      "texto": "Na primeira vez que um personagem for exposto ao resfriado de Cardooine, faça uma rolagem de ataque (1d20+2) contra a Defesa de Fortitude do personagem. Se o ataque for bem sucedido, o personagem sofre 1d6 de pontos de dano e se move -1 passo persistente para baixo no curso da condição (ver Condições, página 148). Este ataque ocorre novamente a cada dia que a doença permanecer sem tratamento. Tratar a doença requer um sucesso em um teste de Tratar Ferimento CD 15.",
+      "duvidas": []
+    },
+    {
+      "id": "virus_krytos",
+      "nome": "Vírus Krytos",
+      "pagina": 254,
+      "categoria": "doença",
+      "nd": 5,
+      "defesa_alvo": "Fortitude",
+      "bonus_ataque": 10,
+      "dano": "2d6",
+      "frequencia": "na primeira exposição e a cada dia sem tratamento",
+      "condicao": "-1 passo persistente",
+      "tratamento": "Tratar Ferimento CD 20 (CD 15 com tanque de bacta)",
+      "texto": "O vírus Krytos é uma doença produzida pela bioengenharia do Império. Na primeira vez que uma criatura for exposta ao vírus Krytos, faça uma rolagem de ataque (1d20+10) contra sua Defesa de Fortitude. Aplique uma penalidade de -5 à rolagem de ataque se o alvo for Humano. Se o ataque for bem sucedido, a criatura sofre 2d6 pontos de danos e se move -1 passo persistente pra baixo no curso da condição (ver Condições, página 148). Este ataque ocorre novamente a cada dia que a doença permanecer sem tratamento. Tratar a doença requer um sucesso em um teste de Tratar Ferimento CD 20. Usar um tanque de bacta reduz a CD de Tratar Ferimento para 15.",
+      "duvidas": [
+        "Na extração, a frase 'bioengenharia do Império' aparece deslocada para a página 255 (continuação da coluna); o texto foi reconstituído na ordem lógica (pp. 254-255)."
+      ],
+      "modificador_de_ataque": "-5 se o alvo for Humano"
+    },
+    {
+      "id": "dano_por_queda",
+      "nome": "Dano por Queda",
+      "pagina": 255,
+      "categoria": "queda",
+      "nd": null,
+      "defesa_alvo": "Fortitude",
+      "bonus_ataque": 20,
+      "dano": "1d6 por 3 metros de queda (máximo 20d6)",
+      "frequencia": null,
+      "condicao": null,
+      "tratamento": null,
+      "texto": "Quando uma criatura, dróide, objeto, ou veículo cair, faça uma rolagem de ataque (1d20+20) contra sua Defesa de Fortitude. Se o ataque for bem sucedido, o sujeito sofre 1d6 pontos de dano para cada 3 metros de queda (até um máximo de 20d6 de dano). Se o ataque falhar, o sujeito sofre apenas metade do dano. Um personagem ou um dróide em queda também aterrissa deitado (veja Alvos Deitados, página 161).\nAcrobacia: Se você for treinado na perícia Acrobacia, você pode reduzir o dano que você sofre de uma queda com um teste bem sucedido de Acrobacia (ver página 62). Se o teste for bem sucedido e você não sofrer dano da queda, você aterrissa em pé.",
+      "duvidas": [],
+      "efeito_falha": "metade do dano",
+      "observacao_gravidade": "Gravidade baixa: d4 em vez de d6; gravidade alta: d8 em vez de d6 (p. 258)"
+    },
+    {
+      "id": "fogo",
+      "nome": "Fogo",
+      "pagina": 255,
+      "categoria": "fogo",
+      "nd": null,
+      "defesa_alvo": "Fortitude",
+      "bonus_ataque": 5,
+      "dano": "1d6 (fogo)",
+      "frequencia": "a cada rodada em chamas",
+      "condicao": null,
+      "tratamento": "apagar as chamas com uma ação de rodada completa",
+      "texto": "Uma criatura ou personagem que sofra dano por fogo também pega fogo. Para cada rodada que a criatura está pegando fogo, faça uma rolagem de ataque (1d20+5) contra a Defesa de Fortitude do alvo. Se o ataque for bem sucedido, o personagem sofre 1d6 pontos de dano por fogo; se o ataque falhar, o alvo sofre apenas metade do dano. Um personagem pode apagar as chamas com uma rodada de ação completa.",
+      "duvidas": [],
+      "efeito_falha": "metade do dano"
+    },
+    {
+      "id": "fumaca",
+      "nome": "Fumaça",
+      "pagina": 255,
+      "categoria": "atmosférico",
+      "nd": null,
+      "defesa_alvo": "Fortitude",
+      "bonus_ataque": 5,
+      "dano": "1d6",
+      "frequencia": "a cada rodada de exposição",
+      "condicao": "-1 passo no curso da condição",
+      "tratamento": null,
+      "texto": "Personagens respirando fumaça pesada, cinzas, ou outros gases tóxicos estão sujeitos a perigos por fumaça. A cada rodada que um personagem estiver exposto a um perigo por fumaça, faça uma rolagem de ataque (1d20+5) contra a Defesa de Fortitude do alvo. Se o ataque for bem sucedido, o alvo sofre 1d6 pontos de dano e se move -1 para baixo no curso da condição (ver Condições, página 148). Se o ataque falhar, o alvo sofre metade do dano e não se move para baixo no curso da condição.\nA fumaça concede encobrimento aos personagens dentro dela (ver Encobrimento, página 156). Fumaça é um perigo atmosférico.",
+      "duvidas": [],
+      "efeito_falha": "metade do dano e sem movimento na condição"
+    },
+    {
+      "id": "objetos_em_queda",
+      "nome": "Objetos em Queda",
+      "pagina": 255,
+      "categoria": "queda",
+      "nd": null,
+      "defesa_alvo": "Reflexo",
+      "bonus_ataque": null,
+      "dano": "conforme Tabela 14-2",
+      "frequencia": null,
+      "condicao": null,
+      "tratamento": null,
+      "texto": "Assim como as criaturas sofrem dano quando elas caem, elas também sofrem dano quando são acertadas por objetos em queda. Quando uma criatura puder ser atingida por um objeto em queda, faça uma rolagem de ataque (usando o bônus de ataque listado na Tabela 14-2: Dano por Objetos em Queda) contra a Defesa de Reflexo do alvo. Se o ataque for bem sucedido, o alvo sofre o dano listado. Se o ataque falhar, o alvo sofre metade do dano. Isto é considerado um ataque de área. Objetos de tamanho Miúdo e Diminuto são muito pequenos para causarem dano, independente da distância da queda. Um objeto em queda deve aterrissar inteira ou parcialmente no espaço de luta da criatura para causar dano a ela.\nO GM pode ajustar o dano dependendo das circunstâncias. Por exemplo, um objeto Colossal pode ser extremamente leve (como um balão de passageiros cheio de gás). Objetos que são forçados para baixo (como um pistão numa fábrica de dróides ou uma porta se fechando) causam dano como se eles fossem de duas categorias de tamanho maiores do que eles são realmente. Adicionalmente, se o alvo é de pelo menos três categorias de tamanho menor que o objeto em queda, o alvo não poderá se mover a menos que ele seja bem sucedido em um teste de Vigor para erguer o objeto sobre si (ver Tabela 14-2 para o CD do teste de Vigor) ou um teste de Acrobacia CD 15 para se rastejar por baixo dele. O GM pode modificar as CDs para ambos os testes baseado nas circunstâncias; por exemplo, um personagem pode se encontrar preso embaixo de um objeto que tem aberturas ou fendas que o permita escapar.",
+      "duvidas": [],
+      "efeito_falha": "metade do dano",
+      "tabela_14_2": {
+        "pagina": 255,
+        "titulo": "Dano por Objetos em Queda",
+        "linhas": [
+          {
+            "tamanho_do_objeto": "Miúdo",
+            "exemplos": "Blaster, datapad",
+            "bonus_de_ataque": -5,
+            "dano": "1d4",
+            "cd_teste_de_vigor": null
+          },
+          {
+            "tamanho_do_objeto": "Pequeno",
+            "exemplos": "Rifle blaster",
+            "bonus_de_ataque": -2,
+            "dano": "1d6",
+            "cd_teste_de_vigor": null
+          },
+          {
+            "tamanho_do_objeto": "Médio",
+            "exemplos": "Armário, armadura pesada",
+            "bonus_de_ataque": 0,
+            "dano": "2d6",
+            "cd_teste_de_vigor": 5
+          },
+          {
+            "tamanho_do_objeto": "Grande",
+            "exemplos": "Moto speeder",
+            "bonus_de_ataque": 2,
+            "dano": "4d6",
+            "cd_teste_de_vigor": 10
+          },
+          {
+            "tamanho_do_objeto": "Enorme",
+            "exemplos": "Landspeeder",
+            "bonus_de_ataque": 5,
+            "dano": "8d6",
+            "cd_teste_de_vigor": 15
+          },
+          {
+            "tamanho_do_objeto": "Imenso",
+            "exemplos": "Caça estelar",
+            "bonus_de_ataque": 10,
+            "dano": "12d6",
+            "cd_teste_de_vigor": 20
+          },
+          {
+            "tamanho_do_objeto": "Colossal",
+            "exemplos": "AT-AT",
+            "bonus_de_ataque": 20,
+            "dano": "20d6",
+            "cd_teste_de_vigor": 25
+          }
+        ],
+        "duvidas": [
+          "O texto diz que objetos Miúdos e Diminutos são pequenos demais para causar dano, mas a tabela lista 1d4 para Miúdo; mantido como impresso."
+        ]
+      }
+    },
+    {
+      "id": "atmosfera_corrosiva",
+      "nome": "Atmosfera Corrosiva",
+      "pagina": 255,
+      "categoria": "atmosférico",
+      "nd": 4,
+      "defesa_alvo": "Fortitude",
+      "bonus_ataque": 5,
+      "dano": "2d6 (ácido)",
+      "frequencia": "a cada rodada de exposição",
+      "condicao": null,
+      "tratamento": null,
+      "texto": "Perigos atmosféricos não podem ser evitados, embora determinados equipamentos possam algumas vezes proteger o personagem deles. Perigos atmosféricos não são considerados efeitos de área.\nAtmosfera Corrosiva (ND 4): Uma atmosfera corrosiva possui químicas que podem corroer tudo, desde a armadura até a carne orgânica. A cada rodada que um personagem estiver exposto a uma atmosfera corrosiva, faça uma rolagem de ataque (1d20+5) contra a Defesa de Fortitude do personagem. Se o ataque for bem sucedido, o personagem sofre 2d6 pontos de dano por ácido. Se o ataque falhar, o alvo sofre metade do dano naquela rodada.",
+      "duvidas": [],
+      "efeito_falha": "metade do dano"
+    },
+    {
+      "id": "atmosfera_toxica",
+      "nome": "Atmosfera Tóxica",
+      "pagina": 255,
+      "categoria": "atmosférico",
+      "nd": 6,
+      "defesa_alvo": "Fortitude",
+      "bonus_ataque": 5,
+      "dano": "1d6",
+      "frequencia": "a cada rodada de exposição",
+      "condicao": "-1 passo persistente",
+      "tratamento": null,
+      "texto": "Atmosfera Tóxica (ND 6): Uma atmosfera tóxica está cheia de químicas que ferem a maioria dos seres vivos. A cada rodada em que uma criatura estiver exposta a uma atmosfera tóxica, faça uma rolagem de ataque (1d20+5) contra a Defesa de Fortitude do personagem. Se o ataque for bem sucedido, a criatura sofre1d6 pontos de dano e se move -1 passo persistente no curso da condição (ver Condições, página 148). Se o ataque falhar, a criatura sofre metade do dano naquela rodada e não se move pro fundo do curso da condição.",
+      "duvidas": [],
+      "efeito_falha": "metade do dano e sem movimento na condição",
+      "observacao": "Um personagem usando uma máscara respiratória funcional (ver página 136) é imune a venenos inaláveis, incluindo gases e atmosferas tóxicas (regra de Veneno, p. 256)."
+    },
+    {
+      "id": "vacuo",
+      "nome": "Vácuo",
+      "pagina": 256,
+      "categoria": "atmosférico",
+      "nd": 8,
+      "defesa_alvo": "Fortitude",
+      "bonus_ataque": 20,
+      "dano": "1d6",
+      "frequencia": null,
+      "condicao": "-2 passos no curso da condição se o ataque acertar; -1 passo se falhar",
+      "tratamento": null,
+      "texto": "Vácuo (ND 8): Quando uma criatura é exposta ao vácuo, faça uma rolagem de ataque (1d20+20) contra a Defesa de Fortitude do personagem. Se o ataque for bem sucedido, a criatura sofre 1d6 pontos de dano e se move -2 passos pra baixo no curso da condição. Se o ataque falhar, a criatura não sofre dano, mas se move -1 passo pra baixo no curso da condição. O alvo não pode se mover de volta no curso da condição até que ele retorne a uma atmosfera respirável. Uma criatura desmaiada em conseqüência da exposição ao vácuo automaticamente sofre um dano cumulativo de 1d6 pontos de dano a cada rodada (ou seja, 1d6 na primeira rodada, 2d6 na segunda, 3d6 na terceira e daí por diante). Se este dano exceder o limiar de dano da criatura, ela morre.",
+      "duvidas": [],
+      "efeito_falha": "sem dano, mas -1 passo na condição"
+    },
+    {
+      "id": "compactador_de_lixo",
+      "nome": "Compactador de Lixo",
+      "pagina": 256,
+      "categoria": "esmagamento",
+      "nd": 10,
+      "defesa_alvo": null,
+      "bonus_ataque": null,
+      "dano": "10d6 por rodada",
+      "frequencia": "por rodada, depois de fechado (sem rolagem de ataque)",
+      "condicao": null,
+      "tratamento": null,
+      "texto": "Alguns perigos, tais como portas ou paredes hidráulicas, podem causar dano por esmagamento contínuo para qualquer um ou qualquer coisa que fique preso dentro delas. Os perigos por esmagamento não requerem uma rolagens de ataque enquanto o alvo estiver completamente cercado pelo perigo.\nCompactador de Lixo (ND 10): As poderosas paredes hidráulicas de um compactador de lixo normalmente levam 10 rodadas para se fecharem. Qualquer criatura que estiver dentro do compactador de lixo quando ele se fechar completamente sofre 10d6 de pontos de dano por rodada (sem ser necessária uma rolagem de ataque). Após 5 rodadas, as paredes se recolhem, levando 10 rodadas para se abrirem completamente.",
+      "duvidas": []
+    },
+    {
+      "id": "radiacao",
+      "nome": "Radiação",
+      "pagina": 256,
+      "categoria": "radiação",
+      "nd": null,
+      "defesa_alvo": "Fortitude",
+      "bonus_ataque": null,
+      "dano": "conforme Tabela 14-3",
+      "frequencia": "a cada rodada de exposição",
+      "condicao": "-1 passo persistente",
+      "tratamento": null,
+      "texto": "Perigos radioativos sempre atacam a Defesa de Fortitude de um alvo, ignoram redução de dano e valor de escudo, e causam condições persistentes se eles fizerem você se mover pra baixo no curso da condição (ver Condições, página 148). A condição persistente não pode removida até a radiação ser curada (ver a perícia Tratar Ferimento, página 74).\nA cada rodada que uma criatura for exposta a doses nocivas de radiação, faça uma rolagem de ataque (1d20 + o bônus de ataque da radiação) contra a Defesa de Fortitude do alvo. Se o ataque falhar, o alvo ignora a radiação e não sofre nenhum de seus efeitos. Se o resultado da rolagem for um acerto, o alvo se move -1 passo persistente ao longo do curso da condição (ver Condições, página 148) e sofre uma quantidade de dano por radiação baseada na força da radiação, como mostrado na Tabela 14-3: Radiação. A CD do teste de Tratar Ferimento para curar este dano por radiação depende da classificação da radiação.\nUma criatura que morre pela exposição à radiação pode ser revivida (ver a habilidade revivificar da perícia Tratar Ferimento, página 74). Entretanto, reviver uma criatura não remove a radiação do seu sistema; a radiação deve ser tratada separadamente.",
+      "duvidas": [
+        "Valores da linha 'Extrema' da Tabela 14-3 parecem errados (ver duvidas na tabela)."
+      ],
+      "efeito_falha": "o alvo ignora a radiação",
+      "tabela_14_3": {
+        "pagina": 256,
+        "titulo": "Radiação",
+        "linhas": [
+          {
+            "tipo": "Branda",
+            "nd": 2,
+            "bonus_de_ataque": 1,
+            "dano_por_radiacao": "2d6",
+            "cd_tratar_ferimento": 15
+          },
+          {
+            "tipo": "Moderada",
+            "nd": 4,
+            "bonus_de_ataque": 2,
+            "dano_por_radiacao": "4d6",
+            "cd_tratar_ferimento": 20
+          },
+          {
+            "tipo": "Severa",
+            "nd": 7,
+            "bonus_de_ataque": 5,
+            "dano_por_radiacao": "6d6",
+            "cd_tratar_ferimento": 25
+          },
+          {
+            "tipo": "Extrema",
+            "nd": 10,
+            "bonus_de_ataque": 10,
+            "dano_por_radiacao": "4d6",
+            "cd_tratar_ferimento": 10
+          }
+        ],
+        "duvidas": [
+          "Linha Extrema: '+10, 4d6, CD 10' impresso; dano menor que o da Severa (6d6) e CD menor que as demais (progressão sugeriria algo como 8d6 / CD 30). Mantido como impresso, sem corrigir (p. 256)."
+        ]
+      }
+    },
+    {
+      "id": "calor_ou_frio_extremo",
+      "nome": "Calor ou Frio Extremo",
+      "pagina": 256,
+      "categoria": "temperatura extrema",
+      "nd": 4,
+      "defesa_alvo": "Fortitude",
+      "bonus_ataque": 5,
+      "dano": "2d6 (insolação ou hipotermia)",
+      "frequencia": "a cada hora de exposição",
+      "condicao": "-1 passo persistente",
+      "tratamento": null,
+      "texto": "Temperaturas extremas não são consideradas efeito de área.\nCalor ou Frio Extremo (ND 4): A cada hora que a criatura estiver exposta ao calor ou ao frio extremo, faça uma rolagem de ataque (1d20+5) conta a Defesa de Fortitude do personagem. Se o ataque for bem sucedido, o personagem sofre 2d6 pontos de dano por insolação ou hipotermia e se move -1 passo persistente para baixo no curso da condição (ver Condições, página 148). Se o ataque falhar, o personagem sofre metade do dano e não se move para baixo no curso da condição. Vestimenta ou armadura pesada provém um bônus de equipamento de +5 em sua Defesa de Fortitude para resistir ao frio extremo, mas impõem uma penalidade de -5 a sua Defesa de Fortitude para resistir ao calor extremo.\nUma criatura sofrendo de insolação ou hipotermia não pode recuperar novamente pontos de vida ou melhorar suas condições até que ela passe pelo menos 1 hora em um ambiente normal.",
+      "duvidas": [],
+      "efeito_falha": "metade do dano e sem movimento na condição",
+      "modificadores_de_defesa": "vestimenta ou armadura pesada: +5 de equipamento na Fortitude contra frio extremo, -5 contra calor extremo"
+    },
+    {
+      "id": "dioxis",
+      "nome": "Dioxis",
+      "pagina": 257,
+      "categoria": "veneno",
+      "nd": 8,
+      "defesa_alvo": "Fortitude",
+      "bonus_ataque": 10,
+      "dano": "4d6",
+      "frequencia": "a cada rodada até ser curado",
+      "condicao": "-1 passo",
+      "tratamento": "Tratar Ferimento CD 25",
+      "texto": "Dioxis (ND 8): Dioxis é um gás inalável. A cada rodada que uma criatura viva estiver exposta ao dioxis, faça uma rolagem de ataque (1d20+10) contra a Defesa de Fortitude do alvo. Se o ataque for bem sucedido, o alvo sofre 4d6 pontos de dano se move -1 passo ao longo do curso da condição (ver Condições, página 148). Se o ataque falhar, o alvo sofre apenas metade do dano e não se move para baixo no curso da condição. O veneno ataca a cada rodada até ser curado com um teste bem sucedido de Tratar Ferimento CD 25.",
+      "duvidas": [],
+      "efeito_falha": "metade do dano e sem movimento na condição"
+    },
+    {
+      "id": "pastilhas_nocauteantes",
+      "nome": "Pastilhas Nocauteantes",
+      "pagina": 257,
+      "categoria": "veneno",
+      "nd": 2,
+      "defesa_alvo": "Fortitude",
+      "bonus_ataque": 5,
+      "dano": null,
+      "frequencia": "a cada rodada até ser curado",
+      "condicao": "-1 passo",
+      "tratamento": "Tratar Ferimento CD 15",
+      "texto": "Pastilhas Nocauteantes (ND 2): Quando uma criatura ingerir uma pastilha nocauteante, faça uma rolagem de ataque (1d20+5) contra a Defesa de Fortitude do alvo. Se o ataque for bem sucedido, o alvo se move -1 passo ao longo do curso da condição. O veneno ataca a cada rodada até ser curado com um teste bem sucedido de Tratar Ferimento CD 15.",
+      "duvidas": []
+    },
+    {
+      "id": "veneno_paralisante",
+      "nome": "Veneno Paralisante",
+      "pagina": 257,
+      "categoria": "veneno",
+      "nd": 5,
+      "defesa_alvo": "Fortitude",
+      "bonus_ataque": 10,
+      "dano": null,
+      "frequencia": "a cada rodada até ser curado",
+      "condicao": "-1 passo; no fim do curso da condição o alvo é imobilizado, mas não desmaiado",
+      "tratamento": "Tratar Ferimento CD 15",
+      "texto": "Veneno Paralisante (ND 5): Quando o veneno paralisante for injetado numa criatura viva, faça uma rolagem de ataque (1d20+10) contra a Defesa de Fortitude do alvo. Se o ataque for bem sucedido, o alvo se move -1 passo ao longo do curso da condição. Se o ataque falhar, o alvo leva apenas metade do dano e não se move no curso da condição. Um alvo que foi levado até o final do curso da condição pelo veneno é imobilizado, mas não fica desmaiado. O veneno ataca a cada rodada até ser curado com um teste bem sucedido de Tratar Ferimento CD 15.",
+      "duvidas": [
+        "Menciona 'metade do dano' na falha, mas o veneno não lista dano; mantido como impresso."
+      ]
+    },
+    {
+      "id": "explosivo_armado",
+      "nome": "Explosivo Armado",
+      "pagina": 257,
+      "categoria": "armadilha",
+      "nd": null,
+      "defesa_alvo": "Reflexo",
+      "bonus_ataque": 10,
+      "dano": "dano do explosivo (completo; metade se o ataque falhar)",
+      "frequencia": null,
+      "condicao": null,
+      "tratamento": null,
+      "texto": "Explosivo Armado (ND 2 ou 5): Um explosivo armado geralmente toma a forma de detonita ou de uma carga explosiva (ver Explosivos, página 130). Quando um explosivo armado detonar, faça uma rolagem de ataque (1d20+10) contra a Defesa de Reflexo de cada criatura e objeto no seu raio de explosão. (Qualquer criatura ou objeto ao qual o explosivo estiver preso é acertado automaticamente.) Se o ataque for bem sucedido, a criatura ou objeto sofre dano completo. Se o ataque falhar, a criatura ou objeto sofre metade do dano. Isto é considerado um efeito de área. Detonita é um perigo de ND 2; uma carga explosiva é um perigo de ND 5.",
+      "duvidas": [],
+      "nd_opcoes": {
+        "detonita": 2,
+        "carga explosiva": 5
+      },
+      "efeito_falha": "metade do dano"
+    },
+    {
+      "id": "torre_blaster",
+      "nome": "Torre Blaster",
+      "pagina": 257,
+      "categoria": "armadilha",
+      "nd": 2,
+      "defesa_alvo": "Reflexo",
+      "bonus_ataque": 5,
+      "dano": "3d6 (energia)",
+      "frequencia": "um ataque por rodada contra o alvo mais próximo na linha de visão",
+      "condicao": null,
+      "tratamento": null,
+      "texto": "Torre Blaster (ND 2): Esta torre blaster robótica é geralmente instalada em um setor do chão, muro ou teto. Ela tem o alcance de uma pistola, pode disparar em qualquer direção, e tem as seguintes perícias treinadas: Iniciativa +5, Percepção +5. Ela é equipada com visão no escuro (página 257) e faz um ataque por rodada contra o alvo mais perto dentro de sua linha de visão. Faça uma rolagem de ataque (1d20+5) contra a Defesa de Reflexos do alvo. Se o ataque for bem sucedido, o alvo sofre 3d6 pontos de dano por energia; no caso de uma falha, o alvo não sofre dano.",
+      "duvidas": [],
+      "efeito_falha": "sem dano",
+      "pericias": "Iniciativa +5, Percepção +5"
+    },
+    {
+      "id": "torre_de_rifle_blaster",
+      "nome": "Torre de Rifle Blaster",
+      "pagina": 257,
+      "categoria": "armadilha",
+      "nd": 3,
+      "defesa_alvo": "Reflexo",
+      "bonus_ataque": 5,
+      "dano": "3d8 (energia)",
+      "frequencia": null,
+      "condicao": null,
+      "tratamento": null,
+      "texto": "Torre de Rifle Blaster (ND 3): A torre de rifle blaster é uma variante ligeiramente maior da torre blaster. Ela é estatisticamente idêntica a sua prima menor, exceto no descrito aqui. Ela tem o alcance de um rifle e pode disparar ou disparos únicos ou mudar para modo de disparo automático (ver Modo Automático, página 156). Ela causa 3d8 pontos de dano por energia em cada ataque bem sucedido.",
+      "duvidas": [],
+      "efeito_falha": "sem dano (como a torre blaster)"
+    }
+  ],
+  "gravidade": {
+    "pagina": 257,
+    "introducao": "A força que a gravidade exerce sobre uma pessoa determina como ela se desenvolve fisicamente assim como suas habilidades para executar certas ações. Além disto, a gravidade afeta a quantidade de dano por queda que um personagem sofre por cair.\nAs condições da gravidade podem variar consideravelmente de um ambiente para outro. Entretanto, para facilitar o jogo, o Star Wars Roleplaying Game apresenta quatro ambientes de gravidades simplificadas: gravidade normal (0.8 a 1.2 g), gravidade baixa (0.1 a 0.8 g), gravidade alta (mais que 1.2 g) e gravidade zero (menos que 0.1 g). As sessões a seguir resumem os efeitos de jogo para cada tipo de ambiente.",
+    "faixas": {
+      "normal": "0.8 a 1.2 g",
+      "baixa": "0.1 a 0.8 g",
+      "alta": "mais que 1.2 g",
+      "zero": "menos que 0.1 g"
+    },
+    "normal": {
+      "texto": "A gravidade normal não impõe modificadores especiais nos valores de habilidade, rolagens de ataque, ou testes de perícias de um personagem. Da mesma forma, a gravidade normal não modifica a velocidade de uma criatura, capacidade de carga, ou a quantidade de dano por queda que ela sofre em uma queda."
+    },
+    "baixa": {
+      "introducao": "Em um ambiente de gravidade baixa, se torna mais fácil se mover e carregar objetos pesados assim como executar tarefas baseadas em Vigor. Além disto, você leva menos dano por queda.",
+      "velocidade": "Sua velocidade aumenta em um quarto (arredondado para baixo para o quadrado mais próximo, mínimo de 1). Este bônus se aplica a todos os seus modos de movimento.",
+      "capacidade_de_carga": "Sua capacidade de carga normal é dobrada. Além disso, você recebe um bônus de +2 em qualquer teste de Vigor feito para erguer ou mover um objeto pesado que não esteja segurado.",
+      "bonus_em_testes_de_pericia": "Você recebe um bônus de circunstância de +2 em testes de perícia baseados em Vigor (incluindo testes de Escalar, Saltar e Nadar).",
+      "penalidade_em_rolagens_de_ataque": "Você sofre uma penalidade de 2 nas rolagens de ataque a menos que você seja nativo a ambientes de gravidade baixa ou possua a aptidão Lobo do Espaço (ver página 47).",
+      "dano_por_queda": "Role d4s ao invés de d6s quando calcular dano por queda (ver Dano por Queda, página 255).",
+      "resumo": {
+        "velocidade": "+1/4 (arredonda para baixo, mín. 1)",
+        "capacidade_de_carga": "×2",
+        "vigor_erguer_ou_mover": "+2",
+        "pericias_baseadas_em_vigor": "+2 de circunstância",
+        "rolagens_de_ataque": -2,
+        "dano_por_queda": "d4"
+      }
+    },
+    "alta": {
+      "introducao": "Em um ambiente de gravidade alta, o empuxo da gravidade é significantemente maior que o normal. Apesar da massa de um objeto não mudar, ele se torna efetivamente mais pesado. Torna-se mais difícil se mover e carregar objetos pesados assim como realizar tarefas baseadas no Vigor. Além disto, você sofre mais dano por queda. Até a mais simples ação de andar ou erguer seus braços se torna mais trabalhosa.",
+      "velocidade": "Sua velocidade cai para três quartos do normal (arredondado para baixo para o quadrado mais próximo, no mínimo 1 quadrado). Esta penalidade se aplica a todos os modos de movimento.",
+      "capacidade_de_carga": "Sua capacidade de carga normal cai pela metade. Além disto, você sofre uma penalidade de -2 em qualquer teste de Vigor feito para erguer ou mover objetos pesados que não estejam segurados.",
+      "penalidades_em_testes_de_pericia": "Você sofre uma penalidade de -2 em perícias baseadas em Vigor (incluindo testes de Escalar, Saltar e Nadar).",
+      "penalidade_em_rolagens_de_ataque": "Você sofre uma penalidade de 2 nas rolagens de ataque, a menos que você seja nativo em ambientes de gravidade alta ou que tenha a aptidão Lobo do Espaço (ver página 47).",
+      "dano_por_queda": "Role d8s ao invés de d6s quando calcular o dano por queda (ver Dano por Queda, página 255).",
+      "resumo": {
+        "velocidade": "3/4 (arredonda para baixo, mín. 1)",
+        "capacidade_de_carga": "×1/2",
+        "vigor_erguer_ou_mover": -2,
+        "pericias_baseadas_em_vigor": -2,
+        "rolagens_de_ataque": -2,
+        "dano_por_queda": "d8"
+      }
+    },
+    "zero": {
+      "introducao": "Criaturas em um ambiente de gravidade zero podem mover objetos enormemente pesados. Como o movimento em gravidade zero requer apenas a habilidade de se agarrar ou de se afastar de objetos grandes empurrando-os, testes de Escalar e Saltar não são mais aplicados.\nA maioria das criaturas considera o ambiente de gravidade zero desorientador, sofrendo penalidades em suas rolagens de ataque e sofrendo os efeitos de enjôo espacial. Além disto, criaturas em gravidade zero são mais facilmente derrubadas do que em qualquer outro ambiente gravitacional.",
+      "enjoo_espacial": "Quando uma criatura viva é exposta a um ambiente sem peso, faça uma rolagem de ataque (1d20+0) contra sua Defesa de Fortitude. Se o ataque for bem sucedido, o personagem se move -1 passo persistente no curso da condição (ver Condições, página 148). Esta condição persistente não pode ser removida sem um teste de Tratar Ferimento CD 20, ou após oito horas, o que vier primeiro. Este ataque ocorre novamente após 8 horas, mas não ocorre novamente depois disso. Criaturas com a aptidão Lobo do Espaço (ver página 47) e dróides não sofrem os efeitos do enjôo espacial.",
+      "velocidade": "Em um ambiente de gravidade zero, uma criatura recebe uma velocidade de vôo equivalente a sua velocidade em terra, ou ela retém a sua capacidade de vôo natural (o que for maior). Entretanto, o movimento é limitado apenas a linhas retas; uma criatura pode mudar seu curso apenas empurrando outros objetos maiores (como anteparos).",
+      "capacidade_de_carga": "Sua capacidade de carga normal é aumentada em 10 vezes em um ambiente de gravidade zero. Adicionalmente, você recebe um bônus de circunstância de +10 em qualquer teste de Vigor para erguer ou mover um objeto que não esteja sendo segurado.",
+      "penalidade_em_rolagens_de_ataque": "Você sofre uma penalidade de 5 em rolagens de ataque e testes de perícia enquanto estiver operando em um ambiente de gravidade zero a menos que você seja nativo deste ambiente ou tenha a aptidão Lobo do Espaço (ver página 47).",
+      "exposicao_de_longa_duracao": "A exposição de longa duração à condições de gravidade zero pode causar sérios problemas quando retornar à gravidade normal. Uma criatura que passar 120 horas ou mais em um ambiente de gravidade zero se move -2 passos persistentes no curso da condição até retornar à gravidade normal. Estes passos negativos no curso da condição não podem ser removidos a menos que o personagem passe pelo menos 24 horas em gravidade normal.",
+      "peso_vs_massa": {
+        "pagina": 257,
+        "texto": "Apesar de um objeto em gravidade zero perder peso, ele não perde massa ou velocidade. Desta forma, embora um personagem possa empurrar uma peça de equipamento de 10 toneladas pelo espaço, mesmo que seja vagarosamente, fazê-la parar é uma pouco mais difícil. Se um personagem ficasse entre a peça de equipamento e um objeto sólido, ele seria esmagado como se ele estivesse em gravidade normal – apenas mais vagarosamente.\nPara simplificar, assuma que um teste de Vigor para erguer ou mover um objeto em gravidade zero recebe um bônus de circunstância de +10. Entretanto, parar um objeto já em movimento não recebe esse mesmo bônus."
+      },
+      "resumo": {
+        "velocidade_de_voo": "igual à velocidade em terra ou natural (a maior)",
+        "movimento": "só em linha reta",
+        "capacidade_de_carga": "×10",
+        "vigor_erguer_ou_mover": "+10 de circunstância",
+        "rolagens_de_ataque_e_pericias": -5,
+        "enjoo_espacial": "ataque 1d20+0 vs Fortitude; -1 passo persistente; Tratar Ferimento CD 20 ou 8 horas; repete após 8 horas e não mais",
+        "exposicao_longa": "120 horas: -2 passos persistentes até voltar à gravidade normal (24 horas para remover)",
+        "escalar_e_saltar": "não se aplicam"
+      }
+    }
+  },
+  "visibilidade": {
+    "pagina": 258,
+    "texto": "É rara uma missão que não termina em algum lugar escuro, e os heróis precisem de uma forma de ver. Veja a Tabela 14-4: Fontes de Luz para saber o raio que uma fonte de luz ilumina e o quanto ela dura. Uma fonte de luz também produz uma iluminação difusa até o dobro desta distância; alvos dentro da iluminação difusa recebem encobrimento (ver página 156), mas eles são visíveis. Sem uma fonte de luz, os heróis ficam efetivamente cegos (veja Cegueira, página 254).",
+    "iluminacao_difusa": "até o dobro do raio da fonte de luz; alvos recebem encobrimento mas são visíveis",
+    "visao_no_escuro": "Uma criatura ou dróide que tenha esta habilidade pode ver no escuro, ignorando encobrimento e encobrimento total devido à escuridão. A visão no escuro é somente preta e branca, portanto deve haver ao menos alguma luz para discernir as cores. De outra forma, ela é como a visão normal, e uma criatura com visão no escuro pode ver sem luz alguma.",
+    "visao_na_penumbra": "Uma criatura ou dróide que tenha visão na penumbra pode ver sem penalidades com iluminação difusa, ignorando encobrimento (mas não encobrimento total) devido à escuridão. Ela retém a habilidade de distinguir cores e detalhes sob estas condições.",
+    "tabela_14_4": {
+      "titulo": "Fontes de Luz",
+      "linhas": [
+        {
+          "item": "Vela",
+          "luz_quadrados": 1,
+          "duracao_horas": 12
+        },
+        {
+          "item": "Tocha",
+          "luz_quadrados": 3,
+          "duracao_horas": 2
+        },
+        {
+          "item": "Lanterna de fusão",
+          "luz_quadrados": 6,
+          "duracao_horas": 24
+        },
+        {
+          "item": "Bastão brilhante",
+          "luz_quadrados": 3,
+          "duracao_horas": 6,
+          "nota": "*Cria um feixe de luz de 6 quadrados de comprimento e um quadrado de altura."
+        }
+      ]
+    }
+  }
+}

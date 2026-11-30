@@ -1205,7 +1205,9 @@ def gerar_personagem(dados, arquetipo_id, np, foco_id, riqueza_id, complicacoes,
 
     if not nome:
         lista_de_nomes = dados["nomes"].get((raca or {}).get("nomes", "humano"), dados["nomes"]["humano"])
-        nome = f"{rng.choice(lista_de_nomes['nomes'])} {rng.choice(lista_de_nomes['sobrenomes'])}"
+        nome = rng.choice(lista_de_nomes["nomes"])
+        if lista_de_nomes.get("sobrenomes"):  # Wookiees e dróides, por exemplo, não têm sobrenome
+            nome = f"{nome} {rng.choice(lista_de_nomes['sobrenomes'])}"
 
     if em_pontos:
         dinheiro = None

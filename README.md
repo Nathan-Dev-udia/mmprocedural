@@ -1,6 +1,6 @@
 # Gerador de fichas · M&M 3ª edição
 
-Gera fichas de Mutantes & Malfeitores 3e para vários gêneros de campanha (hoje: **Faroeste**, **Cyberpunk**, **Fantasia medieval**, **Chamado de Cthulhu** e **Escola de Magia**). Cada gênero tem duas abas principais, mais o **Escudo do Mestre** e o **Bestiário**:
+Gera fichas de Mutantes & Malfeitores 3e para vários gêneros de campanha (hoje: **Faroeste**, **Cyberpunk**, **Fantasia medieval**, **Chamado de Cthulhu**, **Escola de Magia** e **Star Wars**). Cada gênero tem duas abas principais, mais o **Escudo do Mestre** e o **Bestiário**:
 
 - **Ficha de jogador:** um personagem por vez, num passo a passo (Gênero → Nome → Raça, só na fantasia → Arquétipo ou Classe → Vantagens → Implantes ou Magias, nos gêneros com poderes → Armas e itens → Complicações → Ficha). O último passo resume as escolhas antes de gerar. Feito a partir dos arquétipos de jogador do gênero. Gasta exatamente 15 PP por NP e exige Motivação e mais uma complicação. O equipamento é comprado com o dinheiro inicial: dólares no faroeste e no Cthulhu, eurobucks no cyberpunk (preços do Cyberpunk RED), peças de ouro na fantasia (preços do Livro do Jogador de D&D 5e). No cyberpunk, o personagem também pode ter implantes, que custam PP e eurobucks; na fantasia, magias e dons de classe e traços raciais.
 - **Fichas de NPC:** grupos a partir de fichas-base dos livros e módulos cadastrados em JSON. Escolha o arquétipo e, se quiser, o **tipo** (ex.: Dragão → branco, azul, negro…), ou deixe o gerador sortear. A ficha sobe até 70–100% dos limites do NP escolhido.
@@ -109,6 +109,16 @@ Aventuras estudantis e mistérios no mundo bruxo com o Mapa de Relacionamentos d
 - **Feitiços e Arranjo da Varinha** (`powers.json`): 57 feitiços e dons baseados na tabela de referência do universo bruxo. Todos os feitiços de varinha compartilham o Arranjo `"Varinha"` com a falha *Removível* (`-1 PP`): o feitiço principal paga o custo cheio e cada feitiço adicional custa **1 PP** (o jogador ganha **1 PP por missão** na escola para aprender novas magias). As Maldições Imperdoáveis (*Avada Kedavra*, *Crucio*, *Imperio*) são restritas a NPCs (`so_npc: true`).
 - **Equipamento, poções e planilhas** (`equipment.json`, `alquimia.json`, `pocoes.xlsx`): preços em Galeões (`G`) com comércio por loja do Beco Diagonal / Hogsmeade (*Olivaras*, *Boticário*, *Madame Malkin*, *Floreios e Borrões*, *Artigos de Qualidade para Quadribol*, *Gemialidades e Logros*, *Dedosdemel / Três Vassouras*). Baixáveis pelo site em 4 planilhas `.xlsx` (`armas_escola_de_magia.xlsx`, `itens_escola_de_magia.xlsx`, `poderes_escola_de_magia.xlsx` e `pocoes_escola_de_magia.xlsx`).
 - **NPCs, Livros e Escudo do Mestre:** 4 arquétipos de NPC (*Estudante Rival*, *Monitor Escolar*, *Bruxo das Trevas* e *Auror do Ministério*), **Livro do Jogador** (`dados/livros/escola_de_magia_jogador.md`), **Livro do Mestre** (`dados/livros/escola_de_magia_mestre.md`) e **Escudo do Mestre** de 8 abas com letalidade padrão Heroica e abas dedicadas a **Magia e Varinha**, **Mapa de Relacionamentos** e **Quadribol** (*Quadribol Através dos Séculos*).
+
+### Star Wars (Era da Rebelião)
+
+Convertido do *Star Wars Roleplaying Game: Edição Saga* (d20). O livro foi extraído sem conversão para `dados/generos/star_wars/fonte/saga/` (um JSON por capítulo), e `ferramentas/criar_star_wars_base.py` faz a conversão [Casa] para M&M 3e (edite o script, não os JSON). As decisões estão em `dados/generos/star_wars/PREPARACAO_GENERO.md`.
+
+- **Jogador** (`player.json`): as 17 espécies do Saga mais o **Dróide** jogável. O Wookiee é Grande e o Ewok é Pequeno. As 5 classes heróicas (*Jedi*, *Nobre*, *Vigarista*, *Batedor*, *Soldado*) e o *Caçador de recompensas*, cada uma com 4 especializações tiradas das árvores de aptidões do Saga. Dinheiro em créditos (`cr`).
+- **A Força** (`powers.json`): os poderes do Saga num arranjo "A Força". O poder mais caro paga o custo cheio e cada outro custa 1 PP. *Sentir o perigo* e *Sentir a Força* ficam fora do arranjo. Os poderes do Lado Sombrio (*Relâmpago da Força*, *Aperto da Força*, *Fúria Sombria*) são só de NPCs.
+- **Equipamento:** armas, armaduras e itens do Saga com os preços em créditos. O Dano segue a média dos dados (3d6 → 4, 3d8 → 5, 3d10 → 6, 3d12 → 7). O sabre de luz do Jedi vem do Mestre e é pago só em parte. Speeders entram como veículos. As naves ainda vão para uma tabela no escudo e no livro.
+- **NPCs:** stormtrooper, oficial imperial, soldado rebelde, capanga do submundo, caçador de recompensas e agente do lado sombrio, mais 6 módulos.
+- **Ainda não tem:** Escudo do Mestre, bestiário (dróides como Construto), livros e a tabela de naves (veja `PENDENCIAS.md`).
 
 ### Cyberpunk
 

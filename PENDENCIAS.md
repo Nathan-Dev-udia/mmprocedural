@@ -413,8 +413,19 @@ Não tem custo de API para o projeto e funciona com a IA que o usuário já usa.
 - **Próximos passos (pendências futuras de Escola de Magia):**
   - **Bestiário Harry Potter (`dados/bestiario/escola_de_magia/`):** criar `ferramentas/criar_escola_de_magia_bestiario.py` usando `referencias/harry potter/Animais Fantasticos e Onde Habitam.pdf` (classificação `X` a `XXXXX` do Ministério da Magia) e comparando com fichas equivalentes do bestiário de Fantasia/D&D (ex.: *Diabrete da Cornualha*, *Trasgo Montanhês*, *Hipogrifo*, *Acromântula*, *Lobisomem*, *Testrálio*, *Dementador* e *Basilisco*).
 
+## Gênero Star Wars (Era da Rebelião)
+- **Extração do Saga (feito, 30/11/2026):** `dados/generos/star_wars/fonte/saga/` tem 12 JSON fiéis ao *Star Wars Edição Saga*, sem conversão. Cada um tem um campo `duvidas` com erros do OCR e do livro. A lista principal está em `dados/generos/star_wars/PREPARACAO_GENERO.md`.
+- **Gerador (feito, 30/11/2026):** `ferramentas/criar_star_wars_base.py` grava os JSON do gênero e `tests/test_star_wars.py` cobre o gênero. Decisões aprovadas: Era da Rebelião como padrão, a Força como arranjo limitado pelo teto de 35%, Lado Sombrio só para NPCs, espécies como pacotes pelo custo, Wookiee Grande, classes heróicas com as árvores de aptidões como especializações. O dróide jogável mantém o Vigor (o chassi), porque o gerador de PJ ainda não aceita habilidade ausente.
+- **Falta:**
+  - **Tabela de naves:** converter as 18 naves e veículos do Saga (`fonte/saga/veiculos.json`) para fichas de veículo do M&M. Usar *Mecha & Mangá* (`referencias/mm/`, 2ª edição) com o conversor para a 3e. As naves vão para o Escudo e o Livro do Mestre, com o combate espacial como regra [Casa] simplificada.
+  - **Escudo do Mestre:** `ferramentas/criar_star_wars_escudo.py`, letalidade padrão Equilibrada. Precisa de uma aba da Força e do Lado Sombrio (a trilha no molde da Humanidade do cyberpunk, ainda a desenhar) e da tabela de naves. Depois, incluir o gênero nos testes parametrizados de `tests/test_escudo.py`.
+  - **Bestiário:** `dados/bestiario/star_wars/`, com as 7 bestas, os 14 arquétipos e as 4 espécies de `fonte/saga/bestiario.json`. Os dróides de NPC devem seguir a regra de Construto do livro básico: Vigor ausente e Imunidade a efeitos de Fortitude.
+  - **Livros do Jogador e do Mestre:** usar a Gazeta Galáctica (cap. 13) e as Eras (cap. 15) do Saga, que ainda não foram extraídas.
+  - **Velha República (adiado):** o *KOTOR Campaign Guide* é um scan em inglês sem texto. O OCR parou em 34 de 226 páginas; como retomar está no `PREPARACAO_GENERO.md`.
+  - **Dróide jogável sem Vigor:** quando o gerador de PJ aceitar habilidade ausente, trocar o pacote pelo Construto do livro básico.
+
 ## Outros
-- **Novos temas (só preparação):** `dados/generos/IDEIAS_DE_TEMAS.md` lista Delta Green, samurai, kaiju e Star Wars, com um `PREPARACAO_GENERO.md` em cada pasta. Kaiju e Star Wars dependem de decidir o sistema de veículos e mechas.
+- **Novos temas (só preparação):** `dados/generos/IDEIAS_DE_TEMAS.md` lista Delta Green, samurai e kaiju, com um `PREPARACAO_GENERO.md` em cada pasta. O kaiju depende de decidir o sistema de mechas, que pode aproveitar a tabela de naves do Star Wars.
 - Biblioteca de fichas salvas, edição de arquétipos pela interface e mechas, como já estava no README.
 
 ## Heróis conhecidos (Marvel, DC, Invencível e Outros)

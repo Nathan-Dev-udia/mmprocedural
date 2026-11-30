@@ -1,0 +1,2292 @@
+{
+  "fonte": "Star Wars Edição Saga, páginas 206 a 226 do PDF (Capítulo 12: Classes de Prestígio)",
+  "duvidas": [
+    "Intervalo pedido (204-226) ajustado: p204 e p205 não pertencem ao capítulo; o capítulo começa na p206 do PDF e termina na p226.",
+    "O livro não traz perícias de classe, perícias treinadas iniciais nem habilidades importantes para classes de prestígio; esses campos ficam null.",
+    "Tabelas: Adepto da Força, Aprendiz Sith, Caçador de Recompensa, Cavaleiro Jedi, Oficial, Piloto Ás, Pistoleiro, Senhor do Crime e Soldado de Elite têm 10 níveis; Discípulo da Força, Lorde Sith e Mestre Jedi têm só 5 níveis (tabelas 12-6, 12-7, 12-8, conferido no layout).",
+    "Senhor do Crime (p224, tabela 12-12): a tabela lista Aptidão em todos os 10 níveis, enquanto o texto da característica diz 'a cada nível de número ímpar'. Tabela mantida como impressa.",
+    "Oficial (p218): pré-requisito 'Pelo menos uma aptidão da árvore de aptidões da Liderança (ver página 44), árvore de aptidões do Comando (ver página 52)' parece ter perdido um 'ou'/'e'; copiado como está.",
+    "Lorde Sith (p216) remete à árvore do Sith 'ver página 223', mas ela está na p210 do PDF. Aprendiz Sith e Mestre Jedi remetem ao Duelista 'página 218' (está na p213 do PDF); Discípulo da Força remete ao Adepto da Força 'página 214' (está na p208 do PDF). Remissões copiadas como no livro.",
+    "Árvores de outros capítulos (Especialista em Armadura, Combate com Sabre de Luz, Azar, Consciência, Liderança, Comando, Influência, Inspiração, Fortuna, Linhagem, Viajante Espacial, Camuflagem e árvores da Força do Cap. 6) NÃO são reproduzidas aqui; listadas em 'arvores_referenciadas' de cada classe.",
+    "Pré-requisitos: no texto corrido do OCR, a linha 'Pré-requisito(s):' aparece depois do texto da aptidão a que pertence; foi atribuída à aptidão imediatamente anterior e retirada do campo 'texto'.",
+    "Erros do livro mantidos: Talismã da Força diz 'releva uma ação de rodada completa' (provável 'requer'); Talismã da Força Maior diz 'Reflexos'; Tiro de Derrubada diz 'esta perícia'; Ataque Amputador 'cirurgia bem sucedida e você'; Shii-Cho 'desde seu turno último'. Corrigidos apenas hifenização de quebra de linha e 'Esta aptidão é se aplica' (Implacável).",
+    "Aptidões com texto aparentemente cortado: nenhuma; trechos que cruzam página (p208/209, p213/214, p220/221) estão completos.",
+    "Chaves acrescentadas ao esquema: 'exemplos' (personagens de Star Wars), 'bonus_de_defesa_1o_nivel' (null = sem bônus naquela defesa) e 'arvores_referenciadas'.",
+    "Pistoleiro (p220): a frase 'As seguintes aptidões podem ser usadas apenas com pistolas e rifles.' está no texto de ambientação; registrada na descricao_resumida."
+  ],
+  "regras_gerais": {
+    "pagina": 206,
+    "textos": [
+      "As classes de prestígio oferecem habilidades e poderes que de outra forma seriam inacessíveis aos heróis e personagens do GM, deixando-os focados em direções específicas. Um personagem com uma classe de prestigio geralmente é mais especializado, e talvez um pouco mais poderoso, que um personagem que não possua uma.",
+      "Um personagem não pode começar o jogo sendo um membro de uma classe de prestígio. As habilidades concedidas pelas classes de prestigio são adquiridas somente ao se cumprir os requerimentos específicos para cada classe, o que quase sempre demanda – efetivamente – que um personagem seja no mínimo de nível médio. Além disto, podem haver requerimentos não relacionados a regras que precisam ser atendidos dentro do jogo, como um pagamento para se qualificar como membro de um grupo, exercícios de treinamentos especiais ou missões.",
+      "As classes de prestigio são puramente opcionais, e sempre estará sobre a aprovação do GM. Mesmo embora poucos exemplos sejam encontrados abaixo, eles são peculiares a cada campanha, e portanto muitos GM podem escolher não permiti-los, ou restringi-los apenas para personagens do GM.",
+      "A Tabela 12-1: Classes de Prestígio sumariza as classes de prestígio descritas neste capítulo. Algumas classes de prestígio (como o senhor do crime, aprendiz Sith e Lorde Sith) são mais apropriadas para personagens do GM, e o Gamemaster pode declarar que suas escolhas são proibidas para heróis. Por essa razão, um jogador deveria consultar seu GM antes de apontar seu personagem em direção de uma classe de prestígio em particular.",
+      "Requerimentos: Todas as classes de prestigio possuem certos requerimentos que um personagem deve cumprir antes de adquirir o primeiro nível nessa classe. Entre os requerimentos mais comuns estão um nível de personagem mínimo, um bônus base de ataque mínimo, ser treinado em certas perícias, ou possuir determinados talentos. Esses requerimentos tornam mais fácil que certos tipos de personagens se tornem membros de determinada classe de prestígio. Por exemplo, um batedor poderia, potencialmente, escolher seu primeiro nível de caçador de recompensa como um personagem de 8º nível."
+    ],
+    "tabela_12_1": [
+      {
+        "classe": "Adepto da Força",
+        "descricao_basica": "Membro de uma tradição menos conhecida da Força"
+      },
+      {
+        "classe": "Aprendiz Sith",
+        "descricao_basica": "Estudante escolhido a dedo por um Lorde Sith"
+      },
+      {
+        "classe": "Caçador de recompensa",
+        "descricao_basica": "Especialista e localizar e capturar fugitivos"
+      },
+      {
+        "classe": "Cavaleiro Jedi",
+        "descricao_basica": "Defensor galáctico que segue o código Jedi"
+      },
+      {
+        "classe": "Discípulo da Força",
+        "descricao_basica": "Mestre dos mistérios mais profundos da Força"
+      },
+      {
+        "classe": "Lorde Sith",
+        "descricao_basica": "Poderoso mestre do lado sombrio"
+      },
+      {
+        "classe": "Mestre Jedi",
+        "descricao_basica": "Guardião galáctico e instrutor Jedi"
+      },
+      {
+        "classe": "Oficial",
+        "descricao_basica": "Líder de uma força-tarefa ou grupo militar"
+      },
+      {
+        "classe": "Piloto Ás",
+        "descricao_basica": "Extraordinário piloto de veículos"
+      },
+      {
+        "classe": "Pistoleiro",
+        "descricao_basica": "Um mercenário ou encrenqueiro"
+      },
+      {
+        "classe": "Senhor do crime",
+        "descricao_basica": "Líder de uma organização criminosa"
+      },
+      {
+        "classe": "Soldado de elite",
+        "descricao_basica": "Soldado altamente treinado ou guarda costas"
+      }
+    ]
+  },
+  "classes": [
+    {
+      "habilidades_importantes": null,
+      "perícias_de_classe": null,
+      "pericias_treinadas_iniciais": null,
+      "id": "adepto_da_forca",
+      "nome": "Adepto da Força",
+      "pagina": 207,
+      "descricao_resumida": "Poderoso na Força, mas segue uma tradição diferente da dos Jedi; a Força é mais misteriosa e sobrenatural para ele. Pode ser chamado de mago, xamã, bruxo ou profeta.",
+      "exemplos": "Asajj Ventress, Inquisidor Tremayne, Maarek Stele, Sly Moore, Teneniel Djo.",
+      "pre_requisitos": [
+        "Nível Mínimo: 7º",
+        "Perícias Treinadas: Usar a Força",
+        "Talentos: Sensitividade da Força",
+        "Aptidões: Quaisquer três aptidões da Força (ver aptidões da Força, página 100)"
+      ],
+      "pontos_de_vida_por_nivel": {
+        "dado": "1d8",
+        "texto": "A cada nível, recebem 1d8 pontos de vida + seu modificador de Constituição."
+      },
+      "pontos_de_forca": {
+        "base": 6,
+        "mais_metade_do_nivel_de_personagem_arredondado_para_baixo": true,
+        "texto": "Recebem um número de Pontos de Força igual a 6 + metade do seu nível de personagem, arredondado para baixo, toda vez que recebem um novo nível nesta classe."
+      },
+      "bonus_de_defesa_1o_nivel": {
+        "reflexo": 2,
+        "fortitude": 2,
+        "vontade": 4
+      },
+      "tabela_de_progressao": [
+        {
+          "nivel": 1,
+          "bonus_base_ataque": "+0",
+          "caracteristicas": [
+            "Bônus de defesa",
+            "aptidão"
+          ]
+        },
+        {
+          "nivel": 2,
+          "bonus_base_ataque": "+1",
+          "caracteristicas": [
+            "Técnica da Força"
+          ]
+        },
+        {
+          "nivel": 3,
+          "bonus_base_ataque": "+2",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 4,
+          "bonus_base_ataque": "+3",
+          "caracteristicas": [
+            "Técnica da Força"
+          ]
+        },
+        {
+          "nivel": 5,
+          "bonus_base_ataque": "+3",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 6,
+          "bonus_base_ataque": "+4",
+          "caracteristicas": [
+            "Técnica da Força"
+          ]
+        },
+        {
+          "nivel": 7,
+          "bonus_base_ataque": "+5",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 8,
+          "bonus_base_ataque": "+6",
+          "caracteristicas": [
+            "Técnica da Força"
+          ]
+        },
+        {
+          "nivel": 9,
+          "bonus_base_ataque": "+6",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 10,
+          "bonus_base_ataque": "+7",
+          "caracteristicas": [
+            "Técnica da Força"
+          ]
+        }
+      ],
+      "arvores_referenciadas": [],
+      "caracteristicas_de_classe": [
+        {
+          "nome": "Bônus de Defesa",
+          "texto": "No 1º nível, você recebe um bônus de classe de +4 em sua Defesa de Vontade e um bônus de classe de +2 em sua Defesa de Reflexo e Defesa de Fortitude."
+        },
+        {
+          "nome": "Aptidões",
+          "texto": "A cada nível de número ímpar (1º, 3º, 5º, e daí por diante), você seleciona uma aptidão. A aptidão pode ser selecionada das árvores de aptidão do Devoto do Lado Sombrio, Adepto da Força, ou Item da Força (apresentados abaixo). Você deve atender aos pré-requisitos (se houver) da aptidão escolhida. Aptidões não podem ser selecionadas mais de uma vez a menos que esteja expressamente indicado."
+        },
+        {
+          "nome": "Técnica da Força",
+          "texto": "Você aprendeu técnicas aprimoradas para sentir o ritmo da a Força. A cada nível de número par (2º, 4º, 6º, e daí por diante), você recebe uma técnica da Força que, uma vez selecionada, não pode ser mudada (veja Técnicas da Força, página 101, para mais informações)."
+        }
+      ],
+      "arvores_de_aptidoes": [
+        {
+          "id": "devoto_do_lado_sombrio",
+          "nome": "Árvore de Aptidões do Devoto do Lado Sombrio",
+          "pagina": 208,
+          "descricao_resumida": "Suas poderosas emoções negativas permitem que o lado sombrio flua através de você, conferindo-lhe grande poder.",
+          "aptidoes": [
+            {
+              "id": "ataque_incapacitante",
+              "nome": "Ataque Incapacitante",
+              "texto": "Toda vez que você acertar um acerto crítico, você pode gastar um Ponto de Força para também reduzir a velocidade do alvo pela metade até que ele esteja completamente curado (ou seja, tenha restaurado seus pontos de vida ao máximo).",
+              "pre_requisitos": [
+                "Canalizar Agressividade"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "abracar_o_lado_sombrio",
+              "nome": "Abraçar o Lado Sombrio",
+              "texto": "Toda vez que você usar um poder da Força com o descritor [lado sombrio], você pode re-rolar seu teste de Usar a Força, mas você deve aceitar o resultado da re-rolagem mesmo se for pior. Ao escolher esta aptidão, você não mais poderá usar poderes da Força com o descritor [lado claro].",
+              "pre_requisitos": [
+                "Canalizar Agressividade",
+                "Canalizar Ira"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "canalizar_agressividade",
+              "nome": "Canalizar Agressividade",
+              "texto": "Se você for bem sucedido em um ataque contra um oponente flanqueado ou qualquer alvo que tenha seu bônus de Destreza na Defesa de Reflexo negado, você pode gastar um Ponto de Força como uma ação livre para causar um dano adicional no alvo igual a 1d6 por nível de classe (máximo de 10d6).",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "canalizar_ira",
+              "nome": "Canalizar Ira",
+              "texto": "Você deixa que sua ira se inflame em fúria. Como uma ação rápida, você pode gastar um Ponto de Força para receber um bônus de fúria de +2 nas rolagens de ataque físico e nas rolagens de dano físico por um número de rodadas igual a 5 + seu modificador de Constituição. Ao término desta duração, você se move -1 passo ao longo do curso da condição (ver Condições, página 148). Enquanto estiver em fúria, você não pode usar perícias que requerem paciência e concentração, tais como Mecânica, Furtividade ou Usar a Força.",
+              "pre_requisitos": [
+                "Canalizar Agressividade"
+              ],
+              "pode_repetir": false
+            }
+          ]
+        },
+        {
+          "id": "adepto_da_forca",
+          "nome": "Árvore de Aptidões do Adepto da Força",
+          "pagina": 208,
+          "descricao_resumida": "Adeptos da Força usam a Força para sobreviver em mundos periféricos, e freqüentemente eles possuem poderes da Força personalizados que eles utilizam particularmente bem.",
+          "aptidoes": [
+            {
+              "id": "perito_em_poder_da_forca",
+              "nome": "Perito em Poder da Força",
+              "texto": "Você é habilidoso em usar um poder da Força em particular. Selecione um poder da Força que você conhece. Quando usar este poder da Força, você tem a opção de gastar um Ponto de Força para realizar dois testes de Usar a Força, mantendo o melhor resultado.\nEsta aptidão pode ser selecionada múltiplas vezes, seus efeitos não se acumulam. Cada vez que selecionar esta aptidão, você deve selecionar um poder da Força diferente.",
+              "pre_requisitos": [],
+              "pode_repetir": true
+            },
+            {
+              "id": "corpo_fortificado",
+              "nome": "Corpo Fortificado",
+              "texto": "A Força protege você contra enfermidades, toxinas, e envenenamento por radiação, tornando você imune a doenças, venenos e radiação.",
+              "pre_requisitos": [
+                "Equilíbrio (ver página 101)"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "tratamento_da_forca",
+              "nome": "Tratamento da Força",
+              "texto": "Você pode fazer um teste de Usar a Força no lugar de um teste de Tratar Ferimento (ver a perícia Tratar Ferimento, página 74). Você é considerado treinado na perícia Tratar Ferimento para propósitos de usar esta aptidão. Se você estiver habilitado a fazer uma re-rolagem em um teste de Tratar Ferimento, você pode, ao invés disso, fazer uma re-rolagem do seu teste de Usar a Força (sujeito as mesmas circunstâncias e limitações).\nAlém disso, você pode administrar primeiros socorros, tratar doenças, tratar envenenamento e tratar radiação sem o requisito de um kit médico ou medpac.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            }
+          ]
+        },
+        {
+          "id": "item_da_forca",
+          "nome": "Árvore de Aptidões do Item da Força",
+          "pagina": 208,
+          "descricao_resumida": "Você pode imbuir armas e objetos com o poder da Força.",
+          "aptidoes": [
+            {
+              "id": "energizar_arma",
+              "nome": "Energizar Arma",
+              "texto": "Você pode gastar um Ponto de Força para energizar uma arma de ataque físico. Energizar uma arma leva uma ação de rodada completa. Desse ponto em diante, a arma energizada causa um dado de dano adicional, mas somente quando empunhada por você (por exemplo, um sabre de luz energizado causa 3d8 pontos de dano ao invés de 2d8 pontos de dano). Outros que empunharem esta arma não ganham o dado de dano bônus.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "harmonizar_arma",
+              "nome": "Harmonizar Arma",
+              "texto": "Você pode gastar um Ponto de Força para harmonizar uma arma de ataque físico. Harmonizar a arma leva uma ação de rodada completa. Desse ponto em diante, toda vez que você empunhar a arma harmonizada, você recebe um bônus de Força de +1 nas rolagens de ataque. A arma é harmonizada somente com você; outros que empunharem a arma não recebem o bônus de Força.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "talisma_da_forca",
+              "nome": "Talismã da Força",
+              "texto": "Você pode gastar um Ponto de Força para imbuir uma arma ou algum outro objeto portátil com a Força, criando um talismã que provê proteção a você. Criar o talismã releva uma ação de rodada completa. Enquanto você usar ou carregar esse talismã com você, você recebe um bônus de Força de +1 em uma de suas defesas (Reflexo, Fortitude, ou Vontade). Você só pode ter um talismã da Força ativo por vez, e se seu talismã da Força for destruído, você não poderá criar outro talismã da Força por 24 horas.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "talisma_da_forca_maior",
+              "nome": "Talismã da Força Maior",
+              "texto": "Como Talismã da Força (acima), exceto que o bônus de Força do talismã se estende para todas as suas três defesas (Reflexos, Fortitude, e Vontade).",
+              "pre_requisitos": [
+                "Talismã da Força"
+              ],
+              "pode_repetir": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "habilidades_importantes": null,
+      "perícias_de_classe": null,
+      "pericias_treinadas_iniciais": null,
+      "id": "aprendiz_sith",
+      "nome": "Aprendiz Sith",
+      "pagina": 209,
+      "descricao_resumida": "Combina maestria em combate com o poder do lado sombrio; dedicado à conquista e ao domínio de qualquer obstáculo para a tradição dos Sith.",
+      "exemplos": "Lumiya, Darth Bandon, Darth Sion, Visas Marr, Carnor Jax, Warb Null.",
+      "pre_requisitos": [
+        "Nível Mínimo: 7º",
+        "Perícias Treinadas: Usar a Força",
+        "Talentos: Sensitividade da Força, Proficiência em Arma (sabre de luz)",
+        "Pontuação do Lado Sombrio: Sua Pontuação do Lado Sombrio (ver página 94) deve ser igual ao seu valor de Sabedoria. Se sua Pontuação do Lado Sombrio se tornar menor que seu valor de Sabedoria, você perde o acesso a todas as características de classe concedidas por esta classe (incluindo aptidões) até que sua Pontuação do Lado Sombrio iguale novamente seu valor de Sabedoria.",
+        "Especial: Deve ser um membro da tradição dos Sith (ver página 105)."
+      ],
+      "pontos_de_vida_por_nivel": {
+        "dado": "1d10",
+        "texto": "A cada nível, recebem 1d10 pontos de vida + seu modificador de Constituição."
+      },
+      "pontos_de_forca": {
+        "base": 6,
+        "mais_metade_do_nivel_de_personagem_arredondado_para_baixo": true,
+        "texto": "Recebem um número de Pontos de Força igual a 6 + metade do seu nível de personagem, arredondado para baixo, toda vez que recebem um novo nível nesta classe."
+      },
+      "bonus_de_defesa_1o_nivel": {
+        "reflexo": 2,
+        "fortitude": 2,
+        "vontade": 2
+      },
+      "tabela_de_progressao": [
+        {
+          "nivel": 1,
+          "bonus_base_ataque": "+1",
+          "caracteristicas": [
+            "Bônus de defesa",
+            "aptidão"
+          ]
+        },
+        {
+          "nivel": 2,
+          "bonus_base_ataque": "+2",
+          "caracteristicas": [
+            "Técnica da Força"
+          ]
+        },
+        {
+          "nivel": 3,
+          "bonus_base_ataque": "+3",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 4,
+          "bonus_base_ataque": "+4",
+          "caracteristicas": [
+            "Técnica da Força"
+          ]
+        },
+        {
+          "nivel": 5,
+          "bonus_base_ataque": "+5",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 6,
+          "bonus_base_ataque": "+6",
+          "caracteristicas": [
+            "Técnica da Força"
+          ]
+        },
+        {
+          "nivel": 7,
+          "bonus_base_ataque": "+7",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 8,
+          "bonus_base_ataque": "+8",
+          "caracteristicas": [
+            "Técnica da Força"
+          ]
+        },
+        {
+          "nivel": 9,
+          "bonus_base_ataque": "+9",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 10,
+          "bonus_base_ataque": "+10",
+          "caracteristicas": [
+            "Técnica da Força"
+          ]
+        }
+      ],
+      "arvores_referenciadas": [
+        "Especialista em Armadura (página 51)",
+        "Duelista (página 218; definida na classe Cavaleiro Jedi, PDF 213)",
+        "Combate com Sabre de Luz (página 41)"
+      ],
+      "caracteristicas_de_classe": [
+        {
+          "nome": "Bônus de Defesa",
+          "texto": "No 1º nível, você recebe um bônus de classe de +2 em sua Defesa de Reflexo, Defesa de Fortitude e Defesa de Vontade."
+        },
+        {
+          "nome": "Aptidões",
+          "texto": "A cada nível de número ímpar (1º, 3º, 5º, e daí por diante), você seleciona uma aptidão. A aptidão pode ser selecionada da árvore de aptidões do Especialista em Armadura (ver página 51), da árvore de aptidões do Duelista (ver página 218), da árvore de aptidões do Combate com Sabre de Luz (ver página 41), ou da árvore de aptidões do Sith (apresentada abaixo). Você deve atender aos pré-requisitos (se houver) da aptidão escolhida. Aptidões não podem ser selecionadas mais de uma vez a menos que esteja expressamente indicado."
+        },
+        {
+          "nome": "Técnica da Força",
+          "texto": "Você aprendeu técnicas aprimoradas para controlar a Força. A cada nível de número par (2º, 4º, 6º, e daí por diante), você recebe uma técnica da Força que, uma vez selecionada, não pode ser mudada (veja Técnicas da Força, página 101, para mais informações)."
+        },
+        {
+          "nome": "Jedi Caído",
+          "texto": "Um Jedi que passar para o lado sombrio e se torna um aprendiz Sith retém todas as suas características da classe de Jedi, incluindo aptidões, poderes da Força, talentos bônus, e outras habilidades. As únicas exceções são os poderes da Força com o descritor [lado claro], que o personagem não poderá mais usar."
+        }
+      ],
+      "arvores_de_aptidoes": [
+        {
+          "id": "sith",
+          "nome": "Árvore de Aptidões do Sith",
+          "pagina": 210,
+          "descricao_resumida": "A tradição dos Sith acredita na ordem imposta pela tirania. Nos dias antigos, guerreiros Sith batalharam contra Cavaleiros Jedi pela supremacia galáctica até que, finalmente, os poucos sobreviventes Sith foram obrigados a se ocultar. Desde então, os Sith tem conspirado para aniquilar os Jedi e tudo o que eles representam.",
+          "aptidoes": [
+            {
+              "id": "cura_sombria",
+              "nome": "Cura Sombria",
+              "texto": "Você pode gastar um Ponto de Força para curar ferimentos drenando a energia vital de outra criatura que esteja dentro de 6 quadrados de distância de você. Usar esta habilidade é uma ação padrão, e você deve ser bem sucedido em uma rolagem de ataque à distância. Se o ataque igualar ou exceder a Defesa de Fortitude do alvo, você causa 1d6 pontos de dano por nível de classe no alvo e cura uma quantidade igual nos seus pontos de vida. Se o ataque falhar, não surte efeito.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "flagelo_sombrio",
+              "nome": "Flagelo Sombrio",
+              "texto": "Você dedica sua vida a aniquilar os Jedi, e seu ódio por eles não conhece limites. Contra personagens Jedi você recebe um bônus do lado sombrio de +1 nas rolagens de ataque.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "adepto_do_lado_sombrio",
+              "nome": "Adepto do Lado Sombrio",
+              "texto": "Os poderes da Força que são fortemente vinculados ao lado sombrio fluem através de você mais facilmente. Você pode re-rolar qualquer teste de Usar a Força realizado para ativar poderes da Força com o descritor [lado sombrio], mas você deve manter o resultado da re-rolagem, mesmo se for pior.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "mestre_do_lado_sombrio",
+              "nome": "Mestre do Lado Sombrio",
+              "texto": "Como Adepto do Lado Sombrio (ver acima), exceto que você pode gastar um Ponto de Força para manter o melhor dos dois resultados dos testes de Usar a Força.",
+              "pre_requisitos": [
+                "Adepto do Lado Sombrio"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "enganacao_da_forca",
+              "nome": "Enganação da Força",
+              "texto": "Você pode usar seu modificador de testes de Usar a Força ao invés de seu modificador de testes de Enganar quando fizer testes de Enganar, quando você usar a Força para encobrir seus atos vis. Você é considerado treinado na perícia Enganar para propósitos de usar esta aptidão. Se você estiver habilitado a fazer uma re-rolagem em um teste de Enganar, ao invés disso você pode re-rolar seu teste de Usar a Força (sujeito as mesmas circunstâncias e limitações).",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "cura_sombria_aprimorada",
+              "nome": "Cura Sombria Aprimorada",
+              "texto": "Sua habilidade de cura sombria (ver acima) aumenta. O alcance desta habilidade aumenta para 12 quadrados e, mesmo se o ataque falhar, o alvo sofre metade do dano enquanto você recupera uma quantia igual de pontos de vida.",
+              "pre_requisitos": [
+                "Cura Sombria"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "ataque_cruel",
+              "nome": "Ataque Cruel",
+              "texto": "Quando você obtiver um acerto crítico com um sabre de luz, você pode gastar um Ponto de Força para mover o alvo -2 passos ao longo do curso da condição (ver Condições, página 148).",
+              "pre_requisitos": [
+                "O talento Foco em Arma (sabres de luz) (veja página 89)",
+                "Especialização em Arma (sabres de luz) (veja página 41)"
+              ],
+              "pode_repetir": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "habilidades_importantes": null,
+      "perícias_de_classe": null,
+      "pericias_treinadas_iniciais": null,
+      "id": "cavaleiro_jedi",
+      "nome": "Cavaleiro Jedi",
+      "pagina": 212,
+      "descricao_resumida": "Jedi da ordem que se provou capaz, sábio, autosuficiente e estável; confiado a ensinar aprendizes, executar missões com pouco auxílio e defender a justiça e a paz.",
+      "exemplos": "Anakin Skywalker (Episódio III), Barriss Offee, Bastila Shan, Kyle Katarn, Luke Skywalker (Episódio VI), Nomi Sunrider, Ulic Qel-Droma.",
+      "pre_requisitos": [
+        "Bônus Base de Ataque: +7",
+        "Perícias Treinadas: Usar a Força",
+        "Talentos: Sensitividade da Força, Proficiência em Arma (sabre de luz)",
+        "Especial: Deve ter construído seu próprio sabre de luz (veja o box Construindo um Sabre de luz, página 40).",
+        "Especial: Deve ser um membro da tradição dos Jedi (veja página 104)."
+      ],
+      "pontos_de_vida_por_nivel": {
+        "dado": "1d10",
+        "texto": "A cada nível, recebem 1d10 pontos de vida + seu modificador de Constituição."
+      },
+      "pontos_de_forca": {
+        "base": 6,
+        "mais_metade_do_nivel_de_personagem_arredondado_para_baixo": true,
+        "texto": "Recebem um número de Pontos de Força igual a 6 + metade do seu nível de personagem, arredondado para baixo, toda vez que recebem um novo nível nesta classe."
+      },
+      "bonus_de_defesa_1o_nivel": {
+        "reflexo": 2,
+        "fortitude": 2,
+        "vontade": 2
+      },
+      "tabela_de_progressao": [
+        {
+          "nivel": 1,
+          "bonus_base_ataque": "+1",
+          "caracteristicas": [
+            "Bônus de defesa",
+            "aptidão"
+          ]
+        },
+        {
+          "nivel": 2,
+          "bonus_base_ataque": "+2",
+          "caracteristicas": [
+            "Técnica da Força"
+          ]
+        },
+        {
+          "nivel": 3,
+          "bonus_base_ataque": "+3",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 4,
+          "bonus_base_ataque": "+4",
+          "caracteristicas": [
+            "Técnica da Força"
+          ]
+        },
+        {
+          "nivel": 5,
+          "bonus_base_ataque": "+5",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 6,
+          "bonus_base_ataque": "+6",
+          "caracteristicas": [
+            "Técnica da Força"
+          ]
+        },
+        {
+          "nivel": 7,
+          "bonus_base_ataque": "+7",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 8,
+          "bonus_base_ataque": "+8",
+          "caracteristicas": [
+            "Técnica da Força"
+          ]
+        },
+        {
+          "nivel": 9,
+          "bonus_base_ataque": "+9",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 10,
+          "bonus_base_ataque": "+10",
+          "caracteristicas": [
+            "Técnica da Força"
+          ]
+        }
+      ],
+      "arvores_referenciadas": [
+        "Especialista em Armadura (página 51)",
+        "Combate com Sabre de Luz (página 41)"
+      ],
+      "caracteristicas_de_classe": [
+        {
+          "nome": "Bônus de Defesa",
+          "texto": "No 1º nível, você recebe um bônus de classe de +2 em sua Defesa de Reflexo, Defesa de Fortitude, e Defesa de Vontade."
+        },
+        {
+          "nome": "Aptidões",
+          "texto": "A cada nível de número ímpar (1º, 3º, 5º, e daí por diante), você seleciona uma aptidão. A aptidão pode ser selecionada da árvore de aptidões do Especialista em Armadura (ver página 51), da árvore de aptidões do Combate com Sabre de Luz (ver página 41), da árvore de aptidões do Duelista (apresentada abaixo), ou da árvore de aptidões dos Estilos com Sabre de Luz (apresentada abaixo). Você deve atender aos pré-requisitos (se houver) da aptidão escolhida. Aptidões não podem ser selecionadas mais de uma vez a menos que esteja expressamente indicado."
+        },
+        {
+          "nome": "Técnica da Força",
+          "texto": "Você aprendeu técnicas aprimoradas para se harmonizar com a Força. A cada nível de número par (2º, 4º, 6º, e daí por diante), você recebe uma técnica da Força que, uma vez selecionada, não pode ser mudada (veja Técnicas da Força, página 101, para mais informações)."
+        }
+      ],
+      "arvores_de_aptidoes": [
+        {
+          "id": "duelista",
+          "nome": "Árvore de Aptidões do Duelista",
+          "pagina": 213,
+          "descricao_resumida": "Através de rigoroso treinamento e experiência, você se tornou um dos maiores espadachins da galáxia.",
+          "aptidoes": [
+            {
+              "id": "ataque_amputador",
+              "nome": "Ataque Amputador",
+              "texto": "Quando você causar dano com um sabre de luz que seja igual ou maior que ambos os pontos de vida atuais e o limiar de dano do alvo (ou seja, quando você causar um dano suficiente para matar seu alvo), você pode escolher usar esta aptidão. Ao invés de causar o dano total, você causa metade do dano ao seu alvo e move ele -1 passo no curso da condição (veja Condições, página 148). Além disso, você amputa um dos braços do alvo na altura do pulso ou na junta do cotovelo, ou uma das pernas dele na altura do joelho ou na junta do tornozelo (sua escolha).\nAmputar parte de um braço impede que o alvo empunhe armas ou utilize ferramentas com essa mão e impõe uma penalidade de 5 em testes de perícias e habilidades com Vigor e Destreza como habilidade chave. Amputar parte de uma perna faz com que o alvo caia, reduz a velocidade do alvo pela metade, e reduz a capacidade de carga do alvo pela metade, e impõe uma penalidade de -5 em testes de perícias e habilidade com Vigor e Destreza como habilidade chave.\nPor causa da gravidade deste tipo de ferimento, perder parte de um membro impõe uma condição persistente que só pode ser removida ao ser realizada uma cirurgia bem sucedida e você (ver a perícia Tratar Ferimento, página 74). A colocação de um membro cibernético substituto (ver página 137) nega essas reduções e penalidades.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "especializacao_em_arma_maior_sabres_de_luz",
+              "nome": "Especialização em Arma Maior (sabres de luz)",
+              "texto": "Você recebe um bônus de +2 nas rolagens de dano físico com sabres de luz. Este bônus se acumula com o bônus concedido pela aptidão Especialização em Arma (sabres de luz).",
+              "pre_requisitos": [
+                "Foco em Arma Maior (sabres de luz)",
+                "talento Foco em Arma (sabres de luz)",
+                "Especialização em Arma (sabres de luz) (ver página 53)"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "foco_em_arma_maior_sabres_de_luz",
+              "nome": "Foco em Arma Maior (sabres de luz)",
+              "texto": "Você recebe um bônus de +1 nas rolagens de ataque físico com sabres de luz. Este bônus se acumula com o bônus concedido pelo talento Foco em Arma (sabres de luz).",
+              "pre_requisitos": [
+                "Talento Foco em Arma (sabres de luz) (veja página 89)"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "fortificacao_da_forca",
+              "nome": "Fortificação da Força",
+              "texto": "Como uma reação, você pode gastar um Ponto de Força para negar um acerto crítico realizado contra você e, ao invés disso, sofrer dano normal. Você pode gastar este Ponto de Força mesmo se você já tiver gasto um ponto da Força anteriormente na rodada.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "proficiencia_em_multi_ataque_sabres_de_luz",
+              "nome": "Proficiência em Multi-ataque (sabres de luz)",
+              "texto": "Toda vez que você fizer ataques múltiplos com qualquer tipo de sabre de luz como uma ação de ataque total (ver Ataque Total, página 154), você reduz a penalidade em suas rolagens de ataque por 2. Você pode selecionar esta aptidão múltiplas vezes, cada vez que você escolher esta aptidão, você diminui a penalidade em suas rolagens de ataque em 2 pontos adicionais.",
+              "pre_requisitos": [],
+              "pode_repetir": true
+            }
+          ]
+        },
+        {
+          "id": "estilos_com_sabre_de_luz",
+          "nome": "Árvore de Aptidões dos Estilos com Sabre de Luz",
+          "pagina": 213,
+          "descricao_resumida": "Você tem um conhecimento refinado das técnicas com os sabres de luz. Sua lâmina tornou-se uma extensão de você mesmo. Qualquer um usando um sabre de luz pode usar um desses estilos, mas você tem a disciplina e paciência para se tornar um verdadeiro mestre do estilo.",
+          "aptidoes": [
+            {
+              "id": "ataru",
+              "nome": "Ataru",
+              "texto": "Você pode adicionar seu bônus de Destreza (ao invés do seu bônus de Vigor) nas rolagens de dano quando estiver brandindo um sabre de luz. Quando você empunhar um sabre de luz com as duas mãos, você pode aplicar o dobro de seu bônus de Destreza (ao invés do dobro do bônus de Vigor) ao dano.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "djen_so",
+              "nome": "Djen So",
+              "texto": "Uma vez por rodada, quando um oponente acertar você com um ataque físico, você pode gastar um Ponto de Força como uma reação para fazer um ataque imediato contra este oponente.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "jar_kai",
+              "nome": "Jar’Kai",
+              "texto": "Quando você usar a aptidão Defesa com Sabre de Luz, você recebe o dobro do bônus de deflexão normal na sua Defesa de Reflexo quando estiver empunhando dois sabres de luz.",
+              "pre_requisitos": [
+                "Defesa com Sabre de Luz (página 41)",
+                "Niman"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "juyo",
+              "nome": "Juyo",
+              "texto": "Uma vez por encontro, você pode gastar um Ponto de Força como uma ação rápida para designar um único inimigo em sua linha de visão. Pelo restante do encontro, você pode re-rolar sua primeira rolagem de ataque a cada rodada contra este oponente, mantendo o melhor resultado.",
+              "pre_requisitos": [
+                "Talento Foco em Arma (sabres de luz) (veja página 89)",
+                "Especialização em Arma (sabres de luz) (veja página 41)",
+                "bônus base de ataque +10"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "makashi",
+              "nome": "Makashi",
+              "texto": "Quando estiver empunhando um único sabre de luz com uma mão, o bônus de deflexão que você recebe pela aptidão Defesa com Sabre de Luz (ver página 41) aumenta em 2 (até um máximo de +5).",
+              "pre_requisitos": [
+                "Defesa com Sabre de Luz"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "niman",
+              "nome": "Niman",
+              "texto": "Quando estiver empunhando um sabre de luz você recebe um bônus de +1 em sua Defesa de Reflexo e Defesa de Vontade.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "shien",
+              "nome": "Shien",
+              "texto": "Sempre que você redirecionar um disparo de blaster defletido (ver a aptidão Redirecionar Disparo, página 41) você recebe um bônus de +5 em sua rolagem de ataque à distância.",
+              "pre_requisitos": [
+                "Defletir (veja página 41)",
+                "Redirecionar Disparo (ver página 41)"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "shii_cho",
+              "nome": "Shii-Cho",
+              "texto": "Quando usar as aptidões Bloquear ou Defletir, você sofre apenas uma penalidade de -2 em seu teste de Usar a Força para cada tentativa anterior de bloquear ou defletir desde seu turno último (veja página 41).",
+              "pre_requisitos": [
+                "Bloquear (ver página 41)",
+                "Defletir (ver página 41)"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "sokan",
+              "nome": "Sokan",
+              "texto": "Você pode escolher 10 em testes de Acrobacia para dar cambalhotas mesmo quando estiver distraído ou ameaçado. Além disso, cada quadrado ameaçado ou ocupado que você percorrer dando cambalhotas conta apenas como 1 quadrado de movimento.",
+              "pre_requisitos": [
+                "Recuperação Acrobática"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "soresu",
+              "nome": "Soresu",
+              "texto": "Você pode re-rolar um teste mal sucedido de Usar a Força quando usando as aptidões Bloquear ou Defletir.",
+              "pre_requisitos": [
+                "Bloquear (ver página 41)",
+                "Defletir (veja página 41)"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "trakata",
+              "nome": "Tràkata",
+              "texto": "Ao se aproveitar das características únicas de um sabre de luz, você pode pegar seu oponente com a guarda baixa ao desligar e religar a lâmina do sabre de luz rapidamente. Quando estiver empunhando um sabre de luz, você pode gastar duas ações rápidas para fazer um teste de Enganar para fintar em combate (veja página 66).",
+              "pre_requisitos": [
+                "Talento Foco em Arma (sabres de luz) (veja página 89)",
+                "Especialização em Arma (sabres de luz) (veja página 41)",
+                "bônus base de ataque +12"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "vaapad",
+              "nome": "Vaapad",
+              "texto": "Quando atacar com um sabre de luz, você obtém um acerto crítico com uma rolagem de 19 ou 20 natural. Entretanto, um 19 natural não é considerado um acerto automático; se você rolar um 19 natural e ainda assim errar o alvo, você não obtém um acerto crítico.",
+              "pre_requisitos": [
+                "Juyo",
+                "Talento Foco em Arma (sabres de luz) (ver página 89)",
+                "Especialização em Arma (sabres de luz) (ver página 41)",
+                "bônus base de ataque +12"
+              ],
+              "pode_repetir": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "habilidades_importantes": null,
+      "perícias_de_classe": null,
+      "pericias_treinadas_iniciais": null,
+      "id": "cacador_de_recompensa",
+      "nome": "Caçador de Recompensa",
+      "pagina": 210,
+      "descricao_resumida": "Lucra com a vingança de outros, rastreando fugitivos para seus inimigos, seus mestres ou simplesmente por justiça. Nem todos matam; ainda assim precisam capturar a caça para receber.",
+      "exemplos": "Aurra Sing, Boba Fett, Bossk, Dengar, 4-LOM, Greedo, IG-88, Zuckuss.",
+      "pre_requisitos": [
+        "Nível Mínimo: 7º",
+        "Perícias Treinadas: Sobrevivência",
+        "Aptidões: Ao menos dois talentos da árvore de aptidões da Consciência (veja página 49)."
+      ],
+      "pontos_de_vida_por_nivel": {
+        "dado": "1d10",
+        "texto": "A cada nível, recebem 1d10 pontos de vida + seu modificador de Constituição."
+      },
+      "pontos_de_forca": {
+        "base": 6,
+        "mais_metade_do_nivel_de_personagem_arredondado_para_baixo": true,
+        "texto": "Recebem um número de Pontos de Força igual a 6 + metade do seu nível de personagem, arredondado para baixo, toda vez que recebem um novo nível nesta classe."
+      },
+      "bonus_de_defesa_1o_nivel": {
+        "reflexo": 4,
+        "fortitude": 2,
+        "vontade": null
+      },
+      "tabela_de_progressao": [
+        {
+          "nivel": 1,
+          "bonus_base_ataque": "+1",
+          "caracteristicas": [
+            "Bônus de defesa",
+            "aptidão"
+          ]
+        },
+        {
+          "nivel": 2,
+          "bonus_base_ataque": "+2",
+          "caracteristicas": [
+            "Inimigo predileto +1"
+          ]
+        },
+        {
+          "nivel": 3,
+          "bonus_base_ataque": "+3",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 4,
+          "bonus_base_ataque": "+4",
+          "caracteristicas": [
+            "Inimigo predileto +2"
+          ]
+        },
+        {
+          "nivel": 5,
+          "bonus_base_ataque": "+5",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 6,
+          "bonus_base_ataque": "+6",
+          "caracteristicas": [
+            "Inimigo predileto +3"
+          ]
+        },
+        {
+          "nivel": 7,
+          "bonus_base_ataque": "+7",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 8,
+          "bonus_base_ataque": "+8",
+          "caracteristicas": [
+            "Inimigo predileto +4"
+          ]
+        },
+        {
+          "nivel": 9,
+          "bonus_base_ataque": "+9",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 10,
+          "bonus_base_ataque": "+10",
+          "caracteristicas": [
+            "Inimigo predileto +5"
+          ]
+        }
+      ],
+      "arvores_referenciadas": [
+        "Azar (página 46)",
+        "Consciência (página 49)"
+      ],
+      "caracteristicas_de_classe": [
+        {
+          "nome": "Bônus de Defesa",
+          "texto": "No 1º nível, você recebe um bônus de classe de +4 em sua Defesa de Reflexo e um bônus de classe de +2 em sua Defesa de Fortitude."
+        },
+        {
+          "nome": "Aptidões",
+          "texto": "A cada nível de número ímpar (1º, 3º, 5º, e daí por diante), você seleciona uma aptidão. A aptidão pode ser selecionada da árvore de aptidões do caçador de recompensa (apresentada abaixo), da árvore de aptidões do Azar (ver página 46), ou da árvore de aptidões da Consciência (ver página 49). Você deve atender aos pré-requisitos (se houver) da aptidão escolhida. Aptidões não podem ser selecionadas mais de uma vez a menos que esteja expressamente indicado."
+        },
+        {
+          "nome": "Inimigo Predileto",
+          "texto": "Ao observar seu inimigo em combate, você descobre como derrotá-lo mais facilmente. Se você gastar uma ação de rodada completa observando um oponente em combate, você recebe um bônus nas rolagens de ataques contra este oponente e um bônus em sua Defesa de Reflexo contra ataques feitos por este oponente igual à metade do seu nível de classe (arredondado para baixo). Os efeitos duram até o fim do encontro. Você só pode usar esta habilidade depois que seu oponente tiver agido durante o combate."
+        }
+      ],
+      "arvores_de_aptidoes": [
+        {
+          "id": "cacador_de_recompensa",
+          "nome": "Árvore de Aptidões do Caçador de Recompensa",
+          "pagina": 211,
+          "descricao_resumida": "A natureza do seu trabalho exige que caçadores de recompensas se associem com a escória do universo. Você está entre os melhores caçadores de recompensas da galáxia, confiando no elemento surpresa e nos seus instintos de caçador para capturar sua presa.",
+          "aptidoes": [
+            {
+              "id": "alvo_do_cacador",
+              "nome": "Alvo do Caçador",
+              "texto": "Uma vez por encontro, como uma ação livre, você pode designar um oponente. Pelo resto do encontro, quando você for bem sucedido em um ataque físico ou à distância contra este oponente, você recebe um bônus na rolagem de dano igual ao seu nível de classe.",
+              "pre_requisitos": [
+                "Marca do Caçador"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "implacavel",
+              "nome": "Implacável",
+              "texto": "Esta aptidão se aplica somente a um oponente que você tenha designado como seu alvo de caçador (veja Alvo do Caçador acima). Qualquer ataque ou efeito originário do alvo que normalmente faria você se mover ao longo do curso da condição (ver página 149) não consegue, de fato, te mover ao longo do curso da condição.",
+              "pre_requisitos": [
+                "Marca do Caçador",
+                "Alvo do Caçador"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "marca_do_cacador",
+              "nome": "Marca do Caçador",
+              "texto": "Se você mirar antes de fazer um ataque à distância (veja Mirar, página 154), você move o alvo -1 passo ao longo do curso da condição se o ataque for bem sucedido (ver Condições, página 148).",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "negociador_impiedoso",
+              "nome": "Negociador Impiedoso",
+              "texto": "Quando você pechinchar quanto ao preço de uma recompensa (veja a perícia Persuasão, página 71), você pode re-rolar seu teste de Persuasão e manter o melhor resultado.",
+              "pre_requisitos": [
+                "Notório"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "notorio",
+              "nome": "Notório",
+              "texto": "Sua habilidade como caçador de recompensa é conhecida através da galáxia, mesmo em mundos periféricos. Quando você não estiver disfarçado, você pode re-rolar qualquer teste de Persuasão feito para intimidar os outros, mantendo o melhor resultado (veja a perícia Persuasão, página 71).",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "sem_lugar_pra_se_esconder",
+              "nome": "Sem Lugar pra se Esconder",
+              "texto": "Você pode escolher re-rolar qualquer teste de Obter Informação feito para localizar um indivíduo específico (veja a perícia Obter Informação, página 67), mas você deve manter o resultado da re-rolagem mesmo se ele for pior.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "habilidades_importantes": null,
+      "perícias_de_classe": null,
+      "pericias_treinadas_iniciais": null,
+      "id": "discipulo_da_forca",
+      "nome": "Discípulo da Força",
+      "pagina": 214,
+      "descricao_resumida": "Transcende o dogma da sua tradição pela meditação sobre os mais profundos mistérios da Força; existe em todas as tradições da Força.",
+      "exemplos": "Kadann, Lorde Cronal (“Buraco Negro”), Rokur Gepta, o Saarai-kaar, Wialu.",
+      "pre_requisitos": [
+        "Nível Mínimo: 12º",
+        "Perícias Treinadas: Usar a Força",
+        "Talentos: Sensitividade da Força",
+        "Aptidões: Quaisquer duas aptidões das árvores de aptidões do Devoto do Lado Sombrio, do Adepto da Força, ou do Item da Força (ver página 214).",
+        "Poderes da Força: Ver à Distância",
+        "Técnicas da Força: Qualquer uma (ver Técnicas da Força, página 101)."
+      ],
+      "pontos_de_vida_por_nivel": {
+        "dado": "1d8",
+        "texto": "A cada nível, recebem 1d8 pontos de vida + seu modificador de Constituição."
+      },
+      "pontos_de_forca": {
+        "base": 7,
+        "mais_metade_do_nivel_de_personagem_arredondado_para_baixo": true,
+        "texto": "Recebem um número de Pontos de Força igual a 7 + metade do seu nível de personagem, arredondado para baixo, toda vez que recebem um novo nível nesta classe. (Devido a sua poderosa conexão com a Força, os discípulos da Força recebem mais Pontos de Força que muitas outras classes de prestígio.)"
+      },
+      "bonus_de_defesa_1o_nivel": {
+        "reflexo": 3,
+        "fortitude": 3,
+        "vontade": 6
+      },
+      "tabela_de_progressao": [
+        {
+          "nivel": 1,
+          "bonus_base_ataque": "+0",
+          "caracteristicas": [
+            "Bônus de defesa",
+            "indomável",
+            "profeta",
+            "aptidão"
+          ]
+        },
+        {
+          "nivel": 2,
+          "bonus_base_ataque": "+1",
+          "caracteristicas": [
+            "Segredo da Força"
+          ]
+        },
+        {
+          "nivel": 3,
+          "bonus_base_ataque": "+2",
+          "caracteristicas": [
+            "Segredo da Força",
+            "aptidão"
+          ]
+        },
+        {
+          "nivel": 4,
+          "bonus_base_ataque": "+3",
+          "caracteristicas": [
+            "Segredo da Força"
+          ]
+        },
+        {
+          "nivel": 5,
+          "bonus_base_ataque": "+3",
+          "caracteristicas": [
+            "Segredo da Força",
+            "aptidão"
+          ]
+        }
+      ],
+      "arvores_referenciadas": [
+        "Adepto da Força (página 214; definida na classe Adepto da Força, PDF 208)",
+        "Qualquer árvore de aptidões da Força no Capítulo 6: A Força"
+      ],
+      "caracteristicas_de_classe": [
+        {
+          "nome": "Bônus de Defesa",
+          "texto": "No 1º nível, você recebe um bônus de classe de +6 em sua Defesa de Vontade e um bônus de classe de +3 na sua Defesa de Reflexo, e Defesa de Fortitude."
+        },
+        {
+          "nome": "Indomável",
+          "texto": "Você é imune a efeitos de ação mental."
+        },
+        {
+          "nome": "Profeta",
+          "texto": "Toda vez que você adquirir um nível nesta classe, você recebe dois Pontos de Destino ao invés do único ponto que ganharia normalmente. Além disso, você pode sacrificar este Ponto de Destino extra imediatamente após ter adquirido o nível na classe. Se escolher fazer isso, você recebe uma visão profética da Força; o conteúdo desta visão é determinado pelo GM. A visão é instantânea, então não é necessário tempo para executar esta opção. Por ver a visão, você tem a opção de escolher um novo destino (ver página 112) contanto que o novo destino esteja relacionado de alguma forma com a visão. O GM tem a decisão final de qual novo destino (ou destinos) é apropriado."
+        },
+        {
+          "nome": "Aptidões",
+          "texto": "A cada nível de número ímpar (1º, 3º, 5º, e daí por diante), você seleciona uma aptidão. A aptidão pode ser selecionada da árvore de aptidões do Adepto da Força (ver página 214), ou de qualquer árvore de aptidões da Força no Capítulo 6: A Força. Você deve atender aos pré-requisitos (se houver) da aptidão escolhida. Aptidões não podem ser selecionadas mais de uma vez a menos que esteja expressamente indicado."
+        },
+        {
+          "nome": "Segredo da Força",
+          "texto": "Você vislumbrou uma verdade eterna através da sua contemplação da Força. No 2º nível e a cada nível subseqüente, você recebe um segredo da Força que, uma vez selecionado, não pode ser trocado (veja Segredos da Força, página 103, para mais informações)."
+        }
+      ],
+      "arvores_de_aptidoes": []
+    },
+    {
+      "habilidades_importantes": null,
+      "perícias_de_classe": null,
+      "pericias_treinadas_iniciais": null,
+      "id": "lorde_sith",
+      "nome": "Lorde Sith",
+      "pagina": 215,
+      "descricao_resumida": "O pináculo da tradição Sith; preserva as tradições e a glória dos Sith e planeja sua ascensão como dominadores da galáxia, cultivando aprendizes com potencial para grande poder e grande mal.",
+      "exemplos": "Darth Bane, Darth Sidious, Darth Maul, Darth Tyranus, Darth Vader, Darth Malak, Darth Nihilus, Darth Krayt, Exar Kun.",
+      "pre_requisitos": [
+        "Nível Mínimo: 12º",
+        "Perícias Treinadas: Usar a Força",
+        "Talentos: Sensitividade da Força, Proficiência em Arma (sabre de luz)",
+        "Técnicas da Força: Qualquer uma (ver Técnicas da Força, página 101).",
+        "Pontuação do Lado Sombrio: Sua Pontuação do Lado Sombrio (ver página 94) deve ser igual ao seu valor de Sabedoria. Se sua Pontuação do Lado Sombrio se tornar menor que seu valor de Sabedoria, você perde o acesso a todas as características de classe concedidas por esta classe (incluindo aptidões) até que sua Pontuação do Lado Sombrio iguale novamente seu valor de Sabedoria.",
+        "Especial: Deve ser um membro da tradição dos Sith (ver página 105)."
+      ],
+      "pontos_de_vida_por_nivel": {
+        "dado": "1d10",
+        "texto": "A cada nível, recebem 1d10 pontos de vida + seu modificador de Constituição."
+      },
+      "pontos_de_forca": {
+        "base": 7,
+        "mais_metade_do_nivel_de_personagem_arredondado_para_baixo": true,
+        "texto": "Recebem um número de Pontos de Força igual a 7 + metade do seu nível de personagem, arredondado para baixo, toda vez que recebem um novo nível nesta classe. (Devido a sua poderosa conexão com a Força, os Lordes Sith recebem mais Pontos de Força que muitas outras classes de prestígio.)"
+      },
+      "bonus_de_defesa_1o_nivel": {
+        "reflexo": 3,
+        "fortitude": 3,
+        "vontade": 3
+      },
+      "tabela_de_progressao": [
+        {
+          "nivel": 1,
+          "bonus_base_ataque": "+1",
+          "caracteristicas": [
+            "Bônus de defesa",
+            "destemido",
+            "aptidão",
+            "tentação"
+          ]
+        },
+        {
+          "nivel": 2,
+          "bonus_base_ataque": "+2",
+          "caracteristicas": [
+            "Segredo da Força"
+          ]
+        },
+        {
+          "nivel": 3,
+          "bonus_base_ataque": "+3",
+          "caracteristicas": [
+            "Segredo da Força",
+            "aptidão"
+          ]
+        },
+        {
+          "nivel": 4,
+          "bonus_base_ataque": "+4",
+          "caracteristicas": [
+            "Segredo da Força"
+          ]
+        },
+        {
+          "nivel": 5,
+          "bonus_base_ataque": "+5",
+          "caracteristicas": [
+            "Segredo da Força",
+            "aptidão"
+          ]
+        }
+      ],
+      "arvores_referenciadas": [
+        "Sith (o livro diz página 223; a árvore do Sith está definida na classe Aprendiz Sith, PDF 210)",
+        "Qualquer árvore de aptidões da Força no Capítulo 6: A Força"
+      ],
+      "caracteristicas_de_classe": [
+        {
+          "nome": "Bônus de Defesa",
+          "texto": "No 1º nível, você recebe um bônus de classe de +3 em sua Defesa de Reflexo, Defesa de Fortitude, e Defesa de Vontade."
+        },
+        {
+          "nome": "Destemido",
+          "texto": "Você é imune a efeitos de medo."
+        },
+        {
+          "nome": "Aptidões",
+          "texto": "A cada nível de número ímpar (1º, 3º, 5º, e daí por diante), você seleciona uma aptidão. A aptidão pode ser selecionada da árvore de aptidões do Sith (ver página 223), ou de qualquer árvore de aptidões da Força no Capítulo 6: A Força. Você deve atender aos pré-requisitos (se houver) da aptidão escolhida. Aptidões não podem ser selecionadas mais de uma vez a menos que esteja expressamente indicado."
+        },
+        {
+          "nome": "Tentação",
+          "texto": "Você é capaz de usar Dun Möch, uma técnica antiga e maligna para instigar os outros a se virarem para o lado sombrio da Força. Como uma ação padrão, faça um teste de Persuasão e compare com a Defesa de Vontade de um único oponente que esteja na sua linha de visão. Se o teste for bem sucedido, o alvo é preenchido com medo ou ira, se entregando brevemente ao lado sombrio. Se o alvo gastar um Ponto de Força antes do seu próximo turno, ele pode ou adicionar 1 ponto a Pontuação do Lado Sombrio dele ou se mover -1 passo no curso da condição dele (veja Condições, página 148) conforme ele é consumido por dúvidas e remorso. Se o alvo gastar um Ponto de Destino antes do seu próximo turno, ele, ao invés do descrito acima, deve adicionar 2 pontos a Pontuação do Lado Sombrio dele ou se mover -2 passos no curso da condição."
+        },
+        {
+          "nome": "Segredo da Força",
+          "texto": "Você aprendeu segredos proibidos ao explorar o lado sombrio da Força. No 2º nível e a cada nível subseqüente, você recebe um segredo da Força que, uma vez selecionado, não pode ser trocado (veja Segredos da Força, página 103, para maiores informações)."
+        }
+      ],
+      "arvores_de_aptidoes": []
+    },
+    {
+      "habilidades_importantes": null,
+      "perícias_de_classe": null,
+      "pericias_treinadas_iniciais": null,
+      "id": "mestre_jedi",
+      "nome": "Mestre Jedi",
+      "pagina": 216,
+      "descricao_resumida": "O pináculo da ordem dos Jedi; poderoso na Força e paciente o bastante para ensinar novas gerações Jedi. Os mais respeitados são convidados para o Conselho Jedi.",
+      "exemplos": "Adi Gallia, Eeth Koth, Luke Skywalker (era da Nova Ordem dos Jedi), Kit Fisto, Luminara Unduli, Mace Windu, Obi-Wan Kenobi (Episódio III), Plo Koon, Shaak Ti, Yoda.",
+      "pre_requisitos": [
+        "Nível Mínimo: 12º",
+        "Perícias Treinadas: Usar a Força",
+        "Talentos: Sensitividade da Força, Proficiência em Arma (sabre de luz)",
+        "Técnicas da Força: Qualquer uma (ver Técnicas da Força, página 101).",
+        "Especial: Deve ser um membro da tradição dos Jedi (veja página 104)."
+      ],
+      "pontos_de_vida_por_nivel": {
+        "dado": "1d10",
+        "texto": "A cada nível, recebem 1d10 pontos de vida + seu modificador de Constituição."
+      },
+      "pontos_de_forca": {
+        "base": 7,
+        "mais_metade_do_nivel_de_personagem_arredondado_para_baixo": true,
+        "texto": "Recebem um número de Pontos de Força igual a 7 + metade do seu nível de personagem, arredondado para baixo, toda vez que recebem um novo nível nesta classe. (Devido a sua poderosa conexão com a Força, os Mestres Jedi recebem mais Pontos de Força que muitas outras classes de prestígio.)"
+      },
+      "bonus_de_defesa_1o_nivel": {
+        "reflexo": 3,
+        "fortitude": 3,
+        "vontade": 3
+      },
+      "tabela_de_progressao": [
+        {
+          "nivel": 1,
+          "bonus_base_ataque": "+1",
+          "caracteristicas": [
+            "Bônus de defesa",
+            "destemido",
+            "serenidade",
+            "aptidão"
+          ]
+        },
+        {
+          "nivel": 2,
+          "bonus_base_ataque": "+2",
+          "caracteristicas": [
+            "Segredo da Força"
+          ]
+        },
+        {
+          "nivel": 3,
+          "bonus_base_ataque": "+3",
+          "caracteristicas": [
+            "Segredo da Força",
+            "aptidão"
+          ]
+        },
+        {
+          "nivel": 4,
+          "bonus_base_ataque": "+4",
+          "caracteristicas": [
+            "Segredo da Força"
+          ]
+        },
+        {
+          "nivel": 5,
+          "bonus_base_ataque": "+5",
+          "caracteristicas": [
+            "Segredo da Força",
+            "aptidão"
+          ]
+        }
+      ],
+      "arvores_referenciadas": [
+        "Duelista (página 218; definida na classe Cavaleiro Jedi, PDF 213)",
+        "Qualquer árvore de aptidões da Força no Capítulo 6: A Força"
+      ],
+      "caracteristicas_de_classe": [
+        {
+          "nome": "Bônus de Defesa",
+          "texto": "No 1º nível, você recebe um bônus de classe de +3 em sua Defesa de Reflexo, Defesa de Fortitude, e Defesa de Vontade."
+        },
+        {
+          "nome": "Destemido",
+          "texto": "Você é imune a efeitos de medo."
+        },
+        {
+          "nome": "Serenidade",
+          "texto": "Você pode entrar em um breve estado meditativo como uma ação de rodada completa. Pode-se permanecer neste transe o tempo que desejar, e você permanece consciente das coisas à sua volta; entretanto, você é considerado indefeso. Ao emergir deste transe (uma ação rápida), sua primeira rolagem de ataque ou teste da perícia Usar a Força feito na rodada seguinte é considerado como um 20 natural."
+        },
+        {
+          "nome": "Aptidões",
+          "texto": "A cada nível de número ímpar (1º, 3º, 5º, e daí por diante), você seleciona uma aptidão. A aptidão pode ser selecionada da árvore de aptidões do Duelista (ver página 218), ou de qualquer árvore de aptidões da Força no Capítulo 6: A Força. Você deve atender aos pré-requisitos (se houver) da aptidão escolhida. Aptidões não podem ser selecionadas mais de uma vez a menos que esteja expressamente indicado."
+        },
+        {
+          "nome": "Segredo da Força",
+          "texto": "Você meditou pelos mistérios mais profundos do lado claro da Força. No 2º nível e a cada nível subseqüente, você recebe um segredo da Força que, uma vez selecionado, não pode ser trocado (veja Segredos da Força, página 103, para maiores informações)."
+        }
+      ],
+      "arvores_de_aptidoes": []
+    },
+    {
+      "habilidades_importantes": null,
+      "perícias_de_classe": null,
+      "pericias_treinadas_iniciais": null,
+      "id": "oficial",
+      "nome": "Oficial",
+      "pagina": 218,
+      "descricao_resumida": "Líder de uma força-tarefa ou grupo militar; toma decisões duras, dá direções às tropas e assume a responsabilidade quando elas falham.",
+      "exemplos": "Almirante Ackbar, Capitão Needa, General Dodonna, General Grievous, General Rieekan, General Veers.",
+      "pre_requisitos": [
+        "Nível Mínimo: 7º",
+        "Perícias Treinadas: Conhecimento (táticas)",
+        "Aptidões: Pelo menos uma aptidão da árvore de aptidões da Liderança (ver página 44), árvore de aptidões do Comando (ver página 52).",
+        "Especial: Deve pertencer a uma organização com uma divisão militar ou paramilitar. Exemplos incluem a Federação do Comércio, O Império Galáctico, a Aliança Rebelde, e a Nova República."
+      ],
+      "pontos_de_vida_por_nivel": {
+        "dado": "1d8",
+        "texto": "A cada nível, recebem 1d8 pontos de vida + seu modificador de Constituição."
+      },
+      "pontos_de_forca": {
+        "base": 6,
+        "mais_metade_do_nivel_de_personagem_arredondado_para_baixo": true,
+        "texto": "Recebem um número de Pontos de Força igual a 6 + metade do seu nível de personagem, arredondado para baixo, toda vez que recebem um novo nível nesta classe."
+      },
+      "bonus_de_defesa_1o_nivel": {
+        "reflexo": 2,
+        "fortitude": null,
+        "vontade": 4
+      },
+      "tabela_de_progressao": [
+        {
+          "nivel": 1,
+          "bonus_base_ataque": "+1",
+          "caracteristicas": [
+            "Bônus de defesa",
+            "aptidão"
+          ]
+        },
+        {
+          "nivel": 2,
+          "bonus_base_ataque": "+2",
+          "caracteristicas": [
+            "Ordenar cobertura",
+            "dividir aptidão"
+          ]
+        },
+        {
+          "nivel": 3,
+          "bonus_base_ataque": "+3",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 4,
+          "bonus_base_ataque": "+4",
+          "caracteristicas": [
+            "Dividir aptidão"
+          ]
+        },
+        {
+          "nivel": 5,
+          "bonus_base_ataque": "+5",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 6,
+          "bonus_base_ataque": "+6",
+          "caracteristicas": [
+            "Dividir aptidão"
+          ]
+        },
+        {
+          "nivel": 7,
+          "bonus_base_ataque": "+7",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 8,
+          "bonus_base_ataque": "+8",
+          "caracteristicas": [
+            "Dividir aptidão"
+          ]
+        },
+        {
+          "nivel": 9,
+          "bonus_base_ataque": "+9",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 10,
+          "bonus_base_ataque": "+10",
+          "caracteristicas": [
+            "Dividir aptidão"
+          ]
+        }
+      ],
+      "arvores_referenciadas": [
+        "Liderança (página 44)",
+        "Comando (página 52)",
+        "Influência (página 43)",
+        "Inspiração (página 43)"
+      ],
+      "caracteristicas_de_classe": [
+        {
+          "nome": "Bônus de Defesa",
+          "texto": "No 1º nível, você recebe um bônus de classe de +2 em sua Defesa de Reflexo, e um bônus de classe de +4 em sua Defesa de Vontade."
+        },
+        {
+          "nome": "Aptidões",
+          "texto": "A cada nível de número ímpar (1º, 3º, 5º, e daí por diante), você seleciona uma aptidão. A aptidão pode ser selecionada da árvore de aptidões das Táticas Militares (ver abaixo), a árvore de aptidões da Liderança (ver página 44), ou da arvore de aptidões do Comando (ver página 52). Você deve atender aos pré-requisitos (se houver) da aptidão escolhida. Aptidões não podem ser selecionadas mais de uma vez a menos que esteja expressamente indicado."
+        },
+        {
+          "nome": "Ordenar Cobertura",
+          "texto": "A partir do 2º nível, você pode usar seus aliados para te proteger de perigos. Você recebe um bônus de cobertura de +1 na sua Defesa de Reflexo para cada aliado que esteja adjacente a você, até um bônus máximo igual à metade do seu nível de classe (máximo de +5 no 10º nível)."
+        },
+        {
+          "nome": "Dividir Aptidão",
+          "texto": "A cada nível de número par, escolha uma aptidão que você já possua. A aptidão que você selecionar deve fazer parte da árvore de aptidões da Influência (página 43), da árvore de aptidões da Inspiração (página 43), da árvore de aptidões do Comando (página 52) ou da árvore de aptidões das Táticas Militares (veja acima). Uma vez por dia como uma ação padrão, você pode conceder os benefícios da aptidão selecionada para um ou mais aliados, efetivamente garantindo a eles a aptidão (mesmo se eles não preencherem os pré-requisitos). Um aliado precisa estar a até 10 quadrados de distância de você e ser capaz de ver e ouvir você para receber a aptidão; uma vez recebida, seus benefícios duram até o final do encontro.\nVocê pode compartilhar a aptidão com um número de aliados igual à metade do seu nível da classe de prestígio oficial (arredondado para baixo).\nA cada vez que você receber esta habilidade, ela se aplica a uma aptidão diferente. No 10º nível, um oficial tem cinco aptidões diferentes que ele pode dividir com até cinco aliados por vez.\nUma vez escolhido a aptidão a se dividir, ela não poderá ser trocada."
+        }
+      ],
+      "arvores_de_aptidoes": [
+        {
+          "id": "taticas_militares",
+          "nome": "Árvore de Aptidões das Táticas Militares",
+          "pagina": 218,
+          "descricao_resumida": "Os oficias estudam antigas batalhas, procurando exemplos de boas táticas militares. Você é um perito em liderar tropas em batalha e utilizar o campo de batalha em sua vantagem.",
+          "aptidoes": [
+            {
+              "id": "taticas_de_assalto",
+              "nome": "Táticas de Assalto",
+              "texto": "Como uma ação de movimento, você pode designar uma única criatura ou objeto como o alvo de um assalto. Se você for bem sucedido em um teste de Conhecimentos (táticas) CD 15, você e todos seus aliados capazes de ouvir e compreender você causam +1d6 pontos de dano ao alvo em cada ataque físico ou à distância bem sucedido, até o começo do seu próximo turno. Este é um efeito de ação mental.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "taticas_de_posicionamento",
+              "nome": "Táticas de Posicionamento",
+              "texto": "Você pode usar seu conhecimento tático para direcionar aliados em batalha. Como uma ação de movimento, você pode fazer um teste de Conhecimentos (táticas) CD 15. Se o teste for bem sucedido, você e quaisquer aliados que possam ver, ouvir e compreender você recebem um bônus de competência de +1 em rolagens de ataque feitas contra oponentes flanqueados ou um bônus de esquiva de +1 na Defesa de Reflexo contra ataques de oportunidade (sua escolha). O bônus dura até o início de seu próximo turno. Este é um efeito de ação mental. Se você tiver a aptidão Líder Nato (página 44) ou a aptidão Análise da Batalha (página 52), o bônus concedido por esta aptidão aumenta para +2.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "taticas_de_campo",
+              "nome": "Táticas de Campo",
+              "texto": "Você sabe como tirar a melhor vantagem possível do terreno. Usando uma ação de movimento você pode fazer um teste de Conhecimentos (táticas) CD 15. Se o teste for bem sucedido, você e todos os seus aliados a até 10 quadrados de distância de você podem usar qualquer cobertura que esteja disponível para receber um bônus de cobertura de +10 na Defesa de Reflexo (ao invés do bônus de cobertura normal de +5). Os aliados devem ser capazes de ouvir e compreender você para receberem este benefício, e o bônus dura até o início do seu próximo turno. Esta aptidão não concede benefícios para quem não tiver cobertura. Este é um efeito de ação mental.",
+              "pre_requisitos": [
+                "Táticas de Posicionamento"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "uma_pelo_time",
+              "nome": "Uma pelo Time",
+              "texto": "Como uma reação, você pode escolher sofrer metade ou todo o dano causado a um aliado adjacente por um único ataque. Similarmente, como uma reação, um aliado adjacente pode escolher sofrer metade ou todo o dano causado a você por um único ataque (mesmo que ele não possua esta aptidão).",
+              "pre_requisitos": [
+                "Táticas de Posicionamento"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "contra_manobrar",
+              "nome": "Contra-Manobrar",
+              "texto": "Um oficial aprende a rebater as táticas de seus inimigos. Como uma ação padrão, você pode fazer um teste de Conhecimento (táticas) CD 15. Se o teste for bem sucedido, os inimigos em sua linha de visão perdem todos os bônus de competência, intuição e moral nas rolagens de ataque, assim como qualquer bônus de esquiva na Defesa de Reflexo até o inicio de seu próximo turno. Se um ou mais oficiais inimigos estiverem dentro da sua linha de visão, o oficial de maior nível entre eles pode tentar um teste resistido de Conhecimentos (táticas) como uma reação. Se o resultado do teste de perícia dele for maior que o seu, sua tentativa de contra-manobrar seus inimigos falha.",
+              "pre_requisitos": [
+                "Táticas de Posicionamento",
+                "Táticas de Campo"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "trocar_defesa_i",
+              "nome": "Trocar Defesa I",
+              "texto": "Como uma ação rápida, você pode escolher sofrer uma penalidade de -2 em uma defesa (Reflexo, Fortitude ou Vontade) para receber um bônus de competência de +1 em outra defesa até o começo de seu próximo turno.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "trocar_defesa_ii",
+              "nome": "Trocar Defesa II",
+              "texto": "Como uma ação rápida, você pode escolher sofrer uma penalidade de -5 em uma defesa (Reflexo, Fortitude ou Vontade) para receber um bônus de competência de +2 em outra defesa até o começo de seu próximo turno.",
+              "pre_requisitos": [
+                "Trocar Defesa I"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "trocar_defesa_iii",
+              "nome": "Trocar Defesa III",
+              "texto": "Como uma ação rápida, você pode escolher receber um bônus de competência de +5 para uma de suas defesas (Reflexo, Fortitude ou Vontade) sofrendo uma penalidade de -5 nas suas outras duas defesas.",
+              "pre_requisitos": [
+                "Trocar Defesa I",
+                "Trocar Defesa II"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "vantagem_tatica",
+              "nome": "Vantagem Tática",
+              "texto": "Você pode usar as aptidões Táticas de Assalto, Táticas de Posicionamento ou Táticas de Campo como uma ação rápida ao invés de uma ação de movimento, desde que você possua a aptidão em questão.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "habilidades_importantes": null,
+      "perícias_de_classe": null,
+      "pericias_treinadas_iniciais": null,
+      "id": "piloto_as",
+      "nome": "Piloto Ás",
+      "pagina": 218,
+      "descricao_resumida": "Está para o combate entre veículos como o soldado de elite está para o combate armado pessoal; veterano de incontáveis embates, só se sente vivo no cockpit.",
+      "exemplos": "Han Solo, Wedge Antilles, Sebulba, Wes Jansen, Tycho Celchu, Barão Fel, Corran Horn.",
+      "pre_requisitos": [
+        "Nível Mínimo: 7º",
+        "Perícias Treinadas: Pilotar",
+        "Talentos: Combate Veicular"
+      ],
+      "pontos_de_vida_por_nivel": {
+        "dado": "1d8",
+        "texto": "A cada nível, recebem 1d8 pontos de vida + seu modificador de Constituição."
+      },
+      "pontos_de_forca": {
+        "base": 6,
+        "mais_metade_do_nivel_de_personagem_arredondado_para_baixo": true,
+        "texto": "Recebem um número de Pontos de Força igual a 6 + metade do seu nível de personagem, arredondado para baixo, toda vez que recebem um novo nível nesta classe."
+      },
+      "bonus_de_defesa_1o_nivel": {
+        "reflexo": 4,
+        "fortitude": 2,
+        "vontade": null
+      },
+      "tabela_de_progressao": [
+        {
+          "nivel": 1,
+          "bonus_base_ataque": "+0",
+          "caracteristicas": [
+            "Bônus de defesa",
+            "aptidão"
+          ]
+        },
+        {
+          "nivel": 2,
+          "bonus_base_ataque": "+1",
+          "caracteristicas": [
+            "Esquiva de veículo +1"
+          ]
+        },
+        {
+          "nivel": 3,
+          "bonus_base_ataque": "+2",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 4,
+          "bonus_base_ataque": "+3",
+          "caracteristicas": [
+            "Esquiva de veículo +2"
+          ]
+        },
+        {
+          "nivel": 5,
+          "bonus_base_ataque": "+3",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 6,
+          "bonus_base_ataque": "+4",
+          "caracteristicas": [
+            "Esquiva de veículo +3"
+          ]
+        },
+        {
+          "nivel": 7,
+          "bonus_base_ataque": "+5",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 8,
+          "bonus_base_ataque": "+6",
+          "caracteristicas": [
+            "Esquiva de veículo +4"
+          ]
+        },
+        {
+          "nivel": 9,
+          "bonus_base_ataque": "+6",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 10,
+          "bonus_base_ataque": "+7",
+          "caracteristicas": [
+            "Esquiva de veículo +5"
+          ]
+        }
+      ],
+      "arvores_referenciadas": [
+        "Viajante Espacial (página 47)"
+      ],
+      "caracteristicas_de_classe": [
+        {
+          "nome": "Bônus de Defesa",
+          "texto": "No 1º nível, pilotos ases recebem um bônus de classe de +4 em sua Defesa de Reflexo, e um bônus de classe de +2 em sua Defesa de Fortitude."
+        },
+        {
+          "nome": "Aptidões",
+          "texto": "A cada nível de número ímpar (1º, 3º, 5º, e daí por diante), os pilotos ases selecionam uma aptidão. Esta aptidão pode ser selecionada da árvore de aptidões do Piloto Especialista ou do Artilheiro (ver abaixo), ou da árvore de aptidões do Viajante Espacial (ver página 47). O piloto ás deve atender aos pré-requisitos (se houver) da aptidão escolhida. Aptidões não podem ser selecionadas mais de uma vez a menos que esteja expressamente indicado."
+        },
+        {
+          "nome": "Esquiva Veicular",
+          "texto": "Começando no 2º nível, você aplica um bônus de esquiva na Defesa de Reflexo de qualquer veículo que você pilote. O bônus de esquiva é igual a metade do seu nível de classe, arredondado para baixo. Qualquer condição que faça você perder seu bônus de Destreza na Defesa de Reflexo também faz você perder seus bônus de esquiva. Além disso, bônus de esquiva se acumulam entre si, diferentemente da maioria dos outros tipos de bônus."
+        }
+      ],
+      "arvores_de_aptidoes": [
+        {
+          "id": "piloto_especialista",
+          "nome": "Árvore de Aptidões do Piloto Especialista",
+          "pagina": 220,
+          "descricao_resumida": "O piloto ás confia em seus instintos apurados e anos de treinamento em pilotagem para contra-manobrar e destruir naves interestelares inimigas.",
+          "aptidoes": [
+            {
+              "id": "aceleracao_total",
+              "nome": "Aceleração Total",
+              "texto": "Você pode escolher 10 em teste de Pilotar feitos para aumentar a velocidade do seu veículo (veja a descrição da perícia Pilotar, página 71). Além disto, quando você usar uma ação de movimento total enquanto pilota um veículo, seu veículo se move até cinco vezes sua velocidade normal (ao invés do x4 normal).",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "perseguidor_elusivo",
+              "nome": "Perseguidor Elusivo",
+              "texto": "Quando estiver engajado em uma perseguição, qualquer piloto inimigo próximo que esteja engajado na mesma perseguição sofre uma penalidade de -10 nas rolagens de ataque quando você for bem sucedido no teste de Pilotar resistido (veja Atacando em uma perseguição, página 171).",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "evasao_veicular",
+              "nome": "Evasão Veicular",
+              "texto": "Se o veículo que você está pilotando for acertado por um ataque de área (ver Ataques de Área, página 155), ele sofrerá metade do dano se o ataque acertar. Se o ataque de área errar seu veículo, ele não sofrerá dano. Você não pode usar esta aptidão quando seu veículo estiver estacionário ou desativado.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "evasivo",
+              "nome": "Evasivo",
+              "texto": "Quando você lutar defensivamente como piloto de um veículo (ver página 171), o bônus de esquiva na Defesa de Reflexo do seu veículo aumenta para +5 mesmo se você fizer um ataque.",
+              "pre_requisitos": [
+                "Evasão Veicular"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "manter_inteiro",
+              "nome": "Manter Inteiro",
+              "texto": "Uma vez por encontro, quando um veículo que esteja pilotando sofrer um dano que iguale ou exceda o limiar de dano dele, seu veículo consegue evitar descer no curso da condição (veja Condições, página 148).",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "perseguicao_implacavel",
+              "nome": "Perseguição Implacável",
+              "texto": "Você pode rolar duas vezes para qualquer teste de Pilotar resistido feito para iniciar uma perseguição, mantendo o melhor resultado (veja Perseguição, página 171).",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            }
+          ]
+        },
+        {
+          "id": "artilheiro",
+          "nome": "Árvore de Aptidões do Artilheiro",
+          "pagina": 220,
+          "descricao_resumida": "Muitos artilheiros de naves interestelares são habilidosos dentro e fora do cockpit e são mortais com armas de ataque à distância de qualquer tipo.",
+          "aptidoes": [
+            {
+              "id": "artilheiro_de_perseguicao",
+              "nome": "Artilheiro de Perseguição",
+              "texto": "Quando seu veículo estiver engajado em uma perseguição, você não sofre penalidade em suas rolagens de ataque com armas de veículo mesmo se você não for o piloto.",
+              "pre_requisitos": [
+                "Artilheiro Especialista"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "artilheiro_especialista",
+              "nome": "Artilheiro Especialista",
+              "texto": "Você recebe um bônus de +1 nas rolagens de ataque feitas usando armas de veículo.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "gatilho_rapido",
+              "nome": "Gatilho Rápido",
+              "texto": "Toda vez que um veículo inimigo se mover para fora do seu quadrado ou um quadrado adjacente, você pode realizar um único ataque contra este veículo como um ataque de oportunidade.",
+              "pre_requisitos": [
+                "Artilheiro Especialista"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "acertar_sistemas",
+              "nome": "Acertar Sistemas",
+              "texto": "Toda vez que você causar um dano a um veículo que iguale ou exceda o limiar de dano dele, você move esse veículo -1 passo em seu curso de condição (ver Condições, página 148).",
+              "pre_requisitos": [
+                "Artilheiro Especialista"
+              ],
+              "pode_repetir": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "habilidades_importantes": null,
+      "perícias_de_classe": null,
+      "pericias_treinadas_iniciais": null,
+      "id": "pistoleiro",
+      "nome": "Pistoleiro",
+      "pagina": 221,
+      "descricao_resumida": "Mercenário, guarda-costas, duelista ou assassino especializado em pistolas, que saca mais rápido, atira mais rápido e mira com mais precisão que qualquer outro guerreiro. O livro registra: as aptidões a seguir podem ser usadas apenas com pistolas e rifles.",
+      "exemplos": "Jango Fett, Han Solo, Gallandro, Dash Rendar.",
+      "pre_requisitos": [
+        "Nível Mínimo: 7º",
+        "Talentos: Tiro à Queima Roupa, Tiro Preciso, Saque Rápido, Proficiência em Arma (pistolas)."
+      ],
+      "pontos_de_vida_por_nivel": {
+        "dado": "1d8",
+        "texto": "A cada nível, recebem 1d8 pontos de vida + seu modificador de Constituição."
+      },
+      "pontos_de_forca": {
+        "base": 6,
+        "mais_metade_do_nivel_de_personagem_arredondado_para_baixo": true,
+        "texto": "Recebem um número de Pontos de Força igual a 6 + metade do seu nível de personagem, arredondado para baixo, toda vez que recebem um novo nível nesta classe."
+      },
+      "bonus_de_defesa_1o_nivel": {
+        "reflexo": 4,
+        "fortitude": null,
+        "vontade": 2
+      },
+      "tabela_de_progressao": [
+        {
+          "nivel": 1,
+          "bonus_base_ataque": "+1",
+          "caracteristicas": [
+            "Bônus de defesa",
+            "aptidão"
+          ]
+        },
+        {
+          "nivel": 2,
+          "bonus_base_ataque": "+2",
+          "caracteristicas": [
+            "Pistola confiável +1"
+          ]
+        },
+        {
+          "nivel": 3,
+          "bonus_base_ataque": "+3",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 4,
+          "bonus_base_ataque": "+4",
+          "caracteristicas": [
+            "Pistola confiável +2"
+          ]
+        },
+        {
+          "nivel": 5,
+          "bonus_base_ataque": "+5",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 6,
+          "bonus_base_ataque": "+6",
+          "caracteristicas": [
+            "Pistola confiável +3"
+          ]
+        },
+        {
+          "nivel": 7,
+          "bonus_base_ataque": "+7",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 8,
+          "bonus_base_ataque": "+8",
+          "caracteristicas": [
+            "Pistola confiável +4"
+          ]
+        },
+        {
+          "nivel": 9,
+          "bonus_base_ataque": "+9",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 10,
+          "bonus_base_ataque": "+10",
+          "caracteristicas": [
+            "Pistola confiável +5"
+          ]
+        }
+      ],
+      "arvores_referenciadas": [
+        "Fortuna (página 46)"
+      ],
+      "caracteristicas_de_classe": [
+        {
+          "nome": "Bônus de Defesa",
+          "texto": "No 1º nível, você recebe um bônus de classe de +4 em sua Defesa de Reflexo, e um bônus de classe de +2 em sua Defesa de Vontade."
+        },
+        {
+          "nome": "Aptidões",
+          "texto": "A cada nível de número ímpar (1º, 3º, 5º, e daí por diante), você seleciona uma aptidão. A aptidão pode ser selecionada da árvore de aptidões do Pistoleiro (apresentada abaixo), ou da árvore de aptidões da Fortuna (ver página 46). Você deve atender aos pré-requisitos (se houver) da aptidão escolhida. Aptidões não podem ser selecionadas mais de uma vez a menos que esteja expressamente indicado."
+        },
+        {
+          "nome": "Pistola Confiável",
+          "texto": "A partir do 2º nível, você recebe um bônus nas rolagens de dano igual a metade do seu nível de classe (arredondado para baixo) quando estiver empunhando uma pistola. Este dano é somado ao bônus de dano por nível de personagem normal. Esse dano é dobrado em caso de um acerto crítico bem sucedido, como normalmente."
+        }
+      ],
+      "arvores_de_aptidoes": [
+        {
+          "id": "pistoleiro",
+          "nome": "Árvore de Aptidões do Pistoleiro",
+          "pagina": 222,
+          "descricao_resumida": "Você nunca viaja para lugar nenhum sem uma blaster (ou duas), e você sabe como se portar em um tiroteio.",
+          "aptidoes": [
+            {
+              "id": "tiro_debilitante",
+              "nome": "Tiro Debilitante",
+              "texto": "Se você mirar antes de fazer um ataque à distância (veja Mirar, página 154) e o ataque acertar, você move o alvo -1 passo ao longo do curso da condição (ver Condições, página 148) além de causar dano.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "tiro_enganador",
+              "nome": "Tiro Enganador",
+              "texto": "Escolha um alvo em sua linha de visão a até 6 quadrados de distância. Você pode gastar duas ações rápidas no mesmo turno para fazer um teste de Enganar; se o resultado do teste igualar ou exceder a Defesa de Vontade do alvo, este alvo tem seu bônus de Destreza na Defesa de Reflexo negado contra seus ataques até o começo do seu próximo turno.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "saque_rapido_aprimorado",
+              "nome": "Saque Rápido Aprimorado",
+              "texto": "Se você estiver carregando uma pistola (seja na sua mão ou num coldre), você pode sacar a pistola e fazer um único ataque durante a rodada surpresa mesmo se você estiver surpreso. Se você não estiver surpreso, você pode fazer qualquer ação única da sua escolha, como normalmente.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "tiro_de_derrubada",
+              "nome": "Tiro de Derrubada",
+              "texto": "Se você mirar antes de fazer um ataque à distância (ver Mirar, página 154) e o ataque acertar, você deixa o alvo deitado além do dano causado. Você não pode usar esta perícia para derrubar alvos de duas ou mais categorias de tamanho maior que você.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "proficiencia_em_multi_ataque_pistolas",
+              "nome": "Proficiência em Multi-ataque (pistolas)",
+              "texto": "Toda vez que você fizer múltiplos ataques com qualquer tipo de pistola como uma ação de ataque total (ver Ataque Total, página 154), você reduz a penalidade em suas rolagens de ataque em 2. Você pode selecionar esta aptidão várias vezes, cada vez que você escolher esta aptidão, você reduz a penalidade em suas rolagens de ataque em 2 adicional.",
+              "pre_requisitos": [],
+              "pode_repetir": true
+            },
+            {
+              "id": "desarmar_a_distancia",
+              "nome": "Desarmar à Distância",
+              "texto": "Você pode desarmar um oponente usando um ataque à distância. Se seu ataque de desarmar à distância falhar, seu oponente não recebe a chance de fazer um ataque livre contra você (ver Desarme, página 152).",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "eficaz_no_gatilho",
+              "nome": "Eficaz no Gatilho",
+              "texto": "Você não sofre penalidade em sua rolagem de ataque quando estiver usando o talento Tiro Rápido.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "habilidades_importantes": null,
+      "perícias_de_classe": null,
+      "pericias_treinadas_iniciais": null,
+      "id": "senhor_do_crime",
+      "nome": "Senhor do Crime",
+      "pagina": 223,
+      "descricao_resumida": "Líder de uma organização criminosa que ascendeu ao topo do submundo por visão, organização ou pura intimidação, e luta diariamente para se manter no topo e vivo.",
+      "exemplos": "Jabba, o Hutt, Príncipe Xizor, Talon Karrde, Ploovo Dois-por-Um, Davik Kang, G0-T0.",
+      "pre_requisitos": [
+        "Nível Mínimo: 7º",
+        "Perícias Treinadas: Enganar, Persuasão",
+        "Aptidões: Pelo menos uma aptidão da árvore de aptidões da Fortuna, Linhagem ou Azar (ver páginas 44, e 46)."
+      ],
+      "pontos_de_vida_por_nivel": {
+        "dado": "1d8",
+        "texto": "A cada nível, recebem 1d8 pontos de vida + seu modificador de Constituição."
+      },
+      "pontos_de_forca": {
+        "base": 6,
+        "mais_metade_do_nivel_de_personagem_arredondado_para_baixo": true,
+        "texto": "Recebem um número de Pontos de Força igual a 6 + metade do seu nível de personagem, arredondado para baixo, toda vez que recebem um novo nível nesta classe."
+      },
+      "bonus_de_defesa_1o_nivel": {
+        "reflexo": 2,
+        "fortitude": null,
+        "vontade": 4
+      },
+      "tabela_de_progressao": [
+        {
+          "nivel": 1,
+          "bonus_base_ataque": "+0",
+          "caracteristicas": [
+            "Bônus de defesa",
+            "aptidão"
+          ]
+        },
+        {
+          "nivel": 2,
+          "bonus_base_ataque": "+1",
+          "caracteristicas": [
+            "Ordenar cobertura",
+            "aptidão"
+          ]
+        },
+        {
+          "nivel": 3,
+          "bonus_base_ataque": "+2",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 4,
+          "bonus_base_ataque": "+3",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 5,
+          "bonus_base_ataque": "+3",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 6,
+          "bonus_base_ataque": "+4",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 7,
+          "bonus_base_ataque": "+5",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 8,
+          "bonus_base_ataque": "+6",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 9,
+          "bonus_base_ataque": "+6",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 10,
+          "bonus_base_ataque": "+7",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        }
+      ],
+      "arvores_referenciadas": [
+        "Influência (página 43)"
+      ],
+      "caracteristicas_de_classe": [
+        {
+          "nome": "Bônus de Defesa",
+          "texto": "No 1º nível, você recebe um bônus de classe de +2 em sua Defesa de Reflexo, e um bônus de classe de +4 em sua Defesa de Vontade."
+        },
+        {
+          "nome": "Aptidões",
+          "texto": "A cada nível de número ímpar (1º, 3º, 5º, e daí por diante), você seleciona uma aptidão. A aptidão pode ser selecionada da árvore de aptidões da Infâmia ou do Chefão (apresentadas abaixo), ou da árvore de aptidões da Influência (ver página 43). Você deve atender aos pré-requisitos (se houver) da aptidão escolhida. Aptidões não podem ser selecionadas mais de uma vez a menos que esteja expressamente indicado."
+        },
+        {
+          "nome": "Ordenar Cobertura",
+          "texto": "A partir do 2º nível, você pode usar seus aliados para te proteger de perigos. Você recebe um bônus de cobertura de +1 na sua Defesa de Reflexo para cada aliado que esteja adjacente a você, até um bônus máximo igual à metade do seu nível de classe (máximo de +5 no 10º nível)."
+        }
+      ],
+      "arvores_de_aptidoes": [
+        {
+          "id": "infamia",
+          "nome": "Árvore de Aptidões da Infâmia",
+          "pagina": 224,
+          "descricao_resumida": "Você é procurado em muitos sistemas por atos criminosos, e sua maneira de fazer negócios acabou lhe rendendo uma reputação indesejável no submundo do crime.",
+          "aptidoes": [
+            {
+              "id": "inspirar_medo_i",
+              "nome": "Inspirar Medo I",
+              "texto": "Sua infâmia e reputação são tais que qualquer oponente cujo nível seja igual ou menor que seu nível de personagem sofre uma penalidade de -1 em rolagens de ataque e testes de perícia resistidos feitos contra você, inclusive testes de Usar a Força feitos para ativar poderes da Força que tenha você como alvo. Este é um efeito de ação mental de medo.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "inspirar_medo_ii",
+              "nome": "Inspirar Medo II",
+              "texto": "Como Inspirar Medo I (ver acima), exceto que a penalidade aumenta para -2.",
+              "pre_requisitos": [
+                "Inspirar Medo I"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "inspirar_medo_iii",
+              "nome": "Inspirar Medo III",
+              "texto": "Como Inspirar Medo I (ver acima), exceto que a penalidade aumenta para -5.",
+              "pre_requisitos": [
+                "Inspirar Medo I",
+                "Inspirar Medo II"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "notorio",
+              "nome": "Notório",
+              "texto": "Sua reputação como um senhor do crime é conhecida através da galáxia, mesmo em mundos periféricos. Quando você não estiver disfarçado, você pode re-rolar qualquer teste de Persuasão feito para intimidar os outros, mantendo o melhor resultado (veja a perícia Persuasão, página 71).",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "notoriedade_compartilhada",
+              "nome": "Notoriedade Compartilhada",
+              "texto": "Quando seus seguidores invocam seu nome, os outros prestam atenção. Se você possuir seguidores (ver a aptidão Atrair Seguidor, abaixo), eles podem re-rolar quaisquer testes de Persuasão feitos para intimidar outros (veja a perícia Persuasão, página 71), mas o resultado da re-rolagem deve ser aceito mesmo se for pior.",
+              "pre_requisitos": [
+                "Notório"
+              ],
+              "pode_repetir": false
+            }
+          ]
+        },
+        {
+          "id": "chefao",
+          "nome": "Árvore de Aptidões do Chefão",
+          "pagina": 224,
+          "descricao_resumida": "Você possui a habilidade para atrair seguidores leais e é habilidoso em redirecionar aliados no campo de batalha.",
+          "aptidoes": [
+            {
+              "id": "atrair_seguidor",
+              "nome": "Atrair Seguidor",
+              "texto": "Você atrai um seguidor leal. O seguidor é um personagem não heróico (veja página 277) com um nível de classe igual a três quartos do seu nível de personagem, arredondado pra baixo.\nVocê pode selecionar esta aptidão múltiplas vezes, a cada vez que selecionar esta aptidão, você recebe outro seguidor. Normalmente, você pode ter somente um seguidor com você por vez. Quaisquer outros seguidores que você tiver, assume-se que estejam cuidando dos seus vários outros interesses. Se você perder um seguidor, você pode mandar vir outro seguidor se você tiver um (embora o tempo normal da viagem ainda seja aplicado).\nCada seguidor que acompanhe você em uma aventura tem direito a compartilhar uma parte igual do total de pontos de experiência recebidos pela aventura. Por exemplo, um seguidor que acompanhar um grupo de cinco heróis em uma aventura receberá um sexto do XP que o grupo receber.",
+              "pre_requisitos": [],
+              "pode_repetir": true
+            },
+            {
+              "id": "impelir_aliado_i",
+              "nome": "Impelir Aliado I",
+              "texto": "Você pode gastar uma ação rápida para conceder a um aliado a habilidade de se mover na velocidade normal dele. O aliado deve se mover imediatamente no seu turno, antes que você faça qualquer outra coisa, ou então a oportunidade é perdida. Você pode usar esta aptidão até três vezes no seu turno (gastando uma ação rápida a cada vez).",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "impelir_aliado_ii",
+              "nome": "Impelir Aliado II",
+              "texto": "Você pode gastar duas ações rápidas para conceder a um aliado a habilidade de realizar uma ação padrão ou ação de movimento. O aliado deve agir imediatamente no seu turno, antes que você faça qualquer outra coisa, ou então a oportunidade é perdida.",
+              "pre_requisitos": [
+                "Impelir Aliado I"
+              ],
+              "pode_repetir": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "habilidades_importantes": null,
+      "perícias_de_classe": null,
+      "pericias_treinadas_iniciais": null,
+      "id": "soldado_de_elite",
+      "nome": "Soldado de Elite",
+      "pagina": 223,
+      "descricao_resumida": "Indivíduo com treinamento de combate avançado, versátil e capaz de operar com ou sem armadura; confia em habilidade e criatividade mais que em força bruta.",
+      "exemplos": "General Madine, Major Derlin, Kyle Katarn, Tenente Page, Kell Tainer, Soldado CRA Alpha-02.",
+      "pre_requisitos": [
+        "Bônus Base de Ataque: +7",
+        "Talentos: Proficiência em Armadura (leve), Proficiência em Armadura (média), Artes Marciais I, Tiro à Queima Roupa.",
+        "Aptidões: Pelo menos uma aptidão da árvore de aptidões do Especialista em Armadura, Comando, ou Especialista em Arma (ver páginas 51-53)."
+      ],
+      "pontos_de_vida_por_nivel": {
+        "dado": "1d12",
+        "texto": "A cada nível, recebem 1d12 pontos de vida + seu modificador de Constituição."
+      },
+      "pontos_de_forca": {
+        "base": 6,
+        "mais_metade_do_nivel_de_personagem_arredondado_para_baixo": true,
+        "texto": "Recebem um número de Pontos de Força igual a 6 + metade do seu nível de personagem, arredondado para baixo, toda vez que recebem um novo nível nesta classe."
+      },
+      "bonus_de_defesa_1o_nivel": {
+        "reflexo": 2,
+        "fortitude": 4,
+        "vontade": null
+      },
+      "tabela_de_progressao": [
+        {
+          "nivel": 1,
+          "bonus_base_ataque": "+1",
+          "caracteristicas": [
+            "Bônus de defesa",
+            "adiar dano",
+            "aptidão"
+          ]
+        },
+        {
+          "nivel": 2,
+          "bonus_base_ataque": "+2",
+          "caracteristicas": [
+            "Redução de dano 1"
+          ]
+        },
+        {
+          "nivel": 3,
+          "bonus_base_ataque": "+3",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 4,
+          "bonus_base_ataque": "+4",
+          "caracteristicas": [
+            "Redução de dano 2"
+          ]
+        },
+        {
+          "nivel": 5,
+          "bonus_base_ataque": "+5",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 6,
+          "bonus_base_ataque": "+6",
+          "caracteristicas": [
+            "Redução de dano 3"
+          ]
+        },
+        {
+          "nivel": 7,
+          "bonus_base_ataque": "+7",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 8,
+          "bonus_base_ataque": "+8",
+          "caracteristicas": [
+            "Redução de dano 4"
+          ]
+        },
+        {
+          "nivel": 9,
+          "bonus_base_ataque": "+9",
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 10,
+          "bonus_base_ataque": "+10",
+          "caracteristicas": [
+            "Redução de dano 5"
+          ]
+        }
+      ],
+      "arvores_referenciadas": [
+        "Comando (página 52)",
+        "Camuflagem (página 49)"
+      ],
+      "caracteristicas_de_classe": [
+        {
+          "nome": "Bônus de Defesa",
+          "texto": "No 1º nível, você recebe um bônus de classe de +2 em sua Defesa de Reflexo, e um bônus de classe de +4 em sua Defesa de Fortitude."
+        },
+        {
+          "nome": "Adiar Dano",
+          "texto": "Os soldados de elite estão entre os indivíduos mais resistentes da galáxia. Após terem sido expostos a numerosas ameaças, adversários e situações de combate, você desenvolveu a habilidade de adiar os efeitos que poderiam derrubar criaturas mais frágeis. Uma vez por encontro como uma reação, você pode escolher adiar o efeito de um único ataque, habilidade ou efeito usado contra você. O dano ou efeito não se realiza até o final do seu próximo turno."
+        },
+        {
+          "nome": "Aptidões",
+          "texto": "A cada nível de número ímpar (1º, 3º, 5º, e daí por diante), você seleciona uma aptidão. A aptidão pode ser selecionada da árvore de aptidões do Mestre das Armas (apresentadas abaixo), ou da árvore de aptidões do Comando (página 52), ou da árvore de aptidões da Camuflagem (página 49). Você deve atender aos pré-requisitos (se houver) da aptidão escolhida. Aptidões não podem ser selecionadas mais de uma vez a menos que esteja expressamente indicado."
+        },
+        {
+          "nome": "Redução de Dano",
+          "texto": "No 2º nível, você recebe redução de dano 1 (RD 1), que significa que você reduz o dano sofrido de qualquer ataque em 1 (ver Redução de Dano, página 158).\nA cada nível de número par após o 2º, sua redução de dano aumenta em 1 (RD 2 no 4º nível, RD 3 no 6º nível, e assim por diante)."
+        }
+      ],
+      "arvores_de_aptidoes": [
+        {
+          "id": "mestre_das_armas",
+          "nome": "Árvore de Aptidões do Mestre das Armas",
+          "pagina": 225,
+          "descricao_resumida": "Você é habilidoso em empunhar uma variedade de armas e pode brandir armas específicas com poder e precisão mortais.",
+          "aptidoes": [
+            {
+              "id": "ataque_devastador_maior",
+              "nome": "Ataque Devastador Maior",
+              "texto": "Escolha uma única arma exótica ou um grupo de armas com o qual você seja proficiente. Toda vez que você fizer um ataque bem sucedido contra um alvo usando a arma exótica escolhida ou uma arma do grupo de armas escolhido, você trata o limiar de dano de seu alvo como se fosse 10 pontos menor quando determinar o resultado do seu ataque. Isto substitui os efeitos da aptidão Ataque Devastador (ver página 53).",
+              "pre_requisitos": [
+                "Foco em Arma Maior",
+                "Ataque Devastador (veja página 53)",
+                "a aptidão Foco em Arma (veja página 89) com a arma exótica ou grupo de armas escolhido"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "ataque_penetrante_maior",
+              "nome": "Ataque Penetrante Maior",
+              "texto": "Escolha uma única arma exótica ou um grupo de armas com o qual você seja proficiente. Toda vez que você fizer um ataque bem sucedido contra um alvo usando a arma exótica escolhida ou uma arma do grupo de armas escolhido, você trata a redução de dano de seu alvo como se fosse 10 pontos menor quando determinar o resultado do seu ataque. Isto substitui os efeitos da aptidão Ataque Penetrante (ver página 53).",
+              "pre_requisitos": [
+                "Foco em Arma Maior",
+                "Ataque Penetrante (veja página 53)",
+                "o talento Foco em Arma (ver página 89) com a arma exótica ou grupo de armas escolhido"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "especializacao_em_arma_maior",
+              "nome": "Especialização em Arma Maior",
+              "texto": "Escolha uma arma exótica ou um dos seguintes grupos de armas: armas de ataque físico avançadas, armas pesadas, armas simples, pistolas, rifles. Você recebe +2 de bônus nas rolagens de dano com a arma exótica escolhida ou uma arma do grupo de armas escolhido. Este bônus se acumula com o bônus recebido pela aptidão Especialização em Arma (página 53). Você deve ser proficiente com a arma para ganhar este benefício.\nVocê pode selecionar esta aptidão múltiplas vezes, cada vez que você selecionar esta aptidão, ela se aplicará a um grupo de armas diferente.",
+              "pre_requisitos": [
+                "Foco em Arma Maior",
+                "talento Foco em Arma (ver página 89)",
+                "Especialização em Arma (ver página 53) com a arma exótica ou grupo de armas escolhido"
+              ],
+              "pode_repetir": true
+            },
+            {
+              "id": "foco_em_arma_maior",
+              "nome": "Foco em Arma Maior",
+              "texto": "Escolha uma arma exótica ou um grupo de armas com o qual você seja proficiente. Você recebe um bônus de +1 em rolagens de ataque com a arma exótica escolhida ou uma arma do grupo de armas escolhido. Este bônus se acumula com o bônus recebido pelo talento Foco em Arma (ver página 89). Você deve ser proficiente com a arma para ganhar este benefício.\nVocê pode selecionar esta aptidão múltiplas vezes. Cada vez que você selecionar esta aptidão, ela se aplicará a um grupo de armas diferente.",
+              "pre_requisitos": [
+                "Talento Foco em Arma (ver página 89) com a arma exótica ou grupo de armas escolhido"
+              ],
+              "pode_repetir": true
+            },
+            {
+              "id": "dominio_de_arma_exotica",
+              "nome": "Domínio de Arma Exótica",
+              "texto": "Você é considerado proficiente em qualquer arma exótica, mesmo se você não possuir o talento Proficiência em Arma Exótica apropriado.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "proficiencia_em_multi_ataque_armas_pesadas",
+              "nome": "Proficiência em Multi-ataque (armas pesadas)",
+              "texto": "Toda vez que você fizer múltiplos ataques com qualquer tipo de arma pesada como uma ação de ataque total (ver Ataque Total, página 154), você reduz a penalidade nas suas rolagens de ataque em 2.\nVocê pode selecionar esta aptidão múltiplas vezes, cada vez que você selecionar esta aptidão, você reduz a penalidade em suas rolagens de ataque em 2 adicional.",
+              "pre_requisitos": [],
+              "pode_repetir": true
+            },
+            {
+              "id": "proficiencia_em_multi_ataque_rifles",
+              "nome": "Proficiência em Multi-ataque (rifles)",
+              "texto": "Toda vez que você fizer múltiplos ataques com qualquer tipo de rifle como uma ação de ataque total (ver Ataque Total, página 154), você reduz a penalidade nas suas rolagens de ataque em 2.\nVocê pode selecionar esta aptidão múltiplas vezes, cada vez que você selecionar esta aptidão, você reduz a penalidade em suas rolagens de ataque em 2 adicional.",
+              "pre_requisitos": [],
+              "pode_repetir": true
+            },
+            {
+              "id": "rajada_controlada",
+              "nome": "Rajada Controlada",
+              "texto": "Sua penalidade quando fizer um ataque no modo automático ou usando o talento Rajada de Tiros é reduzida em -2. Além disso, se você estiver usando uma arma que só funcione em modo automático, você não sofre penalidade na sua rolagem de ataque.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

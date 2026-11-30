@@ -1,0 +1,2761 @@
+{
+  "fonte": "Star Wars Edição Saga, Capítulo 11 (Dróides), páginas 186 a 204 do PDF (a página 185 do PDF é só a abertura ilustrada do capítulo, sem texto extraído)",
+  "duvidas": [
+    "A página 185 do PDF não tem texto extraído (abertura do capítulo). O capítulo continua até a página 204 do PDF (onde está o Dróide Operário ASP), uma a mais que o intervalo pedido (184 a 203); o capítulo 12 começa na 206.",
+    "Tabela 11-2: os valores de Diminuto (Defesa de Reflexo +5, Furtividade +10) parecem fora da progressão das demais linhas (Miúdo +2/+10, Minúsculo +10/+20); copiado como impresso, ambos os extratos coincidem.",
+    "Tabela 11-5 (acessórios): as colunas Peso e Disponibilidade saíram da extração desalinhadas dos nomes e foram associadas pela ordem das linhas; a ordem das linhas de Apêndice (Garra 5×, Mão 5×, Instrumento 1×, Sonda 0.5×, Ferramenta 2×) é a mais provável mas não pode ser confirmada visualmente. Comlink interno custo 250 / vocabulador 50 / pacote de diagnósticos 250 / chama dróide 10 também por ordem.",
+    "A tabela das armaduras de dróide está impressa como 'Tabela 11-5: Armaduras de Dróides', mas o texto a chama de Tabela 11-6; registrada como 11-6.",
+    "Garras de escalada e servos de salto: a Tabela 11-5 dá custo 'custo do apêndice × 2' mas o texto diz que dobram o custo do sistema de locomoção andarilho; os dois registrados.",
+    "A introdução da 5ª categoria de exemplos diz 'Dróides de quarta categoria são tipicamente dróides utilitários' (provável erro de tradução; deveria ser quinta).",
+    "O Receptor Remoto tem custo -500 (redução de custo) como impresso.",
+    "Remissões de página no texto ('página 190', 'página 187') usam a numeração impressa do livro (PDF menos 1)."
+  ],
+  "regras_gerais": {
+    "introducao": [
+      "Um dróide é um tipo de robô inteligente, um autômato mecânico eletronicamente programado para agir, pensar, e se comportar de determinada maneira.",
+      "Os dróides facilitam várias tarefas que seres orgânicos acham tediosas, difíceis, ou perigosas. Eles são tipicamente moldados de acordo com as preferências dos seus criadores ou com um design utilitário que facilita suas funções. Sua utilidade faz deles uma visão comum em quase todos os mundos habitados na galáxia. Eles providenciam assistência, aconselhamento, e algumas vezes até amizade a trilhões de seres inteligentes diariamente."
+    ],
+    "a_vida_de_um_droide": [
+      "Os dróides normalmente são propriedade de alguém, comprados e vendidos como qualquer outra peça de equipamento. Embora alguns proprietários de dróides venham a pensar nos seus dróides como amigos, o fato é que os dróides são programados para servir a quem quer que seja designado como seu mestre. Para a vasta maioria dos dróides, o conceito da independência dróide é impensável. Sem alguém para comandá-los, o que eles fariam?",
+      "Mesmo assim, a posse e o controle são duas coisas muito diferentes. Os dróides devem fazer o que eles foram ordenados a fazer com o melhor de suas habilidades, mas sua programação dita como eles cumprem suas ordens. Ordenado a encontrar uma parte de substituição para um X-wing, um dróide pode começar uma procura sistemática na baia de reparos, então nas instalações das docas, então na vizinhança, então no interior, e daí por diante – todo o tempo suas ações são perfeitamente lógicas. Dróides muitas vezes precisam de instruções muito especificas para fazer o que os seus mestres ordenam, de maneira a realizar as expectativas do seus mestres.",
+      "Ocasionalmente, os eventos conspiram para levar um dróide a independência. Estes dróides chamados de “donos de si mesmos” são poucos, mas não tão raros quanto muitos acreditam. Alguém poderia ouvir histórias de dróides que escapam dos seus mestres após anos de abuso, ou de uma linha inteira de dróides que manifestam personalidades violentas como resultado de uma falha na programação. entretanto, dróides independentes raramente são assassinos transtornados e com distúrbios violentos. Dróides independentes freqüentemente entram em parceria com seres orgânicos, particularmente em mundos onde um dróide solitário sem um mestre chama muita atenção indesejada. Dróides independentes algumas vezes até mesmo procuram uns aos outros, esperando encontrar força e segurança em grandes números. Alguns dróides independentes são mergulhados no improvável papel de herói, ajudando a defender a galáxia das depredações do mal como personificado por tipos como o Império e os Yuuzhan Vong."
+    ],
+    "criando_um_heroi_droide": {
+      "texto": [
+        "Se você quiser jogar com um dróide como um herói, você pode ou jogar ou como um herói existente neste capítulo ou criar seu próprio herói dróide único. Assume-se que heróis dróides ou são “donos de si mesmo” ou propriedade de outro personagem jogador (com a aprovação do mestre e do jogador em questão). Mesmo se for propriedade de outro membro do grupo, o Gamemaster deveria assegurar que o proprietário não abuse de sua autoridade dando ordens irracionais ou indesejadas ao personagem dróide do outro jogador. Um personagem de jogador dróide deveria ser tratado da mesma maneira que qualquer outro personagem jogador, e em muitos casos é melhor dar sugestões ou conselhos ao invés de ordens reais. (De fato, muitos heróis dróides possuem um processador heurístico para que eles possam interpretar ordens criativamente e então justificá-las agindo conforme eles quiserem.)",
+        "Quando você decidir interpretar um herói dróide, você vai precisar reconhecer alguns detalhes sobre que tipo de dróide seu personagem será. Isto é equivalente a escolher uma espécie para um personagem não dróide."
+      ],
+      "opcao_1_interpretando_um_droide_customizado": {
+        "texto": "Você pode interpretar um dróide do seu próprio design. As únicas escolhas que você tem que fazer é escolher sua categoria, tamanho, e acessórios, e assinalando seus valores de habilidade. Uma vez que você tiver tomado nota destes detalhes na sua ficha de personagem, continue com a geração do personagem normalmente.",
+        "valores_de_habilidade": {
+          "texto": [
+            "Personagens dróide determinam seus valores de habilidade da mesma maneira que os personagens não dróides fazem (ver Capítulo 1: Habilidades). Entretanto, dróides não possuem valor de Constituição por que eles não são seres vivos verdadeiros; eles somente precisam dos valores para suas cinco habilidades restantes. Você pode determinar seus valores de habilidade em uma de três maneiras:"
+          ],
+          "metodos": [
+            {
+              "nome": "Rolando",
+              "texto": "Role 4d6 cinco vezes, descartando o dado mais baixo a cada rolagem. Adicione os três dados restantes e assinale o resultado a qualquer uma das suas cinco habilidades."
+            },
+            {
+              "nome": "Geração Planejada",
+              "texto": "Todos os seus valores de habilidade começam em 8. Você tem 21 pontos para gastar e aumentá-los (ver Geração Planejada, página 18)"
+            },
+            {
+              "nome": "Pacote de Valores Padrão",
+              "texto": "O pacote de valores padrão para heróis dróides 15, 14, 13, 12, e 10. Assinale estes cinco valores às suas cinco habilidades conforme você achar melhor."
+            }
+          ]
+        },
+        "categoria": {
+          "texto": [
+            "Dróides são classificados por categoria, refletindo os tipos de tarefas que eles tipicamente realizam. Geralmente, os dróides de 1ª categoria são dróides médicos e analistas, dróides de 2ª categoria são dróides mecânicos e técnicos, dróides de 3ª categoria são dróides de protocolo e domésticos, dróides de 4ª categoria são dróides de segurança e de batalha, e dróides de 5ª categoria são dróides operários e utilitários.",
+            "A função de um dróide não tem que bater com sua categoria, mas isso é incomum.",
+            "Escolha uma categoria (1ª, 2ª, 3ª, 4ª, ou 5ª) para o seu dróide. Isto determina seus modificadores de valores de habilidade, como mostrado na Tabela 11-1: Categorias de Dróides. Por exemplo, um dróide de protocolo de 3ª categoria aumenta seus valores de Sabedoria e Carisma por 2 e reduz seu valor de Vigor por 2."
+          ],
+          "tabela": "ver tabelas.tabela_11_1_categorias_de_droide"
+        },
+        "tamanho": {
+          "texto": "Você pode escolher interpretar um dróide Médio ou Pequeno. Dróides de outros tamanhos existem, mas eles são controlados pelo GM. O tamanho de um dróide determina seus modificadores de habilidade, seu bônus de tamanho na Defesa de Reflexo, seu bônus de tamanho em testes de Furtividade, ajustes nos pontos de vida e no limiar de dano, sua capacidade de carga (ver Carga, página 140), e seu fator de custo (ver abaixo), como mostrado na Tabela 11-2: Tamanho dos Dróides.",
+          "medio": "Dróides personagens jogadores de tamanho Médio não possuem modificadores especiais devido ao seu tamanho. Eles possuem um sistema de locomoção andarilho (ver página 188) e uma velocidade de 6 quadrados.",
+          "pequeno": "Dróides personagens jogadores de tamanho Pequeno aplicam os seguintes modificadores de habilidade: +2 de Destreza, -2 de Vigor. Eles possuem um sistema de locomoção por esteiras (ver página 188) e uma velocidade de 4 quadrados. Dróides Pequenos recebem um bônus de tamanho de +1 em sua Defesa de Reflexo e um bônus de tamanho de +5 em testes de Furtividade. Entretanto, seus limites de erguer e carregar são de três quartos daqueles dos personagens Médios.",
+          "tabela": "ver tabelas.tabela_11_2_tamanhos_de_droides"
+        },
+        "fator_de_custo": "O fator de custo de um dróide é usado para calcular o custo do dróide e alguns sistemas de dróide. Dróides particularmente grandes podem ser muito caros, mas dróides particularmente pequenos não são mais baratos devido aos gastos associados com a miniaturização. Os dróides que são de tamanho Pequeno ou menores tratam seu fator de custo como sendo igual à 2/seu fator de custo para os propósitos de determinar o peso dos acessórios.",
+        "classe_e_nivel": "Você é do 1º nível em uma classe heróica (nobre, vigarista, batedor, ou soldado) de sua escolha. Você não pode escolher a classe Jedi.",
+        "sistemas_e_acessorios": "Você tem um processador heurístico (ver página 190) e dois apêndices de braços (ver página 189).\nVocê pode gastar até 1.000 créditos em sistemas de locomoção adicionais (ver páginas 188), apêndices (ver página 189), e acessórios (ver páginas 193) como você achar melhor. Você não pode manter nenhum crédito restante, mas você ainda recebe os créditos iniciais de acordo com a sua classe (ver Capítulo 3: Classes Heróicas).",
+        "tracos_dos_droides": "Todos os personagens dróides possuem certos traços em comum como discutido nos Traços dos Dróides abaixo."
+      },
+      "opcao_2_interpretando_um_droide_padrao": {
+        "texto": "Se você não quiser criar seu próprio dróide customizado, você sempre pode interpretar um dos modelos básicos encontrados mais tarde neste capítulo. Se você usar esta opção, você não rola os valores de habilidade; ao invés disso, você automaticamente tem os valores de habilidade listados para o modelo de dróide selecionado. O dróide que você selecionar deve atender os seguintes critérios, e você pode modificar o modelo básico como notado aqui.",
+        "criterios": {
+          "tamanho": "Você somente pode ser de tamanho de Pequeno ou Médio.",
+          "processador": "Você não pode ter um processador remoto, então você deve instalar um processador básico ou processador heurístico se o modelo selecionado de dróide não incluir um normalmente (ver Processadores, página190).",
+          "classe_e_nivel": "O dróide que você selecionar não pode ter mais que três níveis em uma classe não heróica ou um nível em qualquer classe heróica. Se o dróide que você selecionar tem apenas um ou dois níveis em uma classe não heróica, você pode escolher adicionar um nível em uma classe heróica da sua escolha; isto adiciona 1.500 créditos ao custo final do dróide. Você começa o jogo com o número mínimo de pontos de experiência necessários para o seu nível de personagem. Por exemplo, um personagem não heróico de 2º nível/vigarista de 1º nível começaria com 3.000 XP.",
+          "custo_final": "O custo final do seu dróide, incluindo qualquer ajuste necessário para um processador ou adicionar um nível em uma classe heróica, não pode exceder 5.000 créditos. Você pode adicionar acessórios ou substituir sistemas conforme você achar melhor desde que o seu custo final permaneça dentro deste limite. Você não pode manter nenhum crédito não gasto, mas você ainda recebe os créditos iniciais apropriados de acordo com a sua classe (ver Capítulo 3: Classes Heróicas)."
+        },
+        "tracos": "Todos os dróides possuem certos traços em comum (ver Traços dos Dróides, abaixo). Uma vez que você tiver feito todos os ajustes necessários e anotados estes detalhes em sua ficha de personagem, continue com a geração do personagem normalmente."
+      }
+    },
+    "locomocao_introducao": "Todos os dróides começam com uma velocidade de movimento base determinada pelo sistema de locomoção (ver Tabela 11-3: Locomoção de Dróides). Os dróides podem ter mais de um sistema de locomoção. Adicione 500 × o fator de custo do dróide para o segundo sistema de locomoção, 1.000 × o fator de custo do dróide para o terceiro, 2.000 × o fator de custo do dróide para o quarto, 5.000 × o fator de custo do dróide para o quinto.",
+    "apendices_introducao": "Os tipos de apêndices que um dróide tem determina o quão bem ele é capaz de tocar, segurar, erguer, carregar, empurrar, puxar, ou colocar objetos. Um membro que não é usado para locomoção ou equilíbrio possui um dos seguintes tipos de apêndices: sonda, instrumento, ferramenta, garra, ou mão. Dróides podem usar seus apêndices para fazer ataques desarmados. O dano causado por um ataque desarmado depende do tamanho do dróide de do tipo de apêndice. A Tabela 11-4: Apêndices de Dróides e Dano lista o dano desarmado base; lembre-se de aplicar o modificador de Vigor do dróide a este dano base.",
+    "processadores_introducao": "Um dróide não pode realizar quaisquer funções sem o seu processador (também conhecido como o cérebro do dróide), que contem todas as informações básicas que o dróide precisa para mover seus apêndices, viajar de lugar para lugar, se comportar de determinada maneira, e daí por diante. O valor de Inteligência do dróide reflete a qualidade do seu processador. Dróides de baixa Inteligência tendem a se especializar em tarefas simples que não requerem capacidade dedutiva. Dróides de alta Inteligência são considerados mais versáteis – mais caros.",
+    "inibidores_de_comportamento": "Mesmo sem um pino de contenção ou lavagens de memória periódicas, muitos dróides operam de acordo com um conjunto rígido de regras. A programação principal de um dróide – a parte de sua memória que não pode ser apagada – concede a ele instruções restritas de como reagir às circunstâncias comuns, muitos dos quais giram em torno de obediência, segurança, ética, e moralidade. Estas instruções são os inibidores de comportamento do dróide. A restrição mais comum gravada na memória de um dróide é a noção de que ele não pode ferir um ser vivo inteligente ou, através da falta de ações, permitir que um ser vivo se machuque. (Dróides de quarta categoria não possuem esta restrição.) Os dróides estão sob restrições similares para não permitir que eles mesmos sejam feridos a menos que eles sejam especificamente ordenados a fazer isso. É claro, os dróides também só podem obedecer aos comandos de seus mestres designados. Quando as ordens de um mestre conflitam com os inibidores de comportamento do dróide, o dróide precisa informar isso ao seu mestre imediatamente.",
+    "binario": "Quase todos os dróides são programados para entender uma linguagem binária de computador usada por muitos computadores e máquinas inteligentes. A versão simples disso é uma habilidade de linguagem chamada Binário. Com ela, os dróides podem se comunicar com computadores e uns com os outros. O Binário permite que um computador ou dróide comunique informação matemática ou técnica com grandes detalhes com uma freqüência muito alta (aproximadamente 100 vezes mais rápido que a fala normal), mas ela tem muita dificuldade expressando tópicos não técnicos como emoção, arte, filosofia, ou a Força. Por exemplo, como uma ação livre, um dróide poderia usar o Binário para descrever a localização exata e a descrição física de todos os objetos e personagens que o dróide detectar em uma área de 10 quadrados por 10 quadrados, mas o dróide é incapaz de expressar as nuances de uma conversação ou a emoção demonstrada pela linguagem corporal.\nObviamente, alguns dróides também podem entender linguagens adicionais – muitos dróides na galáxia são programados com o Básico, mesmo se eles não puderem realmente articular a linguagem. Alguns seres vivos aprendem a linguagem binária dos dróides, mesmo se eles não puderem nem mesmo falar alguma coisa parecida. Um ser vivo que entende Binário não pode entender o mesmo volume de informação que outro dróide ou computador, então o dróide que falar deve diminuir voluntariamente a velocidade da sua fala para freqüências normais (isto é, o mesmo que o Básico ou qualquer outra linguagem) para então este ser vivo entendê-lo.",
+    "reprogramando": {
+      "texto": "Um modelo básico de dróide com perícias vindas de fábrica e um certo conjunto de perícias treinadas, talentos, perícias e algumas vezes, aptidões. Estas características de fábrica são embutidas na programação central do dróide e não podem ser alteradas, mas muitos dróides possuem uma ou mais perícias treinadas deixadas em aberto para que eles possam ser facilmente programados para os seus deveres específicos. As perícias deixadas em aberto e também os talentos e as aptidões recebidas através do avanço de nível podem ser alterados através da reprogramação.\nReprogramar um dróide requer um teste de Usar Computador (CD = Defesa de Vontade do dróide) e 30 minutos de trabalho ininterrupto. Reprogramar talentos e aptidões é mais difícil, então você sofre uma penalidade de -5 em seu teste de Usar Computador. Além disso, talentos e aptidões somente podem ser reprogramados se eles não forem nem um requerimento para qualquer uma das classes de prestígio do dróide nem um pré-requisito para qualquer talento ou aptidão que o dróide tiver. Como sempre, um dróide deve atender todos os pré-requisitos para qualquer talento ou aptidão substituta. Reprogramar requer que o dróide seja desligado pela duração do procedimento (mas veja “Dróide Se AutoReprogramando,” abaixo).\nPara reprogramar uma perícia, o programador deve ser treinado nesta perícia ou comprar um pacote de perícias (100 créditos). Para reprogramar um talento ou aptidão, o programador ou deve ter este talento ou aptidão ou comprar um pacote de talentos ou aptidões (1.000 créditos).\nSe o proprietário do dróide não for capaz de fazer a reprogramação por ele mesmo, ele pode contratar um programador profissional para fazer a tarefa por ele mesmo. O custo padrão para contratar um programador é (a Defesa de Vontade do dróide ao quadrado) × 10 créditos para uma perícia, ou 10 vezes esta quantidade para um talento ou aptidão. Este custo inclui qualquer pacote de perícia, talento, ou aptidões necessários.",
+      "droide_se_auto_reprogramando": "Um dróide treinado na perícia Usar Computador pode tentar se auto reprogramar. Entretanto, o dróide deve ter o pacote de perícia, talento, ou aptidão apropriado para tal, e ele sofre uma penalidade de -5 em seu teste de perícia de Usar Computador. Um dróide que tentar se auto reprogramar não tem que ser desligado, mas ele fica inofensivo e incapaz de realizar qualquer ação até que a tentativa esteja completa."
+    },
+    "lavagens_de_memoria": "Embora dróides inteligentes considerem isso medonho e assombroso e heróis dróides considerem isso como um destino pior que a morte, a lavagem de memória é um fato na existência para muitos dróides. Seu propósito primário é erradicar singularidades na personalidade que diferenciam um dróide independente.\nRealizar uma lavagem de memória requer um teste bem sucedido de Usar Computador contra a Defesa de Vontade do dróide. O dróide deve estar desligado para realizar a lavagem de memória.\nUma lavagem de memória limpa um nível de classe por minuto. Uma lavagem de memória completa reduz um dróide ao modelo básico sem singularidades de personalidade e sem habilidades de classe. Por exemplo, um dróide de protocolo Série 3PO que era um personagem não heróico de 1º nível/vigarista de 4º nível se torna um modelo básico modelo básico não heróico de 1º nível após uma lavagem de memória de 4 minutos, perdendo seus níveis de vigarista e todos os benefícios correspondentes.",
+    "baixando_e_restaurando_a_memoria": "Diferentemente de seres orgânicos, os dróides possuem uma forma de imortalidade mecânica: Se a programação de um dróide é salva em um sistema de computador, e um novo chassi e um cérebro de dróide puder ser comprado ou encontrado, outros podem tentar carregar suas memórias para dentro do novo dróide e reativar o dróide.\nUm teste de Usar Computador bem sucedido é necessário para transferir a programação de um dróide para um novo chassi. A CD para o teste de Usar Computador depende do novo chassi que for usado:\n[Tabela: ver tabelas.transferencia_de_memoria_cd_de_usar_computador]\nA cada vez que a transferência for tentada, o dróide deve fazer um teste de Inteligência CD 15. Um teste mal sucedido indica que a memória do dróide sofreu uma corrupção: uma redução permanente de 1d6 pontos de Inteligência. A programação corrompida não pode ser reparada; se o modificador de Inteligência do dróide diminuir por causa da corrupção, as perícias treinadas do dróide devem ser reduzidas de acordo. O dróide também perde acesso aos talentos que possuem um pré-requisito de Inteligência maior que o novo valor de Inteligência do dróide.\nUm dróide transferido com sucesso para outro dróide do mesmo modelo continua funcionando como estava antes da transferência, mantendo todos os valores de habilidade, níveis de classe, perícias, talentos, e aptidões.\nUm dróide transferido com sucesso para outro dróide de modelo diferente adota ao Vigor e Destreza do novo modelo, mas mantêm seu valor de Inteligência, Sabedoria, e Carisma. O dróide mantém suas perícias treinadas, embora os modificadores de perícia baseados no Vigor e na Destreza podem precisar de ajuste. Finalmente, o dróide perde um nível de classe (incluindo todas as aptidões e talentos associados) e ele tem que reprogramar e adaptar seus dados de memória e sensoriais para os novos chassis.",
+    "acessorios_introducao": [
+      "Qualquer sistema que não cair em uma das categorias acima pode ser considerado um acessório. Acessórios adicionam funções ou melhoram os sistemas existentes em um dróide, deixando-os mais capazes e eficientes. A Tabela 11-5: Acessórios de Dróides sumariza os vários acessórios descritos neste capítulo.",
+      "Custo e Peso: Algumas vezes um acessório de dróide tem um custo ou peso invariável. Muitas vezes o custo e/ou o peso é determinado multiplicando um número base pelo fator de custo do dróide, o qual é determinado pelo tamanho do dróide (ver a Tabela 11-2: Tamanhos de Dróides, página 187).",
+      "Disponibilidade: Alguns acessórios de dróides possuem disponibilidade limitada ou são restritamente regulados, como descritos nos Itens Restritos (ver página 118)."
+    ],
+    "armadura_de_droide": [
+      "Dróides podem ser equipados com uma armadura embutida que provê um bônus de armadura na Defesa de Reflexo. Dróides bípedes com dois apêndices de mão podem vestir também armaduras designadas para criaturas humanóides; entretanto, o bônus de armadura concedido pela armadura embutida do dróide não se acumula com o bônus de armadura concedido pela armadura usada. A Tabela 11-6: Armaduras de Dróides sumarizam os tipos diferentes de armaduras de dróide embutidas disponíveis.",
+      "Velocidade: Um dróide com armadura embutida leve, média, ou pesada não sofre penalidade em sua velocidade.",
+      "Penalidade de Armadura em Testes: Um dróide com armaduras embutidas sofrem um penalidade de armadura em testes nas rolagens de ataque e também em testes de perícia feitos usando as seguintes perícias: Acrobacia, Escalar, Tolerância, Iniciativa, Saltar, Furtividade, e Nadar. O tipo de armadura usado determina o tamanho da penalidade: leve, -2; média, -5; pesada, -10. Um dróide com o talento de Proficiência de Armadura apropriado (ver página 82) nega estas penalidades.",
+      "Bônus de Destreza Máxima: Armadura de dróide embutida tem um bônus de Destreza máxima, exatamente como armadura normal (Ver Armadura, página 131).",
+      "Disponibilidade: Algumas armaduras têm disponibilidade limitada. Rara: Esta armadura raramente está a venda no mercado aberto. O preço da armadura no mercado negro é normalmente o dobro do preço listado. Licenciada, Restrita, Militar, ou Ilegal: A propriedade da armadura é limitada ou estritamente regulada, como descrito nos Itens Restritos (ver página 131). Correndo com Armadura Pesada: Quando correr com armadura pesada, um dróide pode se mover somente até três vezes sua velocidade (ao invés de quatro vezes)."
+    ],
+    "comunicacoes_introducao": "Todos os dróides são capazes de emitir os sons necessários para falar Binário, uma linguagem usada por dróides e computadores para transmitir rapidamente grandes quantidades de informação (ver Box Binário, página 191).",
+    "deposito_interno": "O dróide tem uma certa quantidade de espaço aberto em seu chassi, permitindo a adição de novos componentes internos ou compartimentos para itens carregados. Dróides de tamanho Miúdo ou menor não podem possuir depósito interno.\nPara cada 50 créditos gastos, o dróide pode carregar 1 kg de material ou equipamento em um depósito interno, como notado abaixo:",
+    "custos_dos_droides": "Alguns dróides têm o seu custo reduzido ou inflacionado baseado em outras circunstâncias. Embora as regras neste capítulo concedam uma forma precisa para determinar o custo de um dróide, alguns modelos podem desviar deste custo. Por exemplo, a produção em massa pode reduzir os custos de mão de obra, um dróide pode ter o preço estimado para enfrentar um competidor, os preços podem aumentar devido as restrições legais para um dróide em particular (particularmente comum para dróides de 4ª categoria), ou um fabricante pode possuir um potencial monopólio em um tipo de dróide em particular que permita preços mais altos.",
+    "sensores_introducao": "Os sensores permitem que o dróide perceba seus arredores. Muitos dróides são equipados com uma série de sensores padrões que dá a eles a acuidade visual e de audição de um Humano comum. Por um custo adicional, um dróide pode ser equipado com um pacote de sensores aprimorados ou com visão no escuro.",
+    "exemplos_de_droides_introducao": "Os seguintes exemplos de dróides são apresentados como modelos básicos, em seu estado de configuração de fabrica. As perícias e os talentos treinados possuídos por um modelo básico representam a programação central do dróide – características que o dróide mantém mesmo depois de ser sujeito a uma lavagem de memória (ver página 192).",
+    "categorias_dos_exemplos": {
+      "1ª categoria": "Dróides de primeira categoria são normalmente dróides médicos, analistas, ou científicos.",
+      "2ª categoria": "Dróides de segunda categoria são tipicamente dróides astromecânicos e alguns dróides técnicos. Modelos específicos incluem a unidade R2.",
+      "3ª categoria": "Dróides de terceira categoria são tipicamente dróides de protocolo e dróides de réplica. Modelos específicos incluem os dróides da série 3PO e dróides tradutores.",
+      "4ª categoria": "Dróides de quarta categoria são dróides de combate. Modelos específicos incluem dróides de batalha, dróides destróieres, dróides de segurança, dróides de guerra, dróides sondas, e dróides assassinos.",
+      "5ª categoria": "Dróides de quarta categoria são tipicamente dróides utilitários com funções de baixo nível. Modelos específicos incluem dróides operários e dróides de energia."
+    }
+  },
+  "tracos_introducao": "Os dróides dividem os seguintes traços básicos:",
+  "tracos": [
+    {
+      "nome": "Habilidades",
+      "texto": "Os dróides são entidades não viventes, então eles não possuem valores de Constituição. Os dróides podem aumentar quaisquer dois dos seus cinco valores de habilidade restantes por +1 cada no 4º nível e a cada quatro níveis daí por diante, exatamente como qualquer outro personagem. Estes aumentos representam heurísticas e algoritmos aprimorados que o dróide desenvolveu a partir da experiência e também os melhoramentos em seus componentes realizados como parte da manutenção de rotina. Os modificadores de habilidade de um dróide são determinados pela sua categoria e tamanho (ver Categoria e Tamanho, acima). Um dróide nuca poderá ter um valor de habilidade menor que 1, não importando as modificações."
+    },
+    {
+      "nome": "Inibidores de Comportamento",
+      "texto": "Dróides (exceto dróides de 4ª categoria) não podem ferir intencionalmente um ser vivo inteligente ou permitir conscientemente que um ser vivo inteligente seja ferido. Além disso, todos os dróides devem seguir ordens determinadas pelos seus proprietários por direito, desde que estas ordens não requeiram que o dróide machuque um ser vivo inteligente. Dróides com processadores heurísticos algumas vezes podem violar estas restrições interpretando criativamente seus inibidores de comportamento (ver Processadores, página 190)."
+    },
+    {
+      "nome": "Vulnerabilidade à Dano por Íon",
+      "texto": "Como construtos eletrônicos, os dróides são vulneráveis ao dano por armas de íon (ver Armas de Íon, página 159). Geralmente, as armas de íon têm o mesmo efeito em dróides que as armas de atordoamento têm em seres vivos."
+    },
+    {
+      "nome": "Manutenção",
+      "texto": "Dróides não dormem, comem, ou respiram. Entretanto, eles precisam entrar em modo de desligamento e recarregar por 1 hora após 100 horas de operação. Se um dróide falhar em fazer isso, ele deve fazer um teste de Tolerância a cada hora (CD 10, +1 por cada hora adicional após a primeira hora) ou se move -1 passo persistente ao longo do curso da condição (ver Condições, página 148). Esta condição persistente somente pode ser removida com o dróide recarregando por 1 hora."
+    },
+    {
+      "nome": "Memória",
+      "texto": "As perícias treinadas de um dróide, talentos, e aptidões podem ser reprogramadas com a perícia Usar Computador. Um herói dróide pode usar sua própria perícia de Usar Computador para realizar esta reprogramação, mas ele sofre uma penalidade de -5 em seu teste de perícia. Se um dróide for sujeito a uma limpeza de memória completa, ele se torna um modelo básico do seu tipo, perdendo todos os níveis e habilidades que ele havia ganhado (ver Processadores, abaixo)."
+    },
+    {
+      "nome": "Não Vivente",
+      "texto": "Um dróide é imune a envenenamento, doença, radiação, atmosferas perigosas não corrosivas, vácuo, efeitos de ação mental, efeitos de atordoamento, e qualquer outro efeito que somente funciona em alvos vivos. Dróides não possuem conexão com a Força e não podem receber o talento Sensitividade da Força ou aprender poderes da Força. Dróides não possuem um valor de Constituição, então eles não recebem pontos de vida bônus por possuir um valor alto de Constituição, e eles aplicam seu modificador de Vigor em sua Defesa de Fortitude. Diferentemente de seres vivos, dróides não “morrem”, mas eles podem ser desativados ou destruídos. Se os pontos de vida de um dróide forem reduzidos a 0, ele está desativado e não pode ser reativado até ser reparado para que ele tenha ao menos 1 ponto de vida. Se o ataque que reduziu os pontos de vida do dróide a 0 também exceder o limiar de dano do dróide, o dróide é então destruído. Um dróide destruído não pode ser reparado ou reciclado."
+    },
+    {
+      "nome": "Reparo",
+      "texto": "Dróides podem recuperar pontos de vida perdidos somente através do uso da perícia Mecânica (ver página 68). Um dróide pode usar esta perícia para reparar a si mesmo, mas ele sofre uma penalidade de -5 em seu teste de perícia."
+    },
+    {
+      "nome": "Desligado",
+      "texto": "Um dróide que estiver desligado não pode realizar ações e está efetivamente desmaiado. Desligar um dróide disposto a ser desligado é uma ação padrão. Desligar um dróide indisposto é mais difícil, requerendo que você apanhe o dróide (ver Apanhar, página 152) e então faça um teste de Mecânica (CD = Defesa de Vontade do dróide) como uma ação padrão enquanto ele está apanhado. Você não pode desligar um dróide indisposto com acesso travado a menos que ele esteja desativado ou inofensivo de alguma outra forma (ver Acesso Travado, página 195)."
+    },
+    {
+      "nome": "Perícias",
+      "texto": "Dróides normalmente não podem usar nenhuma perícia não treinada exceto por Acrobacia, Escalar, Saltar, e Percepção. Um dróide com um processador heurístico ignora esta limitação (ver Processadores, página 190)."
+    },
+    {
+      "nome": "Sistemas",
+      "texto": "Dróides podem ter muitas das suas características modificadas instalando ou substituindo os sistemas existentes (ver Modificando Dróides, página 197)."
+    },
+    {
+      "nome": "Linguagens Automáticas",
+      "texto": "Binário mais uma linguagem escolhida pelo criador (normalmente Básico)."
+    }
+  ],
+  "sistemas": [
+    {
+      "categoria": "Locomoção",
+      "nome": "Dróides Andarilhos",
+      "custo": null,
+      "custo_formula": "10×fator de custo×(velocidade) ao quadrado",
+      "peso_kg": null,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "Dróides andarilhos são os dróides mais versáteis, possuindo pernas e pés que permitem que eles viajem como bípedes, quadrúpedes, e outras criaturas similares. O chassi mais comum para os dróides andarilhos é o formato “humanóide” (dois braços, duas pernas, e uma cabeça). Eles sofrem da penalidade normal quando se movem sobre terreno difícil (ver Terreno Difícil, página 159).",
+      "velocidade_ate_pequeno": 4,
+      "velocidade_medio": 6,
+      "velocidade_grande_ou_maior": 8
+    },
+    {
+      "categoria": "Locomoção",
+      "nome": "Dróides com Rodas",
+      "custo": null,
+      "custo_formula": "5×fator de custo×(velocidade) ao quadrado",
+      "peso_kg": null,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "Dróides com rodas usam uma ou mais rodas de propulsão para se mover e normalmente são desenhados para atravessar superfícies regulares. Dróides com rodas não podem usar a perícia Escalar, e as penalidades de se mover por terreno difícil são dobradas.",
+      "velocidade_ate_pequeno": 6,
+      "velocidade_medio": 8,
+      "velocidade_grande_ou_maior": 10
+    },
+    {
+      "categoria": "Locomoção",
+      "nome": "Dróides com Esteiras",
+      "custo": null,
+      "custo_formula": "20×fator de custo×(velocidade) ao quadrado",
+      "peso_kg": null,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "Dróides com esteiras são um aprimoramento dos dróides com rodas, possuindo trilhos que concedem a eles mais tração. Dróides com esteiras ignoram as penalidades de terreno difícil, mas eles sofrem uma penalidade de -5 em todos os testes de Escalar.",
+      "velocidade_ate_pequeno": 4,
+      "velocidade_medio": 6,
+      "velocidade_grande_ou_maior": 8
+    },
+    {
+      "categoria": "Locomoção",
+      "nome": "Dróides Flutuantes",
+      "custo": null,
+      "custo_formula": "100×fator de custo×(velocidade) ao quadrado",
+      "peso_kg": null,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "Dróides flutuantes usam a tecnologia de motores flutuantes para flutuar sobre o chão (dentro de 3 metros). Eles ignoram as penalidades de terreno difícil.",
+      "velocidade_ate_pequeno": 6,
+      "velocidade_medio": 6,
+      "velocidade_grande_ou_maior": 6
+    },
+    {
+      "categoria": "Locomoção",
+      "nome": "Dróides Voadores",
+      "custo": null,
+      "custo_formula": "200×fator de custo×(velocidade) ao quadrado",
+      "peso_kg": null,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "Dróides voadores usam motores de algum tipo para se moverem mais ou menos onde quer que eles queiram. Eles não são atrapalhados por nenhum tipo de terreno, mas tendem a ser mais caros.",
+      "velocidade_ate_pequeno": 9,
+      "velocidade_medio": 12,
+      "velocidade_grande_ou_maior": 12
+    },
+    {
+      "categoria": "Locomoção",
+      "nome": "Dróides Estacionários",
+      "custo": null,
+      "custo_formula": null,
+      "peso_kg": null,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "Dróides estacionários não possuem um sistema de locomoção e não podem se mover de uma posição fixa."
+    },
+    {
+      "categoria": "Locomoção",
+      "nome": "Sistema de Locomoção Restrita",
+      "custo": null,
+      "custo_formula": "um décimo do custo normal",
+      "peso_kg": null,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "O custo do sistema de locomoção do dróide pode ser reduzido colocando limitações no seu uso. Os dois tipos de restrição são exclusivos e limitados. Um sistema de locomoção restrita custa somente um décimo do custo normal."
+    },
+    {
+      "categoria": "Locomoção",
+      "nome": "Sistema de Locomoção Exclusiva",
+      "custo": null,
+      "custo_formula": "um décimo do custo normal",
+      "peso_kg": null,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "O dróide deve gastar uma ação de movimento para entrar ou sair deste sistema de locomoção. Enquanto o sistema está ativado, o dróide pode usar somente as ações de movimento e de corrida."
+    },
+    {
+      "categoria": "Locomoção",
+      "nome": "Sistema de Locomoção Limitada",
+      "custo": null,
+      "custo_formula": "um décimo do custo normal",
+      "peso_kg": null,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "O dróide somente pode usar este sistema de locomoção por um tempo limitado. Depois de usar este sistema de locomoção por 1 rodada, o dróide deve fazer um teste de Tolerância (CD 10, +1 por teste após o primeiro) ou ele não poderá usar este sistema de locomoção novamente por 1 minuto (10 rodadas)."
+    },
+    {
+      "categoria": "Locomoção",
+      "nome": "Garras de Escalada",
+      "custo": null,
+      "custo_formula": "custo do apêndice × 2",
+      "peso_kg": null,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "Garras desenhadas para escalar uma superfície podem ser adicionadas a qualquer dróide com um sistema de locomoção andarilho. Garras de escalada concedem ao dróide uma velocidade de escalada igual à metade da sua velocidade de caminhada. Além disso, um dróide equipado com garras de escalada pode re-rolar um teste de Escalar que tiver falhado (mantendo o melhor resultado) e pode escolher 10 em testes de Escalar mesmo quando estiver com pressa ou ameaçado. Garras de escalada dobram o custo de um sistema de locomoção andarilho.",
+      "observacao_custo": "Na Tabela 11-5 o custo é 'custo do apêndice × 2'; o texto diz que dobram o custo de um sistema de locomoção andarilho."
+    },
+    {
+      "categoria": "Locomoção",
+      "nome": "Pernas Extras",
+      "custo": null,
+      "custo_formula": "dobra o custo do sistema de locomoção andarilho",
+      "peso_kg": null,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "Dróides andarilhos normalmente são bípedes, mas um dróide andarilho pode ser construído com três ou mais pernas (normalmente quatro) para conceder ao dróide estabilidade extra e capacidade de carregar. Isto dobra o custo do sistema de locomoção andarilho, mas a capacidade de carregar do dróide fica 50% maior do que aquele de um dróide bípede de mesmo Vigor. Além disso, o dróide recebe um bônus de estabilidade de +5 em testes para resistir às tentativas de derrubá-lo."
+    },
+    {
+      "categoria": "Locomoção",
+      "nome": "Servos de Salto",
+      "custo": null,
+      "custo_formula": "custo do apêndice × 2",
+      "peso_kg": null,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "Servos de salto auxiliados por motores flutuantes podem ser adicionados a qualquer dróide com um sistema de locomoção andarilho. Servos de salto concedem ao dróide a habilidade de tratar todos os saltos como saltos em corrida, mesmo sem a corrida inicial normal (ver a perícia Saltar, página 68). Além disso, o dróide pode re-rolar um teste de Saltar mal sucedido (mantendo o melhor resultado) e pode escolher 10 em testes de Saltar mesmo quando estiver com pressa ou ameaçado. Servos de salto dobram o custo de um sistema de locomoção andarilho.",
+      "observacao_custo": "Na Tabela 11-5 o custo é 'custo do apêndice × 2'; o texto diz que dobram o custo de um sistema de locomoção andarilho."
+    },
+    {
+      "categoria": "Locomoção",
+      "nome": "Pés Magnéticos",
+      "custo": null,
+      "custo_formula": "custo do apêndice × 2",
+      "peso_kg": null,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "Agarradores eletromagnéticos permitem que um dróide grude no casco de uma nave, mesmo quando a nave está se movendo em alta velocidade. Somente dróides com locomoção de andarilho, por rodas, ou esteiras podem ter pés magnéticos."
+    },
+    {
+      "categoria": "Apêndice",
+      "nome": "Sonda",
+      "custo": null,
+      "custo_formula": "2 × fator de custo",
+      "peso_kg": null,
+      "peso_formula": "(0.5 × fator de custo) kg",
+      "disponibilidade": null,
+      "texto": "Alguns dróides não possuem manipuladores de verdade. O mais simples é uma sonda que pode empurrar ou puxar objetos."
+    },
+    {
+      "categoria": "Apêndice",
+      "nome": "Instrumento",
+      "custo": null,
+      "custo_formula": "5 × fator de custo",
+      "peso_kg": null,
+      "peso_formula": "(1 × fator de custo) kg",
+      "disponibilidade": null,
+      "texto": "Os instrumentos são um passo acima das sondas simples. Eles podem ser desenhados para realizar tarefas específicas. Por exemplo, um dróide com uma seringa hipodérmica como seu apêndice único pode usar a seringa para seu propósito original, mas de outra maneira o dróide pode somente empurrar objetos com ele. Alguns instrumentos são na verdade criados como braçadeiras, e podem, desse modo segurar objetos, mas eles são geralmente delicados. Um dróide usando um instrumento desta natureza tem uma capacidade de carga (ver Carga, página 140) como se o seu valor de Vigor fosse de um quarto do seu valor verdadeiro."
+    },
+    {
+      "categoria": "Apêndice",
+      "nome": "Ferramenta",
+      "custo": null,
+      "custo_formula": "10 × fator de custo",
+      "peso_kg": null,
+      "peso_formula": "(2 × fator de custo) kg",
+      "disponibilidade": null,
+      "texto": "Apêndices de ferramentas são um pouco mais resistentes que os instrumentos. Um dróide deve fazer um teste de Destreza CD 15 para erguer, carregar, ou arrastar objetos para os quais as ferramentas não foram desenhadas. O GM poderia determinar que objetos particularmente delicados possuem uma CD maior. Se o teste falhar, o dróide larga o objeto.\nArmas instaladas em um dróide são consideradas apêndices de ferramenta a menos que esteja notada de outra forma. Uma ferramenta instalada não inclui o custo da ferramenta ou arma instalada sobre ele."
+    },
+    {
+      "categoria": "Apêndice",
+      "nome": "Garra",
+      "custo": null,
+      "custo_formula": "20 × fator de custo",
+      "peso_kg": null,
+      "peso_formula": "(5 × fator de custo) kg",
+      "disponibilidade": null,
+      "texto": "As garras são um passo intermediário entre as ferramentas e as mãos. Eles são úteis para agarrar objetos em movimento, mas eles não muito bons para tarefas que requerem manipulação delicada. Enquanto um dróide poderia facilmente carregar uma blaster para realizar uma tarefa que normalmente requer uma mão de verdade deve fazer um teste de Destreza CD 15 para ser bem sucedido na tarefa. Se o teste falhar, o dróide larga o objeto que ele está tentando manipular."
+    },
+    {
+      "categoria": "Apêndice",
+      "nome": "Mão",
+      "custo": null,
+      "custo_formula": "50 × fator de custo",
+      "peso_kg": null,
+      "peso_formula": "(5 × fator de custo) kg",
+      "disponibilidade": null,
+      "texto": "Considera-se que um dróide tem uma mão de verdade se seu apêndice de punho incluir ao menos três dígitos, e um destes é opositor. O modelo de fábrica dos dróides de protocolo Série 3PO e os dróides de batalha Baktoid Combat Automata vêm equipados com mãos."
+    },
+    {
+      "categoria": "Apêndice",
+      "nome": "Apêndice Telescópico",
+      "custo": null,
+      "custo_formula": "custo do apêndice × 2",
+      "peso_kg": null,
+      "peso_formula": "(peso normal × 2) kg",
+      "disponibilidade": null,
+      "texto": "O dróide tem um apêndice que se estende pra mais longe do seu corpo do que o normal, um apêndice telescópico tem o dobro da extensão normal para o tamanho do dróide. Por exemplo, um dróide Médio com um apêndice telescópico tem uma extensão de 2 quadrados."
+    },
+    {
+      "categoria": "Apêndice",
+      "nome": "Encaixe Estabilizado",
+      "custo": null,
+      "custo_formula": "cinco vezes o custo listado do apêndice de ferramenta",
+      "peso_kg": null,
+      "peso_formula": "cinco vezes o peso listado do apêndice de ferramenta",
+      "disponibilidade": null,
+      "texto": "Por cinco vezes o custo e o peso listado, um apêndice de ferramenta pode ser estabilizado para que ele possa segurar uma arma maior. Isso permite que o dróide use esta arma como se a estivesse usando com as duas mãos."
+    },
+    {
+      "categoria": "Processador",
+      "nome": "Processador Básico",
+      "custo": null,
+      "custo_formula": null,
+      "peso_kg": null,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "Processadores básicos não foram criados para pensamento criativo e resolução de problemas, e como muitos dróides interpretam instruções e inibidores de comportamento muito literalmente. Além do mais, os processadores básicos são muito limitados e por isso o dróide não pode realizar qualquer tarefa para a qual ele não foi programado. Por exemplo, um dróide que não é treinado na perícia Enganar não pode mentir ou de alguma outra forma transmitir informação falsa ou desconhecida. Um dróide com um processador básico não pode usar qualquer perícia não treinada exceto por Acrobacia, Escalar, Saltar, e Percepção. Similarmente, um processador básico não permite que um dróide use qualquer arma com a qual ele não seja proficiente, e os inibidores de comportamento de um dróide podem impedir inteiramente que ele machuque seres vivos inteligentes (ver Inibidores de Comportamento, abaixo).\nCada dróide vem com um processador básico, pelo menos.",
+      "observacao_custo": "Todo dróide vem com um processador básico, pelo menos; a Tabela 11-5 não lista custo."
+    },
+    {
+      "categoria": "Processador",
+      "nome": "Processador Heurístico",
+      "custo": 2000,
+      "custo_formula": null,
+      "peso_kg": 5,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "Este tipo de processador permite que um dróide aprenda fazendo, normalmente sem instrução. O dróide é capaz de raciocinar através de muitas soluções em potencial para realizar tarefas e para formular a melhor aproximação. Por causa disso, um dróide com um processador heurístico pode usar perícias sem treinamento, exatamente como qualquer outro personagem. Similarmente, o dróide pode usar uma arma mesmo se ele ao for proficiente no seu uso (mas ainda assim sofre a penalidade normal de -5 nas rolagens de ataque). Além disso, um dróide com um processador heurístico pode interpretar criativamente suas instruções, permitindo que ele complete tarefas da maneira que lhe parecer melhor. Um processador heurístico permite que um dróide trabalhe desviando dos seus inibidores de comportamento desde que ele possa justificar uma determinada ação. Por exemplo, um dróide que não seja de combate e que tenha um processador heurístico pode atacar e até mesmo ferir seres vivos inteligentes desde que ele considere que fazer isso irá, enfim, salvar mais seres vivos inteligentes em relação aos que ele irá ferir.\nConforme o passar do tempo, um dróide equipado com um processador heurístico desenvolve uma personalidade única baseada na sua experiência. Por causa disso, lavagens de memória, e pinos de contenção são comumente usados para assegurar que um processador heurístico não permita que um dróide se desvie para muito longe do seu propósito projetado. Ainda assim, alguns mestres progressistas encorajem seus dróides a quebrar sua programação, confiando no julgamento do dróide para fazer decisões independentes sem tirar vantagem da situação."
+    },
+    {
+      "categoria": "Processador",
+      "nome": "Processador Remoto (alcance de 5 km)",
+      "custo": 1000,
+      "custo_formula": null,
+      "peso_kg": 10,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "O processador de um dróide não está localizado no dróide; ao invés disso, o dróide na verdade é o veículo para um processador remoto. O processador é equipado com um transmissor que permite que um dróide equipado com o receptor remoto apropriado para operar de 5 km (para o modelo menos caro) até a 5.000 km (para o modelo mais caro).\nA vantagem de um processador remoto é que ele deixa o dróide muito menos caro porque ele só precisa de um receptor ao invés de um sistema de controle local. O ponto fraco é que o dróide não reage tão rapidamente quanto um dróide com um processador interno, então ele sofre uma penalidade de -2 em sua Destreza.",
+      "alcance_km": 5
+    },
+    {
+      "categoria": "Processador",
+      "nome": "Processador Remoto (alcance de 50 km)",
+      "custo": 10000,
+      "custo_formula": null,
+      "peso_kg": 100,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "O processador de um dróide não está localizado no dróide; ao invés disso, o dróide na verdade é o veículo para um processador remoto. O processador é equipado com um transmissor que permite que um dróide equipado com o receptor remoto apropriado para operar de 5 km (para o modelo menos caro) até a 5.000 km (para o modelo mais caro).\nA vantagem de um processador remoto é que ele deixa o dróide muito menos caro porque ele só precisa de um receptor ao invés de um sistema de controle local. O ponto fraco é que o dróide não reage tão rapidamente quanto um dróide com um processador interno, então ele sofre uma penalidade de -2 em sua Destreza.",
+      "alcance_km": 50
+    },
+    {
+      "categoria": "Processador",
+      "nome": "Processador Remoto (alcance de 500 km)",
+      "custo": 100000,
+      "custo_formula": null,
+      "peso_kg": 1000,
+      "peso_formula": null,
+      "disponibilidade": "Militar",
+      "texto": "O processador de um dróide não está localizado no dróide; ao invés disso, o dróide na verdade é o veículo para um processador remoto. O processador é equipado com um transmissor que permite que um dróide equipado com o receptor remoto apropriado para operar de 5 km (para o modelo menos caro) até a 5.000 km (para o modelo mais caro).\nA vantagem de um processador remoto é que ele deixa o dróide muito menos caro porque ele só precisa de um receptor ao invés de um sistema de controle local. O ponto fraco é que o dróide não reage tão rapidamente quanto um dróide com um processador interno, então ele sofre uma penalidade de -2 em sua Destreza.",
+      "alcance_km": 500
+    },
+    {
+      "categoria": "Processador",
+      "nome": "Processador Remoto (alcance de 5000 km)",
+      "custo": 1000000,
+      "custo_formula": null,
+      "peso_kg": 10000,
+      "peso_formula": null,
+      "disponibilidade": "Militar",
+      "texto": "O processador de um dróide não está localizado no dróide; ao invés disso, o dróide na verdade é o veículo para um processador remoto. O processador é equipado com um transmissor que permite que um dróide equipado com o receptor remoto apropriado para operar de 5 km (para o modelo menos caro) até a 5.000 km (para o modelo mais caro).\nA vantagem de um processador remoto é que ele deixa o dróide muito menos caro porque ele só precisa de um receptor ao invés de um sistema de controle local. O ponto fraco é que o dróide não reage tão rapidamente quanto um dróide com um processador interno, então ele sofre uma penalidade de -2 em sua Destreza.",
+      "alcance_km": 5000
+    },
+    {
+      "categoria": "Processador",
+      "nome": "Receptor Remoto",
+      "custo": -500,
+      "custo_formula": null,
+      "peso_kg": 1,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "Esta unidade permite que um dróide receba instruções de um processador remoto. Somente dróides sem processadores internos (como os dróides de batalha Baktoid Combat Automata) podem ser equipados com receptores remotos. Um receptor remoto somente pode ser conectado a um processador remoto de cada vez. Trocar a conexão para um processador remoto diferente requer um teste de Mecânica CD 20 e um kit de ferramentas."
+    },
+    {
+      "categoria": "Processador",
+      "nome": "Processador de Apoio",
+      "custo": 100,
+      "custo_formula": null,
+      "peso_kg": null,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "Um dróide com um receptor remoto também pode ter um processador de apoio que permite que o dróide funcione mesmo se ele perder contato com seu processador remoto. O dróide continuará executando suas últimas ordens recebidas até o contato ser restabelecido."
+    },
+    {
+      "categoria": "Processador",
+      "nome": "Circuitos de Disparos Sincronizados",
+      "custo": 150,
+      "custo_formula": null,
+      "peso_kg": 1,
+      "peso_formula": null,
+      "disponibilidade": "Militar",
+      "texto": "Um dróide com um receptor remoto pode ter circuitos de disparos sincronizados que melhor coordenem suas ações com outros dróides. Quando for bem sucedido em usar a ação de prestar auxílio para ajudar outro dróide conectado com o mesmo processador remoto, um dróide com circuitos de disparos sincronizados concede um bônus adicional de +2 às outras rolagens ou testes do dróide."
+    },
+    {
+      "categoria": "Processador",
+      "nome": "Pino de Contenção",
+      "custo": 5,
+      "custo_formula": null,
+      "peso_kg": null,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "Um pino de contenção desliga o impulso motor de um dróide sem realmente desligar o dróide. O pino de contenção é ativado com um dispositivo manual chamado chama dróide (ver abaixo). Pinos de contenção devem ser fixados em locações especificas nos dróides. Conectar ou remover um pino de contenção é uma ação de rodada completa e requer um teste de Mecânica CD 10. Um dróide com um pino de contenção conectado não pode ser melhorado ou aprimorar suas perícias (ver Reprogramando, abaixo).\nUm dróide com um processador heurístico pode tentar remover seus próprios pinos de contenção como uma ação padrão com um teste de Carisma CD 20 seguido por um teste de Mecânica CD 15. Um dróide que falhar em um teste de Carisma não pode remover o pino de contenção novamente até que 24 horas se passem."
+    },
+    {
+      "categoria": "Processador",
+      "nome": "Chama Dróide",
+      "custo": 10,
+      "custo_formula": null,
+      "peso_kg": 0.2,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "O chama dróide é um transmissor manual pesando 0.2 kg. Ele transmite um sinal a qualquer dróide equipado com um pino de contenção. O chama dróide sobrepõe função motora de um dróide e o obriga a ir em direção ao dono do transmissor pelo tempo em que o dispositivo estiver ativado. Um dróide com um processador heurístico com um pino de contenção pode resistir ao chama dróide com um teste de Carisma CD 20. Se for bem sucedido, este dróide não poderá ser afetado por este chama dróide específico por 24 horas."
+    },
+    {
+      "categoria": "Acessório",
+      "nome": "Comlink interno",
+      "custo": 250,
+      "custo_formula": null,
+      "peso_kg": 0.1,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "O dróide é equipado com um sistema de comlink integrado. De todas as outras formas é idêntico ao comlink padrão (ver página 134)."
+    },
+    {
+      "categoria": "Acessório",
+      "nome": "Vocabulador",
+      "custo": 50,
+      "custo_formula": null,
+      "peso_kg": 0.5,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "O dróide é equipado com um falante que permite que ele emule voz, ao invés de simplesmente falar o código das máquinas. Este dispositivo é padrão se o dróide tiver a habilidade de falar qualquer outra linguagem além do Binário."
+    },
+    {
+      "categoria": "Acessório",
+      "nome": "Pacote de Diagnósticos",
+      "custo": 250,
+      "custo_formula": null,
+      "peso_kg": 4,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "Alguns dróides são equipados para realizar diagnósticos, ou como um auxílio para um técnico ou como uma característica de segurança geral. O pacote de diagnostico concede ao dróide um bônus de equipamento em testes de Mecânica para diagnosticar problemas."
+    },
+    {
+      "categoria": "Acessório",
+      "nome": "Sistema solidificado ×2",
+      "custo": null,
+      "custo_formula": "1.000 × fator de custo",
+      "peso_kg": null,
+      "peso_formula": "(100 × fator de custo) kg",
+      "disponibilidade": "Militar",
+      "texto": "Dróides de tamanho Grande ou maior podem ser desenhados para possuir armadura interna e sistemas redundantes que permitem que ele continue funcionando a despeito de danos pesados. Isto é representado por um multiplicador que aumenta os pontos de vida bônus e o limiar de dano baseado no tamanho do dróide. Por exemplo, um dróide grande com sistemas solidificados ×3 poderiam ter +30 pontos de vida e um bônus de +15 em seu limiar de dano ao invés dos +10 pontos de vida normais e +5 de bônus em seu limiar de dano.",
+      "multiplicador": 2
+    },
+    {
+      "categoria": "Acessório",
+      "nome": "Sistema solidificado ×3",
+      "custo": null,
+      "custo_formula": "2.500 × fator de custo",
+      "peso_kg": null,
+      "peso_formula": "(250 × fator de custo) kg",
+      "disponibilidade": "Militar",
+      "texto": "Dróides de tamanho Grande ou maior podem ser desenhados para possuir armadura interna e sistemas redundantes que permitem que ele continue funcionando a despeito de danos pesados. Isto é representado por um multiplicador que aumenta os pontos de vida bônus e o limiar de dano baseado no tamanho do dróide. Por exemplo, um dróide grande com sistemas solidificados ×3 poderiam ter +30 pontos de vida e um bônus de +15 em seu limiar de dano ao invés dos +10 pontos de vida normais e +5 de bônus em seu limiar de dano.",
+      "multiplicador": 3
+    },
+    {
+      "categoria": "Acessório",
+      "nome": "Sistema solidificado ×4",
+      "custo": null,
+      "custo_formula": "4.000 × fator de custo",
+      "peso_kg": null,
+      "peso_formula": "(400 × fator de custo) kg",
+      "disponibilidade": "Militar",
+      "texto": "Dróides de tamanho Grande ou maior podem ser desenhados para possuir armadura interna e sistemas redundantes que permitem que ele continue funcionando a despeito de danos pesados. Isto é representado por um multiplicador que aumenta os pontos de vida bônus e o limiar de dano baseado no tamanho do dróide. Por exemplo, um dróide grande com sistemas solidificados ×3 poderiam ter +30 pontos de vida e um bônus de +15 em seu limiar de dano ao invés dos +10 pontos de vida normais e +5 de bônus em seu limiar de dano.",
+      "multiplicador": 4
+    },
+    {
+      "categoria": "Acessório",
+      "nome": "Sistema solidificado ×5",
+      "custo": null,
+      "custo_formula": "6.250 × fator de custo",
+      "peso_kg": null,
+      "peso_formula": "(650 × fator de custo) kg",
+      "disponibilidade": "Militar",
+      "texto": "Dróides de tamanho Grande ou maior podem ser desenhados para possuir armadura interna e sistemas redundantes que permitem que ele continue funcionando a despeito de danos pesados. Isto é representado por um multiplicador que aumenta os pontos de vida bônus e o limiar de dano baseado no tamanho do dróide. Por exemplo, um dróide grande com sistemas solidificados ×3 poderiam ter +30 pontos de vida e um bônus de +15 em seu limiar de dano ao invés dos +10 pontos de vida normais e +5 de bônus em seu limiar de dano.",
+      "multiplicador": 5
+    },
+    {
+      "categoria": "Acessório",
+      "nome": "Depósito interno (espaço de compartimento, por quilograma)",
+      "custo": 50,
+      "custo_formula": null,
+      "peso_kg": null,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "O dróide tem uma certa quantidade de espaço aberto em seu chassi, permitindo a adição de novos componentes internos ou compartimentos para itens carregados. Dróides de tamanho Miúdo ou menor não podem possuir depósito interno. Para cada 50 créditos gastos, o dróide pode carregar 1 kg de material ou equipamento em um depósito interno, como notado abaixo:"
+    },
+    {
+      "categoria": "Acessório",
+      "nome": "Mecanismo com Molas",
+      "custo": 150,
+      "custo_formula": null,
+      "peso_kg": 3,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "Este dispositivo permite que um dróide Pequeno, Médio, ou Grande lance um item mantido em um compartimento de depósito interno até 4 quadrados como uma ação padrão. O item não pode pesar mais que 4 kg, e o dróide faz um ataque à distância contra Defesa de Reflexo 10 para laçar o projétil para dentro de um quadrado designado. Qualquer um dentro da extensão do quadrado do alvo que tiver uma ação preparada pode tentar pegar o item, desde que o ataque do dróide seja bem sucedido. (Se o ataque falhar, o item aterrissa em um quadrado determinado aleatoriamente adjacente ao quadrado do alvo.) Pegar o item requer um teste de Destreza CD 10 e é considerado uma ação de movimento.\nMecanismos com molas não são tipicamente criados (ou práticos) para dróides de tamanho Enorme ou maior."
+    },
+    {
+      "categoria": "Acessório",
+      "nome": "Acesso Travado",
+      "custo": 50,
+      "custo_formula": null,
+      "peso_kg": null,
+      "peso_formula": null,
+      "disponibilidade": "Licenciada",
+      "texto": "Um dróide com acesso travado tem seu interruptor seguro ou localizado internamente, impedindo que ele seja desligado por um oponente. O dróide deve estar desativado ou de alguma outra forma inofensivo antes que ele possa ser desligado."
+    },
+    {
+      "categoria": "Acessório",
+      "nome": "Bateria Secundária",
+      "custo": 400,
+      "custo_formula": null,
+      "peso_kg": 4,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "Uma bateria secundária (algumas vezes chamada de bateria redundante ou bateria de apoio) concede energia adicional ao dróide, permitindo que ele opere por uma duração mais longa. A bateria secundaria permite que o dróide permaneça operacional por 200 horas (ao invés das 100 horas normais) antes que ele precise desligar e recarregar."
+    },
+    {
+      "categoria": "Acessório",
+      "nome": "Sistema de Auto Destruição",
+      "custo": null,
+      "custo_formula": "dano máximo × 20",
+      "peso_kg": null,
+      "peso_formula": "(dano máximo × 0.1) kg",
+      "disponibilidade": "Restrita",
+      "texto": "Para impedir captura e analise, o dróide vem equipado com um poderoso explosivo. A carga destrói o dróide de dentro para fora (sem ataque necessário), e um dróide destruído desta maneira não pode ser reparado ou reciclado. A explosão é tratada como um ataque de área (+5 no bônus de ataque). O dano em todos os alvos dentro da área é determinado pelo tamanho do dróide (ver abaixo), e o raio da explosão é de 2 quadrados por 4d6 de dano (mínimo de 2 quadrados). Dróides de tamanho Miúdo e menor não causam dano colateral quando eles se autodestroem. (Tabela de dano por tamanho: ver tabelas.dano_do_sistema_de_auto_destruicao)"
+    },
+    {
+      "categoria": "Acessório",
+      "nome": "Pacote de Sensores Aprimorados",
+      "custo": 200,
+      "custo_formula": null,
+      "peso_kg": 2.5,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "Um dróide com um pacote de sensores aprimorados recebe um bônus de equipamento de +2 nos testes de Percepção. Além disso, o dróide recebe visão na penumbra, ignorando o encobrimento (mas não encobrimento total) da escuridão."
+    },
+    {
+      "categoria": "Acessório",
+      "nome": "Visão no Escuro",
+      "custo": 150,
+      "custo_formula": null,
+      "peso_kg": 1.5,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "O dróide com visão no escuro ignora encobrimento (incluindo encobrimento total) da escuridão."
+    },
+    {
+      "categoria": "Acessório",
+      "nome": "Gerador de Escudo (VE 5)",
+      "custo": null,
+      "custo_formula": "2.500 × fator de custo",
+      "peso_kg": null,
+      "peso_formula": "(10 × fator de custo) kg",
+      "disponibilidade": "Militar",
+      "texto": "O dróide é equipado com um gerador de escudos defletores – o mesmo tipo instalado nas naves interestelares. Toda vez em que o dróide receberia dano, reduza o dano pelo valor de escudo do dróide (VE). Se o dano for igual ou maior que o valor de escudo do dróide, o valor de escudo do dróide é reduzido por 5. Gastando três ações rápidas na mesma rodada ou em rodadas consecutivas, o dróide pode fazer um teste de Tolerância CD 20 para restaurar a energia perdida do escudo. Se o teste for bem sucedido, o valor de escudo do dróide aumenta em 5 pontos (até o seu valor de escudo normal).\nDevido aos requerimentos de tamanho e energia dos geradores de escudo, somente dróides de tamanho Pequeno ou maior pode ser equipado com um gerador de VE 10. Somente dróides de tamanho Médio ou maior pode ser equipado com um gerador de VE 15. Somente dróides de tamanho Grande ou maior pode ser equipado com um gerador de VE 20.",
+      "valor_de_escudo": 5,
+      "tabela_nome_original": "SR 5"
+    },
+    {
+      "categoria": "Acessório",
+      "nome": "Gerador de Escudo (VE 10)",
+      "custo": null,
+      "custo_formula": "5.000 × fator de custo",
+      "peso_kg": null,
+      "peso_formula": "(20 × fator de custo) kg",
+      "disponibilidade": "Militar",
+      "texto": "O dróide é equipado com um gerador de escudos defletores – o mesmo tipo instalado nas naves interestelares. Toda vez em que o dróide receberia dano, reduza o dano pelo valor de escudo do dróide (VE). Se o dano for igual ou maior que o valor de escudo do dróide, o valor de escudo do dróide é reduzido por 5. Gastando três ações rápidas na mesma rodada ou em rodadas consecutivas, o dróide pode fazer um teste de Tolerância CD 20 para restaurar a energia perdida do escudo. Se o teste for bem sucedido, o valor de escudo do dróide aumenta em 5 pontos (até o seu valor de escudo normal).\nDevido aos requerimentos de tamanho e energia dos geradores de escudo, somente dróides de tamanho Pequeno ou maior pode ser equipado com um gerador de VE 10. Somente dróides de tamanho Médio ou maior pode ser equipado com um gerador de VE 15. Somente dróides de tamanho Grande ou maior pode ser equipado com um gerador de VE 20.",
+      "valor_de_escudo": 10,
+      "tabela_nome_original": "SR 10"
+    },
+    {
+      "categoria": "Acessório",
+      "nome": "Gerador de Escudo (VE 15)",
+      "custo": null,
+      "custo_formula": "7.500 × fator de custo",
+      "peso_kg": null,
+      "peso_formula": "(30 × fator de custo) kg",
+      "disponibilidade": "Militar",
+      "texto": "O dróide é equipado com um gerador de escudos defletores – o mesmo tipo instalado nas naves interestelares. Toda vez em que o dróide receberia dano, reduza o dano pelo valor de escudo do dróide (VE). Se o dano for igual ou maior que o valor de escudo do dróide, o valor de escudo do dróide é reduzido por 5. Gastando três ações rápidas na mesma rodada ou em rodadas consecutivas, o dróide pode fazer um teste de Tolerância CD 20 para restaurar a energia perdida do escudo. Se o teste for bem sucedido, o valor de escudo do dróide aumenta em 5 pontos (até o seu valor de escudo normal).\nDevido aos requerimentos de tamanho e energia dos geradores de escudo, somente dróides de tamanho Pequeno ou maior pode ser equipado com um gerador de VE 10. Somente dróides de tamanho Médio ou maior pode ser equipado com um gerador de VE 15. Somente dróides de tamanho Grande ou maior pode ser equipado com um gerador de VE 20.",
+      "valor_de_escudo": 15,
+      "tabela_nome_original": "SR 15"
+    },
+    {
+      "categoria": "Acessório",
+      "nome": "Gerador de Escudo (VE 20)",
+      "custo": null,
+      "custo_formula": "10.000 × fator de custo",
+      "peso_kg": null,
+      "peso_formula": "(40 × fator de custo) kg",
+      "disponibilidade": "Militar",
+      "texto": "O dróide é equipado com um gerador de escudos defletores – o mesmo tipo instalado nas naves interestelares. Toda vez em que o dróide receberia dano, reduza o dano pelo valor de escudo do dróide (VE). Se o dano for igual ou maior que o valor de escudo do dróide, o valor de escudo do dróide é reduzido por 5. Gastando três ações rápidas na mesma rodada ou em rodadas consecutivas, o dróide pode fazer um teste de Tolerância CD 20 para restaurar a energia perdida do escudo. Se o teste for bem sucedido, o valor de escudo do dróide aumenta em 5 pontos (até o seu valor de escudo normal).\nDevido aos requerimentos de tamanho e energia dos geradores de escudo, somente dróides de tamanho Pequeno ou maior pode ser equipado com um gerador de VE 10. Somente dróides de tamanho Médio ou maior pode ser equipado com um gerador de VE 15. Somente dróides de tamanho Grande ou maior pode ser equipado com um gerador de VE 20.",
+      "valor_de_escudo": 20,
+      "tabela_nome_original": "SR 20"
+    },
+    {
+      "categoria": "Acessório",
+      "nome": "Unidade de Tradução (CD 20)",
+      "custo": 200,
+      "custo_formula": null,
+      "peso_kg": 1,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "O dróide é equipado com um dispositivo que permite que ele entenda e comunique informação em uma variedade de linguagens, incluindo linguagens não verbais. Quando o dróide experimenta uma forma de comunicação pela primeira vez, ele faz um teste de Inteligência para determinar se ele pode identificar e entender a linguagem. A CD é baseada na base de dados da unidade de tradução, com as melhores unidades possuindo uma CD menor.",
+      "cd_do_teste_de_inteligencia": 20
+    },
+    {
+      "categoria": "Acessório",
+      "nome": "Unidade de Tradução (CD 15)",
+      "custo": 500,
+      "custo_formula": null,
+      "peso_kg": 2,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "O dróide é equipado com um dispositivo que permite que ele entenda e comunique informação em uma variedade de linguagens, incluindo linguagens não verbais. Quando o dróide experimenta uma forma de comunicação pela primeira vez, ele faz um teste de Inteligência para determinar se ele pode identificar e entender a linguagem. A CD é baseada na base de dados da unidade de tradução, com as melhores unidades possuindo uma CD menor.",
+      "cd_do_teste_de_inteligencia": 15
+    },
+    {
+      "categoria": "Acessório",
+      "nome": "Unidade de Tradução (CD 10)",
+      "custo": 1000,
+      "custo_formula": null,
+      "peso_kg": 4,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "O dróide é equipado com um dispositivo que permite que ele entenda e comunique informação em uma variedade de linguagens, incluindo linguagens não verbais. Quando o dróide experimenta uma forma de comunicação pela primeira vez, ele faz um teste de Inteligência para determinar se ele pode identificar e entender a linguagem. A CD é baseada na base de dados da unidade de tradução, com as melhores unidades possuindo uma CD menor.",
+      "cd_do_teste_de_inteligencia": 10
+    },
+    {
+      "categoria": "Acessório",
+      "nome": "Unidade de Tradução (CD 5)",
+      "custo": 2000,
+      "custo_formula": null,
+      "peso_kg": 8,
+      "peso_formula": null,
+      "disponibilidade": null,
+      "texto": "O dróide é equipado com um dispositivo que permite que ele entenda e comunique informação em uma variedade de linguagens, incluindo linguagens não verbais. Quando o dróide experimenta uma forma de comunicação pela primeira vez, ele faz um teste de Inteligência para determinar se ele pode identificar e entender a linguagem. A CD é baseada na base de dados da unidade de tradução, com as melhores unidades possuindo uma CD menor.",
+      "cd_do_teste_de_inteligencia": 5
+    },
+    {
+      "categoria": "Armadura",
+      "nome": "Casco de plástico de aço",
+      "custo": null,
+      "custo_formula": "400 × fator de custo",
+      "peso_kg": null,
+      "peso_formula": "(2 × fator de custo) kg",
+      "disponibilidade": null,
+      "texto": null,
+      "tipo_de_armadura": "Armadura Leve (-2)",
+      "penalidade_em_testes": -2,
+      "bonus_de_armadura_na_defesa_de_reflexo": 2,
+      "bonus_de_destreza_maximo": 5
+    },
+    {
+      "categoria": "Armadura",
+      "nome": "Casco de quadânio",
+      "custo": null,
+      "custo_formula": "900 × fator de custo",
+      "peso_kg": null,
+      "peso_formula": "(3 × fator de custo) kg",
+      "disponibilidade": null,
+      "texto": null,
+      "tipo_de_armadura": "Armadura Leve (-2)",
+      "penalidade_em_testes": -2,
+      "bonus_de_armadura_na_defesa_de_reflexo": 3,
+      "bonus_de_destreza_maximo": 4
+    },
+    {
+      "categoria": "Armadura",
+      "nome": "Casco de duraço",
+      "custo": null,
+      "custo_formula": "1.600 × fator de custo",
+      "peso_kg": null,
+      "peso_formula": "(8 × fator de custo) kg",
+      "disponibilidade": null,
+      "texto": null,
+      "tipo_de_armadura": "Armadura Leve (-2)",
+      "penalidade_em_testes": -2,
+      "bonus_de_armadura_na_defesa_de_reflexo": 4,
+      "bonus_de_destreza_maximo": 4
+    },
+    {
+      "categoria": "Armadura",
+      "nome": "Blindagem de quadânio",
+      "custo": null,
+      "custo_formula": "2.500 × fator de custo",
+      "peso_kg": null,
+      "peso_formula": "(10 × fator de custo) kg",
+      "disponibilidade": "Licenciada",
+      "texto": null,
+      "tipo_de_armadura": "Armadura Leve (-2)",
+      "penalidade_em_testes": -2,
+      "bonus_de_armadura_na_defesa_de_reflexo": 5,
+      "bonus_de_destreza_maximo": 3
+    },
+    {
+      "categoria": "Armadura",
+      "nome": "Blindagem de duraço",
+      "custo": null,
+      "custo_formula": "3.600 × fator de custo",
+      "peso_kg": null,
+      "peso_formula": "(12 × fator de custo) kg",
+      "disponibilidade": "Licenciada",
+      "texto": null,
+      "tipo_de_armadura": "Armadura Leve (-2)",
+      "penalidade_em_testes": -2,
+      "bonus_de_armadura_na_defesa_de_reflexo": 6,
+      "bonus_de_destreza_maximo": 3
+    },
+    {
+      "categoria": "Armadura",
+      "nome": "Armadura de batalha de quadânio",
+      "custo": null,
+      "custo_formula": "4.900 × fator de custo",
+      "peso_kg": null,
+      "peso_formula": "(7 × fator de custo) kg",
+      "disponibilidade": "Restrita",
+      "texto": null,
+      "tipo_de_armadura": "Armadura Média (-5)",
+      "penalidade_em_testes": -5,
+      "bonus_de_armadura_na_defesa_de_reflexo": 7,
+      "bonus_de_destreza_maximo": 3
+    },
+    {
+      "categoria": "Armadura",
+      "nome": "Blindagem de durânio",
+      "custo": null,
+      "custo_formula": "6.400 × fator de custo",
+      "peso_kg": null,
+      "peso_formula": "(16 × fator de custo) kg",
+      "disponibilidade": "Restrita",
+      "texto": null,
+      "tipo_de_armadura": "Armadura Média (-5)",
+      "penalidade_em_testes": -5,
+      "bonus_de_armadura_na_defesa_de_reflexo": 8,
+      "bonus_de_destreza_maximo": 2
+    },
+    {
+      "categoria": "Armadura",
+      "nome": "Armadura de batalha de duraço",
+      "custo": null,
+      "custo_formula": "9.600 × fator de custo",
+      "peso_kg": null,
+      "peso_formula": "(8 × fator de custo) kg",
+      "disponibilidade": "Restrita",
+      "texto": null,
+      "tipo_de_armadura": "Armadura Média (-5)",
+      "penalidade_em_testes": -5,
+      "bonus_de_armadura_na_defesa_de_reflexo": 8,
+      "bonus_de_destreza_maximo": 3
+    },
+    {
+      "categoria": "Armadura",
+      "nome": "Blindagem de aço Mandalorian",
+      "custo": null,
+      "custo_formula": "8.100 × fator de custo",
+      "peso_kg": null,
+      "peso_formula": "(9 × fator de custo) kg",
+      "disponibilidade": "Militar, Rara",
+      "texto": null,
+      "tipo_de_armadura": "Armadura Pesada (-10)",
+      "penalidade_em_testes": -10,
+      "bonus_de_armadura_na_defesa_de_reflexo": 9,
+      "bonus_de_destreza_maximo": 3
+    },
+    {
+      "categoria": "Armadura",
+      "nome": "Armadura de batalha de durânio",
+      "custo": null,
+      "custo_formula": "10.000 × fator de custo",
+      "peso_kg": null,
+      "peso_formula": "(10 × fator de custo) kg",
+      "disponibilidade": "Militar",
+      "texto": null,
+      "tipo_de_armadura": "Armadura Pesada (-10)",
+      "penalidade_em_testes": -10,
+      "bonus_de_armadura_na_defesa_de_reflexo": 10,
+      "bonus_de_destreza_maximo": 2
+    },
+    {
+      "categoria": "Armadura",
+      "nome": "Blindagem de neutrônio",
+      "custo": null,
+      "custo_formula": "12.100 × fator de custo",
+      "peso_kg": null,
+      "peso_formula": "(20 × fator de custo) kg",
+      "disponibilidade": "Militar",
+      "texto": null,
+      "tipo_de_armadura": "Armadura Pesada (-10)",
+      "penalidade_em_testes": -10,
+      "bonus_de_armadura_na_defesa_de_reflexo": 11,
+      "bonus_de_destreza_maximo": 1
+    }
+  ],
+  "modificacoes": [
+    {
+      "nome": "Introdução",
+      "texto": "Um dróide pode ser modificado para carregar equipamento adicional simplesmente fixando o novo equipamento aos chassis do dróide e conectando o novo componente ao processador do dróide. Adicionar equipamentos aumenta o peso do dróide. Dróides sofrem de penalidades de carga da mesma maneira que personagens orgânicos sofrem: Eles ficam mais lentos. Adicionar, remover, ou substituir os sistemas em um dróide requer um teste de Mecânica, a CD é determinada pelo tipo de sistema.",
+      "teste": null,
+      "cd": null,
+      "tempo": null
+    },
+    {
+      "nome": "Locomoção",
+      "texto": "Teste de Mecânica CD 25, representando 1 dia de trabalho.",
+      "pericia": "Mecânica",
+      "cd": "CD 25",
+      "tempo_de_trabalho": "1 dia"
+    },
+    {
+      "nome": "Processador",
+      "texto": "Teste de Usar Computador CD 20 e teste de Mecânica CD 20, representando 1 dia de trabalho.",
+      "pericia": "Usar Computador e Mecânica",
+      "cd": "CD 20 e CD 20",
+      "tempo_de_trabalho": "1 dia"
+    },
+    {
+      "nome": "Apêndice",
+      "texto": "Teste de Mecânica CD 20, representando 1 hora de trabalho.",
+      "pericia": "Mecânica",
+      "cd": "CD 20",
+      "tempo_de_trabalho": "1 hora"
+    },
+    {
+      "nome": "Acessório",
+      "texto": "Teste de Mecânica CD 15, representando 1 hora de trabalho.",
+      "pericia": "Mecânica",
+      "cd": "CD 15",
+      "tempo_de_trabalho": "1 hora"
+    },
+    {
+      "nome": "Ferramenta, Arma, ou Instrumento Instalado sobre um Apêndice",
+      "texto": "Teste de Mecânica CD 15, representando 10 minutos de trabalho. Você sofre uma penalidade em seu teste de Mecânica quando instalar uma arma em um dróide de 1ª, 2ª, 3ª, ou 5ª categoria.",
+      "pericia": "Mecânica",
+      "cd": "CD 15",
+      "tempo_de_trabalho": "10 minutos"
+    },
+    {
+      "nome": "Auto Modificação",
+      "texto": "Um dróide pode instalar ou substituir um sistema de locomoção, apêndice, ou acessório em si mesmo, mas ele sofre uma penalidade de -5 em seu teste de Mecânica. Um dróide não pode substituir ou instalar um processador em si mesmo.",
+      "pericia": null,
+      "cd": null,
+      "tempo_de_trabalho": null
+    }
+  ],
+  "exemplos": [
+    {
+      "id": "droide_medico_2_1b",
+      "nome": "Dróide Médico 2-1B",
+      "pagina": 198,
+      "categoria": "1ª categoria",
+      "tamanho": "Médio",
+      "niveis": "não heróico 2",
+      "nd": 0,
+      "iniciativa": 1,
+      "sentidos": "visão na penumbra; Percepção +5",
+      "percepcao": 5,
+      "linguagens": "Básico, Binário, 2 a serem determinadas",
+      "defesa_reflexo": 10,
+      "defesa_reflexo_desprevenido": 10,
+      "defesa_fortitude": 9,
+      "defesa_vontade": 12,
+      "pontos_de_vida": 5,
+      "valor_de_escudo": null,
+      "limiar_de_dano": 9,
+      "imunidade": "traços de dróide",
+      "deslocamento": "6 quadrados (andarilho)",
+      "ataque_fisico": "desarmado +0 (1d3-1)",
+      "ataque_a_distancia": null,
+      "espaco_de_luta": "1 quadrado",
+      "extensao": "1 quadrado",
+      "ataque_base": 1,
+      "agarrar": 0,
+      "opcoes_de_ataque": null,
+      "acoes_especiais": null,
+      "qualidades_especiais": null,
+      "pontos_de_forca": null,
+      "habilidades": {
+        "vigor": 8,
+        "destreza": 11,
+        "constituicao": null,
+        "inteligencia": 14,
+        "sabedoria": 15,
+        "carisma": 9
+      },
+      "aptidoes": [],
+      "talentos": [
+        "Cirurgia Cibernética",
+        "Foco em Perícia (Conhecimento [ciências biológicas], Tratar Ferimento)",
+        "Treinamento em Perícia (Usar Computador)",
+        "Especialização Cirúrgica"
+      ],
+      "pericias": {
+        "Conhecimento (ciências biológicas)": 13,
+        "Percepção": 5,
+        "Tratar Ferimento": 13,
+        "Usar Computador": 8
+      },
+      "sistemas": [
+        "locomoção de andarilho",
+        "processador heurístico",
+        "2 mãos",
+        "pacote de sensores aprimorados",
+        "vocabulador"
+      ],
+      "posses": [],
+      "disponibilidade": "Licenciada",
+      "custo_creditos": 4300,
+      "heroi_jogavel": true,
+      "regras_proprias": [
+        {
+          "nome": "Código do físico",
+          "texto": "A programação central do dróide cirúrgico 21B inclui o “código do físico”. Isto impede o dróide de se recusar a prestar auxilio médico para qualquer ser (a menos que seja especificamente ordenado de outra forma por um operador autorizado), e também impedi-lo de causar dano deliberado em uma criatura orgânica (exceto o definido por extensas diretrizes para salvar uma vida). Isto inclui uma restrição contra entrar em combate."
+        }
+      ],
+      "descricao": "Dróide cirurgião da Autômato Industrial, com soquete de interface de computador e pinças de precisão; baixa o histórico médico de qualquer terminal. Pode ser jogado como herói dróide.",
+      "duvidas": [
+        "O texto chama o modelo 'Série 2-1B' e também 'cirúrgico 21B'."
+      ]
+    },
+    {
+      "id": "droide_astromecanico_r2",
+      "nome": "Dróide Astromecânico Série R2",
+      "pagina": 199,
+      "categoria": "2ª categoria",
+      "tamanho": "Pequeno",
+      "niveis": "não-heróico 2",
+      "nd": 0,
+      "iniciativa": 3,
+      "sentidos": "visão no escuro; Percepção +3",
+      "percepcao": 3,
+      "linguagens": "Básico, Binário, 2 a serem determinadas",
+      "defesa_reflexo": 13,
+      "defesa_reflexo_desprevenido": 11,
+      "defesa_fortitude": 8,
+      "defesa_vontade": 10,
+      "pontos_de_vida": 7,
+      "valor_de_escudo": null,
+      "limiar_de_dano": 8,
+      "imunidade": "traços de dróide",
+      "deslocamento": "6 quadrados (com rodas), 4 quadrados (andarilho), 9 quadrados (vôo)",
+      "ataque_fisico": "sonda de eletro-choque +0 (1d8 íon)",
+      "ataque_a_distancia": null,
+      "espaco_de_luta": "1 quadrado",
+      "extensao": "1 quadrado",
+      "ataque_base": 1,
+      "agarrar": -4,
+      "opcoes_de_ataque": null,
+      "acoes_especiais": null,
+      "qualidades_especiais": null,
+      "pontos_de_forca": null,
+      "habilidades": {
+        "vigor": 9,
+        "destreza": 14,
+        "constituicao": null,
+        "inteligencia": 15,
+        "sabedoria": 10,
+        "carisma": 7
+      },
+      "aptidoes": [],
+      "talentos": [
+        "Foco em Perícia (Mecânica, Usar Computador)",
+        "Treinamento em Perícia (Percepção)",
+        "Tolerância",
+        "Proficiência em Arma (armas simples)"
+      ],
+      "pericias": {
+        "Mecânica": 13,
+        "Percepção": 3,
+        "Pilotar": 8,
+        "Furtividade": 6,
+        "Usar Computador": 13
+      },
+      "sistemas": [
+        "locomoção com rodas",
+        "locomoção de andarilho",
+        "locomoção voadora (limitada)",
+        "pés magnéticos",
+        "processador heurístico",
+        "6 apêndices de ferramenta",
+        "1 apêndice de garra",
+        "pacote de diagnósticos",
+        "depósito interno (2 kg)",
+        "pacote de sensores aprimorado",
+        "visão no escuro"
+      ],
+      "posses": [
+        "memória de astronavegação (dispositivo de armazenamento, 10 unidades de memória)",
+        "serra circular",
+        "sonda de eletro-choque",
+        "extintor de incêndio",
+        "soldador de arco elétrico",
+        "hologravador",
+        "holoprojetor"
+      ],
+      "disponibilidade": "Licenciada",
+      "custo_creditos": 4500,
+      "heroi_jogavel": true,
+      "regras_proprias": [
+        {
+          "nome": "Apêndices e compartimentos",
+          "texto": "Até mesmo os quatro apêndices padrões (dois braços manipuladores, uma soldadora a arco elétrico, e uma serra circular) podem ser rápida e facilmente trocados por um número de braços especializados disponíveis. Os dois compartimentos vazios são tipicamente preenchidos com um extintor de incêndio e uma sonda de interface de computador (por um custo adicional)."
+        }
+      ],
+      "descricao": "Dróide de diagnóstico e reparo da Autômato Industrial que cabe nos encaixes astromecânicos dos caças; faz astronavegação, dados de vôo e manutenção. Pode ser jogado como herói dróide.",
+      "duvidas": [
+        "A descrição fala em 'quatro apêndices padrões' e o bloco lista 6 apêndices de ferramenta e 1 de garra; copiado como impresso."
+      ]
+    },
+    {
+      "id": "droide_de_protocolo_3po",
+      "nome": "Dróide de Protocolo Série 3PO",
+      "pagina": 199,
+      "categoria": "3ª categoria",
+      "tamanho": "Médio",
+      "niveis": "não-heróico 1",
+      "nd": 0,
+      "iniciativa": -1,
+      "sentidos": "Percepção +1",
+      "percepcao": 1,
+      "linguagens": "Básico, Binário, 3 a serem determinadas",
+      "defesa_reflexo": 9,
+      "defesa_reflexo_desprevenido": 9,
+      "defesa_fortitude": 9,
+      "defesa_vontade": 11,
+      "pontos_de_vida": 2,
+      "valor_de_escudo": null,
+      "limiar_de_dano": 9,
+      "imunidade": "traços de dróide",
+      "deslocamento": "6 quadrados (andarilho)",
+      "ataque_fisico": "desarmado -1 (1d3-1)",
+      "ataque_a_distancia": null,
+      "espaco_de_luta": "1 quadrado",
+      "extensao": "1 quadrado",
+      "ataque_base": 0,
+      "agarrar": -1,
+      "opcoes_de_ataque": null,
+      "acoes_especiais": null,
+      "qualidades_especiais": null,
+      "pontos_de_forca": null,
+      "habilidades": {
+        "vigor": 8,
+        "destreza": 9,
+        "constituicao": null,
+        "inteligencia": 13,
+        "sabedoria": 14,
+        "carisma": 15
+      },
+      "aptidoes": [],
+      "talentos": [
+        "Lingüística",
+        "Foco em Perícia (Persuasão)",
+        "Treinamento em Perícia (Conhecimento [burocracia], Conhecimento [tradições galácticas])"
+      ],
+      "pericias": {
+        "Conhecimento (burocracia)": 6,
+        "Conhecimento (ciências humanas)": 6,
+        "Conhecimento (tradições galácticas)": 6,
+        "Persuasão": 12
+      },
+      "sistemas": [
+        "locomoção andarilho",
+        "processador básico",
+        "unidade de tradução (CD 5)",
+        "2 apêndices de mãos",
+        "vocabulador"
+      ],
+      "posses": [
+        "audiogravador"
+      ],
+      "disponibilidade": "Licenciada",
+      "custo_creditos": 3000,
+      "heroi_jogavel": true,
+      "regras_proprias": [
+        {
+          "nome": "Raio repressor e comportamento passivo",
+          "texto": "Cada 3PO vem com um raio repressor instalado de fábrica. Eles também são programados para terem comportamento passivo – um típico dróide 3PO nunca ataca sob qualquer circunstância. Se o dróide se tornar um problema, o interruptor para desligar o 3PO está convenientemente localizado atrás do seu pescoço."
+        }
+      ],
+      "descricao": "Dróide de protocolo humanóide com Verbocérebro AA-1 SyntheTech, que entende mais de seis milhões de formas de comunicação. Pode ser jogado como herói dróide.",
+      "duvidas": [
+        "O texto cita um raio repressor instalado de fábrica, mas ele não aparece em Sistemas nem em Posses. O bloco diz 'Custo 3000 créditos' (sem ponto de milhar)."
+      ]
+    },
+    {
+      "id": "droide_de_batalha_b1",
+      "nome": "Dróide de Batalha Série B1",
+      "pagina": 200,
+      "categoria": "4ª categoria",
+      "tamanho": "Médio",
+      "niveis": "não-heróico 3",
+      "nd": 1,
+      "iniciativa": 0,
+      "sentidos": "Percepção +6",
+      "percepcao": 6,
+      "linguagens": "Básico, Binário",
+      "defesa_reflexo": 9,
+      "defesa_reflexo_desprevenido": 9,
+      "defesa_fortitude": 11,
+      "defesa_vontade": 11,
+      "pontos_de_vida": 10,
+      "valor_de_escudo": null,
+      "limiar_de_dano": 11,
+      "imunidade": "traços de dróide",
+      "deslocamento": "6 quadrados (andarilho)",
+      "ataque_fisico": "desarmado +3 (1d3+1)",
+      "ataque_a_distancia": "carabina blaster +1 (3d8)",
+      "espaco_de_luta": "1 quadrado",
+      "extensao": "1 quadrado",
+      "ataque_base": 2,
+      "agarrar": 3,
+      "opcoes_de_ataque": null,
+      "acoes_especiais": null,
+      "qualidades_especiais": null,
+      "pontos_de_forca": null,
+      "habilidades": {
+        "vigor": 13,
+        "destreza": 9,
+        "constituicao": null,
+        "inteligencia": 9,
+        "sabedoria": 10,
+        "carisma": 10
+      },
+      "aptidoes": [],
+      "talentos": [
+        "Vitalidade",
+        "Proficiência em Arma (pistolas, rifles, armas pesadas, armas simples)"
+      ],
+      "pericias": {
+        "Percepção": 6
+      },
+      "sistemas": [
+        "locomoção andarilho",
+        "receptor remoto",
+        "2 apêndices de mãos",
+        "comlink interno",
+        "vocabulador"
+      ],
+      "posses": [
+        "carabina blaster"
+      ],
+      "disponibilidade": "Militar",
+      "custo_creditos": 1800,
+      "heroi_jogavel": false,
+      "regras_proprias": [
+        {
+          "nome": "Controle remoto",
+          "texto": "Os dróides de batalha são máquinas controladas por um processador remoto, recebendo seus comandos de um Computador de Controle Central que opera muitos milhares de dróides de batalha, dróides destróieres, e de caças estelares dróides simultaneamente. Um dróide de batalha se comunica com seus companheiros dróides via comlinks, antenas de transmissão, e computadores de criptografia, criando um sinal de controle que é quase impossível de interferir (teste de Mecânica CD 40)."
+        }
+      ],
+      "descricao": "Esqueleto metálico armado com blaster, da Baktoid Combat Automata, feito sob medida para a Federação do Comércio. Não pode ser jogado como herói dróide.",
+      "duvidas": []
+    },
+    {
+      "id": "super_droide_de_batalha_b2",
+      "nome": "Super Dróide de Batalha Série B2",
+      "pagina": 200,
+      "categoria": "4ª categoria",
+      "tamanho": "Médio",
+      "niveis": "não-heróico 6",
+      "nd": 2,
+      "iniciativa": 3,
+      "sentidos": "Percepção +8",
+      "percepcao": 8,
+      "linguagens": "Básico, Binário",
+      "defesa_reflexo": 12,
+      "defesa_reflexo_desprevenido": 12,
+      "defesa_fortitude": 12,
+      "defesa_vontade": 10,
+      "pontos_de_vida": 21,
+      "valor_de_escudo": null,
+      "limiar_de_dano": 12,
+      "imunidade": "traços de dróide",
+      "deslocamento": "6 quadrados (andarilho)",
+      "ataque_fisico": "desarmado +6 (1d3+1)",
+      "ataque_a_distancia": "blasters de pulso +4 (3d8) ou blasters de pulso +2 (4d8) com Tiro Rápido",
+      "espaco_de_luta": "1 quadrado",
+      "extensao": "1 quadrado",
+      "ataque_base": 4,
+      "agarrar": 6,
+      "opcoes_de_ataque": "modo automático (blasters de pulso), Tiro em Investida, Tiro Rápido, prestar auxílio (+4)",
+      "acoes_especiais": null,
+      "qualidades_especiais": null,
+      "pontos_de_forca": null,
+      "habilidades": {
+        "vigor": 14,
+        "destreza": 11,
+        "constituicao": null,
+        "inteligencia": 10,
+        "sabedoria": 11,
+        "carisma": 7
+      },
+      "aptidoes": [],
+      "talentos": [
+        "Proficiência em Armadura (leve)",
+        "Tiro em Investida",
+        "Tiro Rápido",
+        "Tolerância",
+        "Proficiência em Arma (armas pesadas, rifles, armas simples)"
+      ],
+      "pericias": {
+        "Percepção": 8
+      },
+      "sistemas": [
+        "locomoção de andarilho",
+        "receptor remoto",
+        "processador de apoio",
+        "circuitos de disparos sincronizados",
+        "2 apêndices de mãos",
+        "comlink integrado",
+        "vocabulador",
+        "casco de plástico de aço (+2 de armadura)"
+      ],
+      "posses": [
+        "blasters de pulso (como o rifle blaster)"
+      ],
+      "disponibilidade": "Militar",
+      "custo_creditos": 3300,
+      "heroi_jogavel": true,
+      "regras_proprias": [
+        {
+          "nome": "Processador de apoio",
+          "texto": "O Super Dróide de Batalha conta com um computador de controle central para seu controle, mas ele não desativa quando perde contato com o processador remoto graças a um processador de apoio interno – um cérebro dróide que assume o comando quando o dróide perde comunicação com o computador central. Este segundo cérebro permite ao dróide armazenar seu último conjunto de ordens e continuar realizando-as mesmo depois do processador remoto ter sido desligado."
+        }
+      ],
+      "descricao": "Versão maior e blindada do B1, com processador de apoio interno. Pode ser jogado como herói dróide.",
+      "duvidas": [
+        "O bloco traz 'Vont 10 pv 21, Limiar 12' com vírgula/ponto e vírgula trocados (OCR)."
+      ]
+    },
+    {
+      "id": "droide_destroier_droideka",
+      "nome": "Dróide Destróier Série Droideka",
+      "pagina": 201,
+      "categoria": "4ª categoria",
+      "tamanho": "Grande",
+      "niveis": "não-heróico 12",
+      "nd": 4,
+      "iniciativa": 8,
+      "sentidos": "Percepção +13",
+      "percepcao": 13,
+      "linguagens": "Básico, Binário",
+      "defesa_reflexo": 16,
+      "defesa_reflexo_desprevenido": 14,
+      "defesa_fortitude": 13,
+      "defesa_vontade": 12,
+      "pontos_de_vida": 40,
+      "valor_de_escudo": 20,
+      "limiar_de_dano": 18,
+      "imunidade": "traços de dróide",
+      "deslocamento": "2 quadrados (andarilho), 10 quadrados (com rodas)",
+      "ataque_fisico": "desarmado +7 (1d4+3)",
+      "ataque_a_distancia": "2 canhões laser +10 (3d8) ou 2 canhões laser +8 (4d8) com Tiro Rápido ou 2 canhões laser +5 (5d8) com Rajada de Tiros",
+      "espaco_de_luta": "2×2",
+      "extensao": "1 quadrado",
+      "ataque_base": 9,
+      "agarrar": 17,
+      "opcoes_de_ataque": "modo automático (canhões blaster), Rajada de Tiros, Tiro Rápido",
+      "acoes_especiais": null,
+      "qualidades_especiais": null,
+      "pontos_de_forca": null,
+      "habilidades": {
+        "vigor": 16,
+        "destreza": 15,
+        "constituicao": null,
+        "inteligencia": 8,
+        "sabedoria": 14,
+        "carisma": 7
+      },
+      "aptidoes": [],
+      "talentos": [
+        "Proficiência em Armadura (leve)",
+        "Rajada de Tiros",
+        "Tiro Rápido",
+        "Domínio de Armas Duplas I",
+        "Domínio de Armas Duplas II",
+        "Foco em Arma (rifles)",
+        "Proficiência em Arma (armas pesadas, rifles)"
+      ],
+      "pericias": {
+        "Percepção": 13,
+        "Furtividade": 3
+      },
+      "sistemas": [
+        "locomoção de andarilho",
+        "locomoção com rodas (exclusivo)",
+        "receptor remoto",
+        "2 apêndices de ferramentas",
+        "gerador de escudo (VE 20)",
+        "comlink integrado",
+        "casco de brônzio (+5 de armadura; trate como blindagem de quadânio)"
+      ],
+      "posses": [
+        "2 canhões laser (trate como rifles blaster)"
+      ],
+      "disponibilidade": "Militar",
+      "custo_creditos": 21000,
+      "heroi_jogavel": false,
+      "regras_proprias": [
+        {
+          "nome": "Locomoção giratória",
+          "texto": "O principal método de propulsão dos dróides destróieres é um modo de locomoção giratório auxiliado por um micro-repulsor que permite ao dróide se dobrar num formato rudimentar de uma roda e rolar em altas velocidades. Apesar de mudar rapidamente para este modo, os dróides destróieres são consideravelmente mais trabalhosos quando desdobrados para combate."
+        },
+        {
+          "nome": "Armas, casco e minireator",
+          "texto": "Os dróides destróieres têm duas blasters pesadas repetidoras que podem lançar uma rajada devastadora. Para aumentar seu casco de armadura de brônzio, um dróide destróier também vem equipado com um gerador de escudo defletor. O tremendo dreno de energia das blasters e escudos necessitam que o dróide destróier seja equipado com um minireator."
+        }
+      ],
+      "descricao": "Dróide destróier criado pelos Geonosianos e Collicóides, que rola dobrado como uma roda e se desdobra para combate, com canhões repetidores e escudo defletor. Não pode ser jogado como herói dróide.",
+      "duvidas": [
+        "O bloco diz 'canhões laser' enquanto as opções e a descrição falam em 'canhões blaster' e 'blasters pesadas repetidoras'. Falta vírgula entre 'Foco em Arma (rifles)' e 'Proficiência em Arma' nos talentos. Original traz 'Dróide Grande ... não-heróico 12'."
+      ]
+    },
+    {
+      "id": "droide_aranha_ana",
+      "nome": "Dróide Aranha Anã",
+      "pagina": 201,
+      "categoria": "4ª categoria",
+      "tamanho": "Grande",
+      "niveis": "não-heróico 9",
+      "nd": 3,
+      "iniciativa": 3,
+      "sentidos": "visão no escuro; Percepção +12",
+      "percepcao": 12,
+      "linguagens": "Básico, Binário",
+      "defesa_reflexo": 13,
+      "defesa_reflexo_desprevenido": 13,
+      "defesa_fortitude": 16,
+      "defesa_vontade": 11,
+      "pontos_de_vida": 32,
+      "valor_de_escudo": null,
+      "limiar_de_dano": 26,
+      "imunidade": "traços de dróide",
+      "deslocamento": "8 quadrados (andarilho)",
+      "ataque_fisico": "desarmado +8* (1d6+10)",
+      "ataque_a_distancia": "canhão blaster +5 (6d8)",
+      "espaco_de_luta": "2x2",
+      "extensao": "1 quadrado",
+      "ataque_base": 6,
+      "agarrar": 17,
+      "opcoes_de_ataque": "Tiro Longo, Tiro à Queima Roupa, Ataque Poderoso",
+      "acoes_especiais": null,
+      "qualidades_especiais": "estabilidade",
+      "pontos_de_forca": null,
+      "habilidades": {
+        "vigor": 22,
+        "destreza": 9,
+        "constituicao": null,
+        "inteligencia": 10,
+        "sabedoria": 12,
+        "carisma": 8
+      },
+      "aptidoes": [],
+      "talentos": [
+        "Proficiência em Armadura (leve)",
+        "Tiro Longo",
+        "Limiar de Dano Aprimorado",
+        "Tiro à Queima Roupa",
+        "Ataque Poderoso",
+        "Foco em Perícia (Percepção)",
+        "Proficiência em Arma (armas pesadas, armas simples)"
+      ],
+      "pericias": {
+        "Escalar": "+6 (pode re-rolar, pode escolher 10 mesmo ameaçado)",
+        "Furtividade": -6,
+        "Percepção": 12
+      },
+      "sistemas": [
+        "acesso travado",
+        "locomoção andarilho (pernas extras)",
+        "garras de escalada",
+        "pacote de sensores aprimorados",
+        "pés magnéticos",
+        "receptor remoto",
+        "blindagem de quadânio (+5 de armadura)",
+        "visão no escuro",
+        "1 apêndice de ferramenta"
+      ],
+      "posses": [
+        "canhão blaster"
+      ],
+      "disponibilidade": "Militar",
+      "custo_creditos": 8500,
+      "heroi_jogavel": null,
+      "regras_proprias": [
+        {
+          "nome": "Estabilidade",
+          "texto": "Um dróide aranha anã ganha um bônus de estabilidade de +5 em testes feitos para resistir ser derrubado."
+        },
+        {
+          "nome": "Nota do ataque desarmado",
+          "texto": "* Inclui 4 pontos do Ataque Poderoso"
+        }
+      ],
+      "descricao": "Dróide de armas pesadas móveis da Guilda do Comércio, feito para descer penhascos e pegar mineradores clandestinos; usado em Geonosis.",
+      "duvidas": [
+        "Defesas com 'surpreendido 13' no lugar de 'desprevenido' (impresso assim; armas do dróide aranha, caranguejo e ASP). O texto da descrição não diz se pode ser herói dróide."
+      ]
+    },
+    {
+      "id": "droide_caranguejo_batedor",
+      "nome": "Dróide Caranguejo Batedor",
+      "pagina": 202,
+      "categoria": "4ª categoria",
+      "tamanho": "Grande",
+      "niveis": "não-heróico 12",
+      "nd": 4,
+      "iniciativa": 5,
+      "sentidos": "Percepção +13",
+      "percepcao": 13,
+      "linguagens": "Básico, Binário",
+      "defesa_reflexo": 18,
+      "defesa_reflexo_desprevenido": 18,
+      "defesa_fortitude": 17,
+      "defesa_vontade": 12,
+      "pontos_de_vida": 80,
+      "valor_de_escudo": null,
+      "limiar_de_dano": 42,
+      "imunidade": "traços de dróide",
+      "deslocamento": "6 quadrados (andando), escalada 3 quadrados",
+      "ataque_fisico": "garra +16* (1d6+15) ou garra +20* (1d6+21) com Investida Poderosa",
+      "ataque_a_distancia": "blaster gêmea +8 (3d10)",
+      "espaco_de_luta": "2x2",
+      "extensao": "1 quadrado",
+      "ataque_base": 9,
+      "agarrar": 21,
+      "opcoes_de_ataque": "Ataque Poderoso",
+      "acoes_especiais": null,
+      "qualidades_especiais": "estabilidade",
+      "pontos_de_forca": null,
+      "habilidades": {
+        "vigor": 24,
+        "destreza": 9,
+        "constituicao": null,
+        "inteligencia": 10,
+        "sabedoria": 14,
+        "carisma": 8
+      },
+      "aptidoes": [],
+      "talentos": [
+        "Ataque Poderoso",
+        "Esmagar",
+        "Imobilizar",
+        "Investida Poderosa",
+        "Proficiência em Arma (armas simples, rifles)",
+        "Proficiência em Armadura (leve, média, pesada)"
+      ],
+      "pericias": {
+        "Escalar": "+8 (pode re-rolar, pode escolher 10 quando ameaçado)",
+        "Percepção": 13,
+        "Furtividade": -6
+      },
+      "sistemas": [
+        "locomoção andarilho (pernas extras)",
+        "garras de escalada",
+        "processador heurístico",
+        "2 apêndices de garra",
+        "sistemas solidificados ×5",
+        "armadura de batalha de durânio (+10 de armadura)"
+      ],
+      "posses": [
+        "blaster gêmea (tratado como rifle blaster pesado)"
+      ],
+      "disponibilidade": "Militar",
+      "custo_creditos": 20000,
+      "heroi_jogavel": false,
+      "regras_proprias": [
+        {
+          "nome": "Estabilidade",
+          "texto": "Um dróide caranguejo ganha um bônus de estabilidade de +5 em testes feitos para resistir ser derrubado."
+        },
+        {
+          "nome": "Nota do ataque físico",
+          "texto": "* Inclui 8 pontos do Ataque Poderoso"
+        },
+        {
+          "nome": "Tamanhos e pontos fracos",
+          "texto": "Os dróides caranguejos variam em tamanho de 2 metros de altura para os modelos batedores até 6 metros de altura para os modelos de assalto. Eles têm revestimento de blindagem de metal por fora e múltiplas pernas articuladas que concede a eles grande estabilidade e flexibilidade. Apesar de serem bem protegidos contra disparos, eles têm pontos fracos no topo do seu corpo central que, embora difícil de ser alcançado, deixa equipamentos e sistemas de computadores vitais expostos para qualquer um que seja bravo o suficiente para chegar tão perto."
+        }
+      ],
+      "descricao": "Dróide batedor da Confederação dos Sistemas Independentes, usado em mundos pantanosos para abrir caminho (apelidado 'dedo-duro' pelos clones). Não pode ser jogado como herói dróide.",
+      "duvidas": [
+        "Defesas com 'surpreendido 18'. A seção chama o modelo de 'Dróide Caranguejo' e o bloco de 'Dróide Caranguejo Batedor'."
+      ]
+    },
+    {
+      "id": "droide_magnaguard_ig100",
+      "nome": "Dróide MagnaGuard Série IG-100 (Dróide Guarda-Costas)",
+      "pagina": 202,
+      "categoria": "4ª categoria",
+      "tamanho": "Médio",
+      "niveis": "soldado 6",
+      "nd": 6,
+      "iniciativa": 9,
+      "sentidos": "visão no escuro; Percepção +12",
+      "percepcao": 12,
+      "linguagens": "Básico, Binário, 2 a serem determinadas",
+      "defesa_reflexo": 18,
+      "defesa_reflexo_desprevenido": 17,
+      "defesa_fortitude": 19,
+      "defesa_vontade": 18,
+      "pontos_de_vida": 53,
+      "valor_de_escudo": null,
+      "limiar_de_dano": 17,
+      "imunidade": "traços de dróide",
+      "deslocamento": "6 quadrados (andarilho)",
+      "ataque_fisico": "eletrocajado +8 (2d8+6); ou eletrocajado +3 (2d8+6) e eletrocajado +3 (2d8+6)",
+      "ataque_a_distancia": null,
+      "espaco_de_luta": "1 quadrado",
+      "extensao": "1 quadrado",
+      "ataque_base": 6,
+      "agarrar": 7,
+      "opcoes_de_ataque": "Desarme Aprimorado, Defesa de Ataque Físico",
+      "acoes_especiais": "Caminho da dor, Indomável",
+      "qualidades_especiais": null,
+      "pontos_de_forca": 1,
+      "habilidades": {
+        "vigor": 13,
+        "destreza": 13,
+        "constituicao": null,
+        "inteligencia": 14,
+        "sabedoria": 14,
+        "carisma": 10
+      },
+      "aptidoes": [
+        "Caminho da Dor",
+        "Indomável",
+        "Especialização em Arma (armas de ataque físico avançadas)"
+      ],
+      "talentos": [
+        "Proficiência em Armadura (leve, médio)",
+        "Desarme Aprimorado",
+        "Defesa de Ataque Físico",
+        "Vitalidade",
+        "Domínio de Armas Duplas I",
+        "Foco em Arma (armas de ataque físico avançadas)",
+        "Proficiência em Arma (armas de ataque físico avançadas, pistolas, rifles, armas simples)"
+      ],
+      "pericias": {
+        "Escalar": 9,
+        "Tolerância": 8,
+        "Iniciativa": 9,
+        "Saltar": 9,
+        "Percepção": 12
+      },
+      "sistemas": [
+        "locomoção de andarilho",
+        "pés magnéticos",
+        "processador heurístico",
+        "apêndice telescópico (1 mão)",
+        "visão no escuro",
+        "2 apêndices de mãos",
+        "pacote de sensores aprimorados",
+        "acesso travado",
+        "bateria secundária"
+      ],
+      "posses": [
+        "eletrocajado"
+      ],
+      "disponibilidade": "Restrita",
+      "custo_creditos": 19000,
+      "heroi_jogavel": false,
+      "regras_proprias": [],
+      "descricao": "Dróide guarda-costas feito pela Mecânicos Holowan sob encomenda do General Grievous, com blindagem grossa e braços especializados em armas de ataque físico. Não pode ser jogado como herói dróide.",
+      "duvidas": [
+        "Na linha do cabeçalho vem 'soldado 6 Força 1': 'Força 1' foi guardado como pontos_de_forca (Pontos de Força), mas pode ser outro dado do bloco original. Faltam vírgulas/ponto e vírgula em algumas linhas (OCR).."
+      ]
+    },
+    {
+      "id": "droide_sonda_vibora",
+      "nome": "Dróide Sonda Série Víbora",
+      "pagina": 203,
+      "categoria": "4ª categoria",
+      "tamanho": "Grande",
+      "niveis": "batedor 1",
+      "nd": 1,
+      "iniciativa": 6,
+      "sentidos": "visão no escuro; visão na penumbra; Percepção +9",
+      "percepcao": 9,
+      "linguagens": "Básico, Binário, 1 a ser determinada",
+      "defesa_reflexo": 14,
+      "defesa_reflexo_desprevenido": 13,
+      "defesa_fortitude": 14,
+      "defesa_vontade": 13,
+      "pontos_de_vida": 34,
+      "valor_de_escudo": null,
+      "limiar_de_dano": 19,
+      "imunidade": "traços de dróide",
+      "deslocamento": "6 quadrados (flutuando)",
+      "ataque_fisico": "desarmado +4 (1d6+4)",
+      "ataque_a_distancia": "blaster +1 (3d6)",
+      "espaco_de_luta": "2×2",
+      "extensao": "1 quadrado",
+      "ataque_base": 0,
+      "agarrar": 9,
+      "opcoes_de_ataque": null,
+      "acoes_especiais": "auto-destruição (+5 de ataque de área, 4d6, 2 quadrados de explosão)",
+      "qualidades_especiais": null,
+      "pontos_de_forca": null,
+      "habilidades": {
+        "vigor": 18,
+        "destreza": 12,
+        "constituicao": null,
+        "inteligencia": 12,
+        "sabedoria": 15,
+        "carisma": 11
+      },
+      "aptidoes": [
+        "Sentidos Aguçados"
+      ],
+      "talentos": [
+        "Proficiência em Armadura (leve)",
+        "Proficiência em Arma (pistolas blaster, armas simples, lança-lesmas)"
+      ],
+      "pericias": {
+        "Tolerância": 5,
+        "Iniciativa": 6,
+        "Percepção": 9,
+        "Furtividade": 1,
+        "Sobrevivência": 7,
+        "Usar Computador": 6
+      },
+      "sistemas": [
+        "locomoção flutuante",
+        "processador básico",
+        "2 apêndices de mãos",
+        "2 apêndices de garras",
+        "2 apêndices de ferramenta",
+        "pacote de sensores aprimorados",
+        "visão no escuro",
+        "sistema de auto-destruição (4d6)",
+        "acesso travado",
+        "comlink integrado",
+        "casco de duraço (+4 de armadura)"
+      ],
+      "posses": [
+        "unidade de sensor",
+        "unidade de videogravação",
+        "blaster (trate como uma pistola blaster)"
+      ],
+      "disponibilidade": "Restrita",
+      "custo_creditos": 18500,
+      "heroi_jogavel": false,
+      "regras_proprias": [
+        {
+          "nome": "Sistema de distribuição",
+          "texto": "Equipados com um extenso sistema de sensor, o Víbora é tanto posicionado diretamente no solo ou instalado com um sistema de distribuição opcional que guia o probot de uma nave ao planeta designado. O sistema de distribuição possui apenas capacidade rudimentar de frenagem incluindo pára-choques para prevenir dano ao dróide no impacto. Estes são especialmente importantes, já que o sistema de autodestruição do Víbora Imperial é projetado para destruir o dróide se ele sofrer dano significativo (para impedir que ele caia em mãos inimigas). O sistemas de distribuição sub-luz custam um adicional de 5000 créditos; uma versão capaz de viajar no hiperespaço é vendida por 15000 créditos."
+        }
+      ],
+      "descricao": "Probot da Arakyd, modelo favorito do Imperador, para espionagem e busca de traidores; autodestrói-se se muito danificado. Não pode ser jogado como herói dróide.",
+      "duvidas": [
+        "O bloco começa no PDF 203 (cabeçalho e nível) e continua no 204 (defesas em diante)."
+      ]
+    },
+    {
+      "id": "droide_operario_asp",
+      "nome": "Dróide Operário Série ASP",
+      "pagina": 204,
+      "categoria": "5ª categoria",
+      "tamanho": "Médio",
+      "niveis": "não-heróico 2",
+      "nd": 0,
+      "iniciativa": 2,
+      "sentidos": "Percepção +1",
+      "percepcao": 1,
+      "linguagens": "Básico, Binário",
+      "defesa_reflexo": 15,
+      "defesa_reflexo_desprevenido": 14,
+      "defesa_fortitude": 13,
+      "defesa_vontade": 10,
+      "pontos_de_vida": 5,
+      "valor_de_escudo": null,
+      "limiar_de_dano": 13,
+      "imunidade": "traços de dróide",
+      "deslocamento": "6 quadrados (andando)",
+      "ataque_fisico": "garra +4 (1d4+3)",
+      "ataque_a_distancia": null,
+      "espaco_de_luta": "1 quadrado",
+      "extensao": "1 quadrado",
+      "ataque_base": 1,
+      "agarrar": 4,
+      "opcoes_de_ataque": null,
+      "acoes_especiais": null,
+      "qualidades_especiais": null,
+      "pontos_de_forca": null,
+      "habilidades": {
+        "vigor": 17,
+        "destreza": 12,
+        "constituicao": null,
+        "inteligencia": 6,
+        "sabedoria": 11,
+        "carisma": 5
+      },
+      "aptidoes": [
+        "Sentidos Aguçados"
+      ],
+      "talentos": [
+        "Proficiência em Armadura (leve)",
+        "Foco em Perícia (Tolerância)",
+        "Treinamento em Perícia (Mecânica)",
+        "1 a ser determinada"
+      ],
+      "pericias": {
+        "Tolerância": 11,
+        "Mecânica": 4
+      },
+      "sistemas": [
+        "locomoção andarilho",
+        "processador básico",
+        "2 apêndices de garras",
+        "casco de duraço (+4 de armadura)"
+      ],
+      "posses": [],
+      "disponibilidade": "Licenciada",
+      "custo_creditos": 1000,
+      "heroi_jogavel": true,
+      "regras_proprias": [],
+      "descricao": "Dróide operário comum e barato, construído para força e resistência e não para inteligência, muito usado como dróide 'de iniciação'. Pode ser jogado como herói dróide.",
+      "duvidas": [
+        "Defesas com 'surpreendido 14'. A página 204 (PDF) termina com a anotação solta do tradutor 'Colocar perto do status do ”Droideka:'."
+      ]
+    }
+  ],
+  "tabelas": {
+    "tabela_11_1_categorias_de_droide": {
+      "titulo": "Tabela 11-1: Categorias de Dróide",
+      "linhas": [
+        {
+          "categoria": "1ª",
+          "modificador_de_habilidade": "+2 de Int, +2 de Sab, -2 de Vig",
+          "modificadores": {
+            "inteligencia": 2,
+            "sabedoria": 2,
+            "vigor": -2
+          },
+          "papeis_tipicos": "médico, científico"
+        },
+        {
+          "categoria": "2ª",
+          "modificador_de_habilidade": "+2 de Int, -2 de Car",
+          "modificadores": {
+            "inteligencia": 2,
+            "carisma": -2
+          },
+          "papeis_tipicos": "astromecânico, técnico"
+        },
+        {
+          "categoria": "3ª",
+          "modificador_de_habilidade": "+2 de Sab, +2 de Car, -2 de Vig",
+          "modificadores": {
+            "sabedoria": 2,
+            "carisma": 2,
+            "vigor": -2
+          },
+          "papeis_tipicos": "protocolo, serviço"
+        },
+        {
+          "categoria": "4ª",
+          "modificador_de_habilidade": "+2 de Des, -2 de Int, -2 de Car",
+          "modificadores": {
+            "destreza": 2,
+            "inteligencia": -2,
+            "carisma": -2
+          },
+          "papeis_tipicos": "combate, segurança"
+        },
+        {
+          "categoria": "5ª",
+          "modificador_de_habilidade": "+4 de Vig, -4 de Int, -4 de Car",
+          "modificadores": {
+            "vigor": 4,
+            "inteligencia": -4,
+            "carisma": -4
+          },
+          "papeis_tipicos": "operários, utilidade"
+        }
+      ]
+    },
+    "tabela_11_2_tamanhos_de_droides": {
+      "titulo": "Tabela 11-2: Tamanhos de Dróides",
+      "colunas": [
+        "tamanho",
+        "modificador_de_habilidade",
+        "modificador_de_tamanho_na_defesa_de_reflexo",
+        "modificador_de_tamanho_na_furtividade",
+        "pontos_de_vida_extras",
+        "bonus_de_tamanho_no_limiar_de_dano",
+        "capacidade_de_carga",
+        "fator_de_custo"
+      ],
+      "linhas": [
+        {
+          "tamanho": "Colossal",
+          "modificador_de_habilidade": "+32 de Vig, -4 de Des",
+          "modificador_de_tamanho_na_defesa_de_reflexo": -10,
+          "modificador_de_tamanho_na_furtividade": -20,
+          "pontos_de_vida_extras": 100,
+          "bonus_de_tamanho_no_limiar_de_dano": 50,
+          "capacidade_de_carga": "×20",
+          "fator_de_custo": 20
+        },
+        {
+          "tamanho": "Imenso",
+          "modificador_de_habilidade": "+24 de Vig, -4 de Des",
+          "modificador_de_tamanho_na_defesa_de_reflexo": -5,
+          "modificador_de_tamanho_na_furtividade": -15,
+          "pontos_de_vida_extras": 50,
+          "bonus_de_tamanho_no_limiar_de_dano": 20,
+          "capacidade_de_carga": "×10",
+          "fator_de_custo": 10
+        },
+        {
+          "tamanho": "Enorme",
+          "modificador_de_habilidade": "+16 de Vig, -4 de Des",
+          "modificador_de_tamanho_na_defesa_de_reflexo": -2,
+          "modificador_de_tamanho_na_furtividade": -10,
+          "pontos_de_vida_extras": 20,
+          "bonus_de_tamanho_no_limiar_de_dano": 10,
+          "capacidade_de_carga": "×5",
+          "fator_de_custo": 5
+        },
+        {
+          "tamanho": "Grande",
+          "modificador_de_habilidade": "+8 de Vig, -2 de Des",
+          "modificador_de_tamanho_na_defesa_de_reflexo": -1,
+          "modificador_de_tamanho_na_furtividade": -5,
+          "pontos_de_vida_extras": 10,
+          "bonus_de_tamanho_no_limiar_de_dano": 5,
+          "capacidade_de_carga": "×2",
+          "fator_de_custo": 2
+        },
+        {
+          "tamanho": "Médio",
+          "modificador_de_habilidade": "Nenhum",
+          "modificador_de_tamanho_na_defesa_de_reflexo": 0,
+          "modificador_de_tamanho_na_furtividade": 0,
+          "pontos_de_vida_extras": null,
+          "bonus_de_tamanho_no_limiar_de_dano": null,
+          "capacidade_de_carga": "×1",
+          "fator_de_custo": 1
+        },
+        {
+          "tamanho": "Pequeno",
+          "modificador_de_habilidade": "-2 de Vig, +2 de Des",
+          "modificador_de_tamanho_na_defesa_de_reflexo": 1,
+          "modificador_de_tamanho_na_furtividade": 5,
+          "pontos_de_vida_extras": null,
+          "bonus_de_tamanho_no_limiar_de_dano": null,
+          "capacidade_de_carga": "×0.75",
+          "fator_de_custo": 2
+        },
+        {
+          "tamanho": "Miúdo",
+          "modificador_de_habilidade": "-4 de Vig, +4 de Des",
+          "modificador_de_tamanho_na_defesa_de_reflexo": 2,
+          "modificador_de_tamanho_na_furtividade": 10,
+          "pontos_de_vida_extras": null,
+          "bonus_de_tamanho_no_limiar_de_dano": null,
+          "capacidade_de_carga": "×0.5",
+          "fator_de_custo": 5
+        },
+        {
+          "tamanho": "Diminuto",
+          "modificador_de_habilidade": "-6 de Vig, +6 de Des",
+          "modificador_de_tamanho_na_defesa_de_reflexo": 5,
+          "modificador_de_tamanho_na_furtividade": 10,
+          "pontos_de_vida_extras": null,
+          "bonus_de_tamanho_no_limiar_de_dano": null,
+          "capacidade_de_carga": "×0.25",
+          "fator_de_custo": 10
+        },
+        {
+          "tamanho": "Minúsculo",
+          "modificador_de_habilidade": "-8 de Vig, +8 de Des",
+          "modificador_de_tamanho_na_defesa_de_reflexo": 10,
+          "modificador_de_tamanho_na_furtividade": 20,
+          "pontos_de_vida_extras": null,
+          "bonus_de_tamanho_no_limiar_de_dano": null,
+          "capacidade_de_carga": "×0.01",
+          "fator_de_custo": 20
+        }
+      ]
+    },
+    "tabela_11_3_locomocao_de_droides": {
+      "titulo": "Tabela 11-3: Locomoção de Dróides",
+      "linhas": [
+        {
+          "locomocao": "Andarilho",
+          "velocidade_ate_pequeno": 4,
+          "velocidade_medio": 6,
+          "velocidade_grande_ou_maior": 8,
+          "custo": "10×fator de custo×(velocidade) ao quadrado",
+          "multiplicador_de_custo": 10
+        },
+        {
+          "locomocao": "Rodas",
+          "velocidade_ate_pequeno": 6,
+          "velocidade_medio": 8,
+          "velocidade_grande_ou_maior": 10,
+          "custo": "5×fator de custo×(velocidade) ao quadrado",
+          "multiplicador_de_custo": 5
+        },
+        {
+          "locomocao": "Esteiras",
+          "velocidade_ate_pequeno": 4,
+          "velocidade_medio": 6,
+          "velocidade_grande_ou_maior": 8,
+          "custo": "20×fator de custo×(velocidade) ao quadrado",
+          "multiplicador_de_custo": 20
+        },
+        {
+          "locomocao": "Flutuante",
+          "velocidade_ate_pequeno": 6,
+          "velocidade_medio": 6,
+          "velocidade_grande_ou_maior": 6,
+          "custo": "100×fator de custo×(velocidade) ao quadrado",
+          "multiplicador_de_custo": 100
+        },
+        {
+          "locomocao": "Voador",
+          "velocidade_ate_pequeno": 9,
+          "velocidade_medio": 12,
+          "velocidade_grande_ou_maior": 12,
+          "custo": "200×fator de custo×(velocidade) ao quadrado",
+          "multiplicador_de_custo": 200
+        }
+      ],
+      "unidade_da_velocidade": "quadrados",
+      "sistemas_de_locomocao_adicionais": "Adicione 500 × o fator de custo do dróide para o segundo sistema de locomoção, 1.000 × o fator de custo do dróide para o terceiro, 2.000 × o fator de custo do dróide para o quarto, 5.000 × o fator de custo do dróide para o quinto."
+    },
+    "tabela_11_4_apendices_de_droides_e_dano": {
+      "titulo": "Tabela 11-4: Apêndices de Dróides e Dano",
+      "nota": "Dano desarmado base; aplique o modificador de Vigor do dróide a este dano base.",
+      "linhas": [
+        {
+          "tamanho": "Minúsculo",
+          "sonda": null,
+          "instrumento": null,
+          "ferramenta": null,
+          "garra": null,
+          "mao": null
+        },
+        {
+          "tamanho": "Diminuto",
+          "sonda": null,
+          "instrumento": null,
+          "ferramenta": null,
+          "garra": "1",
+          "mao": null
+        },
+        {
+          "tamanho": "Miúdo",
+          "sonda": null,
+          "instrumento": null,
+          "ferramenta": "1",
+          "garra": "1d2",
+          "mao": "1"
+        },
+        {
+          "tamanho": "Pequeno",
+          "sonda": null,
+          "instrumento": "1",
+          "ferramenta": "1d2",
+          "garra": "1d3",
+          "mao": "1d2"
+        },
+        {
+          "tamanho": "Médio",
+          "sonda": "1",
+          "instrumento": "1d2",
+          "ferramenta": "1d3",
+          "garra": "1d4",
+          "mao": "1d3"
+        },
+        {
+          "tamanho": "Grande",
+          "sonda": "1d2",
+          "instrumento": "1d3",
+          "ferramenta": "1d4",
+          "garra": "1d6",
+          "mao": "1d4"
+        },
+        {
+          "tamanho": "Enorme",
+          "sonda": "1d3",
+          "instrumento": "1d4",
+          "ferramenta": "1d6",
+          "garra": "1d8",
+          "mao": "1d6"
+        },
+        {
+          "tamanho": "Imenso",
+          "sonda": "1d4",
+          "instrumento": "1d6",
+          "ferramenta": "1d8",
+          "garra": "2d6",
+          "mao": "1d8"
+        },
+        {
+          "tamanho": "Colossal",
+          "sonda": "1d6",
+          "instrumento": "1d8",
+          "ferramenta": "2d6",
+          "garra": "2d8",
+          "mao": "2d6"
+        }
+      ]
+    },
+    "deposito_interno_limite_de_peso": {
+      "titulo": "Depósito Interno: limite de peso máximo por tamanho",
+      "regra": "Para cada 50 créditos gastos, o dróide pode carregar 1 kg de material ou equipamento em um depósito interno. Dróides de tamanho Miúdo ou menor não podem possuir depósito interno.",
+      "linhas": [
+        {
+          "tamanho": "Pequeno",
+          "limite_kg": 5
+        },
+        {
+          "tamanho": "Médio",
+          "limite_kg": 10
+        },
+        {
+          "tamanho": "Grande",
+          "limite_kg": 20
+        },
+        {
+          "tamanho": "Enorme",
+          "limite_kg": 50
+        },
+        {
+          "tamanho": "Imenso",
+          "limite_kg": 500
+        },
+        {
+          "tamanho": "Colossal",
+          "limite_kg": 5000
+        }
+      ]
+    },
+    "dano_do_sistema_de_auto_destruicao": {
+      "titulo": "Sistema de Auto Destruição: dano por tamanho",
+      "linhas": [
+        {
+          "tamanho": "Pequeno",
+          "dano": "4d6"
+        },
+        {
+          "tamanho": "Médio",
+          "dano": "6d6"
+        },
+        {
+          "tamanho": "Grande",
+          "dano": "8d6"
+        },
+        {
+          "tamanho": "Enorme",
+          "dano": "10d6"
+        },
+        {
+          "tamanho": "Imenso ou maior",
+          "dano": "20d6"
+        }
+      ]
+    },
+    "transferencia_de_memoria_cd_de_usar_computador": {
+      "titulo": "Baixando e Restaurando a Memória: CD do teste de Usar Computador",
+      "linhas": [
+        {
+          "novo_chassi": "Mesmo modelo",
+          "cd": 20
+        },
+        {
+          "novo_chassi": "Modelo diferente, mesma categoria",
+          "cd": 25
+        },
+        {
+          "novo_chassi": "Modelo diferente, categoria diferente",
+          "cd": 35
+        }
+      ]
+    },
+    "tabela_11_6_armaduras_de_droides": {
+      "titulo": "Tabela 11-6: Armaduras de Dróides (impressa como 'Tabela 11-5: Armaduras de Dróides')",
+      "nota": "1 Quando correr com uma armadura pesada, um dróide pode se mover a até três vezes a sua velocidade (ao invés de quatro vezes).",
+      "linhas": [
+        {
+          "tipo_de_armadura": "Armadura Leve (-2)",
+          "armadura": "Casco de plástico de aço",
+          "custo_formula": "400 × fator de custo",
+          "bonus_de_armadura_na_defesa_de_reflexo": 2,
+          "bonus_de_destreza_maximo": 5,
+          "peso_formula": "(2 × fator de custo) kg",
+          "disponibilidade": null
+        },
+        {
+          "tipo_de_armadura": "Armadura Leve (-2)",
+          "armadura": "Casco de quadânio",
+          "custo_formula": "900 × fator de custo",
+          "bonus_de_armadura_na_defesa_de_reflexo": 3,
+          "bonus_de_destreza_maximo": 4,
+          "peso_formula": "(3 × fator de custo) kg",
+          "disponibilidade": null
+        },
+        {
+          "tipo_de_armadura": "Armadura Leve (-2)",
+          "armadura": "Casco de duraço",
+          "custo_formula": "1.600 × fator de custo",
+          "bonus_de_armadura_na_defesa_de_reflexo": 4,
+          "bonus_de_destreza_maximo": 4,
+          "peso_formula": "(8 × fator de custo) kg",
+          "disponibilidade": null
+        },
+        {
+          "tipo_de_armadura": "Armadura Leve (-2)",
+          "armadura": "Blindagem de quadânio",
+          "custo_formula": "2.500 × fator de custo",
+          "bonus_de_armadura_na_defesa_de_reflexo": 5,
+          "bonus_de_destreza_maximo": 3,
+          "peso_formula": "(10 × fator de custo) kg",
+          "disponibilidade": "Licenciada"
+        },
+        {
+          "tipo_de_armadura": "Armadura Leve (-2)",
+          "armadura": "Blindagem de duraço",
+          "custo_formula": "3.600 × fator de custo",
+          "bonus_de_armadura_na_defesa_de_reflexo": 6,
+          "bonus_de_destreza_maximo": 3,
+          "peso_formula": "(12 × fator de custo) kg",
+          "disponibilidade": "Licenciada"
+        },
+        {
+          "tipo_de_armadura": "Armadura Média (-5)",
+          "armadura": "Armadura de batalha de quadânio",
+          "custo_formula": "4.900 × fator de custo",
+          "bonus_de_armadura_na_defesa_de_reflexo": 7,
+          "bonus_de_destreza_maximo": 3,
+          "peso_formula": "(7 × fator de custo) kg",
+          "disponibilidade": "Restrita"
+        },
+        {
+          "tipo_de_armadura": "Armadura Média (-5)",
+          "armadura": "Blindagem de durânio",
+          "custo_formula": "6.400 × fator de custo",
+          "bonus_de_armadura_na_defesa_de_reflexo": 8,
+          "bonus_de_destreza_maximo": 2,
+          "peso_formula": "(16 × fator de custo) kg",
+          "disponibilidade": "Restrita"
+        },
+        {
+          "tipo_de_armadura": "Armadura Média (-5)",
+          "armadura": "Armadura de batalha de duraço",
+          "custo_formula": "9.600 × fator de custo",
+          "bonus_de_armadura_na_defesa_de_reflexo": 8,
+          "bonus_de_destreza_maximo": 3,
+          "peso_formula": "(8 × fator de custo) kg",
+          "disponibilidade": "Restrita"
+        },
+        {
+          "tipo_de_armadura": "Armadura Pesada (-10)",
+          "armadura": "Blindagem de aço Mandalorian",
+          "custo_formula": "8.100 × fator de custo",
+          "bonus_de_armadura_na_defesa_de_reflexo": 9,
+          "bonus_de_destreza_maximo": 3,
+          "peso_formula": "(9 × fator de custo) kg",
+          "disponibilidade": "Militar, Rara"
+        },
+        {
+          "tipo_de_armadura": "Armadura Pesada (-10)",
+          "armadura": "Armadura de batalha de durânio",
+          "custo_formula": "10.000 × fator de custo",
+          "bonus_de_armadura_na_defesa_de_reflexo": 10,
+          "bonus_de_destreza_maximo": 2,
+          "peso_formula": "(10 × fator de custo) kg",
+          "disponibilidade": "Militar"
+        },
+        {
+          "tipo_de_armadura": "Armadura Pesada (-10)",
+          "armadura": "Blindagem de neutrônio",
+          "custo_formula": "12.100 × fator de custo",
+          "bonus_de_armadura_na_defesa_de_reflexo": 11,
+          "bonus_de_destreza_maximo": 1,
+          "peso_formula": "(20 × fator de custo) kg",
+          "disponibilidade": "Militar"
+        }
+      ]
+    },
+    "tabela_11_5_acessorios_de_droides": {
+      "titulo": "Tabela 11-5: Acessórios de Dróides",
+      "observacao": "Os custos, pesos e disponibilidades de cada item estão em 'sistemas' (campos custo/custo_formula, peso_kg/peso_formula, disponibilidade); as colunas de peso e disponibilidade saíram da extração desalinhadas dos nomes e foram associadas pela ordem das linhas.",
+      "itens": [
+        {
+          "categoria": "Locomoção",
+          "nome": "Dróides Andarilhos",
+          "custo": null,
+          "custo_formula": "10×fator de custo×(velocidade) ao quadrado",
+          "peso_kg": null,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Locomoção",
+          "nome": "Dróides com Rodas",
+          "custo": null,
+          "custo_formula": "5×fator de custo×(velocidade) ao quadrado",
+          "peso_kg": null,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Locomoção",
+          "nome": "Dróides com Esteiras",
+          "custo": null,
+          "custo_formula": "20×fator de custo×(velocidade) ao quadrado",
+          "peso_kg": null,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Locomoção",
+          "nome": "Dróides Flutuantes",
+          "custo": null,
+          "custo_formula": "100×fator de custo×(velocidade) ao quadrado",
+          "peso_kg": null,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Locomoção",
+          "nome": "Dróides Voadores",
+          "custo": null,
+          "custo_formula": "200×fator de custo×(velocidade) ao quadrado",
+          "peso_kg": null,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Locomoção",
+          "nome": "Dróides Estacionários",
+          "custo": null,
+          "custo_formula": null,
+          "peso_kg": null,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Locomoção",
+          "nome": "Sistema de Locomoção Restrita",
+          "custo": null,
+          "custo_formula": "um décimo do custo normal",
+          "peso_kg": null,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Locomoção",
+          "nome": "Sistema de Locomoção Exclusiva",
+          "custo": null,
+          "custo_formula": "um décimo do custo normal",
+          "peso_kg": null,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Locomoção",
+          "nome": "Sistema de Locomoção Limitada",
+          "custo": null,
+          "custo_formula": "um décimo do custo normal",
+          "peso_kg": null,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Locomoção",
+          "nome": "Garras de Escalada",
+          "custo": null,
+          "custo_formula": "custo do apêndice × 2",
+          "peso_kg": null,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Locomoção",
+          "nome": "Pernas Extras",
+          "custo": null,
+          "custo_formula": "dobra o custo do sistema de locomoção andarilho",
+          "peso_kg": null,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Locomoção",
+          "nome": "Servos de Salto",
+          "custo": null,
+          "custo_formula": "custo do apêndice × 2",
+          "peso_kg": null,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Locomoção",
+          "nome": "Pés Magnéticos",
+          "custo": null,
+          "custo_formula": "custo do apêndice × 2",
+          "peso_kg": null,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Apêndice",
+          "nome": "Sonda",
+          "custo": null,
+          "custo_formula": "2 × fator de custo",
+          "peso_kg": null,
+          "peso_formula": "(0.5 × fator de custo) kg",
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Apêndice",
+          "nome": "Instrumento",
+          "custo": null,
+          "custo_formula": "5 × fator de custo",
+          "peso_kg": null,
+          "peso_formula": "(1 × fator de custo) kg",
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Apêndice",
+          "nome": "Ferramenta",
+          "custo": null,
+          "custo_formula": "10 × fator de custo",
+          "peso_kg": null,
+          "peso_formula": "(2 × fator de custo) kg",
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Apêndice",
+          "nome": "Garra",
+          "custo": null,
+          "custo_formula": "20 × fator de custo",
+          "peso_kg": null,
+          "peso_formula": "(5 × fator de custo) kg",
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Apêndice",
+          "nome": "Mão",
+          "custo": null,
+          "custo_formula": "50 × fator de custo",
+          "peso_kg": null,
+          "peso_formula": "(5 × fator de custo) kg",
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Apêndice",
+          "nome": "Apêndice Telescópico",
+          "custo": null,
+          "custo_formula": "custo do apêndice × 2",
+          "peso_kg": null,
+          "peso_formula": "(peso normal × 2) kg",
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Apêndice",
+          "nome": "Encaixe Estabilizado",
+          "custo": null,
+          "custo_formula": "cinco vezes o custo listado do apêndice de ferramenta",
+          "peso_kg": null,
+          "peso_formula": "cinco vezes o peso listado do apêndice de ferramenta",
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Processador",
+          "nome": "Processador Básico",
+          "custo": null,
+          "custo_formula": null,
+          "peso_kg": null,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Processador",
+          "nome": "Processador Heurístico",
+          "custo": 2000,
+          "custo_formula": null,
+          "peso_kg": 5,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Processador",
+          "nome": "Processador Remoto (alcance de 5 km)",
+          "custo": 1000,
+          "custo_formula": null,
+          "peso_kg": 10,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Processador",
+          "nome": "Processador Remoto (alcance de 50 km)",
+          "custo": 10000,
+          "custo_formula": null,
+          "peso_kg": 100,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Processador",
+          "nome": "Processador Remoto (alcance de 500 km)",
+          "custo": 100000,
+          "custo_formula": null,
+          "peso_kg": 1000,
+          "peso_formula": null,
+          "disponibilidade": "Militar"
+        },
+        {
+          "categoria": "Processador",
+          "nome": "Processador Remoto (alcance de 5000 km)",
+          "custo": 1000000,
+          "custo_formula": null,
+          "peso_kg": 10000,
+          "peso_formula": null,
+          "disponibilidade": "Militar"
+        },
+        {
+          "categoria": "Processador",
+          "nome": "Receptor Remoto",
+          "custo": -500,
+          "custo_formula": null,
+          "peso_kg": 1,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Processador",
+          "nome": "Processador de Apoio",
+          "custo": 100,
+          "custo_formula": null,
+          "peso_kg": null,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Processador",
+          "nome": "Circuitos de Disparos Sincronizados",
+          "custo": 150,
+          "custo_formula": null,
+          "peso_kg": 1,
+          "peso_formula": null,
+          "disponibilidade": "Militar"
+        },
+        {
+          "categoria": "Processador",
+          "nome": "Pino de Contenção",
+          "custo": 5,
+          "custo_formula": null,
+          "peso_kg": null,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Processador",
+          "nome": "Chama Dróide",
+          "custo": 10,
+          "custo_formula": null,
+          "peso_kg": 0.2,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Acessório",
+          "nome": "Comlink interno",
+          "custo": 250,
+          "custo_formula": null,
+          "peso_kg": 0.1,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Acessório",
+          "nome": "Vocabulador",
+          "custo": 50,
+          "custo_formula": null,
+          "peso_kg": 0.5,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Acessório",
+          "nome": "Pacote de Diagnósticos",
+          "custo": 250,
+          "custo_formula": null,
+          "peso_kg": 4,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Acessório",
+          "nome": "Sistema solidificado ×2",
+          "custo": null,
+          "custo_formula": "1.000 × fator de custo",
+          "peso_kg": null,
+          "peso_formula": "(100 × fator de custo) kg",
+          "disponibilidade": "Militar"
+        },
+        {
+          "categoria": "Acessório",
+          "nome": "Sistema solidificado ×3",
+          "custo": null,
+          "custo_formula": "2.500 × fator de custo",
+          "peso_kg": null,
+          "peso_formula": "(250 × fator de custo) kg",
+          "disponibilidade": "Militar"
+        },
+        {
+          "categoria": "Acessório",
+          "nome": "Sistema solidificado ×4",
+          "custo": null,
+          "custo_formula": "4.000 × fator de custo",
+          "peso_kg": null,
+          "peso_formula": "(400 × fator de custo) kg",
+          "disponibilidade": "Militar"
+        },
+        {
+          "categoria": "Acessório",
+          "nome": "Sistema solidificado ×5",
+          "custo": null,
+          "custo_formula": "6.250 × fator de custo",
+          "peso_kg": null,
+          "peso_formula": "(650 × fator de custo) kg",
+          "disponibilidade": "Militar"
+        },
+        {
+          "categoria": "Acessório",
+          "nome": "Depósito interno (espaço de compartimento, por quilograma)",
+          "custo": 50,
+          "custo_formula": null,
+          "peso_kg": null,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Acessório",
+          "nome": "Mecanismo com Molas",
+          "custo": 150,
+          "custo_formula": null,
+          "peso_kg": 3,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Acessório",
+          "nome": "Acesso Travado",
+          "custo": 50,
+          "custo_formula": null,
+          "peso_kg": null,
+          "peso_formula": null,
+          "disponibilidade": "Licenciada"
+        },
+        {
+          "categoria": "Acessório",
+          "nome": "Bateria Secundária",
+          "custo": 400,
+          "custo_formula": null,
+          "peso_kg": 4,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Acessório",
+          "nome": "Sistema de Auto Destruição",
+          "custo": null,
+          "custo_formula": "dano máximo × 20",
+          "peso_kg": null,
+          "peso_formula": "(dano máximo × 0.1) kg",
+          "disponibilidade": "Restrita"
+        },
+        {
+          "categoria": "Acessório",
+          "nome": "Pacote de Sensores Aprimorados",
+          "custo": 200,
+          "custo_formula": null,
+          "peso_kg": 2.5,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Acessório",
+          "nome": "Visão no Escuro",
+          "custo": 150,
+          "custo_formula": null,
+          "peso_kg": 1.5,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Acessório",
+          "nome": "Gerador de Escudo (VE 5)",
+          "custo": null,
+          "custo_formula": "2.500 × fator de custo",
+          "peso_kg": null,
+          "peso_formula": "(10 × fator de custo) kg",
+          "disponibilidade": "Militar"
+        },
+        {
+          "categoria": "Acessório",
+          "nome": "Gerador de Escudo (VE 10)",
+          "custo": null,
+          "custo_formula": "5.000 × fator de custo",
+          "peso_kg": null,
+          "peso_formula": "(20 × fator de custo) kg",
+          "disponibilidade": "Militar"
+        },
+        {
+          "categoria": "Acessório",
+          "nome": "Gerador de Escudo (VE 15)",
+          "custo": null,
+          "custo_formula": "7.500 × fator de custo",
+          "peso_kg": null,
+          "peso_formula": "(30 × fator de custo) kg",
+          "disponibilidade": "Militar"
+        },
+        {
+          "categoria": "Acessório",
+          "nome": "Gerador de Escudo (VE 20)",
+          "custo": null,
+          "custo_formula": "10.000 × fator de custo",
+          "peso_kg": null,
+          "peso_formula": "(40 × fator de custo) kg",
+          "disponibilidade": "Militar"
+        },
+        {
+          "categoria": "Acessório",
+          "nome": "Unidade de Tradução (CD 20)",
+          "custo": 200,
+          "custo_formula": null,
+          "peso_kg": 1,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Acessório",
+          "nome": "Unidade de Tradução (CD 15)",
+          "custo": 500,
+          "custo_formula": null,
+          "peso_kg": 2,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Acessório",
+          "nome": "Unidade de Tradução (CD 10)",
+          "custo": 1000,
+          "custo_formula": null,
+          "peso_kg": 4,
+          "peso_formula": null,
+          "disponibilidade": null
+        },
+        {
+          "categoria": "Acessório",
+          "nome": "Unidade de Tradução (CD 5)",
+          "custo": 2000,
+          "custo_formula": null,
+          "peso_kg": 8,
+          "peso_formula": null,
+          "disponibilidade": null
+        }
+      ]
+    }
+  }
+}

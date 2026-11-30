@@ -1,0 +1,408 @@
+[
+  {
+    "id": "sentido_do_perigo",
+    "nome": "Sentir o perigo",
+    "categoria": "sentidos",
+    "catalogo": "sensoriais__sentido_de_perigo",
+    "descricao": "A Força avisa do perigo um instante antes: não é pego de surpresa com facilidade.",
+    "estatistica": "Sentidos 1 (Sentido de Perigo)",
+    "tags": [
+      "sentidos"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: Usar a Força: Buscar em seus Sentimentos"
+  },
+  {
+    "id": "sentir_a_forca",
+    "nome": "Sentir a Força",
+    "categoria": "sentidos",
+    "catalogo": "mentais__percepcao_mental",
+    "descricao": "Percebe perturbações na Força e a presença de outros sensitivos por perto.",
+    "estatistica": "Sentidos 1 (consciência da Força)",
+    "tags": [
+      "sentidos"
+    ],
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: Usar a Força: Sentir a Força"
+  },
+  {
+    "id": "mover_objeto",
+    "nome": "Mover Objeto",
+    "categoria": "alteracao",
+    "catalogo": "cineticos__telecinesia",
+    "descricao": "Ergue e arremessa objetos e pessoas com a mente.",
+    "estatistica": "Mover Objetos",
+    "tags": [
+      "utilidade",
+      "telecinesia"
+    ],
+    "arranjo": "A Força",
+    "graduacao_np": -1,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: Mover Objeto (cap. 6)"
+  },
+  {
+    "id": "empurrao_da_forca",
+    "nome": "Empurrão da Força",
+    "categoria": "alteracao",
+    "catalogo": "cineticos__rajada_cinetica",
+    "descricao": "Uma onda invisível que arremessa o alvo para longe.",
+    "estatistica": "Dano à Distância (cinético)",
+    "tags": [
+      "combate"
+    ],
+    "arranjo": "A Força",
+    "graduacao_np": -1,
+    "pericia": "Combate à Distância: A Força",
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: Empurrão da Força (cap. 6)"
+  },
+  {
+    "id": "pancada_da_forca",
+    "nome": "Pancada da Força",
+    "categoria": "alteracao",
+    "catalogo": "cineticos__explosao_cinetica",
+    "descricao": "Derruba todos à volta com um golpe da Força.",
+    "estatistica": "Dano em Área Explosão (cinético)",
+    "tags": [
+      "combate",
+      "area"
+    ],
+    "arranjo": "A Força",
+    "graduacao_np": -3,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: Pancada da Força (cap. 6)"
+  },
+  {
+    "id": "desarme_da_forca",
+    "nome": "Desarme da Força",
+    "categoria": "alteracao",
+    "catalogo": "cineticos__telecinesia",
+    "descricao": "Arranca a arma da mão do inimigo e a puxa para si.",
+    "estatistica": "Mover Objetos (para desarmar)",
+    "tags": [
+      "combate"
+    ],
+    "arranjo": "A Força",
+    "graduacao_np": -2,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: Desarme da Força (cap. 6)"
+  },
+  {
+    "id": "atordoamento_da_forca",
+    "nome": "Atordoamento da Força",
+    "categoria": "controle",
+    "catalogo": "eletricos__teaser",
+    "descricao": "Sobrecarrega os sentidos do alvo até ele cair.",
+    "estatistica": "Aflição à Distância (Fortitude; tonto, atordoado, incapacitado)",
+    "tags": [
+      "combate",
+      "controle"
+    ],
+    "arranjo": "A Força",
+    "graduacao_np": -2,
+    "pericia": "Combate à Distância: A Força",
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: Atordoamento da Força (cap. 6)"
+  },
+  {
+    "id": "truque_mental",
+    "nome": "Truque Mental",
+    "categoria": "controle",
+    "catalogo": "mentais__controle_mental",
+    "descricao": "\"Estes não são os dróides que você procura.\" Planta uma ideia na mente de quem tem vontade fraca.",
+    "estatistica": "Aflição à Percepção (Vontade; tonto, compelido, controlado)",
+    "tags": [
+      "controle",
+      "mental",
+      "social"
+    ],
+    "arranjo": "A Força",
+    "graduacao_np": -3,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: Truque Mental (cap. 6)"
+  },
+  {
+    "id": "negar_energia",
+    "nome": "Negar Energia",
+    "categoria": "defesa",
+    "catalogo": "cineticos__deflexao_cinetica",
+    "descricao": "Absorve com a mão um disparo de blaster ou o golpe de um sabre de luz.",
+    "estatistica": "Deflexão, limitada a armas de energia",
+    "tags": [
+      "defesa"
+    ],
+    "arranjo": "A Força",
+    "graduacao_np": -1,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: Negar Energia (cap. 6)"
+  },
+  {
+    "id": "defletir_disparos",
+    "nome": "Defletir disparos",
+    "categoria": "defesa",
+    "catalogo": "velozes__rebater",
+    "descricao": "Apara os tiros de blaster com o sabre de luz e os devolve ao atirador.",
+    "estatistica": "Deflexão, Redirecionar, limitada a disparos (exige o sabre de luz)",
+    "tags": [
+      "defesa"
+    ],
+    "arranjo": "A Força",
+    "graduacao_np": 0,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: Aptidões Bloquear, Defletir e Redirecionar Disparo (cap. 3)"
+  },
+  {
+    "id": "repreender",
+    "nome": "Repreender",
+    "categoria": "defesa",
+    "catalogo": "meta_poderes__defesa_de_poder",
+    "descricao": "Absorve um poder da Força usado contra si, e pode devolvê-lo ao criador.",
+    "estatistica": "Nulificar (Força), Amplo, Reação, limitado a si",
+    "tags": [
+      "defesa"
+    ],
+    "arranjo": "A Força",
+    "graduacao_np": -3,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: Repreender (cap. 6)"
+  },
+  {
+    "id": "romper_a_forca",
+    "nome": "Romper a Força",
+    "categoria": "defesa",
+    "catalogo": "meta_poderes__nulificacao_de_poder",
+    "descricao": "Bloqueia o acesso de outro usuário à Força.",
+    "estatistica": "Nulificar (poderes da Força)",
+    "tags": [
+      "controle"
+    ],
+    "arranjo": "A Força",
+    "graduacao_np": -2,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: Romper a Força [Lado Claro] (cap. 6)"
+  },
+  {
+    "id": "transferencia_vital",
+    "nome": "Transferência Vital",
+    "categoria": "cura",
+    "catalogo": "marciais__balanco_de_chi",
+    "descricao": "Usa a própria energia vital para fechar os ferimentos de outro ser vivo.",
+    "estatistica": "Cura",
+    "tags": [
+      "cura"
+    ],
+    "arranjo": "A Força",
+    "graduacao_np": -2,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: Transferência Vital [Lado Claro] (cap. 6)"
+  },
+  {
+    "id": "arremeter",
+    "nome": "Arremeter",
+    "categoria": "movimento",
+    "catalogo": "velozes__corrida_veloz",
+    "descricao": "A Força impulsiona saltos enormes e corridas rápidas.",
+    "estatistica": "Velocidade 2",
+    "tags": [
+      "movimento"
+    ],
+    "arranjo": "A Força",
+    "graduacao": 2,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: Arremeter (cap. 6)"
+  },
+  {
+    "id": "ver_a_distancia",
+    "nome": "Ver à Distância",
+    "categoria": "sentidos",
+    "catalogo": "mentais__clarividencia",
+    "descricao": "Uma visão vaga e momentânea do que acontece com alguém longe dali.",
+    "estatistica": "Sentido Remoto (visual)",
+    "tags": [
+      "sentidos"
+    ],
+    "arranjo": "A Força",
+    "graduacao": 3,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: Ver à Distância (cap. 6)"
+  },
+  {
+    "id": "relampago_da_forca",
+    "nome": "Relâmpago da Força",
+    "categoria": "lado_sombrio",
+    "catalogo": "eletricos__raio",
+    "descricao": "Arcos de energia sombria saem das mãos e fritam o alvo.",
+    "estatistica": "Dano à Distância (elétrico)",
+    "tags": [
+      "combate",
+      "lado_sombrio"
+    ],
+    "arranjo": "A Força",
+    "graduacao_np": 0,
+    "pericia": "Combate à Distância: A Força",
+    "so_npc": true,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: Relâmpago da Força [Lado Sombrio] (cap. 6)"
+  },
+  {
+    "id": "aperto_da_forca",
+    "nome": "Aperto da Força",
+    "categoria": "lado_sombrio",
+    "catalogo": "cineticos__bolha_de_sufocamento",
+    "descricao": "Esmaga a garganta do alvo à distância.",
+    "estatistica": "Aflição Progressiva à Distância (Fortitude; fatigado, exausto, incapacitado)",
+    "tags": [
+      "combate",
+      "controle",
+      "lado_sombrio"
+    ],
+    "arranjo": "A Força",
+    "graduacao_np": -3,
+    "pericia": "Combate à Distância: A Força",
+    "so_npc": true,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: Aperto da Força (cap. 6)"
+  },
+  {
+    "id": "furia_sombria",
+    "nome": "Fúria Sombria",
+    "categoria": "lado_sombrio",
+    "catalogo": "vitais__controle_de_adrenalina",
+    "descricao": "O ódio corre pelas veias e dá força sobre-humana.",
+    "estatistica": "Aumento de Força, Dissipação",
+    "tags": [
+      "combate",
+      "lado_sombrio"
+    ],
+    "arranjo": "A Força",
+    "graduacao": 3,
+    "so_npc": true,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: Fúria Sombria [Lado Sombrio] (cap. 6)"
+  },
+  {
+    "id": "visao_na_penumbra",
+    "nome": "Visão na penumbra",
+    "categoria": "racial",
+    "catalogo": "luminosos__visao_melhorada",
+    "descricao": "Enxerga na penumbra como se fosse dia.",
+    "estatistica": "Sentidos 1 (visão na penumbra)",
+    "tags": [],
+    "graduacao": 1,
+    "so_racial": true,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: Visão na Penumbra (cap. 2)"
+  },
+  {
+    "id": "visao_no_escuro",
+    "nome": "Visão no escuro",
+    "categoria": "racial",
+    "catalogo": "sombrios__visao_no_escuro",
+    "descricao": "Enxerga no escuro total, sem cores.",
+    "estatistica": "Sentidos 2 (visão no escuro)",
+    "tags": [],
+    "so_racial": true,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: Visão no Escuro (cap. 2)"
+  },
+  {
+    "id": "anfibio",
+    "nome": "Anfíbio",
+    "categoria": "racial",
+    "catalogo": "aquaticos__aquatico",
+    "descricao": "Respira debaixo d'água, nada com facilidade e enxerga no fundo do mar.",
+    "estatistica": "Imunidade 3 (frio, afogamento, pressão), Movimento 1 (aquático), Sentidos 1 (visão na penumbra)",
+    "tags": [],
+    "so_racial": true,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: Respiração Subaquática, Nadador Especialista e Visão na Penumbra (cap. 2)"
+  },
+  {
+    "id": "nadador",
+    "nome": "Nadador",
+    "categoria": "racial",
+    "catalogo": "talentos_poderosos__velocidade_de_natacao",
+    "descricao": "Nada tão bem quanto anda e prende o fôlego por muito tempo.",
+    "estatistica": "Natação 1",
+    "tags": [],
+    "so_racial": true,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: Nadador Especialista e Segurar Fôlego (cap. 2)"
+  },
+  {
+    "id": "faro",
+    "nome": "Faro",
+    "categoria": "racial",
+    "catalogo": "talentos_poderosos__olfato_sensivel_3",
+    "descricao": "Fareja presas e inimigos escondidos por perto.",
+    "estatistica": "Sentidos 1 (olfato aguçado)",
+    "tags": [],
+    "so_racial": true,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: Rastro (cap. 2)"
+  },
+  {
+    "id": "vontade_de_ferro",
+    "nome": "Vontade de ferro",
+    "categoria": "racial",
+    "catalogo": "mentais__escudo_mental",
+    "descricao": "Mente difícil de enganar ou dobrar.",
+    "estatistica": "Vontade Aumentada 2, limitada a efeitos mentais",
+    "tags": [],
+    "graduacao": 2,
+    "so_racial": true,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: Vontade de Ferro (+2 em Vontade, cap. 2)",
+    "ajustes_limitados": {
+      "Vontade": "graduacao"
+    }
+  },
+  {
+    "id": "resistencia_a_toxinas",
+    "nome": "Resistência a toxinas",
+    "categoria": "racial",
+    "catalogo": "talentos_poderosos__imunidade_adquirida",
+    "descricao": "Saúde de ferro contra venenos e doenças.",
+    "estatistica": "Imunidade 2 (doenças e venenos), limitada a meio efeito",
+    "tags": [],
+    "so_racial": true,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: Grande Fortitude dos Twi'leks (cap. 2)"
+  },
+  {
+    "id": "escamas",
+    "nome": "Escamas grossas",
+    "categoria": "racial",
+    "catalogo": "animais__pele_protetora",
+    "descricao": "Couro escamoso que amortece golpes.",
+    "estatistica": "Proteção 1",
+    "tags": [],
+    "graduacao": 1,
+    "so_racial": true,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: Armadura Natural (cap. 2)"
+  },
+  {
+    "id": "regeneracao_de_membros",
+    "nome": "Regeneração de membros",
+    "categoria": "racial",
+    "catalogo": "velozes__cura_acelerada",
+    "descricao": "Membros perdidos voltam a crescer em alguns dias.",
+    "estatistica": "Regeneração 1",
+    "tags": [],
+    "graduacao": 1,
+    "so_racial": true,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: Regeneração de Membros (cap. 2)"
+  },
+  {
+    "id": "recuperacao_extraordinaria",
+    "nome": "Recuperação extraordinária",
+    "categoria": "racial",
+    "catalogo": "velozes__cura_acelerada",
+    "descricao": "Recupera-se dos ferimentos com o dobro da velocidade.",
+    "estatistica": "Regeneração 2",
+    "tags": [],
+    "graduacao": 2,
+    "so_racial": true,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: Recuperação Extraordinária dos Wookiees (cap. 2)"
+  },
+  {
+    "id": "berro",
+    "nome": "Berro",
+    "categoria": "racial",
+    "catalogo": "sonicos__rajada_sonica",
+    "descricao": "Abre as quatro gargantas num berro subsônico terrível.",
+    "estatistica": "Dano à Distância (sônico)",
+    "tags": [],
+    "graduacao": 3,
+    "pericia": "Combate à Distância: Berro",
+    "so_racial": true,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: Berro dos Ithorianos (cap. 2)"
+  },
+  {
+    "id": "nao_vivo",
+    "nome": "Corpo de dróide",
+    "categoria": "racial",
+    "catalogo": "blindados__sistema_de_suporte_vital",
+    "descricao": "Não respira, não come, não dorme e não pega doenças. É consertado com Tecnologia, não com Tratamento.",
+    "estatistica": "Imunidade 10 (Suporte Vital)",
+    "tags": [],
+    "so_racial": true,
+    "fonte": "[Casa] conversão do Star Wars Edição Saga: Traços dos dróides (cap. 11)"
+  }
+]

@@ -15,7 +15,7 @@ Os nomes das pastas podem usar o nome original das obras (como já acontece com 
 | Escola de magia | `escola_de_magia/` | Harry Potter | **Implementado** (`criar_escola_de_magia_base.py`, escudo com Relacionamentos) | Bestiário e livros do gênero | — |
 | Japão feudal | `samurai/` | Filmes de samurai, Lenda dos Cinco Anéis | Molde realista do faroeste (dano mortal, duelos), armas arcaicas | Honra como trilha, clãs, armas e armaduras japonesas | Médio |
 | Pilotos de mecha contra kaiju | `kaiju/` | Pacific Rim | Livro *Mecha & Mangá* (`referencias/mm/`), bestiário para os kaiju | **Fichas de mecha** (o projeto não tem veículos com ficha), escala de tamanho, ponte neural | Alto |
-| Star Wars | `star_wars/` | Star Wars | Raças e magias da fantasia (espécies e a Força), implantes do cyberpunk | **Naves com ficha** (mesmo bloqueio do kaiju), equilíbrio da Força | Alto |
+| Star Wars | `star_wars/` | Star Wars | **Gerador implementado** (`criar_star_wars_base.py`, a partir do Saga extraído em `fonte/saga/`) | Tabela de naves, escudo, bestiário e livros | — |
 
 **Ordem sugerida:** Delta Green → Escola de magia ou Samurai → Kaiju e Star Wars juntos, depois de decidir o
 sistema de veículos e mechas (os dois dependem dele; vale fazer uma vez só).

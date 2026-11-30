@@ -1,0 +1,181 @@
+[
+  {
+    "id": "atirador",
+    "nome": "Atirador",
+    "epiteto": "o Atirador",
+    "descricao": "Mira com calma e não erra.",
+    "tatica": "Fica atrás de cobertura e escolhe o alvo mais perigoso.",
+    "tags": [
+      "combate"
+    ],
+    "estilos": [
+      "combate",
+      "tematico"
+    ],
+    "arquetipos": [
+      "stormtrooper",
+      "oficial_imperial",
+      "soldado_rebelde",
+      "capanga_do_submundo",
+      "cacador_npc"
+    ],
+    "papel": "ambos",
+    "status_dados": "ilustrativo",
+    "fonte": "[Casa] conversão do Star Wars Edição Saga",
+    "adiciona": {
+      "vantagens": {
+        "Ataque Acurado": 1,
+        "Mira Aprimorada": 1
+      }
+    }
+  },
+  {
+    "id": "piloto",
+    "nome": "Piloto",
+    "epiteto": "o Piloto",
+    "descricao": "Voa qualquer coisa com motor.",
+    "tatica": "Chega e foge num speeder ou numa nave.",
+    "tags": [
+      "movimento"
+    ],
+    "estilos": [
+      "utilidade",
+      "tematico"
+    ],
+    "arquetipos": [
+      "stormtrooper",
+      "oficial_imperial",
+      "soldado_rebelde",
+      "capanga_do_submundo",
+      "cacador_npc",
+      "sith"
+    ],
+    "papel": "ambos",
+    "status_dados": "ilustrativo",
+    "fonte": "[Casa] conversão do Star Wars Edição Saga",
+    "adiciona": {
+      "pericias": {
+        "Veículos": 4,
+        "Especialidade: Astronavegação": 2
+      }
+    }
+  },
+  {
+    "id": "brutamontes",
+    "nome": "Brutamontes",
+    "epiteto": "o Brutamontes",
+    "descricao": "Grande, forte e teimoso.",
+    "tatica": "Avança direto e agarra quem estiver perto.",
+    "tags": [
+      "combate"
+    ],
+    "estilos": [
+      "combate",
+      "tematico"
+    ],
+    "arquetipos": [
+      "capanga_do_submundo",
+      "cacador_npc",
+      "soldado_rebelde"
+    ],
+    "papel": "ambos",
+    "status_dados": "ilustrativo",
+    "fonte": "[Casa] conversão do Star Wars Edição Saga",
+    "adiciona": {
+      "vantagens": {
+        "Ataque Poderoso": 1,
+        "Duro de Matar": 1
+      }
+    }
+  },
+  {
+    "id": "tecnico",
+    "nome": "Técnico",
+    "epiteto": "o Técnico",
+    "descricao": "Conserta, sabota e invade sistemas.",
+    "tatica": "Desliga as portas e as câmeras antes do tiroteio.",
+    "tags": [
+      "tecnologia"
+    ],
+    "estilos": [
+      "utilidade",
+      "tematico"
+    ],
+    "arquetipos": [
+      "stormtrooper",
+      "oficial_imperial",
+      "soldado_rebelde",
+      "capanga_do_submundo",
+      "cacador_npc",
+      "sith"
+    ],
+    "papel": "ambos",
+    "status_dados": "ilustrativo",
+    "fonte": "[Casa] conversão do Star Wars Edição Saga",
+    "adiciona": {
+      "pericias": {
+        "Tecnologia": 4
+      }
+    }
+  },
+  {
+    "id": "lider_nato",
+    "nome": "Líder nato",
+    "epiteto": "o Comandante",
+    "descricao": "Os outros o seguem.",
+    "tatica": "Dá ordens e mantém o grupo junto.",
+    "tags": [
+      "social"
+    ],
+    "estilos": [
+      "utilidade",
+      "tematico"
+    ],
+    "arquetipos": [
+      "oficial_imperial",
+      "soldado_rebelde",
+      "stormtrooper",
+      "cacador_npc"
+    ],
+    "papel": "principal",
+    "status_dados": "ilustrativo",
+    "fonte": "[Casa] conversão do Star Wars Edição Saga",
+    "adiciona": {
+      "vantagens": {
+        "Liderança": 1,
+        "Inspirar": 1
+      }
+    }
+  },
+  {
+    "id": "furia_do_lado_sombrio",
+    "nome": "Fúria do lado sombrio",
+    "epiteto": "o Implacável",
+    "descricao": "O ódio alimenta o poder.",
+    "tatica": "Esmaga a garganta de quem resiste e fulmina o resto.",
+    "tags": [
+      "combate",
+      "forca"
+    ],
+    "estilos": [
+      "combate",
+      "tematico"
+    ],
+    "arquetipos": [
+      "sith"
+    ],
+    "papel": "ambos",
+    "status_dados": "ilustrativo",
+    "fonte": "[Casa] conversão do Star Wars Edição Saga",
+    "adiciona": {
+      "poderes": {
+        "relampago_da_forca": {
+          "do_genero": "relampago_da_forca"
+        },
+        "furia_sombria": {
+          "do_genero": "furia_sombria"
+        }
+      }
+    }
+  }
+]

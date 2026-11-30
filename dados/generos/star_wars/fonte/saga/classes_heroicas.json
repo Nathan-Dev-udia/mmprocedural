@@ -1,0 +1,2570 @@
+{
+  "fonte": "Star Wars Edição Saga, páginas 36 a 56 do PDF (Capítulo 3: Classes Heróicas)",
+  "duvidas": [
+    "As páginas do capítulo no PDF vão de 36 a 56 (as p. 35 e 57 estão vazias no extrato).",
+    "As árvores de aptidões da Força (Alteração, Controle, Lado Sombrio, Sentidos) e os poderes da Força são do capítulo 6 e não foram extraídos aqui; os Jedi as usam além das árvores do cap. 3.",
+    "O livro não traz tabela de multiclasse própria, só texto. 'resumo_do_que_muda_ao_pegar_nova_classe' é um resumo estruturado derivado do texto das p. 55-56, não uma tabela do livro.",
+    "As tabelas de classe de Vigarista, Batedor e Soldado estão rotuladas 'Tabela 3-4' no livro (Jedi 3-2, Nobre 3-3).",
+    "Na tabela de bônus de classe nas defesas, travessão/ausência virou null (classe sem bônus naquela defesa). Nas classes o objeto 'bonus_de_classe_nas_defesas' só traz as defesas com bônus.",
+    "Ataque Devastador sem pré-requisito impresso e Movimento Oculto com pré-requisito 'Perícia Aprimorada' (ver classes Soldado e Batedor).",
+    "Tabelas de classe: o bônus base de ataque foi lido da tabela impressa de cada classe (Jedi/Soldado +1 por nível; Nobre/Vigarista/Batedor 0,1,2,3,3,4,5,6,6,7,8,9,9,10,11,12,12,13,14,15)."
+  ],
+  "regras_gerais": {
+    "escolha_de_classe": {
+      "pagina": 36,
+      "texto": "Os heróis de Star Wars procuram créditos, glória, justiça, fama, influência e conhecimento, entre outros objetivos. Alguns destes objetivos são honráveis, alguns vis. Cada personagem escolha um caminho diferente para atingir estes objetivos, do poder de combate brutal às sutis habilidades para o domínio da Força. Alguns aventureiros prevalecem e crescem em experiência, riqueza e poder. Outros morrem.\nA classe de personagem é a base a partir de onde você constrói seu personagem. Ela não foi criada para ser rígida ou confinadora. Ao invés disso, uma classe disponibiliza um ponto de partida do qual você pode desenvolver em qualquer direção que você preferir. Não pense em uma classe como restritiva; ao invés disso uma classe é definitiva. Quando você escolhe uma classe para o seu personagem, você está estabelecendo a fundação de um conceito que crescerá conforme você jogar. Uma classe proporciona estrutura. Como você desenvolve seu personagem é totalmente com você. Você tem de escolher as aptidões e os talentos conforme você avançar – e você pode pegar níveis em outras classes se você considerar que é o que melhor serve o conceito principal do seu herói.\nCinco classes básicas, conhecidas como classes heróicas, estão disponíveis no Star Wars Roleplaying Game. Personagens com níveis em classes heróicas são chamados personagens heróicos, ou heróis. Diferentemente de personagens coadjuvantes não-heróicos, personagens heróicos possuem muitas habilidades que os fazem extraordinários.\nNo 1º nível, você deve escolher uma classe heróica para o seu personagem. As cinco classes heróicas são:",
+      "classes": [
+        {
+          "nome": "Jedi",
+          "texto": "Os Jedi são os guardiões da paz e da justiça na galáxia. Eles aprendem a dominar a Força, a sua arma registrada é o sabre de luz."
+        },
+        {
+          "nome": "Nobre",
+          "texto": "O nobre é um astuto negociador que inspira confiança e faz dele um grande líder."
+        },
+        {
+          "nome": "Vigarista",
+          "texto": "O Vigarista é um patife trapaceiro e habilidoso que tem sucesso furtivamente em vez de usar a força bruta."
+        },
+        {
+          "nome": "Batedor",
+          "texto": "O Batedor é um explorador sagaz e habilidoso treinado para operar na vasta imensidão do espaço e de mundos atrasados."
+        },
+        {
+          "nome": "Soldado",
+          "texto": "Um guerreiro com excepcional capacidade de combate e habilidade inigualável com armas."
+        }
+      ]
+    },
+    "personagem_multiclasse_introducao": {
+      "pagina": 36,
+      "texto": "Conforme seu personagem avança de nível, ele pode adicionar novas classes. Adicionar uma nova classe dá ao personagem uma maior variedade de habilidades, mas todo o avanço na nova classe vem com o custo no avanço na outra classe ou classes. Uma nobre, por exemplo, pode se tornar uma nobre/soldado. Adicionando a classe soldado daria a ela proficiência em mais armas, uma melhor Defesa de Fortitude, e daí por diante, mas também significaria que ela não ganhou novas aptidões de nobre e enfim, não é tão poderosa quanto uma nobre poderia ter se tornado. Regras para a criação e evolução de personagens multiclasse podem ser encontradas no final deste capítulo."
+    },
+    "nivel_de_classe_vs_nivel_de_personagem": {
+      "pagina": 37,
+      "texto": "O Star Wars Roleplaying Game usa os termos nível de classe e nível de personagem para especificar coisas diferentes. Nível de classe diz respeito ao nível de personagem de uma classe em particular. Nível de personagem diz respeito à experiência total de um personagem. Então, um personagem que tem apenas uma única classe tem um nível de classe e de personagem iguais. (Um Jedi de 7º nível tem um nível de personagem de 7 e um nível de classe de 7.) Mas para um personagem com mais de uma classe, o nível de classe e o nível de personagem são diferentes. Um batedor de 4º nível/vigarista de 3º nível tem um nível de personagem de 7, com um nível de classe batedor de 4 e um nível de vigarista de 3."
+    },
+    "bonus_de_classe_e_de_nivel": {
+      "pagina": 37,
+      "texto": "Uma rolagem de ataque é uma combinação de três números, cada um representando um fator diferente: um fator aleatório (o número que você rolar no d20), um número representando as habilidades inatas do personagem (o modificador de habilidade), e um bônus representando a experiência e o treinamento do personagem. Cada tabela de classe demonstra os números para este terceiro fator.",
+      "bonus_base_de_ataque": "Cheque a tabela para a classe do seu personagem. O bônus base de ataque do seu personagem é aplicado em todas as rolagens de ataque. Use o bônus que corresponder ao nível de classe do seu personagem.\nSe um personagem tem mais de uma classe, adicione os bônus base de ataque para cada classe juntos para determinar o bônus base de ataque do personagem.",
+      "bonus_de_dano": "Seu personagem causa dano extra em ataques físicos e ataques à distância igual à metade do seu nível de personagem, arredondado para baixo. Um personagem de 1º nível, portanto, tem um bônus de dano de +0.\nPor exemplo, um soldado de 4º nível armado com uma blaster pesada causa 3d8+2 pontos de dano com a arma. Um soldado de 12º nível armado com exatamente a mesma arma causa 3d8+6 pontos de dano.",
+      "defesas": {
+        "texto": "Seu personagem possui três valores de defesa. Defesas são discutidas detalhadamente na página 145:",
+        "reflexo": "10 + seu nível heróico ou bônus de armadura + modificador de Destreza + bônus de classe + bônus de armadura natural (se houver) + modificador de tamanho",
+        "fortitude": "10 + seu nível heróico + modificador de Constituição + bônus de classe + bônus de equipamento",
+        "vontade": "10 + seu nível heróico + modificador de Sabedoria + bônus de classe"
+      },
+      "nivel_heroico": "Seu nível heróico é a soma de todos os níveis que você tem em classes heróicas (Jedi, nobre, vigarista, batedor, soldado) e classes de prestígio (ver Capítulo 12). Isso não inclui níveis em classes de personagem não heróicas (ver página 277) ou classe de besta (ver página 273). Por exemplo, se você fosse um batedor 6/soldado 2, você teria um nível heróico de 8, adicionando este número a todos os seus valores de defesa.",
+      "bonus_de_classe_nas_defesas": {
+        "texto": "Quando você pegar seu primeiro nível em uma classe heróica, você recebe bônus de classe em duas ou mais defesas, como mostrado abaixo:",
+        "tabela": [
+          {
+            "classe": "Jedi",
+            "reflexo": 1,
+            "fortitude": 1,
+            "vontade": 1
+          },
+          {
+            "classe": "Nobre",
+            "reflexo": 1,
+            "fortitude": null,
+            "vontade": 2
+          },
+          {
+            "classe": "Vigarista",
+            "reflexo": 2,
+            "fortitude": null,
+            "vontade": 1
+          },
+          {
+            "classe": "Batedor",
+            "reflexo": 2,
+            "fortitude": 1,
+            "vontade": null
+          },
+          {
+            "classe": "Soldado",
+            "reflexo": 1,
+            "fortitude": 2,
+            "vontade": null
+          }
+        ],
+        "texto_adicional": "Bônus de classe não acumulam; você somente aplica o melhor bônus de todas as suas classes para cada valor de defesa. Continuando o exemplo anterior, se você fosse um batedor 6/soldado 2, você teria um bônus de classe de +2 em sua Defesa de Fortitude (este é o melhor bônus, concedido por ser um soldado) e um bônus de classe de +2 em sua Defesa de Reflexo (também o melhor bônus, concedido por ser um batedor). Se mais tarde fosse adicionado um nível de nobre, você também receberia um bônus de +2 em sua Defesa de Vontade."
+      }
+    },
+    "beneficios_dependentes_de_nivel": {
+      "pagina": 37,
+      "texto": "Além dos bônus de ataque e bônus de rolagens de salvamento (chamadas de testes de resistência no D&D 3.5), todos os personagens recebem outros benefícios por avançar de nível. A Tabela 3-1: Benefícios Dependentes de Nível e de Experiência sumariza estes benefícios adicionais.\nXP: Esta coluna mostra o total de pontos de experiência necessários para atingir um determinado nível de personagem. Para personagens multiclasse, o XP determina o nível de personagem, não níveis classe individuais.\nTalentos: Esta coluna indica os níveis em que o personagem recebe os talentos. Estes talentos são adicionais a quaisquer talentos bônus concedidos na descrição de classe e os talentos bônus concedidos aos Humanos no 1º nível.\nAumentos de Habilidade: Esta coluna indica os níveis em que um personagem recebe aumentos em suas habilidades. Atingindo o 4º, 8º, 12º, 16º, e 20º nível, um personagem aumenta duas das suas habilidades em 1 ponto cada. O jogador escolhe quais duas habilidades aumentar. Um jogador não pode aplicar ambos os pontos de aumento em um único valor de habilidade, e as melhorias na habilidade são permanentes.",
+      "tabela_3_1": [
+        {
+          "nivel_de_personagem": 1,
+          "xp": 0,
+          "talentos": "1º",
+          "aumentos_de_habilidade": null
+        },
+        {
+          "nivel_de_personagem": 2,
+          "xp": 1000,
+          "talentos": null,
+          "aumentos_de_habilidade": null
+        },
+        {
+          "nivel_de_personagem": 3,
+          "xp": 3000,
+          "talentos": "2º",
+          "aumentos_de_habilidade": null
+        },
+        {
+          "nivel_de_personagem": 4,
+          "xp": 6000,
+          "talentos": null,
+          "aumentos_de_habilidade": [
+            "1º",
+            "2º"
+          ]
+        },
+        {
+          "nivel_de_personagem": 5,
+          "xp": 10000,
+          "talentos": null,
+          "aumentos_de_habilidade": null
+        },
+        {
+          "nivel_de_personagem": 6,
+          "xp": 15000,
+          "talentos": "3º",
+          "aumentos_de_habilidade": null
+        },
+        {
+          "nivel_de_personagem": 7,
+          "xp": 21000,
+          "talentos": null,
+          "aumentos_de_habilidade": null
+        },
+        {
+          "nivel_de_personagem": 8,
+          "xp": 28000,
+          "talentos": null,
+          "aumentos_de_habilidade": [
+            "3º",
+            "4º"
+          ]
+        },
+        {
+          "nivel_de_personagem": 9,
+          "xp": 36000,
+          "talentos": "4º",
+          "aumentos_de_habilidade": null
+        },
+        {
+          "nivel_de_personagem": 10,
+          "xp": 45000,
+          "talentos": null,
+          "aumentos_de_habilidade": null
+        },
+        {
+          "nivel_de_personagem": 11,
+          "xp": 55000,
+          "talentos": null,
+          "aumentos_de_habilidade": null
+        },
+        {
+          "nivel_de_personagem": 12,
+          "xp": 66000,
+          "talentos": "5º",
+          "aumentos_de_habilidade": [
+            "5º",
+            "6º"
+          ]
+        },
+        {
+          "nivel_de_personagem": 13,
+          "xp": 78000,
+          "talentos": null,
+          "aumentos_de_habilidade": null
+        },
+        {
+          "nivel_de_personagem": 14,
+          "xp": 91000,
+          "talentos": null,
+          "aumentos_de_habilidade": null
+        },
+        {
+          "nivel_de_personagem": 15,
+          "xp": 105000,
+          "talentos": "6º",
+          "aumentos_de_habilidade": null
+        },
+        {
+          "nivel_de_personagem": 16,
+          "xp": 120000,
+          "talentos": null,
+          "aumentos_de_habilidade": [
+            "7º",
+            "8º"
+          ]
+        },
+        {
+          "nivel_de_personagem": 17,
+          "xp": 136000,
+          "talentos": null,
+          "aumentos_de_habilidade": null
+        },
+        {
+          "nivel_de_personagem": 18,
+          "xp": 153000,
+          "talentos": "7º",
+          "aumentos_de_habilidade": null
+        },
+        {
+          "nivel_de_personagem": 19,
+          "xp": 171000,
+          "talentos": null,
+          "aumentos_de_habilidade": null
+        },
+        {
+          "nivel_de_personagem": 20,
+          "xp": 190000,
+          "talentos": null,
+          "aumentos_de_habilidade": [
+            "9º",
+            "10º"
+          ]
+        }
+      ],
+      "exemplo_aumentos": "Por exemplo, um nobre com uma Destreza inicial de 13 e um Carisma inicial de 15 poderia aumentar para Des 14 e Car 16 no 4º nível. No 8º nível, o mesmo personagem poderia aumentar o Carisma novamente (de 16 para 17) e aumentar qualquer uma das outras cinco habilidades em 1 ponto também.",
+      "retroatividade": "Os aumentos nos valores de habilidade são retroativos. Por exemplo, se você aumentar seu valor de Inteligência de 13 para 14, você recebe imediatamente uma perícia adicional treinada escolhida da lista das suas perícias de classe e uma linguagem adicional. Similarmente, se um Jedi com dois talentos Treinamento da Força aumentar sua Sabedoria de 13 para 14, ele receberia dois poderes da Força (para um total de 6).",
+      "personagens_multiclasse": "Para personagens multiclasse, aumentos de habilidade são obtidos de acordo com o nível de personagem, não o nível de classe. Portanto, um nobre de 3º nível/soldado de 1º nível é um personagem de 4º nível e pronto para as suas duas primeiras melhorias em dois valores de habilidade."
+    },
+    "descricao_das_classes": {
+      "pagina": 38,
+      "texto": "O resto deste capítulo, até a seção sobre personagens multiclasse, descreve cada uma das classes. Estas descrições são genéricas. Membros individuais de uma classe podem diferenciar-se em suas atitudes, aparência, e outros aspectos.",
+      "habilidades": "Este tópico informa quais habilidades são mais importantes para um personagem desta classe. Jogadores podem “jogar contra”, porém um personagem típico de uma classe coloca seus maiores valores onde melhor eles servirão. (Ou, nos termos do mundo do jogo, o personagem é atraído para a classe que mais se encaixa nas suas aptidões, ou para a qual ele é mais bem qualificado.)",
+      "pontos_de_vida": {
+        "texto": "Um personagem heróico do 1º nível começa o jogo com um certo número de pontos de vida determinados pela sua classe. Os pontos de vida de um personagem aumentam cada vez que ele recebe um nível. O tipo de dado rolado depende da classe em que o nível é ganho. O personagem sempre recebe ao menos 1 ponto de vida com cada novo nível, não importando a rolagem de dados do jogador e o modificador de Constituição do personagem.",
+        "pontos_de_vida_iniciais": [
+          {
+            "classes": [
+              "Nobre",
+              "Vigarista"
+            ],
+            "valor": "18 + modificador de Constituição"
+          },
+          {
+            "classes": [
+              "Batedor"
+            ],
+            "valor": "24 + modificador de Constituição"
+          },
+          {
+            "classes": [
+              "Jedi",
+              "Soldado"
+            ],
+            "valor": "30 + modificador de Constituição"
+          }
+        ],
+        "pontos_de_vida_por_nivel": [
+          {
+            "classes": [
+              "Nobre",
+              "Vigarista"
+            ],
+            "valor": "1d6 + modificador de Constituição"
+          },
+          {
+            "classes": [
+              "Batedor"
+            ],
+            "valor": "1d8 + modificador de Constituição"
+          },
+          {
+            "classes": [
+              "Jedi",
+              "Soldado"
+            ],
+            "valor": "1d10 + modificador de Constituição"
+          }
+        ]
+      },
+      "tabela_da_classe": "Esta tabela detalha como um personagem melhora conforme ele ganha níveis. As tabelas de classe incluem as seguintes informações:\nNível: O nível do personagem na classe.\nBônus Base de Ataque: O bônus base de ataque do personagem. Aplique este bônus nas rolagens de ataque do personagem.\nCaracterísticas de Classe: Habilidades de classe dependentes de nível, alternando entre aptidões e talentos bônus.",
+      "pericias_de_classe": {
+        "texto": "Cada personagem tem uma lista de perícias de classe. Uma vez que um personagem selecionar uma classe para o seu personagem, ele escolhe um número de perícias treinadas da lista de perícias de classe do seu personagem. O número exato de perícias treinadas que um jogador pode escolher no 1º nível depende da classe do personagem. Falando de outra forma, as perícias treinadas do personagem representam um subgrupo das perícias de classe do personagem. Cada vez que um personagem pegar uma nova classe, sua lista de perícias de classe cresce para incluir estas da nova classe, mas a única maneira de receber novas perícias treinadas após o 1º nível e pegar o talento Treinamento de Perícia (página 88).\nPor exemplo, um nobre recebe 6 perícias treinadas no 1º nível. Se ele possuir um modificador de Inteligência de +1, seu total de perícias treinadas se torna 7. O nobre então seleciona 7 perícias da sua lista de perícias de classe, que então se tornam perícias treinadas para ele.\nPara mais informações sobre perícias treinadas, ver Capítulo 4: Perícias.",
+        "numero_de_pericias_treinadas": [
+          {
+            "classe": "Jedi",
+            "valor": "2 + modificador de Inteligência"
+          },
+          {
+            "classe": "Nobre",
+            "valor": "6 + modificador de Inteligência"
+          },
+          {
+            "classe": "Vigarista",
+            "valor": "4 + modificador de Inteligência"
+          },
+          {
+            "classe": "Batedor",
+            "valor": "5 + modificador de Inteligência"
+          },
+          {
+            "classe": "Soldado",
+            "valor": "3 + modificador de Inteligência"
+          }
+        ]
+      },
+      "caracteristicas_de_classe": "Este tópico detalha características especiais da classe, incluindo talentos especiais que o personagem recebe no 1º nível, aptidões especiais unicamente criadas para a classe, e talentos bônus."
+    },
+    "multiclasse": {
+      "pagina": 55,
+      "texto": "Um personagem pode adicionar novas classes conforme ele progride em níveis. A multiclasse aumenta a versatilidade de um personagem ao custo do foco em apenas uma classe.",
+      "caracteristicas_de_classe_e_nivel": "Como uma regra geral, as habilidades de um personagem multiclasse são a soma das habilidades de cada uma das classes de personagem.",
+      "nivel": "O “nível de personagem” é o número total de níveis de um personagem. Ele deriva da quantidade total de XP obtido e é usado para determinar quando as melhorias de talentos e habilidades são recebidas, conforme dito na Tabela 3-1: Benefícios Dependentes de Nível e de Experiência. O “nível de classe” é o nível do personagem em uma classe em particular, conforme dito nas tabelas de classe individuais. Para o herói de uma única classe, o nível de personagem e o nível de classe são os mesmos.",
+      "pontos_de_vida": "A cada vez que você ganhar um novo nível, role um dado de pontos de vida (o valor do dado depende da classe em que o nível é obtido) e adicione o resultado ao total de pontos de vida do seu personagem. O modificador de Constituição é aplicado em cada rolagem de pontos de vida.\nPor exemplo, um batedor de 1º nível que se torna um batedor de 1º nível/soldado de 1º nível recebe um número de pontos de vida adicionais igual a 1d10 + o modificador de Constituição do personagem. Poucas sessões de jogo mais tarde, o personagem recebe um segundo nível na classe batedor, se tornando um batedor de 2º nível/soldado de 1º nível, com seus pontos de vida aumentando então para 1d8 + o modificador de Constituição do personagem.",
+      "bonus_base_de_ataque": "Adicione o bônus base de ataque de cada classe para chegar ao bônus base de ataque do personagem. Por exemplo, um nobre de 6º nível/soldado de 2º nível tem um bônus base de ataque de +6 (+4 pelo nobre, +2 pelo soldado).",
+      "defesas": "A cada vez que um personagem atinge um novo nível, sua Defesa de Reflexo, Defesa de Fortitude, e Defesa de Vontade precisa ser ajustada para se ajustar ao aumento no nível de personagem.\nUm personagem que pegar seu primeiro nível de uma nova classe também recebe um bônus de classe em uma ou mais de suas Defesas; entretanto, este bônus de classe não se acumula com outros bônus de classe.",
+      "pericias": "Quando você selecionar uma nova classe, você não recebe nenhuma nova perícia treinada. Entretanto, sua lista de perícias de classe se expande para incluir estas perícias da nova classe. Se você pegar o talento Treinamento em Perícia (página 88), você pode escolher sua nova perícia treinada da lista de perícias de classe de qualquer classe que você possuir níveis.\nPor exemplo, Arani é uma nobre/soldado multiclasse que pega o talento Treinamento em Perícia. Sua nova perícia treinada pode ser escolhida da lista de perícias de classe do nobre ou da lista de pericias de classe do soldado.",
+      "talentos_iniciais": "Quando você escolhe uma nova classe, você não recebe todos os seus talentos iniciais. Selecione um talento da lista de talentos iniciais. Por exemplo, um nobre de 1º nível decide pegar um nível de soldado e recebe um talento de sua escolha da lista de talentos iniciais do soldado; ele seleciona Proficiência com Arma (rifles).",
+      "aptidoes": "Se um personagem receber uma aptidão como uma conseqüência de ganhar um nível, ele deve escolher uma aptidão associada a classe em que ele ganhou o nível. Por exemplo, Arani é uma nobre de 2º nível que decide pegar um nível na classe soldado, que concede a ela uma aptidão. Ela deve selecionar sua nova aptidão das arvores de aptidão do soldado (ou das árvores de aptidão da Força, se ela possuir o talento Sensitividade da Força), desde que tenha sido um nível de soldado que concedeu a ela esta aptidão.",
+      "talentos": "Para personagens multiclasse, talentos são recebidos no 3º nível e a cada três níveis de personagem seguintes, não importando o nível de classe individual (ver tabela 3-1: Benefícios Dependentes de Nível e de Experiência).\nUm personagem multiclasse que receber um talento de classe bônus deve selecioná-lo entre os talentos bônus disponíveis para esta classe em particular. Por exemplo, Arani é uma nobre de 2º nível/soldado de 1º nível que decide pegar um segundo nível na classe soldado. Fazer isso concede a ela um talento bônus, que ela deve selecionar da lista de talentos bônus do soldado (página 53).",
+      "aumentos_de_habilidade": "Para personagens multiclasse, habilidades são aumentadas a cada quatro níveis, não importando níveis de classe individuais (ver Tabela 3-1: Benefícios Dependentes de Nível e de Experiência).",
+      "adicionando_uma_segunda_classe": {
+        "pagina": 55,
+        "texto": "Quando um personagem de uma única classe adquire um nível, ele pode escolher aumentar o nível da sua classe atual ou pegar uma nova classe no 1º nível. o GM pode restringir as escolhas disponíveis de acordo com a forma que o personagem vai lidar com classes, perícias, experiência, e treinamento. Por exemplo, o personagem pode precisar encontrar um professor que o instrua nos caminhos da nova classe. Adicionalmente, o GM pode requerer que o jogador declare a qual classe seu herói está “treinando” antes que ele faça o pulo para o próximo nível, então o personagem teria tempo para praticar novas habilidades. Desta forma, a obtenção da nova classe é o resultado de um esforço prévio ao invés de um súbito desenvolvimento.\nO personagem recebe o bônus base de ataque, bônus de classe na defesa, e perícias de classe, e também recebe os pontos de vida do tipo apropriado de dado e uma aptidão associada a nova classe.\nPegar uma nova classe não é exatamente o mesmo que começar um personagem nesta classe. Alguns dos benefícios para um herói de 1º nível representam a vantagem de treinar enquanto jovem e novo, com bastante tempo para aprender. Quando pega uma nova classe, um herói não recebe os seguintes benefícios iniciais destinados a personagens que começam suas carreiras nesta classe.",
+        "beneficios_nao_recebidos_ao_pegar_nova_classe": [
+          "Talentos Iniciais (selecione somente um dos talentos iniciais)",
+          "Pontos de vida máximos triplicados do primeiro dado.",
+          "Créditos iniciais"
+        ]
+      },
+      "avancando_um_nivel": {
+        "pagina": 56,
+        "texto": "Cada vez que um personagem multiclasse adquire um novo nível, ele escolhe se aumenta um dos níveis das suas classes atuais por um ou se escolhe uma nova classe a partir do 1º nível.\nQuando um personagem multiclasse aumenta uma das suas classes por um nível, ele recebe todos os benefícios normais que personagens recebem por adquirir este nível nesta classe: mais pontos de vida, possíveis bônus em rolagens de ataque, melhores valores de defesa, e uma ou mais novas características de classe (tais como uma aptidão ou um talento bônus). Além disso, um personagem multiclasse tem a opção de pegar qualquer talento inicial para esta classe como um talento bônus."
+      },
+      "como_a_multiclasse_funciona": {
+        "pagina": 56,
+        "texto": "Arani, uma nobre de 4º nível, decide que ela quer expandir seu repertorio aprendendo a ser soldado. Quando Arani alcança 10.000 XP, ela se torna um personagem de 5º nível. Entretanto, ao invés de se tornar uma nobre de 5º nível, ela se torna uma nobre de 4º nível/soldado de 1º nível. Como exatamente ela escolheu esta nova área de interesse não é crítico para a campanha, embora o jogador e o GM são encorajados a criar uma razão plausível ao mundo do jogo e uma oportunidade para o herói fazê-lo.\nAgora, ao invés de receber os benefícios de um novo nível de nobre, ela recebe os benefícios de ser uma soldado de 1º nível. ela recebe os pontos de vida de um soldado de 1º nível (1d10 + seu modificador de Constituição), o bônus base de ataque +1 de um soldado de 1º nível, o bônus de classe na Defesa de Fortitude de +2 de um soldado, e a aptidão de um soldado. E já que ela ganhou um nível, todas as suas defesas (Reflexo, Fortitude, e Vontade) aumentam 1 ponto.\nOs benefícios descritos acima são adicionados aos valores que Arani já tem como uma nobre. Ela não recebe nenhum beneficio que um nobre de 5º nível recebe.\nAo chegar a 15.000 XP, Arani se torna uma personagem de 6º nível, ela decide que ela gostaria de continuar pelo caminho do soldado, então ela aumenta seu nível de soldado ao invés do seu nível de nobre. Novamente ela recebe os benefícios do soldado por atingir um novo nível ao invés do nobre. Neste ponto, Arani é uma nobre de 4º nível/soldado de 2º nível. Sua habilidade de combate é um pouco melhor que a habilidade de um nobre de 4º nível seria, por que ela aprendeu algo mais sobre combates em seu tempo como soldado. Seu bônus base de ataque é +5 (+3 da sua classe nobre e +2 da sua classe soldado). Suas Defesas de Reflexo, Fortitude e Vontade aumentam por 1.\nA cada novo nível, Arani decide se vai ou aumentar seu nível de nobre ou seu nível de soldado. É claro, se ela quiser possuir habilidades ainda mais diversas, ela poderia adquirir uma terceira classe, como o vigarista por exemplo. Em algum momento, ela pode também se qualificar para uma classe de prestigio (ver Capítulo 12: Classes de Prestígio). Em geral, um personagem pode ser multiclasse tantas vezes quiser enquanto houver classes disponíveis."
+      },
+      "resumo_do_que_muda_ao_pegar_nova_classe": [
+        {
+          "item": "Bônus base de ataque",
+          "regra": "somado ao de cada classe"
+        },
+        {
+          "item": "Bônus de classe nas defesas",
+          "regra": "recebe o da nova classe, mas não acumula (aplica o melhor de cada defesa)"
+        },
+        {
+          "item": "Perícias de classe",
+          "regra": "lista expandida; nenhuma nova perícia treinada"
+        },
+        {
+          "item": "Pontos de vida",
+          "regra": "dado da nova classe + modificador de Constituição (sem triplicar o primeiro dado)"
+        },
+        {
+          "item": "Talentos iniciais",
+          "regra": "somente um da lista de talentos iniciais da nova classe"
+        },
+        {
+          "item": "Aptidão",
+          "regra": "da nova classe (árvores da classe, ou da Força com Sensitividade da Força)"
+        },
+        {
+          "item": "Créditos iniciais",
+          "regra": "não recebe"
+        },
+        {
+          "item": "Talentos",
+          "regra": "por nível de personagem (3º e a cada três níveis)"
+        },
+        {
+          "item": "Aumentos de habilidade",
+          "regra": "por nível de personagem (4º, 8º, 12º, 16º, 20º)"
+        }
+      ]
+    }
+  },
+  "classes": [
+    {
+      "id": "jedi",
+      "nome": "Jedi",
+      "pagina": 39,
+      "descricao_resumida": "Combinam treinamento físico com o domínio da Força, focando em batalha, defesa e treinamento do sabre de luz; são embaixadores da ordem Jedi.",
+      "exemplos_em_star_wars": [
+        "Luke Skywalker (depois de treinar com Obi-Wan Kenobi e Yoda)",
+        "Obi-Wan Kenobi",
+        "Anakin Skywalker",
+        "Mace Windu",
+        "Bastila Shan",
+        "Quinlan Vos"
+      ],
+      "habilidades_importantes": "Um Jedi deveria ser equilibrado em todas as habilidades, mas Sabedoria e Carisma são muito importantes. Vigor e Destreza são úteis também. (Descrição geral, p. 40: o Carisma e a Sabedoria são as habilidades mais importantes para um Jedi, embora quaisquer uma das outras habilidades sejam quase tão importantes.)",
+      "bonus_de_classe_nas_defesas": {
+        "reflexo": 1,
+        "fortitude": 1,
+        "vontade": 1
+      },
+      "pontos_de_vida_iniciais": "30 + modificador de Constituição",
+      "pontos_de_vida_por_nivel": "1d10 + modificador de Constituição",
+      "pontos_de_forca": "5 + metade do seu nível de personagem (arredondado para baixo) no 1º nível e toda vez que recebem um novo nível nesta classe. Todos os Pontos de Força deixados para trás de níveis anteriores são perdidos.",
+      "perícias_de_classe": [
+        "Acrobacia",
+        "Conhecimento (todas as perícias",
+        "escolhidas individualmente)",
+        "Iniciativa",
+        "Tolerância",
+        "Mecânica",
+        "Percepção",
+        "Pilotar",
+        "Saltar",
+        "Usar a Força"
+      ],
+      "pericias_treinadas_iniciais": {
+        "base": 2,
+        "mais_modificador_de_inteligencia": true,
+        "texto": "2 + modificador de Inteligência"
+      },
+      "talentos_iniciais": [
+        "Sensitividade da Força",
+        "Proficiência em Arma (sabres de luz)",
+        "Proficiência em Arma (armas simples)"
+      ],
+      "creditos_iniciais": "3d4 × 100 créditos",
+      "tabela_de_progressao": [
+        {
+          "nivel": 1,
+          "bonus_base_ataque": 1,
+          "caracteristicas": [
+            "Bônus de defesa",
+            "sabre de luz",
+            "talentos iniciais",
+            "aptidão"
+          ]
+        },
+        {
+          "nivel": 2,
+          "bonus_base_ataque": 2,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 3,
+          "bonus_base_ataque": 3,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 4,
+          "bonus_base_ataque": 4,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 5,
+          "bonus_base_ataque": 5,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 6,
+          "bonus_base_ataque": 6,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 7,
+          "bonus_base_ataque": 7,
+          "caracteristicas": [
+            "Construir sabre de luz",
+            "aptidão"
+          ]
+        },
+        {
+          "nivel": 8,
+          "bonus_base_ataque": 8,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 9,
+          "bonus_base_ataque": 9,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 10,
+          "bonus_base_ataque": 10,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 11,
+          "bonus_base_ataque": 11,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 12,
+          "bonus_base_ataque": 12,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 13,
+          "bonus_base_ataque": 13,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 14,
+          "bonus_base_ataque": 14,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 15,
+          "bonus_base_ataque": 15,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 16,
+          "bonus_base_ataque": 16,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 17,
+          "bonus_base_ataque": 17,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 18,
+          "bonus_base_ataque": 18,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 19,
+          "bonus_base_ataque": 19,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 20,
+          "bonus_base_ataque": 20,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        }
+      ],
+      "caracteristicas_de_classe": [
+        {
+          "nome": "Bônus de Defesa",
+          "texto": "No 1º nível, você recebe um bônus de classe de +1 em sua Defesa de Fortitude, Defesa de Reflexo, e Defesa de Vontade."
+        },
+        {
+          "nome": "Sabre de Luz",
+          "texto": "Você começa o jogo com um sabre de luz providenciado pelo seu Mestre. Mais tarde, você poderá construir seu próprio sabre de luz (ver Construir Sabre de Luz, abaixo)."
+        },
+        {
+          "nome": "Talentos Iniciais",
+          "texto": "No 1º nível, você recebe os seguintes talentos bônus: Sensitividade da Força, Proficiência em Arma (sabres de luz), Proficiência em Arma (armas simples)"
+        },
+        {
+          "nome": "Aptidões",
+          "texto": "No 1º nível e a cada nível de número ímpar seguinte (3º, 5º, 7º, etc.), você seleciona uma aptidão de qualquer uma das seguintes árvores de aptidão. Você pode escolher uma aptidão de qualquer árvore que você desejar, mas você deve atender aos pré-requisitos (se houver) da aptidão escolhida. Aptidões não podem ser selecionadas mais de uma vez a menos que expressamente indicado."
+        },
+        {
+          "nome": "Construir Sabre de Luz",
+          "texto": "Do 7º nível em diante, você pode construir seu próprio sabre de luz (ver o Box Construindo um sabre de luz)."
+        },
+        {
+          "nome": "Construindo um Sabre de Luz",
+          "texto": "Você pode construir um sabre de luz se você possuir ao menos sete níveis heróicos além dos talentos Sensitividade da Força e Proficiência com Armas (sabres de luz). Você deve gastar 1.500 créditos para obter os componentes básicos e 24 horas ininterruptas construindo a arma. Ao final deste tempo, faça um teste de Usar a Força com CD 20; você não pode escolher 20 neste teste. Se obtiver um sucesso neste teste, você completa a construção do sabre de luz. Se o teste falhar, você deve passar outras 24 horas desmontando e reconstruindo a arma defeituosa.\nUma vez que o sabre de luz for construído, você deve gastar um Ponto de Força para afiná-lo (uma ação de rodada completa). Deste ponto em diante, você recebe um bônus de +1 em rolagens de ataque com o seu sabre de luz feito sob medida. Ninguém mais que brandir a arma recebe este bônus.\nVocê pode construir um sabre de luz duplo ao invés de um sabre de luz normal, mas o custo dos componentes aumenta para 3.000 créditos.",
+          "pagina": 41
+        },
+        {
+          "nome": "Talentos Bônus",
+          "texto": "A cada nível de número par (2º, 4º, 6º, etc.), você recebe um talento bônus. Este talento deve ser selecionado da lista a seguir, e você deve atender qualquer pré-requisito para este talento."
+        }
+      ],
+      "talentos_bonus_lista": [
+        "Ataque Acrobático",
+        "Trespassar",
+        "Reflexos de Combate",
+        "Esquiva",
+        "Ataque Duplo",
+        "Domínio de Armas Duplas I",
+        "Domínio de Armas Duplas II",
+        "Domínio de Armas Duplas III",
+        "Trespassar Maior",
+        "Investida Aprimorada",
+        "Desarme Aprimorado",
+        "Artes Marciais I",
+        "Artes Marciais II",
+        "Artes Marciais III",
+        "Defesa de Ataque Físico",
+        "Mobilidade",
+        "Saque Rápido",
+        "Ataque Poderoso",
+        "Investida Poderosa",
+        "Ataque Rápido",
+        "Ataque em Corrida",
+        "Foco em Perícia",
+        "Treinamento em Perícia",
+        "Forte na Força",
+        "Ataque Triplo",
+        "Triplo Crítico",
+        "Acuidade com Arma",
+        "Foco em Arma (sabres de luz)"
+      ],
+      "arvores_de_aptidoes": [
+        {
+          "id": "arvore_consul_jedi",
+          "nome": "Árvore de Aptidões do Cônsul Jedi",
+          "pagina": 40,
+          "descricao_resumida": "Jedi que seguem o caminho do cônsul são negociadores habilidosos e inteligentes embaixadores.",
+          "aptidoes": [
+            {
+              "id": "negociador_adepto",
+              "nome": "Negociador Adepto",
+              "texto": "Como uma ação padrão, você pode enfraquecer a decisão de um inimigo com suas palavras. O alvo deve ter uma Inteligência de maior ou igual a 3, e deve ser capaz de ver, ouvir, e entender você. Faça um teste de Persuasão; se o resultado igualar ou superar a Defesa de Vontade do alvo, ele se move -1 passo ao longo do curso da condição (ver Condições, página 148). O alvo recebe um bônus de +5 em sua Defesa de Vontade se ele for de um nível maior que o seu. Se o alvo alcançar o fim do curso, ele não cai desmaiado; ao invés disso, ele não pode atacar você ou seus aliados pelo restante do encontro a menos que você ou um de seus aliados o ataque ou a um dos aliados dele primeiro. Este é um efeito de ação mental.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "persuasao_da_forca",
+              "nome": "Persuasão da Força",
+              "texto": "Você pode usar seu modificador dos testes de Usar a Força ao invés do seu modificador de Persuasão quando fizer testes de Persuasão. Você é considerado treinado na perícia Persuasão para propósitos de usar esta aptidão. Se você tem direito à uma re-rolagem em testes de Persuasão, ao invés disso você pode re-rolar seu teste de Usar a Força (sujeito às mesmas circunstâncias e limitações).",
+              "pre_requisitos": [
+                "Negociador Adepto"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "negociador_mestre",
+              "nome": "Negociador Mestre",
+              "texto": "Se você for bem sucedido em usar a aptidão Negociador Adepto (ver acima), seu alvo se move -1 passo adicional ao longo do curso da condição (-2 passos no total), este é um efeito de ação mental.",
+              "pre_requisitos": [
+                "Negociador Adepto"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "conselheiro_habilidoso",
+              "nome": "Conselheiro Habilidoso",
+              "texto": "Você pode gastar uma ação de rodada completa aconselhando um aliado, desse modo concedendo a ele um bônus de +5 em seu próximo teste de perícia. Se você gastar um Ponto de Força, o bônus aumenta em +10. O alvo deve estar apto (e querendo) ouvir e entender seu conselho. Você não pode aconselhar a si mesmo. Este é um efeito de ação mental.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            }
+          ]
+        },
+        {
+          "id": "arvore_guardiao_jedi",
+          "nome": "Árvore de Aptidões do Guardião Jedi",
+          "pagina": 41,
+          "descricao_resumida": "Jedi que seguem o caminho do guardião são mais orientados pro combate que os outros Jedi, apurando suas habilidades para se tornarem combatentes mortais.",
+          "aptidoes": [
+            {
+              "id": "recuperacao_acrobatica",
+              "nome": "Recuperação Acrobática",
+              "texto": "Se um efeito faz você cair deitado, você pode fazer um teste de Acrobacia com CD 20 para voltar a ficar de pé.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "meditacao_de_batalha",
+              "nome": "Meditação de Batalha",
+              "texto": "A técnica Jedi conhecida como Meditação de Batalha permite que você e seus aliados trabalhem juntos com um nível de precisão que pode somente vir da Força. Como uma ação de rodada completa, você pode gastar um Ponto de Força para dar a você e todos os aliados dentro de um raio de 6 quadrados de distância de você um bônus de intuição de +1 em rolagens de ataque que dura até o fim do encontro. Este bônus não se estende aos aliados fora do alcance do efeito, mesmo se eles se moverem pra dentro de um raio de 6 quadrados de distância de você mais tarde. Aliados que se beneficiarem da Meditação de Batalha devem permanecer dentro de um raio de 6 quadrados de distância de você para manter o bônus de intuição, e eles perdem o bônus se você for ficar desmaiado ou morto. Este é um efeito de ação mental.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "alvo_elusivo",
+              "nome": "Alvo Elusivo",
+              "texto": "Quando estiver lutando contra um oponente ou múltiplos oponentes em combate físico, outros oponentes tentando mirar em você com ataques à distância sofrem uma penalidade de -5. Esta penalidade é adicional a penalidade normal de -5 por atirar no meio de um combate físico (ver Atirar ou Arremessar em um Combate Físico, pag. 161), fazendo com que a penalidade por mirar em você seja de -10.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "intuicao_da_forca",
+              "nome": "Intuição da Força",
+              "texto": "Você pode usar seu modificador dos testes de Usar a Força ao invés do seu modificador de Iniciativa quando fizer testes de Iniciativa. Você é considerado treinado na perícia Iniciativa para propósitos de usar esta aptidão. Se você tem direito à uma re-rolagem em testes de Iniciativa, ao invés disso você pode re-rolar seu teste de Usar a Força (sujeito às mesmas circunstâncias e limitações).",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "resistencia",
+              "nome": "Resistência",
+              "texto": "Você pode gastar uma ação de rodada completa para se mover +2 passos ao longo do curso da condição (ver Condições, página 148).",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            }
+          ]
+        },
+        {
+          "id": "arvore_sentinela_jedi",
+          "nome": "Árvore de Aptidões do Sentinela Jedi",
+          "pagina": 41,
+          "descricao_resumida": "Os Jedi que seguem o caminho do sentinela são os maiores inimigos do lado sombrio, caçando o mal e interrompendo a expansão da escuridão onde quer que eles forem.",
+          "aptidoes": [
+            {
+              "id": "clarear_a_mente",
+              "nome": "Clarear a Mente",
+              "texto": "Você pode re-rolar qualquer teste resistido de Usar a Força feito para evitar ser detectado por outros usuários da Força. Você deve assumir o resultado da re-rolagem, mesmo se for pior.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "sentir_o_lado_sombrio",
+              "nome": "Sentir o Lado Sombrio",
+              "texto": "Jedi que seguem o caminho do sentinela se tornam excepcionalmente aptos em arrancar o mal pela raiz. Você pode re-rolar qualquer teste de Usar a Força feitos para sentir a presença e a localização aproximada de personagens com um Pontuação do Lado Sombrio de 1 ou maior. Você deve assumir o resultado da re-rolagem, mesmo se for pior.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "flagelo_do_lado_sombrio",
+              "nome": "Flagelo do Lado Sombrio",
+              "texto": "Contra criaturas com uma Pontuação do Lado Sombrio de 1 ou maior, você causa dano extra em ataques físicos igual ao seu bônus de Carisma (mínimo +1).",
+              "pre_requisitos": [
+                "Sentir o Lado Sombrio"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "nevoa_da_forca",
+              "nome": "Névoa da Força",
+              "texto": "Você pode gastar um Ponto de Força como uma ação padrão para criar uma névoa que esconde você e seus aliados da percepção dos outros. Você pode esconder um número de criaturas em linha de visão com você igual ao seu nível de classe. Faça um teste de Usar a Força e compare o resultado com a Defesa de Vontade de qualquer oponente que se mover e que estiver uma linha de visão com qualquer criatura escondida pela sua Névoa da Força. Se o resultado do seu teste superar a Defesa de Vontade do oponente, todas as criaturas escondidas são tratadas como se tivessem encobrimento total contra este oponente. A névoa da Força dura por um 1 minuto, mas é anulada instantaneamente se alguém escondido pela névoa da Força fizer um ataque.",
+              "pre_requisitos": [
+                "Clarear a Mente"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "resistir_ao_lado_sombrio",
+              "nome": "Resistir ao Lado Sombrio",
+              "texto": "Você recebe um bônus de Força de +5 em todos os valores de Defesa contra poderes da Força com o descritor [lado sombrio] e poderes da Força originários de qualquer usuário do lado sombrio da Força (isto é, qualquer usuário da Força cuja Pontuação do Lado Sombrio iguale seu valor de Sabedoria).",
+              "pre_requisitos": [
+                "Sentir o Lado Sombrio"
+              ],
+              "pode_repetir": false
+            }
+          ]
+        },
+        {
+          "id": "arvore_combate_com_sabre_de_luz",
+          "nome": "Árvore de Aptidões do Combate com Sabre de Luz",
+          "pagina": 42,
+          "descricao_resumida": "O sabre de luz é a arma escolhida dos Jedi. As aptidões desta árvore permitem melhorar as proezas com um sabre de luz.",
+          "aptidoes": [
+            {
+              "id": "bloquear",
+              "nome": "Bloquear",
+              "texto": "Como uma reação, você pode negar um ataque físico sendo bem sucedido em um teste de Usar a Força. A CD do teste de perícia é igual ao resultado da rolagem de ataque que você deseja negar, e você sofre uma penalidade cumulativa de -5 em seu teste de Usar a Força para cada vez que você tiver usado Bloquear ou Defletir desde o início do seu último turno. Você pode usar a aptidão bloquear para negar ataques físicos de área, tais como aqueles feitos pelo talento Ataque Turbilhão. Se você for bem sucedido no teste de Usar a Força, você sofre metade do dano se o ataque acertar e não sofre dano se o ataque falhar. Você pode gastar um Ponto de Força para usar esta aptidão para negar um ataque contra um personagem adjacente. Você deve ter um sabre de luz sacado e ligado para usar esta aptidão, e você deve estar ciente do ataque e não estar desprevenido.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "defletir",
+              "nome": "Defletir",
+              "texto": "Como uma reação, você pode negar um ataque à distância sendo bem sucedido em um teste de Usar a Força. A CD do teste de perícia é igual ao resultado da rolagem de ataque que você deseja negar, e você sofre uma penalidade cumulativa de -5 em seu teste de Usar a Força para cada vez que você tiver usado Bloquear ou Defletir desde o início do seu último turno. Você pode gastar um Ponto de Força para usar esta aptidão para negar um ataque contra um personagem adjacente. Você deve ter um sabre de luz sacado e ligado para usar esta aptidão, e você deve estar ciente do ataque e não estar desprevenido.\nVocê pode usar esta aptidão para defletir algumas das rajadas de tiros disparados de uma arma de ataque à distância colocada no modo automático, ou o poder da Força, relâmpago da Força. Se você for bem sucedido em um teste de Usar a Força, você sofre metade do dano se o ataque acertar e não sofre dano se o ataque falhar. Esta aptidão não tem efeito em outros ataques de área (tais como granadas, mísseis, e lançachamas).\nEsta aptidão não pode ser usada para negar ataques feitos por veículos Colossais (fragatas) ou maiores, a menos que o ataque seja feito com uma arma point-defense.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "defesa_com_sabre_de_luz",
+              "nome": "Defesa com Sabre de Luz",
+              "texto": "Como uma ação rápida, você pode usar seu sabre de luz para aparar os ataques do seu oponente, recebendo um bônus de deflexão de +1 em sua Defesa de Reflexo até o começo do próximo turno. Você deve ter um sabre de luz sacado e ligado para usar esta aptidão, e você não recebe o bônus de deflexão se você estiver desprevenido ou de alguma forma não ciente do ataque que se aproxima.\nVocê pode escolher esta aptidão múltiplas vezes; a cada vez que você escolher esta aptidão, seu bônus de deflexão aumenta por +1 (máximo +3).",
+              "pre_requisitos": [],
+              "pode_repetir": true
+            },
+            {
+              "id": "especializacao_em_arma_sabres_de_luz",
+              "nome": "Especialização em Arma (sabres de luz)",
+              "texto": "Você recebe um bônus de +2 rolagens de dano de ataque físico com sabres de luz.",
+              "pre_requisitos": [
+                "O talento Foco em Arma (sabres de luz) (ver página 89)"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "arremessar_sabre_de_luz",
+              "nome": "Arremessar Sabre de Luz",
+              "texto": "Você pode arremessar um sabre de luz como uma ação padrão, tratando-o como uma arma de arremesso. Você é considerado proficiente no sabre de luz arremessado, e você aplica as penalidades normais de distância à rolagem de ataque (ver Tabela 8-5: Alcance das Armas). O sabre de luz arremessado causa o dano da arma normal se atingir o alvo. Se o seu sabre de luz não estiver além de um raio de 6 quadrados de distância, você pode puxar de volta seu sabre de luz como uma ação rápida fazendo um teste de Usar a Força CD20.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "redirecionar_disparo",
+              "nome": "Redirecionar Disparo",
+              "texto": "Esta aptidão permite que você redirecione um disparo defletido de blaster para uma trajetória específica para que cause dano em outra criatura ou objeto no caminho do disparo. Uma vez por rodada quando você for bem sucedido em defletir um disparo de blaster, você pode fazer imediatamente um ataque à distância contra outro alvo com o qual você tenha uma linha de visão. Aplique as penalidades normais de distância à rolagem de ataque (ver Tabela 8-5: Alcance das Armas), sem contar a distância que o disparo viajou para te alcançar. Se o ataque for bem sucedido, ele causa no alvo o dano normal da arma. Um único disparo de blaster pode ser redirecionado desta maneira. Rajadas de armas no modo automático e outros tipos de projéteis não podem ser redirecionados.",
+              "pre_requisitos": [
+                "Defletir",
+                "bônus base de ataque +5"
+              ],
+              "pode_repetir": false
+            }
+          ]
+        }
+      ],
+      "duvidas": [
+        "As árvores de aptidões da Força (Alteração, Controle, Lado Sombrio, Sentidos) são citadas como disponíveis ao Jedi mas não estão no capítulo 3; ficam para o capítulo 6.",
+        "Negociador Adepto: o texto se divide entre as p. 40 e 41 (a caixa 'Construindo um Sabre de Luz' se intercala); reconstituído na ordem."
+      ]
+    },
+    {
+      "id": "nobre",
+      "nome": "Nobre",
+      "pagina": 43,
+      "descricao_resumida": "Astuto negociador e líder que usa inteligência e carisma para influenciar pessoas, de realeza e políticos a mercadores e senhores do crime.",
+      "exemplos_em_star_wars": [
+        "Leia Organa",
+        "Padmé Amidala",
+        "Bail Organa",
+        "Talon Karrde",
+        "Jabba o Hutt",
+        "Chanceler Valorum",
+        "Supremo Chanceler Palpatine"
+      ],
+      "habilidades_importantes": "O Carisma é sem dúvida, a mais importante habilidade do nobre, já que as perícias do nobre em interagir com os outros e projetar um senso de confiança são cruciais para o seu sucesso. Sabedoria e Inteligência formam a base das outras perícias importantes, então estes valores de perícia são significativos também.",
+      "bonus_de_classe_nas_defesas": {
+        "reflexo": 1,
+        "vontade": 2
+      },
+      "pontos_de_vida_iniciais": "18 + modificador de Constituição",
+      "pontos_de_vida_por_nivel": "1d6 + modificador de Constituição",
+      "pontos_de_forca": "5 + metade do seu nível de personagem (arredondado para baixo) no 1º nível e toda vez que recebem um novo nível nesta classe. Todos os Pontos de Força deixados para trás de níveis anteriores são perdidos.",
+      "perícias_de_classe": [
+        "Conhecimento (todas as perícias",
+        "escolhidas individualmente)",
+        "Enganar",
+        "Iniciativa",
+        "Montar",
+        "Percepção",
+        "Persuasão",
+        "Pilotar",
+        "Reunir Informação",
+        "Tratar Ferimento",
+        "Usar Computador"
+      ],
+      "pericias_treinadas_iniciais": {
+        "base": 6,
+        "mais_modificador_de_inteligencia": true,
+        "texto": "6 + modificador de Inteligência"
+      },
+      "talentos_iniciais": [
+        "Lingüística*",
+        "Proficiência em Arma (pistolas)",
+        "Proficiência em Arma (armas simples)"
+      ],
+      "talentos_iniciais_notas": "*Você deve atender os pré-requisitos deste talento (Inteligência mínima de 13) para recebê-lo.",
+      "creditos_iniciais": "3d4 × 400 créditos",
+      "tabela_de_progressao": [
+        {
+          "nivel": 1,
+          "bonus_base_ataque": 0,
+          "caracteristicas": [
+            "Bônus de defesa",
+            "talentos iniciais",
+            "aptidão"
+          ]
+        },
+        {
+          "nivel": 2,
+          "bonus_base_ataque": 1,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 3,
+          "bonus_base_ataque": 2,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 4,
+          "bonus_base_ataque": 3,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 5,
+          "bonus_base_ataque": 3,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 6,
+          "bonus_base_ataque": 4,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 7,
+          "bonus_base_ataque": 5,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 8,
+          "bonus_base_ataque": 6,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 9,
+          "bonus_base_ataque": 6,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 10,
+          "bonus_base_ataque": 7,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 11,
+          "bonus_base_ataque": 8,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 12,
+          "bonus_base_ataque": 9,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 13,
+          "bonus_base_ataque": 9,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 14,
+          "bonus_base_ataque": 10,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 15,
+          "bonus_base_ataque": 11,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 16,
+          "bonus_base_ataque": 12,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 17,
+          "bonus_base_ataque": 12,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 18,
+          "bonus_base_ataque": 13,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 19,
+          "bonus_base_ataque": 14,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 20,
+          "bonus_base_ataque": 15,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        }
+      ],
+      "caracteristicas_de_classe": [
+        {
+          "nome": "Bônus de Defesa",
+          "texto": "No 1º nível, você recebe um bônus de classe de +1 em sua Defesa de Reflexo e um bônus de classe de +2 em sua Defesa de Vontade."
+        },
+        {
+          "nome": "Talentos Iniciais",
+          "texto": "Você começa o jogo com os seguintes talentos: Lingüística*, Proficiência em Arma (pistolas), Proficiência em Arma (armas simples). *Você deve atender os pré-requisitos deste talento (Inteligência mínima de 13) para recebê-lo."
+        },
+        {
+          "nome": "Aptidões",
+          "texto": "No 1º nível e a cada nível de número ímpar seguinte (3º, 5º, 7º, etc.), você seleciona uma aptidão de qualquer uma das seguintes árvores de aptidão. Você pode escolher uma aptidão de qualquer árvore que você desejar, mas você deve atender aos pré-requisitos (se houver) da aptidão escolhida. Aptidões não podem ser selecionadas mais de uma vez a menos que expressamente indicado."
+        },
+        {
+          "nome": "Talentos Bônus",
+          "texto": "A cada nível de número par (2º, 4º, 6º, etc.), você recebe um talento bônus. Este talento deve ser selecionado da lista a seguir, e você deve atender qualquer pré-requisito para este talento."
+        }
+      ],
+      "talentos_bonus_lista": [
+        "Proficiência em Armadura (leve)",
+        "Cirurgia Cibernética",
+        "Proficiência em Arma Exótica",
+        "Lingüística",
+        "Defesa de Ataque Físico",
+        "Foco em Perícia",
+        "Treinamento em Perícia",
+        "Especialização Cirúrgica",
+        "Acuidade com Arma",
+        "Proficiência em Arma (armas de ataque físico avançadas)",
+        "Proficiência em Arma (rifles)"
+      ],
+      "arvores_de_aptidoes": [
+        {
+          "id": "arvore_influencia",
+          "nome": "Árvore de Aptidões da Influência",
+          "pagina": 44,
+          "descricao_resumida": "Uma das suas maiores forças é a sua habilidade de exercer influência sobre os seus oponentes.",
+          "aptidoes": [
+            {
+              "id": "presenca",
+              "nome": "Presença",
+              "texto": "Você pode fazer um teste de Persuasão para intimidar uma criatura como uma ação padrão (ao invés de uma ação de rodada completa).",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "exigir_rendicao",
+              "nome": "Exigir Rendição",
+              "texto": "Uma vez por encontro, você pode fazer um teste de Persuasão como uma ação padrão para exigir a rendição de um oponente que teve seus pontos de vida reduzidos à metade dos seus pontos de vida ou menos. Se o resultado do teste igualar ou exceder a Defesa de Vontade do alvo, ele se renderá a você e aos seus aliados, largar qualquer arma que estiver segurando, e não realizar ações hostis. Se você ou qualquer um dos seus aliados atacarem, ele não mais se submeterá a sua vontade e poderá agir normalmente. Você pode usar esta aptidão contra um alvo em particular uma vez por encontro. Este é um efeito de ação mental.",
+              "pre_requisitos": [
+                "Presença"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "enfraquecer_decisao",
+              "nome": "Enfraquecer Decisão",
+              "texto": "Uma vez por rodada, quando você causa dano igual ou maior do que o limiar de dano do alvo, faça um teste de Persuasão como uma ação livre; se o resultado igualar ou exceder a Defesa de Vontade do alvo, você enche o alvo de terror, fazendo com que ele fuja de você em velocidade máxima por 1 minuto. O alvo não pode realizar ações padrão, ações rápidas, ou ações de rodada completa enquanto estiver fugindo, e o alvo para de fugir e passa a agir normalmente se for ferido. Como uma ação livre ou reação, o alvo pode gastar um Ponto de Força (se não houver gasto um ponto anteriormente na rodada) para negar o efeito. O efeito é automaticamente negado se o nível do alvo é igual ou maior que o nível do seu personagem. Este é um efeito de ação mental.",
+              "pre_requisitos": [
+                "Presença"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "enfraquecer_decisao_aprimorada",
+              "nome": "Enfraquecer Decisão Aprimorada",
+              "texto": "Como Enfraquecer Decisão (ver acima), exceto que o alvo não pára de fugir de você se ele for ferido.",
+              "pre_requisitos": [
+                "Presença"
+              ],
+              "pode_repetir": false
+            }
+          ]
+        },
+        {
+          "id": "arvore_inspiracao",
+          "nome": "Árvore de Aptidões da Inspiração",
+          "pagina": 44,
+          "descricao_resumida": "Nobres são renomados pela sua habilidade de inspirar seus seguidores e incitá-los à grandeza.",
+          "aptidoes": [
+            {
+              "id": "animar_aliado",
+              "nome": "Animar Aliado",
+              "texto": "Como uma ação padrão, você pode animar um aliado que tenha uma linha de visão com você, movendo-o +1 um passo ao longo do curso da condição (ver Condições, página 148) e dando a ele um número de pontos de vida iguais ao nível de personagem dele se ele possuir a metade ou menos dos pontos de vida. O dano é subtraído dos pontos de vida bônus primeiro, e qualquer ponto de vida bônus restante ao final do encontro desaparece. Você não pode animar o mesmo aliado mais que uma vez em um mesmo encontro, e você não pode animar a si mesmo.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "inflamar_fervor",
+              "nome": "Inflamar Fervor",
+              "texto": "Toda vez que você acertar um oponente com um ataque físico ou à distância, você pode (como uma ação livre) escolher dar a um aliado dentro de sua linha de visão um bônus de dano no próximo ataque dele igual ao nível de personagem dele. Uma vez que o fervor dele tiver sido inflamado, o aliado afetado não precisa permanecer em sua linha de visão; se o próximo ataque do aliado afetado falhar, ele perde o bônus no dano garantido por esta aptidão. Você não pode inflamar fervor em si mesmo.",
+              "pre_requisitos": [
+                "Animar Aliado",
+                "Inspirar Confiança"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "inspirar_confianca",
+              "nome": "Inspirar Confiança",
+              "texto": "Como uma ação padrão, você pode inspirar confiança em todos os aliados em sua linha de visão, concedendo a eles um bônus de moral de +1 em rolagens de ataque e um bônus de moral de +1 em testes de perícia pelo resto do encontro ou até você estiver desmaiado ou morto. Uma vez inspirado, seus aliados não precisam permanecer em sua linha de visão. Você não pode inspirar confiança em si mesmo.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "inspirar_agilidade",
+              "nome": "Inspirar Agilidade",
+              "texto": "Como uma ação rápida, você pode encorajar um dos seus aliados em sua linha de visão a ter agilidade em um teste de perícia. No próximo turno deste aliado, este aliado pode executar um teste de perícia que requer uma ação padrão como uma ação de movimento.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "inspirar_zelo",
+              "nome": "Inspirar Zelo",
+              "texto": "Toda vez que um aliado em sua linha de visão executar um ataque que move um oponente para baixo do curso da condição (tal como causar dano que iguale ou exceda o limiar de dano do alvo), este aliado move o alvo -1 passo adicional ao longo do curso da condição.",
+              "pre_requisitos": [
+                "Animar Aliado",
+                "Inspirar Confiança",
+                "Inflamar Fervor"
+              ],
+              "pode_repetir": false
+            }
+          ]
+        },
+        {
+          "id": "arvore_lideranca",
+          "nome": "Árvore de Aptidões da Liderança",
+          "pagina": 45,
+          "descricao_resumida": "Um líder nato, você sabe como assumir a responsabilidade e levar seus companheiros e seguidores rumo ao sucesso.",
+          "aptidoes": [
+            {
+              "id": "lider_nato",
+              "nome": "Líder Nato",
+              "texto": "Uma vez por encontro, como uma ação rápida, você concede a todos os aliados em sua linha de visão um bônus de intuição de +1 em rolagens de ataque. Este efeito dura enquanto eles permanecerem em sua linha de visão. Um aliado perde este bônus imediatamente se a linha de visão for interrompida ou se você estiver desmaiado ou morto.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "coordenar",
+              "nome": "Coordenar",
+              "texto": "Um nobre com esta aptidão tem um jeito para fazer com que as pessoas trabalhem juntas. Quando você usa esta aptidão como uma ação padrão, todos os aliados em sua linha de visão garantem um bônus adicional de +1 quando eles usarem a ação de prestar auxílio até o começo do seu próximo turno (ver Prestar Auxílio, página 151).\nVocê pode selecionar esta aptidão múltiplas vezes; cada vez que você o fizer, o bônus garantido pela habilidade coordenar aumenta por +1 (até um máximo de +5).",
+              "pre_requisitos": [],
+              "pode_repetir": true
+            },
+            {
+              "id": "comando_a_distancia",
+              "nome": "Comando à Distância",
+              "texto": "Qualquer aliado que receber o benefício da sua aptidão Líder Nato (ver acima) não perde o benefício se a linha de visão com você for interrompida.",
+              "pre_requisitos": [
+                "Líder Nato"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "lider_destemido",
+              "nome": "Líder Destemido",
+              "texto": "Como uma ação rápida, você pode prover um corajoso exemplo para os seus aliados. Pelo restante do encontro, seus aliados recebem um bônus de moral de +5 em suas Defesas de Vontade contra qualquer efeito de medo. Seus aliados perdem este benefício se a linha de visão com você for interrompida, ou se você for morto ou cair desmaiado.",
+              "pre_requisitos": [
+                "Líder Nato"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "reagrupar",
+              "nome": "Reagrupar",
+              "texto": "Uma vez por encontro, você pode reagrupar seus aliados e trazê-los de volta da beira da derrota. Como uma ação rápida, qualquer aliado em sua linha de visão que tiver menos que a metade do seu total de pontos de vida restante recebe um bônus de moral de +2 em sua Defesa de Reflexo e Defesa de Vontade e um bônus de +2 em todas as rolagens de dano pelo restante do encontro.",
+              "pre_requisitos": [
+                "Líder Nato",
+                "Comando à Distância"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "confianca",
+              "nome": "Confiança",
+              "texto": "Você pode desistir da sua ação padrão para conceder a um aliado que esteja em sua linha de visão uma ação padrão ou ação de movimento no próximo turno dele, para que ele faça o que quiser. O aliado não perde a ação se a linha de visão for interrompida mais tarde.",
+              "pre_requisitos": [
+                "Líder Nato",
+                "Coordenar"
+              ],
+              "pode_repetir": false
+            }
+          ]
+        },
+        {
+          "id": "arvore_linhagem",
+          "nome": "Árvore de Aptidões da Linhagem",
+          "pagina": 45,
+          "descricao_resumida": "Você leva uma vida privilegiada e colhe os benefícios de uma educação além da educação de muitos cidadãos da galáxia.",
+          "aptidoes": [
+            {
+              "id": "conexoes",
+              "nome": "Conexões",
+              "texto": "Você é capaz de obter equipamento licenciado, restrito, militar, ou ilegal sem precisar pagar uma taxa de autorização ou suportar um teste de antecedência, desde que o custo total do equipamento desejado for igual ou menor que o nível do seu personagem × 1.000 créditos. Além disso, quando você obtiver equipamentos ou serviços através do mercado negro, você reduz o multiplicador do custo do mercado negro por 1. Ver Itens Restritos (página 118) para detalhes.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "educado",
+              "nome": "Educado",
+              "texto": "Graças a sua boa educação, você pode fazer qualquer teste de Conhecimento sem treinamento.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "pericia_espontanea",
+              "nome": "Perícia Espontânea",
+              "texto": "Algumas vezes você surpreende os outros com sua habilidade. Uma vez por dia, você pode fazer um teste de perícia sem treinamento como se você fosse treinado na perícia. Exceção: Você não pode usar esta aptidão pra fazer um teste de Usar a Força a menos que você tenha o talento Sensitividade da Força (página 85).\nVocê pode selecionar esta aptidão múltiplas vezes; a cada vez que você o fizer, você pode usá-lo uma vez adicional por dia.",
+              "pre_requisitos": [
+                "Educado"
+              ],
+              "pode_repetir": true
+            },
+            {
+              "id": "riqueza",
+              "nome": "Riqueza",
+              "texto": "Cada vez que você sobe de nível (incluindo o nível que você selecionar esta aptidão), você recebe uma quantidade de créditos igual a 5.000 × seu nível de nobre. Você pode gastar estes créditos como achar melhor. Os créditos aparecem em locação civilizada e acessível de sua escolha ou em sua conta privada de banco.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            }
+          ]
+        }
+      ],
+      "duvidas": []
+    },
+    {
+      "id": "vigarista",
+      "nome": "Vigarista",
+      "pagina": 46,
+      "descricao_resumida": "Patifes bons, maus ou neutros que vivem fora da lei ou lutam contra ela, usando bravata, astúcia e trapaça.",
+      "exemplos_em_star_wars": [
+        "Han Solo",
+        "Lando Calrissian",
+        "Dash Rendar",
+        "Dexter Jettster",
+        "Ghent",
+        "Watto"
+      ],
+      "habilidades_importantes": "A Destreza e a Inteligência são os valores de habilidade mais importantes para um vigarista, por que eles devem possuir reflexos rápidos e uma forte presença de espírito para sobreviver. O Carisma é importante para tirar alguém de confusões, e a Sabedoria é útil para perceber os problemas antes que o problema encontre o vigarista.",
+      "bonus_de_classe_nas_defesas": {
+        "reflexo": 2,
+        "vontade": 1
+      },
+      "pontos_de_vida_iniciais": "18 + modificador de Constituição",
+      "pontos_de_vida_por_nivel": "1d6 + modificador de Constituição",
+      "pontos_de_forca": "5 + metade do seu nível de personagem (arredondado para baixo) no 1º nível e toda vez que recebem um novo nível nesta classe. Todos os Pontos de Força deixados para trás de níveis anteriores são perdidos.",
+      "perícias_de_classe": [
+        "Acrobacia",
+        "Conhecimento (todas as perícias",
+        "escolhidas individualmente)",
+        "Enganar",
+        "Furtividade",
+        "Iniciativa",
+        "Mecânica",
+        "Percepção",
+        "Persuasão",
+        "Pilotar",
+        "Reunir Informação",
+        "Usar Computador"
+      ],
+      "pericias_treinadas_iniciais": {
+        "base": 4,
+        "mais_modificador_de_inteligencia": true,
+        "texto": "4 + modificador de Inteligência"
+      },
+      "talentos_iniciais": [
+        "Tiro à Queima Roupa",
+        "Proficiência em Arma (pistolas)",
+        "Proficiência em Arma (armas simples)"
+      ],
+      "creditos_iniciais": "3d4 × 250 créditos",
+      "tabela_de_progressao": [
+        {
+          "nivel": 1,
+          "bonus_base_ataque": 0,
+          "caracteristicas": [
+            "Bônus de defesa",
+            "talentos iniciais",
+            "aptidão"
+          ]
+        },
+        {
+          "nivel": 2,
+          "bonus_base_ataque": 1,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 3,
+          "bonus_base_ataque": 2,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 4,
+          "bonus_base_ataque": 3,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 5,
+          "bonus_base_ataque": 3,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 6,
+          "bonus_base_ataque": 4,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 7,
+          "bonus_base_ataque": 5,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 8,
+          "bonus_base_ataque": 6,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 9,
+          "bonus_base_ataque": 6,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 10,
+          "bonus_base_ataque": 7,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 11,
+          "bonus_base_ataque": 8,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 12,
+          "bonus_base_ataque": 9,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 13,
+          "bonus_base_ataque": 9,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 14,
+          "bonus_base_ataque": 10,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 15,
+          "bonus_base_ataque": 11,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 16,
+          "bonus_base_ataque": 12,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 17,
+          "bonus_base_ataque": 12,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 18,
+          "bonus_base_ataque": 13,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 19,
+          "bonus_base_ataque": 14,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 20,
+          "bonus_base_ataque": 15,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        }
+      ],
+      "caracteristicas_de_classe": [
+        {
+          "nome": "Bônus de Defesa",
+          "texto": "No 1º nível, você recebe um bônus de classe de +2 em sua Defesa de Reflexo e um bônus de classe de +1 em sua Defesa de Vontade."
+        },
+        {
+          "nome": "Talentos Iniciais",
+          "texto": "Você começa o jogo com os seguintes talentos: Tiro à Queima Roupa, Proficiência em Arma (pistolas), Proficiência em Arma (armas simples)"
+        },
+        {
+          "nome": "Aptidões",
+          "texto": "No 1º nível e a cada nível de número ímpar seguinte (3º, 5º, 7º, etc.), você seleciona uma aptidão de qualquer uma das seguintes árvores de aptidão. Você pode escolher uma aptidão de qualquer árvore que você desejar, mas você deve atender aos pré-requisitos (se houver) da aptidão escolhida. Aptidões não podem ser selecionadas mais de uma vez a menos que expressamente indicado."
+        },
+        {
+          "nome": "Talentos Bônus",
+          "texto": "A cada nível de número par (2º, 4º, 6º, etc.), você recebe um talento bônus. Este talento deve ser selecionado da lista a seguir, e você deve atender qualquer pré-requisito para este talento."
+        },
+        {
+          "nome": "Jogando (box)",
+          "pagina": 48,
+          "texto": "Personagens podem vencer ou perder créditos apostando em corridas de swoop ou em jogos de azar, tais como o sabacc e jubilee. Use estas regras toda vez que um personagem jogar contra a casa, jogar contra outros personagens, ou fazer uma tentativa em jogos de pura sorte.\nJogando contra a Casa: Quando jogar contra a casa, como na roda de jubilee ou apostando no resultado de uma corrida, você deve declarar quantos créditos você quer colocar como sua aposta. Um teste de Sabedoria determina se você vai perder ou ganhar, e de quanto.\nJogando Contra outros Personagens: Quando jogar contra outros oponentes, incluindo personagens do GM e outros heróis, cada participante declara uma quantidade de créditos para apostar e fazem um teste de Sabedoria. O personagem com o maior resultado vence; se dois personagens estão empatados no maior resultado eles dividem o montante. Cada personagem além do vencedor compara o resultado do seu teste contra o resultado do vencedor, usando a diferença em valores para determinar quanto dinheiro é deduzido da sua aposta e adicionado aos ganhos do vencedor.\nJogos de Pura Sorte: Quando você jogar um jogo de pura sorte, a Sabedoria nunca entra em jogo. Simplesmente role 1d20 e consulte a tabela abaixo.",
+          "tabelas": {
+            "jogando_contra_a_casa": [
+              {
+                "resultado_do_teste_de_sabedoria": "Menos que 5",
+                "vitorias_ou_derrotas": "Perde toda a aposta"
+              },
+              {
+                "resultado_do_teste_de_sabedoria": "5-9",
+                "vitorias_ou_derrotas": "Perde metade da aposta"
+              },
+              {
+                "resultado_do_teste_de_sabedoria": "10-14",
+                "vitorias_ou_derrotas": "Chegou perto; mantêm a aposta"
+              },
+              {
+                "resultado_do_teste_de_sabedoria": "15-19",
+                "vitorias_ou_derrotas": "Vence a aposta ×2"
+              },
+              {
+                "resultado_do_teste_de_sabedoria": "20-24",
+                "vitorias_ou_derrotas": "Vence a aposta ×5"
+              },
+              {
+                "resultado_do_teste_de_sabedoria": "25 ou maior",
+                "vitorias_ou_derrotas": "Vence a aposta ×10"
+              }
+            ],
+            "jogando_contra_outros_personagens": [
+              {
+                "diferenca": "1-4",
+                "parte_do_vencedor": "Chegou perto; mantêm a aposta inteira"
+              },
+              {
+                "diferenca": "5-9",
+                "parte_do_vencedor": "Dá 1/2 da aposta para o vencedor"
+              },
+              {
+                "diferenca": "10 ou mais",
+                "parte_do_vencedor": "Perdeu tudo; dá a aposta inteira ao vencedor"
+              }
+            ],
+            "jogos_de_pura_sorte": [
+              {
+                "resultado_do_d20": "1-15",
+                "consequencia": "Perde toda a aposta"
+              },
+              {
+                "resultado_do_d20": "16",
+                "consequencia": "Perde metade da aposta"
+              },
+              {
+                "resultado_do_d20": "17",
+                "consequencia": "Chegou perto; mantêm a aposta"
+              },
+              {
+                "resultado_do_d20": "18",
+                "consequencia": "Vence a aposta ×2"
+              },
+              {
+                "resultado_do_d20": "19",
+                "consequencia": "Vence a aposta ×5"
+              },
+              {
+                "resultado_do_d20": "20",
+                "consequencia": "Vence a aposta ×10"
+              }
+            ]
+          }
+        }
+      ],
+      "talentos_bonus_lista": [
+        "Mira Fatal",
+        "Esquiva",
+        "Defesa de Ataque Físico",
+        "Mobilidade",
+        "Tiro Preciso",
+        "Saque Rápido",
+        "Tiro Rápido",
+        "Ataque em Corrida",
+        "Foco em Perícia",
+        "Treinamento em Perícia",
+        "Combate Veicular",
+        "Proficiência em Arma (armas de ataque físico avançadas)"
+      ],
+      "arvores_de_aptidoes": [
+        {
+          "id": "arvore_fortuna",
+          "nome": "Árvore de Aptidões da Fortuna",
+          "pagina": 47,
+          "descricao_resumida": "Muitos vigaristas gostam de jogar com a sorte, colocando tudo em risco e confiando no destino (ou na Força) para trazer a eles fortuna, fama e sucesso.",
+          "aptidoes": [
+            {
+              "id": "sorte_do_tolo",
+              "nome": "Sorte do Tolo",
+              "texto": "Como uma ação padrão, você pode gastar um Ponto de Força para Receber um dos seguintes benefícios pelo resto do encontro; um bônus de sorte de +1 em todas as suas defesas.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "favorecimento_da_fortuna",
+              "nome": "Favorecimento da Fortuna",
+              "texto": "Toda vez que você conseguir um acerto crítico com um ataque físico ou à distância, você recebe uma ação padrão gratuitamente. Você deve usar a ação padrão extra antes do fim do seu turno, ou então ela estará perdida.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "jogador",
+              "nome": "Jogador",
+              "texto": "Você recebe um bônus de competência de +2 em testes de Sabedoria quando estiver jogando jogos de azar (veja o box Jogando na próxima página).\nVocê pode selecionar esta aptidão diversas vezes; cada vez que você usar esta aptidão; este bônus de competência aumenta em +2.",
+              "pre_requisitos": [],
+              "pode_repetir": true
+            },
+            {
+              "id": "jeito",
+              "nome": "Jeito",
+              "texto": "Uma vez por dia, você pode re-rolar um teste de perícia e escolher o melhor resultado.\nVocê pode selecionar esta aptidão múltiplas vezes; cada vez que você selecionar esta aptidão, você poderá usá-la uma vez adicional por dia.",
+              "pre_requisitos": [],
+              "pode_repetir": true
+            },
+            {
+              "id": "jogada_de_sorte",
+              "nome": "Jogada de Sorte",
+              "texto": "Uma vez por dia, você pode re-rolar uma rolagem de ataque e escolher o melhor resultado. Você pode selecionar esta aptidão múltiplas vezes; cada vez que você selecionar esta aptidão, você poderá usá-la uma vez adicional por dia.",
+              "pre_requisitos": [
+                "Jeito"
+              ],
+              "pode_repetir": true
+            }
+          ]
+        },
+        {
+          "id": "arvore_azar",
+          "nome": "Árvore de Aptidões do Azar",
+          "pagina": 47,
+          "descricao_resumida": "Sua mãe sempre disse que você era problema. Agora seus inimigos sabem disso também.",
+          "aptidoes": [
+            {
+              "id": "ataque_traicoeiro",
+              "nome": "Ataque Traiçoeiro",
+              "texto": "Toda vez que você fizer um teste bem sucedido contra um oponente que tiver seu bônus de Destreza negado na sua Defesa de Reflexo, o alvo move-se um -1 passo ao longo do curso da condição (ver Condições, página 148).",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "perturbador",
+              "nome": "Perturbador",
+              "texto": "Gastando duas ações rápidas, você pode dar um jeitinho para causar confusão e instigar o caos para dividir seus inimigos. Até o inicio do seu próximo turno, você cancela todos os bônus de moral e intuição aplicados aos inimigos em sua linha de visão.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "escaramucador",
+              "nome": "Escaramuçador",
+              "texto": "Se você se mover ao menos 2 quadrados antes de atacar e terminar seu movimento em um quadrado diferente de onde você começou, você recebe um bônus de +1 em rolagens de ataque até o inicio do seu próximo turno.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "ataque_furtivo",
+              "nome": "Ataque Furtivo",
+              "texto": "Toda vez que seu oponente estiver desprevenido ou de alguma forma desprovido do seu bônus de Destreza em sua Defesa de Reflexo, você causa 1d6 pontos de dano extra(s) com um ataque físico ou à distância bem sucedido. Você deve estar dentro de um raio de 6 quadrados de distância do alvo para fazer um ataque furtivo com uma arma de ataque à distância. Você pode selecionar esta perícia múltiplas vezes. Cada vez que você o selecionar, o dano do seu ataque furtivo aumenta em +1d6 (máximo +10d6).",
+              "pre_requisitos": [],
+              "pode_repetir": true
+            },
+            {
+              "id": "andar_na_linha",
+              "nome": "Andar na Linha",
+              "texto": "Como uma ação padrão, você pode fazer ou dizer algo que faça seu inimigo baixar a guarda. Todos os seus inimigos dentro de um raio de 6 quadrados de distância de você e em sua linha de visão sofrem uma penalidade de -2 em suas defesas até o começo do seu próximo turno. A penalidade é negada se a linha de visão for interrompida.",
+              "pre_requisitos": [
+                "Perturbador"
+              ],
+              "pode_repetir": false
+            }
+          ]
+        },
+        {
+          "id": "arvore_invasor_de_sistemas",
+          "nome": "Árvore de Aptidões do Invasor de Sistemas",
+          "pagina": 48,
+          "descricao_resumida": "Você se move como um fantasma através da HoloNet e pode invadir terminais e sistemas de computadores de inimigos com estonteante habilidade.",
+          "aptidoes": [
+            {
+              "id": "artificio_rapido",
+              "nome": "Artifício Rápido",
+              "texto": "Você pode dar um comando de rotina a um computador (ver página 76) como uma ação rápida.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "mestre_em_invasoes",
+              "nome": "Mestre em Invasões",
+              "texto": "Você pode escolher re-rolar qualquer teste de Usar Computador feito para melhorar o acesso a um computador, mantendo o melhor dos dois resultados.",
+              "pre_requisitos": [
+                "Artifício Rápido"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "sondar",
+              "nome": "Sondar",
+              "texto": "Você pode substituir sua perícia Usar Computador por qualquer teste de Reunir Informação enquanto você tiver acesso a uma rede de computadores.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            }
+          ]
+        },
+        {
+          "id": "arvore_viajante_espacial",
+          "nome": "Árvore de Aptidões do Viajante Espacial",
+          "pagina": 48,
+          "descricao_resumida": "Você ronda as rotas espaciais procurando riqueza, fama, aventura, ou algo mais. Você também é muito bom com veículos em geral.",
+          "aptidoes": [
+            {
+              "id": "hiperdrive",
+              "nome": "Hiperdrive",
+              "texto": "Uma vez por dia enquanto estiver a bordo de uma nave interestelar, você pode adicionar seu nível de classe vigarista como um bônus em uma única rolagem de ataque, teste de perícia, ou teste de habilidade. A decisão de adicionar este bônus pode ser feita depois que o resultado da rolagem ou do teste for conhecido.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "lobo_do_espaco",
+              "nome": "Lobo do Espaço",
+              "texto": "Você não sofre penalidades em rolagens de ataque em ambientes de gravidade baixa ou gravidade zero, e você ignora os efeitos debilitantes do enjôo espacial (ver Ambientes de Gravidade Zero, página 257). Além disso, você é considerado proficiente em qualquer arma de naves interestelares.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "assaltante_de_naves",
+              "nome": "Assaltante de Naves",
+              "texto": "Você recebe um bônus de +1 em rolagens de ataque enquanto estiver a bordo de uma nave interestelar. Este bônus se aplica em ataques feitos tanto com armas de naves interestelares quanto com armas pessoais usadas a bordo de uma nave interestelar.",
+              "pre_requisitos": [
+                "Lobo do Espaço"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "guerreiro_estelar",
+              "nome": "Guerreiro Estelar",
+              "texto": "Toda vez que você rolar um 20 natural em uma rolagem de ataque feita a bordo de nave interestelar, você recebe um Ponto de Força temporário. Se o Ponto de Força não for usado antes do fim do encontro, ele é perdido.",
+              "pre_requisitos": [
+                "Lobo do Espaço"
+              ],
+              "pode_repetir": false
+            }
+          ]
+        }
+      ],
+      "duvidas": []
+    },
+    {
+      "id": "batedor",
+      "nome": "Batedor",
+      "pagina": 49,
+      "descricao_resumida": "Exploradores e aventureiros naturais, curiosos e treinados para suportar locais remotos; rastreadores, pioneiros e sobreviventes.",
+      "exemplos_em_star_wars": [
+        "Chewbacca",
+        "Wicket o Ewok",
+        "Capitão Tarpals"
+      ],
+      "habilidades_importantes": "Muitas das perícias chave do batedor contam com a Destreza, Inteligência, e Sabedoria, Vigor também é útil para o batedor treinado em perícias atléticas.",
+      "bonus_de_classe_nas_defesas": {
+        "reflexo": 2,
+        "fortitude": 1
+      },
+      "pontos_de_vida_iniciais": "24 + modificador de Constituição",
+      "pontos_de_vida_por_nivel": "1d8 + modificador de Constituição",
+      "pontos_de_forca": "5 + metade do seu nível de personagem (arredondado para baixo) no 1º nível e toda vez que recebem um novo nível nesta classe. Todos os Pontos de Força deixados para trás de níveis anteriores são perdidos.",
+      "perícias_de_classe": [
+        "Conhecimento (todas as perícias",
+        "escolhidas individualmente)",
+        "Escalar",
+        "Furtividade",
+        "Iniciativa",
+        "Mecânica",
+        "Montar",
+        "Nadar",
+        "Percepção",
+        "Pilotar",
+        "Saltar",
+        "Sobrevivência",
+        "Tolerância"
+      ],
+      "pericias_treinadas_iniciais": {
+        "base": 5,
+        "mais_modificador_de_inteligencia": true,
+        "texto": "5 + modificador de Inteligência"
+      },
+      "talentos_iniciais": [
+        "Se Livrar*",
+        "Proficiência em Arma (pistolas)",
+        "Proficiência em Arma (rifles)",
+        "Proficiência em Arma (armas simples)"
+      ],
+      "talentos_iniciais_notas": "*Você deve atender os pré-requisitos deste talento (Constituição mínima de 13 e treinado na perícia Tolerância) para recebê-lo.",
+      "creditos_iniciais": "3d4 × 250 créditos",
+      "tabela_de_progressao": [
+        {
+          "nivel": 1,
+          "bonus_base_ataque": 0,
+          "caracteristicas": [
+            "Bônus de defesa",
+            "talentos iniciais",
+            "aptidão"
+          ]
+        },
+        {
+          "nivel": 2,
+          "bonus_base_ataque": 1,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 3,
+          "bonus_base_ataque": 2,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 4,
+          "bonus_base_ataque": 3,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 5,
+          "bonus_base_ataque": 3,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 6,
+          "bonus_base_ataque": 4,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 7,
+          "bonus_base_ataque": 5,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 8,
+          "bonus_base_ataque": 6,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 9,
+          "bonus_base_ataque": 6,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 10,
+          "bonus_base_ataque": 7,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 11,
+          "bonus_base_ataque": 8,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 12,
+          "bonus_base_ataque": 9,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 13,
+          "bonus_base_ataque": 9,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 14,
+          "bonus_base_ataque": 10,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 15,
+          "bonus_base_ataque": 11,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 16,
+          "bonus_base_ataque": 12,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 17,
+          "bonus_base_ataque": 12,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 18,
+          "bonus_base_ataque": 13,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 19,
+          "bonus_base_ataque": 14,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 20,
+          "bonus_base_ataque": 15,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        }
+      ],
+      "caracteristicas_de_classe": [
+        {
+          "nome": "Bônus de Defesa",
+          "texto": "No 1º nível, você recebe um bônus de classe de +1 em sua Defesa de Fortitude e um bônus de classe de +2 em sua Defesa de Reflexo. (Ver página 145 para mais informações sobre defesas.)"
+        },
+        {
+          "nome": "Talentos Iniciais",
+          "texto": "Você começa o jogo com os seguintes talentos: Se Livrar*, Proficiência em Arma (pistolas), Proficiência em Arma (rifles), Proficiência em Arma (armas simples). *Você deve atender os pré-requisitos deste talento (Constituição mínima de 13 e treinado na perícia Tolerância) para recebê-lo."
+        },
+        {
+          "nome": "Aptidões",
+          "texto": "No 1º nível e a cada nível de número ímpar seguinte (3º, 5º, 7º, etc.), você seleciona uma aptidão de qualquer uma das seguintes árvores de aptidão. Você pode escolher uma aptidão de qualquer árvore que você desejar, mas você deve atender aos pré-requisitos (se houver) da aptidão escolhida. Aptidões não podem ser selecionadas mais de uma vez a menos que expressamente indicado."
+        },
+        {
+          "nome": "Talentos Bônus",
+          "texto": "A cada nível de número par (2º, 4º, 6º, etc.), você recebe um talento bônus. Este talento deve ser selecionado da lista a seguir, e você deve atender qualquer pré-requisito para este talento."
+        }
+      ],
+      "talentos_bonus_lista": [
+        "Proficiência em Armadura (leve",
+        "média",
+        "ou pesada)",
+        "Tiro Cuidadoso",
+        "Mira Fatal",
+        "Esquiva",
+        "Tiro Longo",
+        "Lingüística",
+        "Mobilidade",
+        "Tiro à Queima Roupa",
+        "Tiro Preciso",
+        "Tiro Rápido",
+        "Ataque em Corrida",
+        "Foco em Perícia",
+        "Treinamento em Perícia",
+        "Atirador de Elite",
+        "Combate Veicular",
+        "Proficiência em Arma (armas de ataque físico avançadas)"
+      ],
+      "arvores_de_aptidoes": [
+        {
+          "id": "arvore_consciencia",
+          "nome": "Árvore de Aptidões da Consciência",
+          "pagina": 50,
+          "descricao_resumida": "Você é excepcionalmente bom em perceber coisas e evitar situações perigosas.",
+          "aptidoes": [
+            {
+              "id": "sentidos_agucados",
+              "nome": "Sentidos Aguçados",
+              "texto": "Você pode escolher re-rolar qualquer teste de Percepção, mas o resultado deve ser aceito mesmo se for pior.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "rastreador_especialista",
+              "nome": "Rastreador Especialista",
+              "texto": "Você não sofre penalidade em testes de Sobrevivência feitos para seguir rastros enquanto estiver se movendo na velocidade normal. (Sem esta aptidão, você sofre uma penalidade de -5 em testes de Sobrevivência feitos para seguir rastros enquanto estiver se movendo em sua velocidade normal.)",
+              "pre_requisitos": [
+                "Sentidos Aguçados"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "iniciativa_aprimorada",
+              "nome": "Iniciativa Aprimorada",
+              "texto": "Você pode escolher re-rolar qualquer teste de Iniciativa, mas o resultado da re-rolagem deve ser aceito mesmo se for pior.",
+              "pre_requisitos": [
+                "Sentidos Aguçados"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "tiro_certo",
+              "nome": "Tiro Certo",
+              "texto": "Você não sofre penalidades em sua rolagem de ataque quando atacar um alvo com encobrimento (mas não encobrimento total).",
+              "pre_requisitos": [
+                "Sentidos Aguçados"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "esquiva_sobrenatural_i",
+              "nome": "Esquiva Sobrenatural I",
+              "texto": "Você mantêm seu bônus de Destreza em sua Defesa de Reflexo não importando se for pego desprevenido ou atacado por um atacante escondido. Você ainda perde seu bônus de Destreza em sua Defesa de Reflexo se você estiver imobilizado.",
+              "pre_requisitos": [
+                "Sentidos Aguçados",
+                "Iniciativa Aprimorada"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "esquiva_sobrenatural_ii",
+              "nome": "Esquiva Sobrenatural II",
+              "texto": "Você não pode ser flanqueado. Você pode reagir a oponentes em lados opostos de você tão facilmente como se estivesse reagindo a um simples atacante.",
+              "pre_requisitos": [
+                "Sentidos Aguçados",
+                "Iniciativa Aprimorada",
+                "Esquiva Sobrenatural I"
+              ],
+              "pode_repetir": false
+            }
+          ]
+        },
+        {
+          "id": "arvore_camuflagem",
+          "nome": "Árvore de Aptidões da Camuflagem",
+          "pagina": 50,
+          "descricao_resumida": "Você aprende rapidamente como se misturar ao ambiente.",
+          "aptidoes": [
+            {
+              "id": "movimento_oculto",
+              "nome": "Movimento Oculto",
+              "texto": "Você é muito bom em se esconder quando está se movendo. Você não sofre penalidade em seu teste de Furtividade quando estiver se movendo em velocidade normal.",
+              "pre_requisitos": [
+                "Perícia Aprimorada"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "furtividade_aprimorada",
+              "nome": "Furtividade Aprimorada",
+              "texto": "Você pode escolher re-rolar qualquer teste de Furtividade, mas o resultado da re-rolagem deve ser aceito mesmo se for pior.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "encobrimento_total",
+              "nome": "Encobrimento Total",
+              "texto": "Qualquer situação que antes lhe concederia encobrimento (ver página 156) agora concede a você encobrimento total.",
+              "pre_requisitos": [
+                "Movimento Oculto",
+                "Furtividade Aprimorada"
+              ],
+              "pode_repetir": false
+            }
+          ]
+        },
+        {
+          "id": "arvore_marginal",
+          "nome": "Árvore de Aptidões do Marginal",
+          "pagina": 50,
+          "descricao_resumida": "Você é especialmente habilidoso em “dar passadinhas” em mundos atrasados.",
+          "aptidoes": [
+            {
+              "id": "permutador",
+              "nome": "Permutador",
+              "texto": "Você pode re-rolar qualquer teste de Persuasão feito para pechinchar (ver a perícia Persuasão, página 71). Você deve, no entanto, aceitar o resultado da re-rolagem.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "recuperacao_marginal",
+              "nome": "Recuperação Marginal",
+              "texto": "Toda vez que você rolar um 20 natural em um teste de perícia durante um encontro, você recebe um Ponto de Força temporário. Se o Ponto de Força não for usado antes do fim do encontro, ele é perdido",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "passo_largo",
+              "nome": "Passo Largo",
+              "texto": "Sua velocidade aumenta em 2 quadrados se você estiver usando armadura leve ou não estiver usando armadura. Se você tem velocidade natural de vôo, escalar, ou nadar, ela aumenta em 2 quadrados também. Você não pode usar esta aptidão se estiver usando armadura média ou pesada.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "conserto_improvisado",
+              "nome": "Conserto Improvisado",
+              "texto": "Você pode re-rolar qualquer teste de Mecânica feito para realizar um reparo improvisado (ver a perícia Mecânica, página 68). Você deve, no entanto, aceitar o resultado da re-rolagem.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            }
+          ]
+        },
+        {
+          "id": "arvore_sobrevivente",
+          "nome": "Árvore de Aptidões do Sobrevivente",
+          "pagina": 51,
+          "descricao_resumida": "Como um explorador de lugares perigosos, você é treinado para reagir a perigos rápida e habilmente, e também a navegar em terrenos difíceis e reduzir danos.",
+          "aptidoes": [
+            {
+              "id": "evasao",
+              "nome": "Evasão",
+              "texto": "Se você for atacado por um ataque de área (ver Ataques de Área, página 155), você sofre metade do dano se o ataque acertar você. Se o ataque de área não acertar você, você não sofre dano.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "esforco_extremo",
+              "nome": "Esforço Extremo",
+              "texto": "Você pode gastar duas ações rápidas para receber um bônus de +5 em um único teste de Vigor ou teste de perícia baseado em Vigor feitos durante a mesma rodada.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "corrida_de_fundo",
+              "nome": "Corrida de Fundo",
+              "texto": "Quando você usar a ação corrida, você pode se mover até cinco vezes sua velocidade (ao invés das quatro vezes sua velocidade normais).",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "pe_certo",
+              "nome": "Pé Certo",
+              "texto": "Sua velocidade não é reduzida pelo terreno difícil (ver Terreno Difícil, página 159).",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            }
+          ]
+        }
+      ],
+      "duvidas": [
+        "Movimento Oculto (p. 50): o livro imprime o pré-requisito 'Perícia Aprimorada', que não existe como aptidão nesta árvore (provável erro de tradução para Furtividade Aprimorada). Mantido como impresso."
+      ]
+    },
+    {
+      "id": "soldado",
+      "nome": "Soldado",
+      "pagina": 51,
+      "descricao_resumida": "Guerreiros disciplinados com as melhores habilidades de combate e domínio de armas, de defensores a mercenários.",
+      "exemplos_em_star_wars": [
+        "Almirante Ackbar",
+        "Corran Horn",
+        "Capitão Panaka",
+        "Capitão Typho",
+        "General Crix Madine",
+        "Kyle Katarn",
+        "Wedge Antilles",
+        "Zam Wesell"
+      ],
+      "habilidades_importantes": "Já que muitos combates no universo de Star Wars usam blasters e outras armas de ataque à distância. A Destreza é o valor de habilidade mais importante do soldado. Seguido de perto pela Constituição e Vigor. Entretanto, não subestime a importância da Inteligência e Sabedoria, já que muitas perícias úteis para um soldado são baseadas nesta habilidade.",
+      "bonus_de_classe_nas_defesas": {
+        "reflexo": 1,
+        "fortitude": 2
+      },
+      "pontos_de_vida_iniciais": "30 + modificador de Constituição",
+      "pontos_de_vida_por_nivel": "1d10 + modificador de Constituição",
+      "pontos_de_forca": "5 + metade do seu nível de personagem (arredondado para baixo) no 1º nível e toda vez que recebem um novo nível nesta classe. Todos os Pontos de Força deixados para trás de níveis anteriores são perdidos.",
+      "perícias_de_classe": [
+        "Conhecimento (táticas)",
+        "Escalar",
+        "Iniciativa",
+        "Mecânica",
+        "Nadar",
+        "Percepção",
+        "Pilotar",
+        "Saltar",
+        "Tolerância",
+        "Tratar Ferimento",
+        "Usar Computador"
+      ],
+      "pericias_treinadas_iniciais": {
+        "base": 3,
+        "mais_modificador_de_inteligencia": true,
+        "texto": "3 + modificador de Inteligência"
+      },
+      "talentos_iniciais": [
+        "Proficiência em Armadura (leve)",
+        "Proficiência em Armadura (média)",
+        "Proficiência em Arma (pistolas)",
+        "Proficiência em Arma (rifles)",
+        "Proficiência em Arma (armas simples)"
+      ],
+      "creditos_iniciais": "3d4 × 250 créditos",
+      "tabela_de_progressao": [
+        {
+          "nivel": 1,
+          "bonus_base_ataque": 1,
+          "caracteristicas": [
+            "Bônus de defesa",
+            "talentos iniciais",
+            "aptidão"
+          ]
+        },
+        {
+          "nivel": 2,
+          "bonus_base_ataque": 2,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 3,
+          "bonus_base_ataque": 3,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 4,
+          "bonus_base_ataque": 4,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 5,
+          "bonus_base_ataque": 5,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 6,
+          "bonus_base_ataque": 6,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 7,
+          "bonus_base_ataque": 7,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 8,
+          "bonus_base_ataque": 8,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 9,
+          "bonus_base_ataque": 9,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 10,
+          "bonus_base_ataque": 10,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 11,
+          "bonus_base_ataque": 11,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 12,
+          "bonus_base_ataque": 12,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 13,
+          "bonus_base_ataque": 13,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 14,
+          "bonus_base_ataque": 14,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 15,
+          "bonus_base_ataque": 15,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 16,
+          "bonus_base_ataque": 16,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 17,
+          "bonus_base_ataque": 17,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 18,
+          "bonus_base_ataque": 18,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        },
+        {
+          "nivel": 19,
+          "bonus_base_ataque": 19,
+          "caracteristicas": [
+            "Aptidão"
+          ]
+        },
+        {
+          "nivel": 20,
+          "bonus_base_ataque": 20,
+          "caracteristicas": [
+            "Talento bônus"
+          ]
+        }
+      ],
+      "caracteristicas_de_classe": [
+        {
+          "nome": "Bônus de Defesa",
+          "texto": "No 1º nível, você recebe um bônus de classe de +1 em sua Defesa de Reflexo, e um bônus de classe de +2 em sua Defesa de Fortitude."
+        },
+        {
+          "nome": "Talentos Iniciais",
+          "texto": "Você começa o jogo com os seguintes talentos: Proficiência em Armadura (leve), Proficiência em Armadura (média), Proficiência em Arma (pistolas), Proficiência em Arma (rifles), Proficiência em Arma (armas simples)"
+        },
+        {
+          "nome": "Aptidões",
+          "texto": "No 1º nível e a cada nível de número ímpar seguinte (3º, 5º, 7º, etc.), você seleciona uma aptidão de qualquer uma das seguintes árvores de aptidão. Você pode escolher uma aptidão de qualquer árvore que você desejar, mas você deve atender aos pré-requisitos (se houver) da aptidão escolhida. Aptidões não podem ser selecionadas mais de uma vez a menos que expressamente indicado."
+        },
+        {
+          "nome": "Talentos Bônus",
+          "texto": "A cada nível de número par (2º, 4º, 6º, etc.), você recebe um talento bônus. Este talento deve ser selecionado da lista a seguir, e você deve atender qualquer pré-requisito para este talento."
+        }
+      ],
+      "talentos_bonus_lista": [
+        "Proficiência em Armadura (pesada)",
+        "Encontrão do Bantha",
+        "Tiro Cuidadoso",
+        "Tiro em Investida",
+        "Trespassar",
+        "Reflexos de Combate",
+        "Ataque Coordenado",
+        "Esmagar",
+        "Mira Fatal",
+        "Ataque Duplo",
+        "Domínio de Armas Duplas I",
+        "Domínio de Armas Duplas II",
+        "Domínio de Armas Duplas III",
+        "Proficiência em Arma Exótica",
+        "Tiro Longo",
+        "Trespassar Maior",
+        "Investida Aprimorada",
+        "Desarme Aprimorado",
+        "Artes Marciais I",
+        "Artes Marciais II",
+        "Artes Marciais III",
+        "Defesa de Ataque Físico",
+        "Golpe Impetuoso",
+        "Imobilizar",
+        "Tiro à Queima Roupa",
+        "Ataque Poderoso",
+        "Tiro Preciso",
+        "Saque Rápido",
+        "Tiro Rápido",
+        "Ataque Rápido",
+        "Ataque em Corrida",
+        "Se Livrar",
+        "Foco em Perícia",
+        "Treinamento em Perícia",
+        "Atirador de Elite",
+        "Lançar",
+        "Vitalidade",
+        "Banda",
+        "Ataque Triplo",
+        "Triplo Crítico",
+        "Combate Veicular",
+        "Proficiência em Arma (armas de ataque físico avançadas)",
+        "Proficiência em Arma (armas pesadas)"
+      ],
+      "arvores_de_aptidoes": [
+        {
+          "id": "arvore_especialista_em_armadura",
+          "nome": "Árvore de Aptidões do Especialista em Armadura",
+          "pagina": 52,
+          "descricao_resumida": "Você pode maximizar os benefícios de usar armadura ao mesmo tempo em que reduz ou elimina algumas das suas desvantagens.",
+          "aptidoes": [
+            {
+              "id": "dominio_de_armadura",
+              "nome": "Domínio de Armadura",
+              "texto": "O bônus de Destreza máximo da sua armadura aumenta em +1. Você deve ser proficiente na armadura que você estiver vestindo para receber este benefício.",
+              "pre_requisitos": [
+                "Defesa Blindada"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "defesa_blindada",
+              "nome": "Defesa Blindada",
+              "texto": "Quando calcular sua Defesa de Reflexo, você pode adicionar ou seu nível heróico ou seu bônus de armadura, o que for maior, você deve ser proficiente na armadura que você estiver usando para receber este benefício.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "defesa_blindada_aprimorada",
+              "nome": "Defesa Blindada Aprimorada",
+              "texto": "Quando calcular sua Defesa de Reflexo, você pode adicionar seu nível heróico mais metade do seu bônus de armadura (arredondado pra baixo) ou seu bônus de armadura, o que for maior. Você deve ser proficiente na armadura que você estiver usando para receber este benefício.",
+              "pre_requisitos": [
+                "Defesa Blindada"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "juggernauta",
+              "nome": "Juggernauta",
+              "texto": "Sua armadura não reduz sua velocidade ou a distância que você pode se mover enquanto corre. Você deve ser proficiente na armadura que você estiver usando para receber este benefício.",
+              "pre_requisitos": [
+                "Defesa Blindada"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "segunda_pele",
+              "nome": "Segunda Pele",
+              "texto": "Quando vestir uma armadura na qual você é proficiente, seu bônus de armadura em sua Defesa de Reflexo e o bônus de equipamento em sua Defesa de Fortitude aumenta em +1.",
+              "pre_requisitos": [
+                "Defesa Blindada"
+              ],
+              "pode_repetir": false
+            }
+          ]
+        },
+        {
+          "id": "arvore_brigao",
+          "nome": "Árvore de Aptidões do Brigão",
+          "pagina": 53,
+          "descricao_resumida": "Você gosta de ficar “cara a cara” com seus inimigos e lutar contra eles em combate físico.",
+          "aptidoes": [
+            {
+              "id": "especialista_em_agarrar",
+              "nome": "Especialista em Agarrar",
+              "texto": "Você recebe um bônus de competência de +2 em ataques de agarrar (ver página 153).",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "clube_do_tiro",
+              "nome": "Clube do Tiro",
+              "texto": "Você pode usar uma arma de ataque à distância como uma arma de ataque físico sem sofrer uma penalidade em sua rolagem de ataque. (normalmente você sofre uma penalidade de -5 em rolagens de ataque feitas com uma arma improvisada.) a arma é então tratada como uma clava para todos os efeitos.\nSe você estiver usando um rifle com uma baioneta instalada (ver página 121) ou vibrobaioneta (ver página 124), você pode manejar esta arma como uma arma dupla. A ponta da baioneta ou da vibrobaioneta é tratada normalmente, e a outra extremidade é tratada como uma clava.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "colisao_fisica",
+              "nome": "Colisão Física",
+              "texto": "Você causa +1 ponto de dano em ataques físicos.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "ataque_atordoante",
+              "nome": "Ataque Atordoante",
+              "texto": "Quando você causar dano a um oponente com um ataque físico, seu oponente se move -1 passo adicional ao longo do curso da condição (ver página 149) se o resultado da sua rolagem de ataque igualar ou exceder o limiar de dano do alvo.",
+              "pre_requisitos": [
+                "Colisão Física"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "desequilibrar_oponente",
+              "nome": "Desequilibrar Oponente",
+              "texto": "Você é habilidoso em manter seus oponentes desequilibrados em combate físico. Durante sua ação, você designa um oponente que não seja mais do que uma categoria maior ou menor que você. Este oponente não poderá adicionar seu bônus de Vigor em rolagens de ataque quando tiver você como alvo. (Se o oponente tiver uma penalidade de Vigor, ele ainda sofre esta penalidade.) o modificador de Vigor do oponente se aplica no dano normalmente. Você pode selecionar um novo oponente no seu próximo turno.",
+              "pre_requisitos": [
+                "Especialista em Agarrar"
+              ],
+              "pode_repetir": false
+            }
+          ]
+        },
+        {
+          "id": "arvore_comando",
+          "nome": "Árvore de Aptidões do Comando",
+          "pagina": 53,
+          "descricao_resumida": "Você usa avançadas táticas de combate para acabar rapidamente com inimigos, proteger seus companheiros, e suportar qualquer desafio que for posto em seu caminho.",
+          "aptidoes": [
+            {
+              "id": "analise_da_batalha",
+              "nome": "Análise da Batalha",
+              "texto": "Como uma ação rápida, você pode fazer um teste de Conhecimento (táticas) CD15. Se o teste for bem sucedido, você sabe quais aliados e oponentes em sua linha de visão estão reduzidos a pelo menos metade dos seus pontos de vida.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "cobrir_fogo",
+              "nome": "Cobrir Fogo",
+              "texto": "Quando você fizer um ataque à distância com uma pistola ou rifle, todos os aliados dentro de um raio de 6 quadrados de distância de você quando o ataque for feito recebem um bônus de +1 na Defesa de Reflexo até o início do seu próximo turno. Aliados dentro do alcance não precisam estar em sua linha de visão para receber o bônus.",
+              "pre_requisitos": [
+                "Análise da Batalha"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "demolidor",
+              "nome": "Demolidor",
+              "texto": "Quando você usar a perícia Mecânica para plantar um dispositivo explosivo, a explosão causa +2 dados de dano. Você pode escolher esta aptidão múltiplas vezes; seu efeito é cumulativo.",
+              "pre_requisitos": [],
+              "pode_repetir": true
+            },
+            {
+              "id": "atrair_fogo",
+              "nome": "Atrair Fogo",
+              "texto": "Você pode distrair os oponentes e convencê-los de que você é o alvo mais tentador (ou mais perigoso) na área. Como uma ação rápida, faça um teste de Persuasão e compare o resultado com a Defesa de Vontade de todos os oponentes em sua linha de visão. Se o resultado do teste exceder a Defesa de Vontade de um oponente, esse oponente não pode atacar qualquer personagem dentro de um raio de 6 quadrados de distância de você até o começo do seu próximo turno enquanto você não tiver cobertura contra este oponente. (no entanto, o oponente afetado ainda pode atacar você)",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            },
+            {
+              "id": "caminho_da_dor",
+              "nome": "Caminho da Dor",
+              "texto": "Uma vez por dia, você pode gastar uma ação rápida para proteger um único aliado adjacente de ataques, sofrendo o dano e sofrendo os efeitos ruins no lugar do seu aliado. Até o começo do seu próximo turno, qualquer ataque feito contra o aliado protegido afetará você. Você pode escolher não proteger seu aliado contra um determinado ataque, desde que a decisão seja tomada antes que a rolagem de ataque seja feita.",
+              "pre_requisitos": [
+                "Treinado na perícia Iniciativa"
+              ],
+              "pode_repetir": false
+            },
+            {
+              "id": "indomavel",
+              "nome": "Indomável",
+              "texto": "Uma vez por dia como uma ação rápida, você pode mover-se +5 passos ao longo do curso da condição (ver Condições, página 148). Isto não remove quaisquer condições persistentes que possam estar afetando você (ver página 149). Você pode selecionar esta aptidão múltiplas vezes. Cada vez que você selecionar esta aptidão, você pode usá-la uma vez adicional por dia.",
+              "pre_requisitos": [],
+              "pode_repetir": true
+            },
+            {
+              "id": "duro_feito_pedra",
+              "nome": "Duro Feito Pedra",
+              "texto": "Você pode pegar uma segunda chance uma vez extra por dia (ver Segunda Chance, página 146). Se você tem esta aptidão e o talento Segunda Chance Extra (ver página 85), você pode pegar sua segunda chance um total de três vezes por dia.",
+              "pre_requisitos": [],
+              "pode_repetir": false
+            }
+          ]
+        },
+        {
+          "id": "arvore_especialista_em_arma",
+          "nome": "Árvore de Aptidões do Especialista em Arma",
+          "pagina": 54,
+          "descricao_resumida": "Você é altamente treinado em usar armas específicas.",
+          "aptidoes": [
+            {
+              "id": "ataque_devastador",
+              "nome": "Ataque Devastador",
+              "texto": "Escolha uma única arma exótica ou um grupo de armas nas quais você é proficiente. Toda vez que você obter um ataque bem sucedido contra um alvo e se estiver usando tal ou tais armas, você trata o limiar de dano do seu alvo como se fosse 5 pontos menor quando determinar o resultado do seu ataque.\nVocê pode selecionar esta aptidão diversa vezes. Cada vez que você selecionar esta aptidão, ela se aplica a uma arma exótica diferente ou a um grupo de armas.",
+              "pre_requisitos": [],
+              "pode_repetir": true
+            },
+            {
+              "id": "ataque_penetrante",
+              "nome": "Ataque Penetrante",
+              "texto": "Escolha uma única arma exótica ou um grupo de armas nas quais você é proficiente. Toda vez que você obter um ataque bem sucedido contra um alvo e se estiver usando tal ou tais armas, você trata a redução de dano do seu alvo como se fosse 5 pontos menor quando determinar o resultado do seu ataque.\nVocê pode selecionar esta aptidão diversa vezes. Cada vez que você selecionar esta aptidão, ela se aplica a uma arma exótica diferente ou a um grupo de armas.",
+              "pre_requisitos": [
+                "Foco em Arma com a arma exótica escolhida ou grupo de armas"
+              ],
+              "pode_repetir": true
+            },
+            {
+              "id": "especializacao_em_arma",
+              "nome": "Especialização em Arma",
+              "texto": "Escolha uma única arma exótica ou um grupo de armas nas quais você é proficiente. Você recebe um bônus de +2 em rolagens de ataque com tal ou tais armas\nVocê pode selecionar esta aptidão diversa vezes. Cada vez que você selecionar esta aptidão, ela se aplica a uma arma exótica diferente ou a um grupo de armas.",
+              "pre_requisitos": [
+                "Foco em Arma com a arma exótica escolhida ou grupo de armas"
+              ],
+              "pode_repetir": true
+            }
+          ]
+        }
+      ],
+      "duvidas": [
+        "Ataque Devastador (p. 54): o livro não imprime pré-requisito (Ataque Penetrante e Especialização em Arma trazem Foco em Arma); mantido vazio."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,909 @@
+{
+  "fonte": "Star Wars Edição Saga, páginas 92 a 108 do PDF (capítulo 6: A Força)",
+  "duvidas": [
+    "Páginas: os arquivos de texto por página do PDF não casam exatamente com os números impressos (o arquivo N costuma trazer o fim da página impressa N-1/início de N). 'pagina' = número do PDF onde o item começa, com margem de erro de 1.",
+    "Os limites reais do capítulo 6 no PDF são 92 a 108 (91 é página de abertura sem texto); o capítulo 7 vai de 110 a 116 (109 é abertura). A faixa 'páginas 90 a 115' do pedido foi ajustada.",
+    "Empurrão da Força (p. 98): o texto está truncado ('Você pode arremessar') e a tabela de tamanho/CD não aparece. Não preenchida.",
+    "Descritores: o livro escreve '[lado escuro]' uma vez na lista de descritores (p. 97), mas em todo o resto '[lado sombrio]'. Usado 'Lado Sombrio'.",
+    "Ataque Disciplinado: OCR traz 'excluir m certo número'; mantido (provável 'um').",
+    "A lista de Técnicas da Força no OCR traz só 7 técnicas (pp. 103-104) e não é alfabética; pode estar incompleta. O livro não indica pré-requisitos para elas.",
+    "A tabela de CDs geral da perícia Usar a Força está na p. 77 (capítulo 4), fora do intervalo desta extração.",
+    "Tradições: o texto de ambientação (Jedi, Sith, Jensaarai, Bruxas) foi resumido; regras de associação e por era foram mantidas íntegras. A árvore da Bruxa Dathomiri termina em Vôo no texto disponível.",
+    "Em 'tecnicas', 'pode_repetir' só vem como true quando o livro diz que pode ser escolhida múltiplas vezes; nas demais é false por ausência de menção."
+  ],
+  "regras_gerais": {
+    "visao_geral": {
+      "pagina": 92,
+      "texto": "A Força é um campo de energia gerado por todas as coisas vivas. Ele cerca e permeia tudo, mantendo a galáxia unida. Existem dois lados da Força. Paz, serenidade, e conhecimento, formam o lado claro, enquanto o lado sombrio consiste de agressão, raiva e medo. O universo é uma balança: vida e morte, criação e destruição, amor e ódio. Como tal, ambos os lados da Força são parte da ordem natural das coisas. Alguns seres são mais conectados com a Força do que outros. Destes que são sensitivos da Força, os seres que estudam seus caminhos podem aprender a manipular sua energia. Os Jedi caem nesta categoria, mas não são a única tradição de usuários da Força. Os Sith, as Irmãs da Noite de Dathomir, e outros abraçam o lado sombrio da Força, enquanto uma variedade de culturas alienígenas, como os xamãs Ewoks e os eco-sacerdotes Ithorianos, chamam o lado claro da Força por nomes diferentes."
+    },
+    "a_forca_atraves_das_eras": {
+      "pagina": 92,
+      "nota": "Texto de ambientação resumido (até 2 frases por era).",
+      "eras": {
+        "republica": "Na maior parte da história da República, os Jedi foram vistos como defensores e protetores da justiça, e a crença na Força foi aceita se não sempre compreendida; o lado sombrio assumiu a vanguarda em períodos como as antigas Guerras Sith.",
+        "levantar_do_imperio": "A Força é uma poderosa componente da vida cotidiana e os Jedi são integrantes ativos da sociedade, vistos na linha de frente das Guerras Clônicas. Com a destruição da ordem Jedi e o Império, a Força passa a ser vista como religião arcana de tolos e os usuários da Força são empurrados para o submundo.",
+        "rebeliao": "A Força desapareceu do conhecimento comum; quem a manipula mantém suas habilidades em segredo (até o Imperador). Os novos usuários da Força estão escondidos do Império, trabalhando para ele ou ignorando a Força; a Aliança Rebelde adotou a saudação 'Que a Força esteja com você' e Luke Skywalker começa seu treinamento.",
+        "nova_ordem_dos_jedi": "A Força recuperou um lugar na sociedade e uma nova associação dos Jedi é proeminente sob Luke Skywalker, mas muitos na Nova República abrigam desconfiança e medo dos usuários da Força, alimentados por Jedi renegados e por intrigas políticas; a era é marcada pela invasão dos Yuuzhan Vong."
+      }
+    },
+    "usando_a_forca": {
+      "pagina": 93,
+      "texto": "A Força é um campo de energia mística que cerca tudo e une todas as coisas vivas na galáxia. No Star Wars Roleplaying Game, existem dois caminhos pelos quais os jogadores podem invocar a Força em seu auxílio. O primeiro caminho, utilizável por todos os personagens, vem na forma de Pontos de Força. O segundo caminho, utilizável apenas por personagens com o talento Sensitividade da Força, é através da perícia Usar a Força (página 77) e os poderes da Força associados.",
+      "nota_tabela_de_cds": "A tabela de CDs da perícia Usar a Força está na página 77 (capítulo 4), fora do intervalo extraído. Neste capítulo as CDs de cada poder estão na 'tabela_de_cds' de cada poder."
+    },
+    "pontos_de_forca": {
+      "pagina": 93,
+      "texto": "Os Pontos de Força representam o jeito de um personagem de utilizar a Força para ajudá-lo em suas ações. Um personagem não precisa ser um sensitivo da Força para usar Pontos de Força; eles representam a presença da Força em todas as formas de vida, e embora muitos chamem isso de sorte, outros acreditam que é a vontade da Força que concede a ajuda a uma pessoa. Para um personagem sensitivo da Força, ela é representada por uma decisão consciente de invocá-la para assistência. Personagens sem o talento Sensitividade da Força não percebem que a Força está ajudando em suas ações, somente percebem que estão dando duro para obter sucesso.",
+      "ganhando": {
+        "pagina": 93,
+        "texto": "Você recebe 5 Pontos de Força no 1º nível. Quando você atinge um novo nível, você perde quaisquer Pontos de Força não gasto do nível anterior, mas recebe um número de Pontos de Força igual a 5 + metade do seu novo nível de personagem (arredondado para baixo). Algumas classes de prestígio concedem um número maior de Pontos de Força a cada nível (ver Capítulo 12).",
+        "pontos_no_1o_nivel": 5,
+        "formula_por_nivel": "5 + metade do nível (arredondado para baixo)",
+        "exemplo": "Deel Surool, um vigarista de 1º nível, recebe 5 Pontos de Força no 1º nível e gasta somente quatro deles antes de atingir 2º nível. Quando ele atinge o 2º nível, ele perde o Ponto de Força não gasto do nível anterior, porém ele recebe 6 Pontos de Força (5 + metade do seu novo nível de personagem)."
+      },
+      "usando": {
+        "pagina": 94,
+        "texto": "Em seu turno, você pode gastar um Ponto de Força como uma ação livre para rolar 1d6 e adicionar o resultado a uma única rolagem de ataque, teste de perícia, ou teste de habilidade. Você pode fazer isso uma vez por rodada. No 8º nível, quando você gastar um Ponto de Força, você vai rolar 2d6 e escolhe o resultado do melhor dado como seu bônus; no 15º nível, você rola 3d6 e escolhe o resultado do melhor dado como seu bônus. Isto está sumarizado abaixo:",
+        "tabela_dados_por_nivel": [
+          {
+            "nivel_do_personagem": "1º - 7º",
+            "dados_rolados": "1d6"
+          },
+          {
+            "nivel_do_personagem": "8º - 14º",
+            "dados_rolados": "2d6",
+            "nota": "Somente conte o resultado da rolagem mais alta."
+          },
+          {
+            "nivel_do_personagem": "15º ou maior",
+            "dados_rolados": "3d6",
+            "nota": "Somente conte o resultado da rolagem mais alta."
+          }
+        ],
+        "outros_usos": [
+          "Algumas aptidões, técnicas da Força, segredos da Força, e poderes da Força requerem que você gaste um Ponto de Força para ativá-los.",
+          "Se você é um usuário da Força, você pode gastar 1 Ponto de Força como uma reação para retornar um único poder da Força ao seu conjunto ativo de poderes da Força (ver Poderes da Força, página 95).",
+          "Se você tiver seus pontos de vida reduzidos a 0 se fosse morrer, você pode gastar um Ponto de Força como uma reação para evitar a morte e cair desmaiado (ver 0 Pontos de Vida, e Caindo Desmaiado, páginas 146-147).",
+          "Você pode gastar 1 Ponto de Força como uma ação rápida para baixar sua Pontuação do Lado Sombrio por 1 (ver O Lado Sombrio)."
+        ],
+        "limite": "A menos que esteja notado de outra forma, você somente poderá gastar um Ponto de Força por rodada."
+      }
+    },
+    "lado_sombrio": {
+      "pagina": 94,
+      "cuidado_com_o_lado_sombrio": "Muitos jogadores não querem que seus personagens Jedi escorreguem para o lado sombrio da Força. Se você quiser uma campanha onde todos os heróis devem lutar constantemente contra a tentação do lado sombrio, então o GM deveria aumentar a Pontuação no Lado Sombrio até mesmo pelas menores transgressões. Se você quiser uma campanha onde os heróis tem mais espaço para explorar as opções, ou se você não quer que derrapar para o lado sombrio seja o tema principal da campanha, então o GM deveria considerar aumentar a Pontuação do Lado Sombrio somente para transgressões maiores ou moderadas.",
+      "texto": "A Força tem dois aspectos, um claro e outro sombrio. O lado sombrio ronda pelas sombras, sussurrando para os usuários da Força, tentando-os com acesso fácil e rápido ao poder. Apesar de parecer mais poderoso, o lado sombrio é só mais fácil. Ele consiste dos impulsos destrutivos de todos os seres vivos. Cólera, medo, ódio, e agressividade são expressões do lado sombrio, e tais emoções podem rapidamente levar um usuário da Força para o corruptor lado sombrio. No início do seu treinamento, um usuário da Força descobre que o lado sombrio aumenta grandemente suas habilidades. Depois de um tempo, o lado sombrio demanda mais e mais daqueles que o abraça.",
+      "pontuacao_do_lado_sombrio": {
+        "pagina": 94,
+        "texto": "Sua Pontuação do Lado Sombrio mede a extensão do quanto você foi corrompido pelo lado sombrio da Força. Um personagem do 1º nível começa o jogo com uma Pontuação do Lado Sombrio de 0. A única forma de aumentar a Pontuação do Lado Sombrio é cometendo atos malignos. Um personagem que cometer um ato maligno aumenta sua Pontuação do Lado Sombrio por 1. O que constitui um ato maligno é discutido em Transgressões do Lado Sombrio, abaixo. Não importando quantos atos malignos um personagem cometa, a Pontuação do Lado Sombrio máxima que um personagem possui é igual ao seu valor de Sabedoria. Portanto, um personagem com uma Sabedoria de 15 pode ter uma Pontuação do Lado Sombrio máxima de 15. Um personagem cuja Pontuação do Lado Sombrio iguale seu valor de Sabedoria passou totalmente para o lado sombrio e é completamente maligno. Um herói que cai para o lado sombrio se torna um personagem do GM (a menos que o GM queira permitir que o jogador continue interpretando o personagem do lado sombrio como um tipo de campanha antiherói).",
+        "inicial": 0,
+        "aumento_por_ato_maligno": 1,
+        "maximo": "valor de Sabedoria"
+      },
+      "transgressoes": {
+        "pagina": 94,
+        "texto": "O GM deveria usar as considerações detalhadas abaixo como diretrizes para decidir se vai ou não aumentar a Pontuação do Lado Sombrio. As diretrizes são separadas por graus de intensidade: transgressões maiores são atos que definitivamente merecem um aumento, transgressões moderadas são atos que provavelmente merecem um aumento, e transgressões menores são atos que poderiam ser considerados sombrios, mas que provavelmente não merecem um aumento.",
+        "maiores": {
+          "texto": "Qualquer uma das seguintes transgressões deveria aumentar a Pontuação do Lado Sombrio por 1:",
+          "itens": [
+            {
+              "nome": "Realizar um ato maligno óbvio",
+              "texto": "Isto inclui matar ou ferir deliberadamente outro personagem que não fez nada errado ou que busca honestamente redenção por atos malignos que ele realizou no passado."
+            },
+            {
+              "nome": "Usar um poder da Força com o descritor [lado sombrio]",
+              "texto": "alguns poucos poderes da Força são, pela própria natureza, malignos. Exemplos de poderes da Força com o descritor [lado sombrio] incluem relâmpago da Força, que canaliza energia sombria, e fúria sombria, que se alimenta de emoções negativas."
+            },
+            {
+              "nome": "Usar a Força quando está com raiva",
+              "texto": "Usar a Força com cólera ou ódio é mal, mas é difícil de se fazer respeitar. É difícil determinar a emoção que um personagem está experimentando. O GM deveria aumentar a Pontuação do Lado Sombrio por 1 nestas situações somente quando o jogador especificar que seu personagem está sentindo medo, raiva, ódio, orgulho, inveja, ganância, vingança, e daí por diante."
+            }
+          ]
+        },
+        "moderadas": {
+          "texto": "Qualquer uma das seguintes transgressões poderia aumentar a Pontuação do Lado Sombrio por 1, com a decisão do GM:",
+          "itens": [
+            {
+              "nome": "Usar a Força para causar dano indevido",
+              "texto": "Muitos usos da Força não são totalmente malignos, mas eles podem ser nocivos ou mesmo fatais em suas aplicações. Quando um poder da Força que não está ligado especificamente ao lado sombrio é usado para ferir seres vivos, o GM deveria considerar aumentar a Pontuação do Lado Sombrio por 1."
+            },
+            {
+              "nome": "Realizar um ato questionavelmente maligno",
+              "texto": "Alguns atos, embora pareçam cruéis, não são necessariamente malignos. O GM deveria considerar a intenção por trás da ação antes de decidir aumentar a Pontuação do Lado Sombrio. Por exemplo, pode ser uma transgressão matar ou ferir alguém deliberadamente (ou permitir que alguém mate ou fira deliberadamente) um personagem que cometeu atos malignos sem remorso, mas que está inofensivo por algum motivo."
+            }
+          ]
+        },
+        "menores": {
+          "texto": "Qualquer uma das seguintes transgressões provavelmente não aumentaria a Pontuação do Lado Sombrio, a menos que o GM sinta que há um bom motivo para fazer uma exceção:",
+          "itens": [
+            {
+              "nome": "Realizar um ato duvidosamente maligno",
+              "texto": "Aumente a Pontuação do Lado Sombrio somente quando o ato estiver fora de proporção com a situação. Em muitos casos, o GM não deveria aumentar a Pontuação do Lado Sombrio por um simples incidente, mas vários incidentes podem indicar que o personagem tem uma tendência cruel. Por exemplo, um herói que mata um oponente em combate enquanto ignora oportunidades para terminar a situação sem perdas de vida pode merecer um aumento na Pontuação do Lado Sombrio, embora uma situação específica possa não parecer tão clara."
+            }
+          ]
+        }
+      },
+      "herois_e_o_lado_sombrio": {
+        "pagina": 95,
+        "texto": "Um GM pode decidir administrar uma campanha completamente heróica. Neste caso, o GM pode decidir que uma vez que um personagem usuário da Força se torne sombrio, este personagem se torna um personagem do GM e não estará mais sob controle do jogador. Se você é o GM, considere esta opção cuidadosamente antes de implementá-la, por que isso toma a liberdade do jogador. Se você decidir colocar esta regra no início da sua campanha, então ela apenas se torna parte das regras e todos ficam conscientes das conseqüências de descer pelo caminho do lado sombrio."
+      },
+      "quadro_da_pontuacao_do_lado_sombrio": {
+        "pagina": 95,
+        "texto": "O quadro da Pontuação do Lado Sombrio é uma útil ferramenta para rastrear a devoção de um herói ao lado sombrio. O quadro da Pontuação do Lado Sombrio é representado como uma fileira de 24 caixas numeradas no fim da sua ficha de personagem de Star Wars (página 287). O quadro da Pontuação do Lado Sombrio deveria ter um número de caixas vazias igual ao valor de Sabedoria do personagem. Todas as caixas extras deveriam ser escurecidas com o lápis. Por exemplo, Set Harth tem uma Sabedoria de 11, então seu quadro da Pontuação do Lado Sombrio deveria ter esta aparência: [ilustração]. Toda vez que a Pontuação do Lado Sombrio aumenta por 1, o jogador preenche uma das caixas vazias no quadro da Pontuação do Lado Sombrio do personagem. Quando um personagem não tiver mais caixas vazias no seu quadro da Pontuação do Lado Sombrio, ele é considerado sombrio. Ele está agora efetivamente perdido no lado sombrio e tem pouca esperança em encontrar redenção. Toda vez que o valor de Sabedoria de um personagem aumentar por 1, ele recebe uma caixa vazia adicional em seu quadro da Pontuação do Lado Sombrio. Esta caixa permanece vazia até a sua Pontuação do Lado Sombrio aumentar por 1. Um herói que ainda tem caixas vazias em seu quadro da Pontuação do Lado Sombrio pode estar manchado pelo lado sombrio, mas não além da redenção. Um personagem manchado pode se livrar da mancha do lado sombrio fazendo uma penitência.",
+        "caixas_total": 24
+      },
+      "penitencia": {
+        "pagina": 95,
+        "texto": "Um herói manchado pelo lado sombrio pode fazer seu caminho de volta para a luz através de atos heróicos, o uso dos Pontos de Força, e se penitenciando por erros do passado. O único caminho de volta para a luz de um personagem sombrio é completando um ato de heroísmo realmente épico contra a escuridão e à serviço da luz. Efetivamente, o personagem manchado consegue cumprir este objetivo reduzindo sua Pontuação do Lado Sombrio. Um personagem pode sacrificar 1 Ponto de Força para reduzir sua Pontuação do Lado Sombrio por 1 e limpar uma caixa em seu quadro da Pontuação do Lado Sombrio. Esta forma de penitencia representa um período de meditação, reflexão e absolvição por parte do personagem. Se desejado por jogador e GM, isto pode ser trabalhado na campanha como parte da aventura, mas isso não é necessário. Isso pode acontecer entre as aventuras. Além disso, um ato de heroísmo dramático pelo personagem – se realizado sem a utilização do lado sombrio – reduz a Pontuação do Lado Sombrio por 1 e limpa uma caixa em seu quadro da Pontuação do Lado Sombrio. Um personagem sombrio não pode reduzir sua Pontuação do Lado Sombrio com a penitência. A única opção de tal personagem é um ato de heroísmo dramático (ver abaixo)."
+      },
+      "heroismo_dramatico": {
+        "pagina": 96,
+        "texto": "Um personagem sombrio pode tentar virar as costas para o lado sombrio realizando um ato de heroísmo dramático sem invocar o lado sombrio da Força. Tal ato deveria requerer um extremo custo pessoal, ser feito de uma maneira altruísta, e prover um benefício significante ao equilíbrio galáctico. Darth Vader realizou tal ato de heroísmo dramático no fim de O Retorno de Jedi quando ele sacrificou sua própria vida para salvar seu filho e destruir o Imperador. Kyp Durron (no universo expandido de Star Wars) realizou um ato similar de heroísmo dramático destruindo o Esmaga Sol, um protótipo de super arma. Adicionalmente, a história Jedi conta sobre uma Jedi chamada Bastila Shan (de Knights of the Old Republic) sucumbindo ao lado sombrio, mas em um dramático ato de heroísmo ela virou a esquadra da República contra Darth Malak usando uma poderosa forma de Meditação de Batalha. Se o GM aceitar o ato como sendo apropriadamente heróico, dramático, e altruísta, a Pontuação do Lado Sombrio do personagem cai para 1, e ele limpa todas as caixas em seu quadro da Pontuação do Lado Sombrio exceto uma então ele terá um número de caixas vazias igual ao seu valor de Sabedoria menos um). Além disso, o lado sombrio exige um preço final levando embora todos os Pontos de Força do personagem. De agora em diante, o personagem deve batalhar para andar no caminho do lado claro.",
+        "pontuacao_apos": 1,
+        "perde_todos_os_pontos_de_forca": true
+      }
+    },
+    "poderes_da_forca": {
+      "pagina": 96,
+      "texto": "Poderes da Força são habilidades especiais disponíveis para qualquer um que escolher o talento Treinamento da Força (página 85). Eles permitem que os personagens façam coisas inimagináveis como fazer truques com a mente dos outros, mover objetos pesados, ver o futuro, ou até mesmo explodir inimigos com terríveis relâmpagos.",
+      "aprendendo": "Um personagem que escolher o talento Treinamento da Força (ver página 85) automaticamente aprende um número de poderes da Força de sua escolha igual a 1 + seu modificador de Sabedoria (mínimo 1). Um personagem pode aprender poderes da Força adicionais escolhendo o talento Treinamento da Força novamente ou aumentando seu modificador de Sabedoria.",
+      "selecionando": "Escolher seus poderes da Força pode ser considerado uma arte. Se você escolher mediocremente, você pode ficar amarrado a um poder da Força que você não vai usar muito bem. Quando selecionar poderes da Força, lembre-se do seguinte: Como talentos, poderes da Força não podem ser trocados uma vez que forem selecionados (não sem a aprovação do seu GM, pelo menos). E também, alguns poderes da Força são inerentemente mais difíceis de disparar que outros. Por exemplo, o atordoamento da Força requer um teste de Usar a Força CD 20 (ou maior) para ativar, o que significa que um personagem de baixo nível tentando usar o poder irá falhar mais freqüentemente do que suceder. Não se esqueça que você pode selecionar o mesmo poder da Força mais de uma vez se você quiser ter múltiplos usos deste poder em seu conjunto. Em níveis baixos, algumas vezes é mais útil ter usos extras de um poder fácil de disparar do que um novo poder que é mais difícil de ativar. Por exemplo, Sen Udo-Mal é um Jedi de 1º nível com um valor de Sabedoria de 11 (modificador +0). Ele escolhe o talento Treinamento da Força no 1º nível e imediatamente recebe um poder da Força. Ele escolhe ataque de batalha. No 3º nível, ele escolhe o talento Treinamento da Força novamente, que permite que ele aprenda um novo poder da Força; ele escolhe truque mental. No 4º nível, Sen Udo-Mal aumenta seu valor de Sabedoria de 11 para 12, desse modo aumentando seu modificador de Sabedoria de +0 para +1; nessa hora, ele recebe dois poderes da Força (um para cada talento Treinamento da Força que você tem), então ele escolhe mover objeto e arremeter.",
+      "usando": "Quando seu personagem usar um poder da Força, faça um teste de Usar a Força (ver página 77). O resultado do teste determina o efeito do poder. Alguns poderes da Força têm efeitos de tudo ou nada. Outros têm efeitos multicamadas, e o resultado do seu teste de Usar a Força determina o efeito máximo que você pode atingir, embora você sempre possa escolher um efeito menor. Se o seu teste de Usar a Força é muito baixo para ativar o efeito base do poder da Força, nada acontece e a ação é perdida. Usar um poder da Força remove-o do \"conjunto\" de poderes da Força ativos do seu personagem, não importando se o teste de Usar a Força for bem ou mal sucedido.",
+      "conjunto_de_poderes": "Os poderes da Força do seu personagem formam coletivamente um conjunto. Quando o seu personagem usa um poder da Força, é como jogar uma carta e colocá-la na pilha de descarte. O poder tem efeito, e não está mais disponível ao personagem… ao menos por um tempo.",
+      "recuperando": [
+        "Quando o combate acaba e você tem chance de descansar por 1 minuto, você recupera todos os seus poderes da Força.",
+        "Se você rolar um 20 natural em um teste de Usar a Força, você recupera todos os poderes da Força no fim do seu turno.",
+        "Você pode gastar um ponto de Força como uma reação e imediatamente recuperar um poder da Força gasto.",
+        "Algumas habilidades únicas (como a aptidão Foco na Força) permitem que você recupere poderes da Força gastos de outras maneiras."
+      ],
+      "descritores": {
+        "pagina": 97,
+        "texto": "Alguns poderes da Força estão mais fortemente ligados a um lado da Força que o outro. Estes poderes da Força carregam ou o descritor [lado claro] ou o descritor [lado escuro]. Poderes que tem como alvo as mentes das criaturas carregam o descritor [ação mental].",
+        "lado_sombrio": "Usar um poder de Força com o descritor [lado sombrio] aumenta sua Pontuação do Lado Sombrio por 1. Você não pode usar um Ponto de Força para modificar seu teste de Usar a Força quando ativar um poder da Força com o descritor [lado sombrio]. Os poderes do lado sombrio vêm das emoções negativas e incluem fúria sombria e relâmpago da Força.",
+        "lado_claro": "Se você tem uma Pontuação do Lado Sombrio de 1 ou maior, você não pode usar um Ponto de Força para modificar seu teste de Usar a Força quando ativar um poder da Força com o descritor [lado claro]. Poderes do lado claro são geralmente benéficos e incluem romper a Força e transferência vital.",
+        "acao_mental": "Um poder da Força com o descritor [ação mental] não tem efeito em criaturas sem capacidade mental (isto é, criaturas sem valor de Inteligência) ou criaturas que são imunes a efeitos de ação mental."
+      },
+      "formato_da_descricao": "Cada poder da Força inclui: nome e [descritor]; breve descrição; Tempo (o tipo de ação necessária); Alvo; Faça um teste de Usar a Força (resultados); Especial (regras especiais).",
+      "disponibilidade": "Os poderes estão disponíveis para qualquer personagem com o talento Sensitividade da Força (ver página 85)."
+    },
+    "aptidoes_da_forca_regra": {
+      "pagina": 101,
+      "texto": "Aptidões da Força funcionam exatamente como as aptidões apresentadas no Capítulo 3 Classes Heróicas; entretanto, eles estão disponíveis somente a personagens com o talento Sensitividade da Força (ver página 85). Toda vez que um personagem com o talento Sensitividade da Força ganhar uma aptidão (como as recebidas nos níveis impares em uma classe heróica), ele poderia escolher uma aptidão da Força de uma das quatro arvores de aptidões apresentadas abaixo. Se o personagem com o talento Sensitividade da Força é um membro de uma tradição da Força (ver página 106), ele poderia então escolher uma aptidão da Força da arvore de aptidões daquela tradição em individual."
+    },
+    "tecnicas_da_forca_regra": {
+      "pagina": 102,
+      "texto": "As técnicas da Força representam uma profunda compreensão da Força e como as artes marciais, normalmente vem com anos de prática. Alguns poucos usuários da Força com o dom ou muito devotados aprendem a dominá-los mais rapidamente. No geral, as técnicas da Força estão somente disponíveis aos personagens com níveis em certas classes de prestígio de usuários da Força (como o adepto da Força, Cavaleiro Jedi, e aprendiz Sith). Toda vez que você receber acesso a uma nova técnica da Força, selecione-a da seguinte lista. Uma vez selecionada, uma técnica da Força não pode ser trocada."
+    },
+    "segredos_da_forca_regra": {
+      "pagina": 104,
+      "texto": "Usuários habilidosos da Força podem aprender a manipular seus poderes da Força de maneiras intrigantes. Os segredos da Força representam uma conexão sublime com a Força e estão normalmente disponíveis apenas a poderosos usuários da Força como os discípulos da Força, Mestres Jedi, e Lordes Sith (ver Capítulo 12: Classes de Prestígio). Ativar um segredo da Força custa ou um Ponto de Força ou um Ponto de Destino (como notado em sua descrição), e aplique os limites normais de gastar Pontos de Força e Pontos de Destino durante uma rodada. (Ver Capítulo 7: Traços Heróicos para mais informações em Pontos de Destino.) Toda vez que você aprender um novo segredo da Força, selecione-a na seguinte lista. Uma vez selecionado, um segredo da Força não pode ser alterado."
+    },
+    "perturbacoes_na_forca": {
+      "pagina": 104,
+      "nota": "Quadro de ambientação, resumido.",
+      "texto": "Cada vez que um usuário invoca a Força, um pequeno tremor ondula através dele que só pode ser percebido por outros usuários da Força. Usada moderadamente e em harmonia, tais tremores quase não podem ser detectados; quando um usuário invoca constantemente a Força, as ondulações tornam-se terremotos sentidos em grandes distâncias, atraindo usuários mais poderosos (é acreditado que assim o Império caçou usuários desgarrados)."
+    },
+    "tradicoes_regra": {
+      "pagina": 104,
+      "texto": "Em termos de jogo, o gasto dos Pontos de Força por personagens não usuários da Força representam esta conexão tênue e inconsciente com a Força que todos os seres vivos dividem. Quando um personagem usuário da Força invoca a Força desta maneira, ele sabe exatamente o que esta acontecendo. Em termos de jogo, qualquer um com o talento Sensitividade da Força tem a habilidade para dominar a perícia Usar a Força e aprender poderes da Força, embora muitos destes seres nunca seguirão por este caminho em particular. Associação: As condições para ser considerado um membro de uma determinada tradição da Força estão delineadas na descrição. Um personagem pode ser um membro de mais de uma tradição da Força, mas isso é incomum. Cada tradição (Jensaarai, Bruxas de Dathomir) tem uma árvore de aptidões associada, disponível somente para personagens com o talento Sensitividade da Força (página 85) que sejam membros desta tradição."
+    }
+  },
+  "poderes": [
+    {
+      "id": "aperto_da_forca",
+      "nome": "Aperto da Força",
+      "pagina": 97,
+      "descritor": null,
+      "tempo": "Ação padrão",
+      "alvo": "Um alvo dentro de um raio de 6 quadrados ou dentro da linha de visão.",
+      "texto": "Você usa a Força para sufocar ou esmagar seu inimigo. Faça um teste de Usar a Força: O resultado do teste determina o efeito, se houver: CD 15: Se o seu teste de Usar a Força igualar ou exceder o limiar de dano do alvo, o alvo recebe 2d6 pontos de dano. Se o seu teste de Usar a Força igualar ou superar a Defesa de Fortitude do alvo, o alvo poderá realizar somente uma única ação rápida em seu próximo turno. De outra forma, o alvo recebe metade do dano e poderá agir normalmente, e você não poderá manter o poder. CD 20: Igual a CD 15, exceto que o alvo recebe 4d6 pontos de dano. CD 25: Igual a CD 15, exceto que o alvo recebe 6d6 pontos de dano.",
+      "tabela_de_cds": [
+        {
+          "cd": 15,
+          "efeito": "Se o teste igualar ou exceder o limiar de dano do alvo, o alvo recebe 2d6 pontos de dano. Se o teste igualar ou superar a Defesa de Fortitude do alvo, o alvo poderá realizar somente uma única ação rápida em seu próximo turno. De outra forma, o alvo recebe metade do dano e poderá agir normalmente, e você não poderá manter o poder.",
+          "dano": "2d6"
+        },
+        {
+          "cd": 20,
+          "efeito": "Igual a CD 15, exceto que o alvo recebe 4d6 pontos de dano.",
+          "dano": "4d6"
+        },
+        {
+          "cd": 25,
+          "efeito": "Igual a CD 15, exceto que o alvo recebe 6d6 pontos de dano.",
+          "dano": "6d6"
+        }
+      ],
+      "especial": "Você pode manter sua concentração na criatura alvo para continuar causando dano a ela rodada após rodada. Manter o aperto da Força é uma ação padrão e você deve fazer um novo teste de Usar a Força a cada rodada. Se você sofrer dano enquanto estiver mantendo um aperto da Força, você deverá ser bem sucedido em um teste de Usar a Força (CD = 15 + dano recebido) para continuar se concentrando. Você pode gastar um Ponto de Força para causar um adicional de 2d6 pontos de dano com o seu aperto da Força.",
+      "gasto_de_ponto_de_forca": "Você pode gastar um Ponto de Força para causar um adicional de 2d6 pontos de dano com o seu aperto da Força."
+    },
+    {
+      "id": "arremeter",
+      "nome": "Arremeter",
+      "pagina": 97,
+      "descritor": null,
+      "tempo": "Ação livre",
+      "alvo": "Você.",
+      "texto": "A Forca permite que você salte grandes alturas e distâncias e a se mover mais rapidamente. Faça um teste de Usar a Força: O resultado do teste determina o efeito, se houver: CD 10: Você recebe um bônus de Força de +10 em testes de Saltar e sua velocidade aumenta em 2 quadrados ate o fim do seu próximo turno. Os bônus de Força em testes de Saltar incluem os ajustes pela velocidade aumentada. CD 15: Como CD 10 exceto que: + 20 de bônus de Força em testes de Saltar, velocidade aumentada por 4 quadrados. CD 20: Como CD 10 exceto que: + 30 de bônus de Força em testes de Saltar, velocidade aumentada por 6 quadrados.",
+      "tabela_de_cds": [
+        {
+          "cd": 10,
+          "efeito": "Bônus de Força de +10 em testes de Saltar e velocidade aumenta em 2 quadrados até o fim do seu próximo turno. Os bônus de Força em testes de Saltar incluem os ajustes pela velocidade aumentada.",
+          "bonus_saltar": 10,
+          "velocidade_quadrados": 2
+        },
+        {
+          "cd": 15,
+          "efeito": "Como CD 10 exceto que: +20 de bônus de Força em testes de Saltar, velocidade aumentada por 4 quadrados.",
+          "bonus_saltar": 20,
+          "velocidade_quadrados": 4
+        },
+        {
+          "cd": 20,
+          "efeito": "Como CD 10 exceto que: +30 de bônus de Força em testes de Saltar, velocidade aumentada por 6 quadrados.",
+          "bonus_saltar": 30,
+          "velocidade_quadrados": 6
+        }
+      ],
+      "especial": "Você pode gastar um Ponto de Força para aumentar o bônus no poder da Força em testes de Saltar por 10 e aumentar sua velocidade em 2 quadrados adicionais. Usar o poder arremeter conta como o inicio de corrida para determinar a CD de Saltar. Você pode gastar um Ponto de Destino para receber 4 quadrados de movimento adicionais, quando você faz isso, você também pode usar quaisquer movimentos da rodada como parte de um pulo (não é necessário um teste de Saltar).",
+      "gasto_de_ponto_de_forca": "Você pode gastar um Ponto de Força para aumentar o bônus no poder da Força em testes de Saltar por 10 e aumentar sua velocidade em 2 quadrados adicionais. Você pode gastar um Ponto de Destino para receber 4 quadrados de movimento adicionais, quando você faz isso, você também pode usar quaisquer movimentos da rodada como parte de um pulo (não é necessário um teste de Saltar)."
+    },
+    {
+      "id": "ataque_de_batalha",
+      "nome": "Ataque de Batalha",
+      "pagina": 97,
+      "descritor": null,
+      "tempo": "Ação rápida",
+      "alvo": "Você.",
+      "texto": "Você pode usar a Força para aumentar suas proezas em batalha. Faça um teste de Usar a Força: O resultado do teste determina o efeito, se houver: CD 15: Você recebe um bônus de Força de +1 em sua próxima rolagem de ataque e causa 1d6 pontos de dano adicionais se o ataque for bem sucedido. CD 20: Como CD 15, exceto que você causa 2d6 pontos de dano adicionais. CD 25: Como CD 15, exceto que você causa 3d6 pontos de dano adicionais.",
+      "tabela_de_cds": [
+        {
+          "cd": 15,
+          "efeito": "Bônus de Força de +1 na próxima rolagem de ataque e causa 1d6 pontos de dano adicionais se o ataque for bem sucedido.",
+          "bonus_ataque": 1,
+          "dano_adicional": "1d6"
+        },
+        {
+          "cd": 20,
+          "efeito": "Como CD 15, exceto que você causa 2d6 pontos de dano adicionais.",
+          "bonus_ataque": 1,
+          "dano_adicional": "2d6"
+        },
+        {
+          "cd": 25,
+          "efeito": "Como CD 15, exceto que você causa 3d6 pontos de dano adicionais.",
+          "bonus_ataque": 1,
+          "dano_adicional": "3d6"
+        }
+      ],
+      "especial": "Você pode gastar um Ponto de Força para causar 2d6 pontos de dano adicionais em seu próximo ataque.",
+      "gasto_de_ponto_de_forca": "Você pode gastar um Ponto de Força para causar 2d6 pontos de dano adicionais em seu próximo ataque."
+    },
+    {
+      "id": "atordoamento_da_forca",
+      "nome": "Atordoamento da Força",
+      "pagina": 98,
+      "descritor": null,
+      "tempo": "Ação padrão",
+      "alvo": "Uma criatura dentro de um raio de 6 quadrados ou dentro da sua linha de visão.",
+      "texto": "Você invoca a Força para sobrecarregar os sentidos de um inimigo, potencialmente atordoando-o. Faça um teste de Usar a Força: Compare o resultado com o limiar de dano do alvo. Se o resultado do teste igualar ou exceder o limiar de dano do alvo, o alvo se move -1 passo ao longo do curso da condição (ver Condições, página 148). Para cada 5 pontos em que você exceder o limiar de dano do alvo, o alvo se move -1 passo adicional ao longo do curso da condição.",
+      "especial": "Quando você usar este poder, você pode gastar um Ponto de Força para mover o alvo -1 passo adicional ao longo do curso da condição.",
+      "gasto_de_ponto_de_forca": "Quando você usar este poder, você pode gastar um Ponto de Força para mover o alvo -1 passo adicional ao longo do curso da condição."
+    },
+    {
+      "id": "desarme_da_forca",
+      "nome": "Desarme da Força",
+      "pagina": 98,
+      "descritor": null,
+      "tempo": "Ação padrão",
+      "alvo": "Uma criatura dentro de um raio de 6 quadrados ou dentro da linha de visão.",
+      "texto": "Você desarma um oponente usando a Força para puxar a arma do seu domínio. Faça um teste de Usar a Força: Use este teste no lugar da sua rolagem de ataque quando tentar desarmar o alvo (ver Desarme, página 152). Se seu ataque de desarme for bem sucedido, você pode escolher deixar o item cair no chão dentro do espaço de luta do alvo ou fazer o item voar para a sua mão (neste caso você deve ter uma mão livre para agarrá-lo).",
+      "especial": "Talentos que melhoram ataques de desarme (como Desarme Aprimorado) não se aplica a Desarme da Força. Você pode gastar um Ponto de Força para danificar ou destruir a arma do alvo. Se seu ataque de desarme for bem sucedido, a arma sofre dano igual ao seu resultado do teste de Usar a Força. Você deve declarar que está usando esta opção antes de fazer seu ataque de desarme.",
+      "gasto_de_ponto_de_forca": "Você pode gastar um Ponto de Força para danificar ou destruir a arma do alvo."
+    },
+    {
+      "id": "empurrao_da_forca",
+      "nome": "Empurrão da Força",
+      "pagina": 98,
+      "descritor": null,
+      "tempo": "Ação padrão",
+      "alvo": "Um personagem ou objeto dentro de um raio de 6 quadrados ou dentro da sua linha de visão.",
+      "texto": "Você usa a Força para empurrar um alvo para longe de você. Faça um teste de Usar a Força: O resultado do teste determina o tamanho Maximo do alvo que você quer erguer (ver abaixo). Se o alvo é uma criatura que resiste a sua tentativa, seu teste de Usar a Força deve também exceder a Defesa de Vontade do alvo. Você pode arremessar",
+      "especial": "Você pode gastar um Ponto de Força para aplicar uma penalidade de -5 ao teste de Vigor do alvo para resistir ao seu empurrão da Força. Adicionalmente, se você for bem sucedido e empurrar o alvo contra um objeto maior, você causa 2d6 pontos de dano adicionais por causa da extrema força do empurrão.",
+      "gasto_de_ponto_de_forca": "Você pode gastar um Ponto de Força para aplicar uma penalidade de -5 ao teste de Vigor do alvo para resistir ao seu empurrão da Força.",
+      "duvidas": "Texto do poder truncado no livro/OCR (página 98): termina em 'Você pode arremessar' e a tabela de CDs/tamanhos ('ver abaixo') não aparece. Provavelmente análoga à de Mover Objeto, mas não confirmada; não preenchida."
+    },
+    {
+      "id": "furia_sombria",
+      "nome": "Fúria Sombria",
+      "pagina": 98,
+      "descritor": "Lado Sombrio",
+      "tempo": "Ação rápida",
+      "alvo": "Você.",
+      "texto": "Você fica enfurecido conforme o lado sombrio corre através de você. Faça um teste de Usar a Força: O resultado do teste determina o efeito, se houver: CD 15: Você recebe um bônus de fúria de +2 em rolagens de ataque físico e rolagens de dano físico até o fim do seu turno. CD 20: Como CD 15, exceto que os bônus de fúria aumentam em +4. CD 25: Como CD 15, exceto que os bônus de fúria aumentam em +6.",
+      "tabela_de_cds": [
+        {
+          "cd": 15,
+          "efeito": "Bônus de fúria de +2 em rolagens de ataque físico e rolagens de dano físico até o fim do seu turno.",
+          "bonus_furia": 2
+        },
+        {
+          "cd": 20,
+          "efeito": "Como CD 15, exceto que os bônus de fúria aumentam em +4.",
+          "bonus_furia": 4
+        },
+        {
+          "cd": 25,
+          "efeito": "Como CD 15, exceto que os bônus de fúria aumentam em +6.",
+          "bonus_furia": 6
+        }
+      ],
+      "especial": "Enquanto estiver consumido pela fúria, você não pode usar perícias ou realizar tarefas que requerem paciência ou concentração. Você pode gastar um Ponto de Força para estender a duração da sua fúria sombria até o fim do encontro.",
+      "gasto_de_ponto_de_forca": "Você pode gastar um Ponto de Força para estender a duração da sua fúria sombria até o fim do encontro."
+    },
+    {
+      "id": "mover_objeto",
+      "nome": "Mover Objeto",
+      "pagina": 99,
+      "descritor": null,
+      "tempo": "Ação padrão",
+      "alvo": "Um personagem ou objeto dentro de um raio de 6 quadrados ou dentro da sua linha de visão.",
+      "texto": "Você move um alvo telecineticamente por até 6 quadrados em qualquer direção usando a Força. Faça um teste de Usar a Força: O resultado do teste determina o tamanho máximo do alvo que você pode erguer (ver abaixo). Se o alvo é uma criatura que resiste a sua tentativa, seu teste de Usar a Força deverá também exceder a Defesa de Vontade do alvo. Você pode arremessar o alvo (ou largá-lo) em outro alvo dentro do alcance se o seu teste de Usar a Força exceder a Defesa de Reflexo do segundo alvo. Ambos os alvos sofrem dano determinado pelo resultado do seu teste de Usar a Força. CD 15: Move um objeto de até o tamanho Médio (causa 2d6 pontos de dano). CD 20: Move um objeto de até o tamanho Grande (causa 4d6 pontos de dano). CD 25: Move um objeto de até o tamanho Enorme (causa 6d6 pontos de dano). CD 30: Move um objeto de até o tamanho Imenso (causa 8d6 pontos de dano). CD 35: Move um objeto de até o tamanho Colossal (causa 10d6 pontos de dano).",
+      "tabela_de_cds": [
+        {
+          "cd": 15,
+          "tamanho_maximo": "Médio",
+          "dano": "2d6"
+        },
+        {
+          "cd": 20,
+          "tamanho_maximo": "Grande",
+          "dano": "4d6"
+        },
+        {
+          "cd": 25,
+          "tamanho_maximo": "Enorme",
+          "dano": "6d6"
+        },
+        {
+          "cd": 30,
+          "tamanho_maximo": "Imenso",
+          "dano": "8d6"
+        },
+        {
+          "cd": 35,
+          "tamanho_maximo": "Colossal",
+          "dano": "10d6"
+        }
+      ],
+      "especial": "Você pode manter sua concentração no objeto alvo para continuar a movê-lo rodada após rodada. Manter o poder mover objeto é uma ação padrão, e você deve fazer um novo teste de Usar a Força a cada rodada. Se você sofrer dano enquanto manter over objeto, você deve ser bem sucedido em um teste de Usar a Força (CD = 15 + dano sofrido) para continuar concentrando. Se você causar dano com o poder mover objeto, você não será mais capaz de mantê-lo. Se você usar mover objeto contra um alvo flutuante ou voador (como um speeder ou nave interestelar), o alvo pode resistir seu teste de Usar a Força com um teste de agarrar como uma reação. Se o alvo vencer o teste resistido, você será incapaz de mover o alvo. Você pode gastar um Ponto de Força para aumentar o tamanho máximo do objeto em uma categoria e causar 2d6 pontos de dano adicionais (tamanho máximo Colossal [fragata], 12d6 de dano). Alternativamente, você pode gastar um Ponto de Destino (ver página 112) para aumentar o tamanho máximo do objeto em três categorias e causar 6d6 pontos de dano adicionais (tamanho máximo Colossal [estação], 16d6 de dano).",
+      "gasto_de_ponto_de_forca": "Você pode gastar um Ponto de Força para aumentar o tamanho máximo do objeto em uma categoria e causar 2d6 pontos de dano adicionais (tamanho máximo Colossal [fragata], 12d6 de dano). Alternativamente, você pode gastar um Ponto de Destino (ver página 112) para aumentar o tamanho máximo do objeto em três categorias e causar 6d6 pontos de dano adicionais (tamanho máximo Colossal [estação], 16d6 de dano)."
+    },
+    {
+      "id": "negar_energia",
+      "nome": "Negar Energia",
+      "pagina": 100,
+      "descritor": null,
+      "tempo": "Reação",
+      "alvo": "Um ataque feito contra você que cause dano de arma de energia.",
+      "texto": "Você nega espontaneamente um único ataque que causa dano de arma de energia, como um sabre de luz ou blaster. Faça um teste de Usar a Força: Se o resultado do teste igualar ou exceder o dano causado pela arma de energia, o ataque é negado e você não sofre dano. Se o resultado do seu teste for menor que a quantidade de dano causado, você falha em negar o ataque e recebe dano normalmente.",
+      "especial": "Você deve estar consciente do ataque (e não desprevenido) para negá-lo. Se você for bem sucedido, você pode gastar um Ponto de Força para recuperar pontos de vida iguais ai dano do ataque negado, até um máximo dos seus pontos de vida normais cheios.",
+      "gasto_de_ponto_de_forca": "Se você for bem sucedido, você pode gastar um Ponto de Força para recuperar pontos de vida iguais ai dano do ataque negado, até um máximo dos seus pontos de vida normais cheios."
+    },
+    {
+      "id": "pancada_da_forca",
+      "nome": "Pancada da Força",
+      "pagina": 100,
+      "descritor": null,
+      "tempo": "Ação padrão",
+      "alvo": "Todos os alvos dentro de um cone de 6 quadrados e dentro da linha de visão.",
+      "texto": "Você espanca uma ou mais criaturas com a Força. Faça um teste de Usar a Força: Faça uma rolagem e compare o resultado com o limiar de dano de cada alvo. Se o resultado igualar ou exceder o limar de dano de um alvo, ele sofre 4d6 pontos de dano por Força e é derrubado. Se o resultado for menor que o limiar de dano do alvo, ele recebe metade do dano e não é derrubado. Este é um efeito de área.",
+      "especial": "Quando você usar este poder, você pode gastar um Ponto de Força para causar 2d6 pontos de dano adicionais aos alvos na área.",
+      "gasto_de_ponto_de_forca": "Quando você usar este poder, você pode gastar um Ponto de Força para causar 2d6 pontos de dano adicionais aos alvos na área."
+    },
+    {
+      "id": "relampago_da_forca",
+      "nome": "Relâmpago da Força",
+      "pagina": 100,
+      "descritor": "Lado Sombrio",
+      "tempo": "Ação padrão",
+      "alvo": "Um alvo na linha de visão e dentro de 6 quadrados de distancia de você.",
+      "texto": "Você explode um inimigo com mortais arcos da energia da Força. Faça um teste de Usar a Força: Faça uma rolagem e compare o resultado com a Defesa de Reflexo do alvo. Se o ataque acertar, o alvo sofre 8d6 pontos de dano de Força e se move -1 passo ao longo do curso da condição (ver Condições, página 148). Se o ataque falhar, o alvo recebe metade do dano e não mais se move ao longo do curso da condição.",
+      "especial": "Você pode gastar um Ponto de Força para mover um alvo -1 passo adicional ao longo do curso da condição quando você for bem sucedido em acertá-lo com o relâmpago da Força.",
+      "gasto_de_ponto_de_forca": "Você pode gastar um Ponto de Força para mover um alvo -1 passo adicional ao longo do curso da condição quando você for bem sucedido em acertá-lo com o relâmpago da Força."
+    },
+    {
+      "id": "repreender",
+      "nome": "Repreender",
+      "pagina": 100,
+      "descritor": null,
+      "tempo": "Reação",
+      "alvo": "Um poder da Força direcionado a você.",
+      "texto": "Você absorve ou deflete sem perigos um poder da Força usado contra você talvez até mesmo voltando-o contra seu criador. Faça um teste de Usar a Força: Se o seu resultado igualar ou exceder o resultado do resultado do teste do poder direcionado a você, você o redireciona sem perigos e não sofre efeitos negativos. Se o seu resultado exceder o resultado do teste do poder direcionado a você em 5 pontos ou mais, você pode escolher tornar o poder da Força contra o seu criador, que sofrerá o efeito.",
+      "especial": "Se você for bem sucedido em refletir um poder da Força de volta a sua origem, o criador pode tentar repreender o poder também. Se ele refleti-lo de volta novamente, você e o criador são afetados pelo poder da Força. Você pode gastar um Ponto de Força como uma reação para não sofrer os efeitos negativos de um poder da Força que foi repreendido duas vezes – uma vez por você e uma vez pelo criador do poder.",
+      "gasto_de_ponto_de_forca": "Você pode gastar um Ponto de Força como uma reação para não sofrer os efeitos negativos de um poder da Força que foi repreendido duas vezes – uma vez por você e uma vez pelo criador do poder."
+    },
+    {
+      "id": "romper_a_forca",
+      "nome": "Romper a Força",
+      "pagina": 100,
+      "descritor": "Lado Claro",
+      "tempo": "Ação padrão",
+      "alvo": "Uma criatura usuária da Força com uma Pontuação do Lado Sombrio de 1 ou mais que está dentro de 12 quadrados de distância e dentro da linha de visão.",
+      "texto": "Você pode bloquear o acesso de outro usuário da Força a Força e dificultar o seu uso dos poderes da Força. Faça um teste de Usar a Força: se o seu teste de Usar a Força igualar ou exceder a Defesa de Vontade do alvo, o efeito (se houver) é determinado pelo resultado do seu teste: CD 25: O alvo não poderá gastar Pontos de Força por um número de horas igual a sua Pontuação do Lado Sombrio. CD 30: Como CD 25, e o alvo se move -1 passo ao longo do curso da condição (ver página 149) a cada vez que ele usar um poder da Força no mesmo período de tempo. CD 35: Como CD 25, e o alvo se move -2 passos ao longo do curso da condição (ver página 149) a cada vez que ele usar um poder da Força no mesmo período de tempo.",
+      "tabela_de_cds": [
+        {
+          "cd": 25,
+          "efeito": "O alvo não poderá gastar Pontos de Força por um número de horas igual a sua Pontuação do Lado Sombrio."
+        },
+        {
+          "cd": 30,
+          "efeito": "Como CD 25, e o alvo se move -1 passo ao longo do curso da condição (ver página 149) a cada vez que ele usar um poder da Força no mesmo período de tempo.",
+          "passos_condicao_por_uso": -1
+        },
+        {
+          "cd": 35,
+          "efeito": "Como CD 25, e o alvo se move -2 passos ao longo do curso da condição (ver página 149) a cada vez que ele usar um poder da Força no mesmo período de tempo.",
+          "passos_condicao_por_uso": -2
+        }
+      ],
+      "especial": "Este poder da Força não tem efeito em alvos com uma Pontuação do Lado Sombrio de 0. Você pode gastar um Ponto de Força para dobrar a duração do efeito. Alternativamente, você pode gastar um Ponto de Destino (ver págia 112) para aumentar a duração a um número de dias igual a Pontuação do Lado Sombrio do alvo.",
+      "gasto_de_ponto_de_forca": "Você pode gastar um Ponto de Força para dobrar a duração do efeito. Alternativamente, você pode gastar um Ponto de Destino (ver págia 112) para aumentar a duração a um número de dias igual a Pontuação do Lado Sombrio do alvo."
+    },
+    {
+      "id": "transferencia_vital",
+      "nome": "Transferência Vital",
+      "pagina": 100,
+      "descritor": "Lado Claro",
+      "tempo": "Ação padrão",
+      "alvo": "Uma criatura tocada.",
+      "texto": "Você pode usar sua própria força vital para curar outra criatura viva, usando a Força. Faça um teste de Usar a Força: O resultado do teste determina o efeito, se houver: CD 15: O alvo cura pontos de vida iguais a 2 × seu nível de personagem. CD 20: O alvo cura pontos de vida iguais a 3 × seu nível de personagem. CD 25: O alvo cura pontos de vida iguais a 4 × seu nível de personagem. Cada vez que você usar transferência vital, você sofre metade do dano que você curou (arredondado para baixo).",
+      "tabela_de_cds": [
+        {
+          "cd": 15,
+          "efeito": "O alvo cura pontos de vida iguais a 2 × seu nível de personagem.",
+          "multiplicador_nivel": 2
+        },
+        {
+          "cd": 20,
+          "efeito": "O alvo cura pontos de vida iguais a 3 × seu nível de personagem.",
+          "multiplicador_nivel": 3
+        },
+        {
+          "cd": 25,
+          "efeito": "O alvo cura pontos de vida iguais a 4 × seu nível de personagem.",
+          "multiplicador_nivel": 4
+        }
+      ],
+      "especial": "Você pode gastar um Ponto de Força para evitar sofre qualquer dano enquanto estiver usando este poder da Força. Você pode gastar um Ponto de Destino (ver página 112) para mover o personagem +5 passos ao longo do curso da condição além de curá-lo normalmente.",
+      "gasto_de_ponto_de_forca": "Você pode gastar um Ponto de Força para evitar sofre qualquer dano enquanto estiver usando este poder da Força. Você pode gastar um Ponto de Destino (ver página 112) para mover o personagem +5 passos ao longo do curso da condição além de curá-lo normalmente."
+    },
+    {
+      "id": "truque_mental",
+      "nome": "Truque Mental",
+      "pagina": 101,
+      "descritor": "Ação Mental",
+      "tempo": "Ação padrão",
+      "alvo": "Uma criatura com Inteligência de 3 ou maior na linha de visão e dentro de 12 quadrados de distância de você.",
+      "texto": "Você usa a Força para alterar as percepções do alvo ou plantar uma idéia em sua mente. Faça um teste de Usar a Força: se você igualar ou exceder a Defesa de Vontade do alvo, você pode escolher um dos seguintes efeitos: –Você cria uma alucinação curta que distrai o alvo e permite que você use a perícia Furtividade mesmo se o alvo estiver consciente de você. –Você realiza uma finta para que no próximo ataque que você fizer contra o alvo, o bônus de Destreza na Defesa de Reflexo do alvo seja ignorado (se houver). –Você faz uma sugestão que antes seria inaceitável parecer completamente razoável pro alvo. Você deve ser capaz de se comunicar com o alvo, e a sugestão obviamente não pode ameaçar a vida do alvo. O alvo não perceberá mais tarde que o que ele fez é inaceitável. –Você enche o alvo de terror, fazendo-o fugir de você na velocidade máxima por 1 minuto. A criatura afetada para de fugir se for ferida. O efeito é negado se o nível do alvo é igual ou maior que o seu nível de personagem, este é um efeito de medo.",
+      "especial": "Se você está fazendo uma sugestão, você pode gastar um Ponto de Força para melhorar a atitude do alvo em um passo, mais um passo adicional por cada 5 pontos em que o seu teste de Usar a Força exceder a Defesa de Vontade do alvo.",
+      "gasto_de_ponto_de_forca": "Se você está fazendo uma sugestão, você pode gastar um Ponto de Força para melhorar a atitude do alvo em um passo, mais um passo adicional por cada 5 pontos em que o seu teste de Usar a Força exceder a Defesa de Vontade do alvo."
+    },
+    {
+      "id": "ver_a_distancia",
+      "nome": "Ver à Distância",
+      "pagina": 101,
+      "descritor": null,
+      "tempo": "Ação de rodada completa",
+      "alvo": "Uma criatura que você conhece ou que já encontrou antes.",
+      "texto": "Você recebe uma impressão vaga e momentânea de eventos ocorrendo em torno de um ser em particular em algum lugar distante. Faça um teste de Usar a Força: Se o resultado do seu teste é menor que a Defesa de Vontade do alvo, você não obtém a informação (incluindo se alvo está vivo ou morto) e não pode usar esta poder da Força contra o mesmo alvo por 24 horas. Se o resultado do seu teste igualar ou exceder a Defesa de Vontade do alvo, você pode sentir se alvo está vivo ou morto e adquiri a vaga sensação dos arredores mais próximos dele, o que ele está fazendo agora, e qualquer emoção forte que ele está tendo. Um alvo morto tem uma Defesa de Vontade de 30 para propósitos deste poder da Força.",
+      "especial": "Se você usar este poder de forma bem sucedida, você pode gastar um Ponto de Força para conseguir uma clara imagem mental não só dos arredores do alvo, como de outras criaturas e objetos dentro de 6 quadrados de distância dele.",
+      "gasto_de_ponto_de_forca": "Se você usar este poder de forma bem sucedida, você pode gastar um Ponto de Força para conseguir uma clara imagem mental não só dos arredores do alvo, como de outras criaturas e objetos dentro de 6 quadrados de distância dele."
+    }
+  ],
+  "aptidoes_da_forca": [
+    {
+      "id": "arvore_alteracao",
+      "nome": "Árvore de Aptidões da Alteração",
+      "pagina": 101,
+      "descricao_resumida": "A Força lhe concede um considerável poder sobre o ambiente e sobre os outros a sua volta.",
+      "pre_requisitos_da_arvore": [
+        "Sensitividade da Força"
+      ],
+      "aptidoes": [
+        {
+          "id": "ataque_disciplinado",
+          "nome": "Ataque Disciplinado",
+          "texto": "Toda vez que você usar um poder da Força que tem um efeito em cone (como a pancada da Força), você pode excluir m certo número de alvos do efeito deste poder. O número de alvos que você pode excluir desta maneira é igual ao seu modificador de Sabedoria (mínimo de 1).",
+          "pre_requisitos": [],
+          "pode_repetir": false
+        },
+        {
+          "id": "poder_telecinetico",
+          "nome": "Poder Telecinético",
+          "texto": "Toda vez que você rolar um 20 natural em seu teste de Usar a Força para ativar os poderes da Força desarme da Força, aperto da Força, pancada da Força, empurrão da Força, ou mover objeto, você pode escolher usar este poder da Força de novo como uma ação livre. Você pode direcionar o segundo uso do poder da Força contra um alvo aceitável.",
+          "pre_requisitos": [],
+          "pode_repetir": false
+        },
+        {
+          "id": "recuperacao_telecinetica",
+          "nome": "Recuperação Telecinética",
+          "texto": "Uma vez por encontro como uma ação rápida, você pode retornar um destes poderes da Força ao seu conjunto sem gastar um Ponto de Força: Desarme da Força, aperto da Força, pancada da Força, empurrão da Força, ou mover objeto. Você pode selecionar esta aptidão múltiplas vezes. A cada vez que você a seleciona, você pode usar esta aptidão uma vez adicional por encontro.",
+          "pre_requisitos": [],
+          "pode_repetir": true
+        }
+      ]
+    },
+    {
+      "id": "arvore_controle",
+      "nome": "Árvore de Aptidões do Controle",
+      "pagina": 102,
+      "descricao_resumida": "Você aprendeu como regular seus próprios sistemas corporais, controlar suas emoções e canalizar a Força.",
+      "pre_requisitos_da_arvore": [
+        "Sensitividade da Força"
+      ],
+      "aptidoes": [
+        {
+          "id": "reducao_de_dano_10",
+          "nome": "Redução de Dano 10",
+          "texto": "Você pode gastar um Ponto de Força como uma ação padrão para receber redução de dano 10 por 1 minuto (ver Redução de Dano, página 158).",
+          "pre_requisitos": [],
+          "pode_repetir": false
+        },
+        {
+          "id": "equilibrio",
+          "nome": "Equilíbrio",
+          "texto": "Como uma ação rápida, você pode gastar um Ponto de Força para remover todas as condições debilitantes afetando você e retornar ao estado normal (ver Condições página 148).",
+          "pre_requisitos": [],
+          "pode_repetir": false
+        },
+        {
+          "id": "foco_na_forca",
+          "nome": "Foco na Força",
+          "texto": "Como uma ação de rodada completa, você pode fazer um teste de Usar a Força CD 15. Se o teste for bem sucedido, você recupera um poder de Força gasto da sua escolha.",
+          "pre_requisitos": [],
+          "pode_repetir": false
+        },
+        {
+          "id": "recuperacao_da_forca",
+          "nome": "Recuperação da Força",
+          "texto": "Toda vez que você usar sua segunda chance (ver Segunda Chance, página 146), você recupera um número de pontos de vida adicionais igual a 1d6 por Ponto de Força que você possuir (máximo 10d6).",
+          "pre_requisitos": [
+            "Equilíbrio"
+          ],
+          "pode_repetir": false
+        }
+      ]
+    },
+    {
+      "id": "arvore_lado_sombrio",
+      "nome": "Árvore de Aptidões do Lado Sombrio",
+      "pagina": 102,
+      "descricao_resumida": "O caminho para o lado sombrio da Força é o caminho rápido e fácil, concedendo um incrível poder, mas dominando para sempre os destinos daqueles que ele possui.",
+      "pre_requisitos_da_arvore": [
+        "Sensitividade da Força",
+        "Pontuação do Lado Sombrio de 1 ou maior"
+      ],
+      "regra_da_arvore": "Você deve ter uma Pontuação do Lado Sombrio de 1 ou maior para selecionar as aptidões nesta arvore; se sua Pontuação do Lado Sombrio for reduzida a 0, você perde acesso a todas as aptidões nesta arvore de aptidões até que a sua Pontuação do Lado Sombrio aumente.",
+      "aptidoes": [
+        {
+          "id": "poder_do_lado_sombrio",
+          "nome": "Poder do Lado Sombrio",
+          "texto": "Você permite que seu ódio seja o combustível para os seus ataques. Toda vez que você gastar um Ponto de Força para modificar uma rolagem de ataque, você pode escolher rolar um dado bônus adicional e escolher o melhor resultado. Entretanto, fazer isto aumenta sua Pontuação do Lado Sombrio por 1. Por exemplo, um personagem de 1º nível com esta aptidão poderia aumentar sua Pontuação do Lado Sombrio por 1 para rolar 2d6 ao invés de 1d6, escolhendo o melhor resultado e aplicando como um bônus em sua rolagem de ataque.",
+          "pre_requisitos": [],
+          "pode_repetir": false
+        },
+        {
+          "id": "presenca_sombria",
+          "nome": "Presença Sombria",
+          "texto": "Como uma ação padrão, você concede a você e a todos os seus aliados dentro de um alcance de 6 quadrados de você um bônus de Força de +1 em todas as defesas até o final do encontro. Estes bônus são perdidos se você cair desmaiado ou morrer. Aliados afetados que se moverem para fora do alcance perdem o benefício enquanto eles permanecerem fora do alcance.",
+          "pre_requisitos": [
+            "Carisma 13",
+            "Poder do Lado Sombrio"
+          ],
+          "pode_repetir": false
+        },
+        {
+          "id": "vinganca",
+          "nome": "Vingança",
+          "texto": "Toda vez que um aliado de nível igual ou maior que você for morto ou ter seus pontos de vida reduzidos a 0 dentro da sua linha de visão, você recebe um bônus de Força de +2 em rolagens de ataque e rolagens de dano até o fim do encontro. (Já que bônus de Força não se acumulam, você não recebe um bônus maior se mais que um aliado cair no mesmo encontro.)",
+          "pre_requisitos": [
+            "Presença Sombria",
+            "Poder do Lado Sombrio"
+          ],
+          "pode_repetir": false
+        },
+        {
+          "id": "poder_rapido",
+          "nome": "Poder Rápido",
+          "texto": "Uma vez por dia, você pode usar um poder da Força que normalmente precisa de uma ação padrão ou ação de movimento como uma ação rápida.",
+          "pre_requisitos": [
+            "Poder do Lado Sombrio"
+          ],
+          "pode_repetir": false
+        }
+      ]
+    },
+    {
+      "id": "arvore_sentidos",
+      "nome": "Árvore de Aptidões dos Sentidos",
+      "pagina": 102,
+      "descricao_resumida": "Sua harmonia com a Força concede a você poderes perceptivos sobrenaturais.",
+      "pre_requisitos_da_arvore": [
+        "Sensitividade da Força"
+      ],
+      "aptidoes": [
+        {
+          "id": "percepcao_da_forca",
+          "nome": "Percepção da Força",
+          "texto": "Você pode fazer um teste de Usar a Força ao invés de um teste de Percepção para evitar surpresa, perceber inimigos, sentir enganação, ou sentir influência (ver a perícia Percepção, página 70). Você é considerado treinado na perícia Percepção para propósitos de usar esta aptidão. Se você tem direito a uma re-rolagem no teste de Percepção, você poderia re-rolar seu teste de Usar a Força. (sujeito as mesmas circunstâncias e limitações).",
+          "pre_requisitos": [],
+          "pode_repetir": false
+        },
+        {
+          "id": "piloto_da_forca",
+          "nome": "Piloto da Força",
+          "texto": "Você pode usar seu teste de Usar a Força ao invés do seu modificador de Pilotar quando fizer teste de Pilotar. Você é considerado treinado na perícia Pilotar para propósitos de usar esta aptidão. Se você tem direito a uma re-rolagem no teste de Pilotar, você poderia re-rolar seu teste de Usar a Força. (sujeito as mesmas circunstâncias e limitações).",
+          "pre_requisitos": [],
+          "pode_repetir": false
+        },
+        {
+          "id": "previsao",
+          "nome": "Previsão",
+          "texto": "Você pode gastar um Ponto de Força para re-rolar um teste de Iniciativa, mantendo o melhor das duas re-rolagens. Adicionalmente, se você re-rolar um 20 natural na re-rolagem do teste de Iniciativa, você recupera automaticamente o Ponto de Força gasto para ativar esta aptidão.",
+          "pre_requisitos": [
+            "Percepção da Força"
+          ],
+          "pode_repetir": false
+        },
+        {
+          "id": "avaliar_potencial_da_forca",
+          "nome": "Avaliar Potencial da Força",
+          "texto": "Se concentrando em uma criatura específica em sua linha de visão, você pode avaliar o quão poderosa a Força é nela. Isto leva uma ação padrão e requer um teste de Usar a Força. Se o resultado do seu teste igualar ou superar a Defesa de Vontade do alvo, você sabe se ele tem ou não o talento Sensitividade da Força, você sabe quantos poderes da Força ele conhece (mas não quais, especificamente), e você sabe quantos Pontos de Força ele tem atualmente.",
+          "pre_requisitos": [
+            "Percepção da Força"
+          ],
+          "pode_repetir": false
+        },
+        {
+          "id": "visoes",
+          "nome": "Visões",
+          "texto": "Toda vez que você usar o poder da Força ver à distância, você pode gastar um Ponto de Força como uma ação rápida para ver o passado ou o futuro ao invés de vislumbrar o alvo no presente. Você declara o quão longe você quer ver no passado ou no futuro do alvo que você quer olhar, até um máximo de 1 ano por nível do seu personagem. Qualquer informação recebida sobre o futuro do alvo está sujeito a mudar, dependendo de que passos poderão ou não ser dados para alterar este futuro.",
+          "pre_requisitos": [
+            "Percepção da Força",
+            "ver à distância"
+          ],
+          "pode_repetir": false
+        }
+      ]
+    },
+    {
+      "id": "arvore_defensor_jensaarai",
+      "nome": "Árvore de Aptidões do Defensor Jensaarai",
+      "pagina": 108,
+      "descricao_resumida": "Os Jensaarai caminham em uma linha tênue entre a luz e as trevas, usando o ensinamento dos Jedi e dos Sith para criar sua própria e única tradição.",
+      "pre_requisitos_da_arvore": [
+        "Sensitividade da Força",
+        "Membro da tradição dos Jensaarai"
+      ],
+      "regra_da_arvore": "Somente usuários da Força que são parte da tradição dos Jensaarai podem selecionar aptidões desta árvore.",
+      "aptidoes": [
+        {
+          "id": "harmonizar_armadura",
+          "nome": "Harmonizar Armadura",
+          "texto": "Como uma ação de rodada completa, você pode gastar um Ponto de Força para harmonizar uma armadura com a Força, aumentando permanentemente seu bônus de armadura por +2. Além disso, o bônus de Destreza máximo da armadura harmonizada aumenta permanentemente por +1. Somente você pode se beneficiar de vestir a armadura harmonizada; os benefícios não se aplicam se alguém mais vestir a armadura.",
+          "pre_requisitos": [],
+          "pode_repetir": false
+        },
+        {
+          "id": "capa_de_forca",
+          "nome": "Capa de Força",
+          "texto": "Como uma ação rápida, você pode se cercar com uma bolha de poder da Força que te protege e a qualquer coisa que você esteja carregando de vigilância eletrônica. A bolha também bloqueia todos os sensores e comunicações eletrônicas. A capa de Força dura enquanto você se concentrar (uma ação padrão) ou até o começo do seu próximo turno.",
+          "pre_requisitos": [],
+          "pode_repetir": false
+        },
+        {
+          "id": "dominio_da_capa_de_forca",
+          "nome": "Domínio da Capa de Força",
+          "texto": "Como a aptidão Capa de Força, exceto que você pode expandir a bolha para guardar um número de criaturas (incluindo você mesmo) igual ao seu nível de personagem.",
+          "pre_requisitos": [
+            "Capa de Força"
+          ],
+          "pode_repetir": false
+        },
+        {
+          "id": "defesa_em_corrente",
+          "nome": "Defesa em Corrente",
+          "texto": "Como uma ação rápida, você pode sofrer uma penalidade de até -5 em sua rolagem de ataque e adicionar o mesmo número (até +5) como um bônus de Força na Defesa de Reflexo de um aliado, desde que o aliado esteja dentro da sua linha de visão quando você ativar esta aptidão. O bônus que você confere não pode exceder seu bônus base de ataque. As mudanças em suas rolagens de ataque e na Defesa de Reflexo do seu aliado duram até o começo do seu próximo turno.",
+          "pre_requisitos": [],
+          "pode_repetir": false
+        }
+      ]
+    },
+    {
+      "id": "arvore_bruxa_dathomiri",
+      "nome": "Árvore de Aptidões da Bruxa Dathomiri",
+      "pagina": 108,
+      "descricao_resumida": "As bruxas usuárias da Força do planeta Dathomir são seres primitivos, apesar de poderosos; usam um antigo treinamento passado por gerações como base dos seus poderes.",
+      "pre_requisitos_da_arvore": [
+        "Sensitividade da Força",
+        "Membro da tradição das Bruxas de Dathomir"
+      ],
+      "regra_da_arvore": "Estas aptidões estão disponíveis somente para personagens com o talento Sensitividade da Força, e somente se o personagem for membro da tradição.",
+      "aptidoes": [
+        {
+          "id": "conjurador_adepto",
+          "nome": "Conjurador Adepto",
+          "texto": "Você pode usar qualquer poder da Força que normalmente requer uma ação rápida, ação de movimento, ou ação padrão como uma ação de rodada completa. Se você escolher fazer isso, você pode re-rolar seu teste de Usar a Força para ativar este poder, mas você deve aceitar o resultado da re-rolagem, mesmo se for pior.",
+          "pre_requisitos": [],
+          "pode_repetir": false
+        },
+        {
+          "id": "encantar_besta",
+          "nome": "Encantar Besta",
+          "texto": "Você pode fazer um teste de Usar a Força no lugar de um teste de Persuasão quando tentar mudar a atitude de uma criatura não domesticada com uma Inteligência de 2 ou menos. Adicionalmente, você não sofre a penalidade normal de -5 no teste se a criatura não puder falar ou entender sua linguagem.",
+          "pre_requisitos": [],
+          "pode_repetir": false
+        },
+        {
+          "id": "comandar_besta",
+          "nome": "Comandar Besta",
+          "texto": "Toda vez que você conseguir mudar a atitude de uma besta de indiferente para amistoso, você pode tratar esta criatura como um animal domesticado – mas somente para você (ele permanece sem domesticação em relação com outras criaturas). Adicionalmente, você pode usar esta besta como montaria, conforme a perícia Montar (ver página 72), desde que ele seja uma categoria de tamanho maior que você e que tenha um lugar confortável para você sentar. Para mais informações sobre bestas, veja página 273.",
+          "pre_requisitos": [
+            "Encantar Besta"
+          ],
+          "pode_repetir": false
+        },
+        {
+          "id": "voo",
+          "nome": "Vôo",
+          "texto": "Como uma ação rápida, você pode gastar um Ponto de Força para voar. Você recebe uma velocidade de vôo igual a sua velocidade de terra, e você pode ascender na metade da velocidade ou descender no dobro da velocidade. O vôo dura até o início do seu próximo turno; se você ainda estiver no ar nesta hora, você cai.",
+          "pre_requisitos": [
+            "Conjurador Adepto"
+          ],
+          "pode_repetir": false
+        }
+      ]
+    }
+  ],
+  "tecnicas": [
+    {
+      "id": "recuperacao_de_ponto_de_forca",
+      "nome": "Recuperação de Ponto de Força",
+      "pagina": 103,
+      "pre_requisitos": [],
+      "texto": "No fim de um encontro, você recupera automaticamente 1 Ponto de Força gasto durante o encontro. Você pode selecionar está técnica da Força múltiplas vezes; a cada vez que você escolher, você recupera um Ponto de Força adicional gasto durante o encontro.",
+      "pode_repetir": true
+    },
+    {
+      "id": "dominio_de_poder_da_forca",
+      "nome": "Domínio de Poder da Força",
+      "pagina": 103,
+      "pre_requisitos": [],
+      "texto": "Escolha um único poder da Força. Você pode escolher 10 em testes de Usar a Força para ativar este poder da Força mesmo distraído ou ameaçado. Você pode selecionar está técnica da Força múltiplas vezes; a cada vez que você selecionar esta técnica da Força, ela se aplica a um poder da Força diferente.",
+      "pode_repetir": true
+    },
+    {
+      "id": "transe_da_forca_aprimorado",
+      "nome": "Transe da Força Aprimorado",
+      "pagina": 103,
+      "pre_requisitos": [],
+      "texto": "A cada hora que você permanecer em um transe da Força (ver a perícia Usar a Força, página 77), você recupera um número de pontos de vida igual 2 × seu nível de personagem.",
+      "pode_repetir": false
+    },
+    {
+      "id": "mover_objeto_leve_aprimorado",
+      "nome": "Mover Objeto Leve Aprimorado",
+      "pagina": 104,
+      "pre_requisitos": [],
+      "texto": "Você pode fazer um teste de Usar a Força para mover um objeto leve como uma ação rápida ao invés de uma ação de movimento. Usar o objeto leve como uma arma de disparo requer uma ação de movimento (ao invés de uma ação padrão).",
+      "pode_repetir": false
+    },
+    {
+      "id": "sentir_a_forca_aprimorado",
+      "nome": "Sentir a Força Aprimorado",
+      "pagina": 104,
+      "pre_requisitos": [],
+      "texto": "Você pode usar a habilidade sentir a Força da perícia Usar a Força (ver página 77) como uma ação de movimento ao invés de uma ação de rodada completa.",
+      "pode_repetir": false
+    },
+    {
+      "id": "sentir_os_arredores_aprimorado",
+      "nome": "Sentir os Arredores Aprimorado",
+      "pagina": 104,
+      "pre_requisitos": [],
+      "texto": "Você pode usar a habilidade de sentir os arredores da perícia Usar a Força (ver página 77) como uma ação livre ao invés de uma ação rápida.",
+      "pode_repetir": false
+    },
+    {
+      "id": "telepatia_aprimorada",
+      "nome": "Telepatia Aprimorada",
+      "pagina": 104,
+      "pre_requisitos": [],
+      "texto": "Toda vez que você usar a habilidade de telepatia da perícia Usar a Força (ver página 77) você pode re-rolar seu teste de Usar a Força e manter o melhor resultado.",
+      "pode_repetir": false
+    }
+  ],
+  "segredos": [
+    {
+      "id": "poder_devastador",
+      "nome": "Poder Devastador",
+      "pagina": 104,
+      "pre_requisitos": [],
+      "texto": "Quando usar um poder da Força que cause dano, você pode gastar um Ponto de Força para aumentar o poder do dado de dano em 50%. Alternativamente, você pode gastar um Ponto de Destino para dobrar o número de dados de dano."
+    },
+    {
+      "id": "poder_distante",
+      "nome": "Poder Distante",
+      "pagina": 104,
+      "pre_requisitos": [],
+      "texto": "Quando usar um poder da Força que tem um alcance expressado numericamente, você pode gastar um Ponto de Força para multiplicar o alcance por 10. Alternativamente, você pode gastar um Ponto de Destino para aumentar o alcance para qualquer lugar no mesmo sistema estelar. Este segredo da Força não remove os requerimentos de linha de visão."
+    },
+    {
+      "id": "poder_multialvo",
+      "nome": "Poder Multialvo",
+      "pagina": 104,
+      "pre_requisitos": [],
+      "texto": "Quando usar um poder da Força que afetar um único alvo, você pode gastar um Ponto de Força para afetar um alvo adicional. Alternativamente, você pode gastar um Ponto de Destino para afetar um alvo por quatro níveis de personagem."
+    },
+    {
+      "id": "poder_acelerado",
+      "nome": "Poder Acelerado",
+      "pagina": 104,
+      "pre_requisitos": [],
+      "texto": "Quando usar um poder da Força que requer uma ação padrão ou ação de movimento para ativar, você poderia gastar um Ponto de Força para ativar o poder como uma ação rápida. Alternativamente, você poderia gastar um Ponto de Destino para ativar o poder como uma reação."
+    },
+    {
+      "id": "poder_modelado",
+      "nome": "Poder Modelado",
+      "pagina": 104,
+      "pre_requisitos": [],
+      "texto": "Quando você usar um poder de Força com um efeito de área em cone (como pancada da Força), você poderia gastar um Ponto de Força para afetar uma linha de 1 quadrado de largura e (5 × o comprimento do cone) quadrados de comprimento. Alternativamente, quando usar um poder da Força com um efeito de área em cone, você poderia gastar um Ponto de Destino para afetar um ou mais alvos de sua escolha dentro de um número de quadrados de distância de você igual ao comprimento do cone."
+    }
+  ],
+  "tradicoes": [
+    {
+      "id": "jedi",
+      "nome": "Os Jedi",
+      "pagina": 105,
+      "arvore_de_aptidoes": null,
+      "descricao_resumida": "Ordem de usuários da Força dedicada ao lado claro, guardiã da paz e da justiça da República Galáctica; quase exterminada pelo Império e depois reconstruída por Luke Skywalker.",
+      "associacao": "Qualquer personagem com o talento Sensitividade da Força pode se tornar um membro da tradição dos Jedi e ser aceito como um aprendiz por um Cavaleiro Jedi ou um Mestre Jedi.",
+      "regras_por_era": {
+        "levantar_do_imperio": "Todos os personagens jogando nesta era que são Jedi aprendizes Padawan (Jedi com nível de classe do 1º até o 6º) têm um mestre (Jedi com nível de classe 7º ou maior). O mestre é um personagem do GM, oferecendo treinamento, conselhos e ajuda quando o GM achar que tal ajuda é apropriada e necessária. Os Jedi acreditavam que o medo e a raiva em crianças mais velhas as fizessem muito suscetíveis ao lado sombrio; crianças identificadas mais tarde eram recusadas para o treinamento em muitos casos.",
+        "rebeliao": "Personagens Jedi nesta era eventualmente atraem um mestre, embora o treinamento seja casual, na melhor das hipóteses. Um GM que deseje simular esta experiência pode exigir que um personagem em potencial tenha ao menos um nível de classe em uma classe não usuária da Força antes de permitir que ele pegue níveis na classe Jedi.",
+        "nova_ordem_dos_jedi": "Os personagens Jedi novamente recebem um mentor de alto nível que provê treinamento e conselhos entre as aventuras ou quando o GM julgar que tal interação seja justa e importante para uma missão."
+      },
+      "codigo_jedi": "Não há emoção; há a paz. Não há ignorância; há o conhecimento. Não há paixão; há a serenidade. Não há morte; há a Força.",
+      "texto": "Jedi são os guardiões da paz na galáxia. Jedi usam seus poderes para defender e proteger, nunca para atacar outros. Jedi respeitam todas as vidas, em qualquer forma. Jedi preferem servir outros ao invés de governar sobre eles, pelo bem da galáxia. Jedi procuram aprimorar a si mesmo através do conhecimento e treinamento. Um Jedi nunca usa a Força para enriquecer ou poder pessoal; raiva, medo, agressividade e outras emoções negativas levam ao lado sombrio, então os Jedi são educados a agir somente quando eles estão em paz com a Força. Jedi são encorajados a encontrar soluções não violentas toda vez que for possível; o combate nunca deveria ser a primeira opção explorada por um Jedi. Os Jedi vivem mais tempo que um membro comum de sua espécie (ver Capítulo 7)."
+    },
+    {
+      "id": "sith",
+      "nome": "Os Sith",
+      "pagina": 106,
+      "arvore_de_aptidoes": null,
+      "descricao_resumida": "Antiga ordem de usuários da Força devotados ao lado sombrio e determinados a destruir os Jedi; desde Darth Bane existem apenas dois, um mestre e um aprendiz.",
+      "associacao": "Qualquer personagem com o talento Sensitividade da Força pode se tornar um membro da tradição dos Sith sendo aceito como um aprendiz por um Lorde Sith. Durante a era do Levantar do Império, pode-se apenas haver um Lorde Sith e um aprendiz Sith. Portanto, a única maneira de se juntar a tradição dos Sith durante esta era é esperar (ou arranjar) para que um dos dois Sith morra.",
+      "codigo_sith": "Paz é uma mentira, há apenas paixão. Através da paixão, eu ganho força. Através da força, eu ganho poder. Através do poder, eu ganho a vitória. Através da vitória, minhas correntes são quebradas. A Força me libertará.",
+      "texto": "Na era do Legado (cerca de 140 anos após a Batalha de Yavin) a ordem dos Sith se ergueu uma vez mais, liderada por Darth Krayt; não é incomum ter um aprendiz Sith ou Lorde Sith designado para uma importante missão ou guarnição."
+    },
+    {
+      "id": "jensaarai",
+      "nome": "Os Jensaarai",
+      "pagina": 107,
+      "arvore_de_aptidoes": "arvore_defensor_jensaarai",
+      "descricao_resumida": "Seita surgida perto do fim das Guerras Clônicas, fundada pela Jedi Sombria Anzati Nikkos Tyris, que mistura filosofia Jedi e Sith; defensores de seu planeta, constroem sabres de luz e armaduras inspiradas em criaturas.",
+      "associacao": "Qualquer personagem com o talento Sensitividade da Força pode se tornar um membro da tradição dos Jensaarai sendo aceito como um aprendiz por um adepto da Força ou discípulo da Força que seja membro dos Jensaarai. Além disso, qualquer personagem com o talento Sensitividade da Força nativo do sistema Suarbi (durante a era do Levantar do Império em diante) é provavelmente um membro da tradição dos Jensaarai.",
+      "texto": "Os Jensaarai caminham em uma perigosa linha entre a luz e as trevas. Eles constroem e manejam sabres de luz, defendem seu planeta de forças hostis e possuem uma forte compreensão da Força e de seus caminhos. Defensores Jensaarai constroem armaduras, desenhando-as inspirados nas criaturas que eles sentem que se encaixam em suas personalidades, e eles podem ser violentos e implacáveis quando necessário. Embora muitos Defensores Jensaarai corram o risco de sucumbir para o lado sombrio, muitos poucos realmente o fazem, já que a disciplina e a consciência das repercussões das suas ações são dois dos mais importantes preceitos do treinamento Jensaarai."
+    },
+    {
+      "id": "bruxas_de_dathomir",
+      "nome": "As Bruxas de Dathomir",
+      "pagina": 108,
+      "arvore_de_aptidoes": "arvore_bruxa_dathomiri",
+      "descricao_resumida": "Usuárias da Força nativas de Dathomir, descendentes da Jedi banida Allya; sociedade tribal que monta rancores, dividida em seis clãs, de onde saíram as Irmãs da Noite do lado sombrio.",
+      "associacao": "Somente fêmeas nativas de Dathomir (da era do Levantar do Império em diante) com o talento Sensitividade da Força podem ser membros da tradição das Bruxas de Dathomir.",
+      "texto": "As Bruxas de Dathomir são parte de uma cultura primitiva com um forte, apesar de rudimentar, domínio da Força. As Bruxas de Dathomir treinam e montam em temíveis rancores, usando a Força para se comunicar com eles."
+    }
+  ]
+}
