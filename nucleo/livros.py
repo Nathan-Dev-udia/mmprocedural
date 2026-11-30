@@ -21,7 +21,12 @@ from . import player
 from . import rules
 
 PASTA_LIVROS = Path(__file__).parent.parent / "dados" / "livros"
-TIPOS = {"jogador": "Livro do Jogador", "mestre": "Livro do Mestre", "classes": "Livro das Classes e Subclasses"}
+TIPOS = {
+    "jogador": "Livro do Jogador",
+    "mestre": "Livro do Mestre",
+    "classes": "Livro das Classes e Subclasses",
+    "magias": "Livro das Magias e Dons",
+}
 
 AZUL = RGBColor(0x00, 0x6F, 0xAE)
 AZUL_ESCURO = RGBColor(0x1F, 0x4E, 0x78)
@@ -604,7 +609,101 @@ def _bloco_da_subclasse(dados, arq, foco, minimo=None):
     return "**Na ficha:**\n\n" + "\n".join(linhas or ["- Usa a classe como ela é."]) + "\n"
 
 
-_MARCADOR = re.compile(r"^\{\{(classe|subclasse|escola):([^}]+)\}\}$", re.M)
+def _quem_usa_poder(dados, pid):
+    """Classes, subclasses, escolas e raças que usam o poder no gerador."""
+    usos = []
+    for arq in dados["jogador"]["arquetipos"].values():
+        imp = arq.get("implantes", {})
+        if pid in imp.get("essenciais", []):
+            usos.append(f"{arq['nome']} (essencial)")
+        elif pid in imp.get("opcionais", []):
+            usos.append(f"{arq['nome']} (opcional)")
+        for foco in arq.get("focos", []):
+            foco_pids = foco.get("implantes", []) + foco.get("substitui", {}).get("implantes", {}).get("essenciais", [])
+            if pid in foco_pids:
+                usos.append(f"{arq['nome']}: {foco['nome']}")
+            for var in foco.get("variantes", []):
+                if pid in var.get("implantes", []):
+                    usos.append(f"{arq['nome']}: {var['nome']}")
+    for raca in dados["jogador"].get("racas", {}).values():
+        if pid in raca.get("poderes", []):
+            usos.append(f"Raça {raca['nome']}")
+    return usos
+
+
+def _alcance_e_area(item, poder):
+    """Resume alcance, distância em metros no NP e área do efeito, a partir da estatística e graduação."""
+    est = item.get("estatistica", "")
+    grad = poder.get("graduacao") or 1
+    curto, medio, longo = grad * 7.5, grad * 15, grad * 30
+    faixa = f"{curto:g} m (curto) · {medio:g} m (médio, –2) · {longo:g} m (longo, –5)"
+    partes = []
+    if "à Percepção" in est or "Distância de Percepção" in est:
+        partes.append("À Percepção (qualquer alvo visível)")
+    elif "à Distância" in est:
+        partes.append(f"À Distância — {faixa}")
+    elif "Teleporte" in est:
+        partes.append(f"Teleporte — até {medidas.distancia(grad)}")
+    elif "corpo a corpo" in est:
+        partes.append("Corpo a corpo (toque)")
+    elif "Cura" in est:
+        partes.append("Toque (ou pessoal)")
+    else:
+        partes.append("Pessoal")
+
+    if "Área Explosão" in est:
+        partes.append("Área Explosão (raio de 9 m)")
+    elif "Área Nuvem" in est:
+        partes.append("Área Nuvem (raio de 4,5 m)")
+    elif "Área Cone" in est:
+        partes.append("Área Cone (18 m de comprimento)")
+    return "; ".join(partes)
+
+
+def _testes_do_poder(item, poder):
+    """Resume teste de ataque e CD de resistência no NP padrão."""
+    ataque = poder.get("ataque")
+    if not ataque:
+        return None
+    efeito = ataque["efeito"]
+    cd_base = 15 if ataque["efeito_nome"] == "Dano" else 10
+    cd = cd_base + efeito
+    resist = ataque["resistido_por"]
+    est = item.get("estatistica", "")
+    if ataque["tipo"] == "area":
+        return (f"Sem teste de ataque; alvos na área fazem Esquiva CD {10 + efeito} para metade e resistem "
+                f"com {resist} CD {cd} (CD {cd_base + efeito // 2} se passarem na Esquiva)")
+    if "à Percepção" in est or "Distância de Percepção" in est:
+        return f"Sem teste de ataque (basta ver o alvo); alvo resiste com {resist} CD {cd}"
+    pericia = ataque.get("pericia") or item.get("pericia")
+    if pericia:
+        return f"Ataque com {pericia}; alvo resiste com {resist} CD {cd}"
+    return f"Alvo resiste com {resist} CD {cd}"
+
+
+def _bloco_do_poder(dados, pid):
+    """Resumo do poder/magia, montado dos dados (o que o gerador usa)."""
+    item = dados["poderes_do_genero"][pid]
+    np = dados["configuracoes"].get("np_padrao_jogador", 6)
+    poder = player.poder_do_genero(dados, pid, np)
+    grad = "acompanha o NP" if "graduacao_np" in item else "graduação fixa"
+    arranjo = item.get("arranjo")
+    custo_arranjo = " (ou 1 PP como poder alternativo no arranjo)" if arranjo else ""
+    linhas = [
+        f"- **Efeito:** {poder['nome']}.",
+        f"- **Custo (NP {np}):** {poder['custo_informado']} PP ({grad}){custo_arranjo}.",
+        f"- **Alcance e área (NP {np}):** {_alcance_e_area(item, poder)}.",
+    ]
+    testes = _testes_do_poder(item, poder)
+    if testes:
+        linhas.append(f"- **Testes e CD (NP {np}):** {testes}.")
+    linhas.append(f"- **Arranjo:** {arranjo or 'Nenhum (fica de fora do arranjo)'}.")
+    usos = _quem_usa_poder(dados, pid)
+    linhas.append(f"- **Quem usa no gerador:** {', '.join(usos) if usos else 'Escolha manual'}.")
+    return "**Na ficha:**\n\n" + "\n".join(linhas) + "\n"
+
+
+_MARCADOR = re.compile(r"^\{\{(classe|subclasse|escola|poder):([^}]+)\}\}$", re.M)
 
 
 def marcadores_esperados(dados):
@@ -618,13 +717,20 @@ def marcadores_esperados(dados):
     return esperados
 
 
+def marcadores_de_poderes(dados):
+    """Todos os marcadores de poderes que o Livro das Magias precisa ter."""
+    return [f"poder:{pid}" for pid in dados.get("poderes_do_genero", {})]
+
+
 def expandir_marcadores(texto, dados):
-    """Troca {{classe:barbaro}}, {{subclasse:barbaro:totemico}} e {{escola:bruxo:cacador_monstros:lobo}} pelo
+    """Troca {{classe:barbaro}}, {{subclasse:barbaro:totemico}}, {{escola:...}} e {{poder:bola_de_fogo}} pelo
     resumo montado dos dados, para o texto escrito à mão nunca desatualizar em relação ao gerador."""
     arquetipos = dados["jogador"]["arquetipos"]
 
     def trocar(m):
         tipo, ids = m.group(1), m.group(2).split(":")
+        if tipo == "poder":
+            return _bloco_do_poder(dados, ids[0])
         arq = arquetipos[ids[0]]
         if tipo == "classe":
             return _bloco_da_classe(dados, arq)
@@ -641,7 +747,7 @@ def expandir_marcadores(texto, dados):
 
 def apendice(dados, tipo):
     """Markdown do apêndice gerado dos dados do gênero."""
-    if tipo == "classes":
+    if tipo in ("classes", "magias"):
         abertura = ("# Apêndice: catálogo do gênero\n\n*Montado automaticamente a partir dos dados do gerador, no "
                     "momento do download: os custos são os mesmos que o site usa.*\n")
         return abertura + _secao_poderes(dados)

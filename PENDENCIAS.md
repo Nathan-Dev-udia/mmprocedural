@@ -412,7 +412,7 @@ Não tem custo de API para o projeto e funciona com a IA que o usuário já usa.
   - **Bestiário de Criaturas Mágicas (`dados/bestiario/escola_de_magia/`):** criar `ferramentas/criar_escola_de_magia_bestiario.py` usando `referencias/harry potter/Animais Fantasticos e Onde Habitam.pdf` (classificação `X` a `XXXXX` do Ministério da Magia) e comparando com fichas equivalentes do bestiário de Fantasia/D&D (ex.: *Diabrete da Cornualha*, *Trasgo Montanhês*, *Hipogrifo*, *Acromântula*, *Lobisomem*, *Testrálio*, *Dementador* e *Basilisco*).
 
 ## Outros
-- **Novos temas (só preparação):** `dados/generos/IDEIAS_DE_TEMAS.md` lista Delta Green, samurai, kaiju e ópera espacial, com um `PREPARACAO_GENERO.md` em cada pasta. Kaiju e ópera espacial dependem de decidir o sistema de veículos e mechas.
+- **Novos temas (só preparação):** `dados/generos/IDEIAS_DE_TEMAS.md` lista Delta Green, samurai, kaiju e Star Wars, com um `PREPARACAO_GENERO.md` em cada pasta. Kaiju e Star Wars dependem de decidir o sistema de veículos e mechas.
 - Biblioteca de fichas salvas, edição de arquétipos pela interface e mechas, como já estava no README.
 
 ## Heróis conhecidos (Marvel, DC, Invencível e Outros)

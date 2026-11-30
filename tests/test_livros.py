@@ -173,8 +173,26 @@ def test_livro_das_classes_explica_todas_as_classes_e_subclasses():
     assert "Livro das Classes e Subclasses" in documento and "Guerreiro totêmico" in documento
 
 
+def test_livro_das_magias_explica_todos_os_poderes():
+    dados = data_loader.carregar_genero("fantasia")
+    texto = livros.caminho_do_texto("fantasia", "magias").read_text(encoding="utf-8")
+    marcadores = [m.group(1) + ":" + m.group(2) for m in livros._MARCADOR.finditer(texto)]
+    assert sorted(marcadores) == sorted(livros.marcadores_de_poderes(dados))
+
+    expandido = livros.expandir_marcadores(texto, dados)
+    assert "{{" not in expandido
+    assert "- **Efeito:** Bola de fogo 4 (Dano à Distância, Área Explosão (fogo))." in expandido
+    assert "- **Alcance e área (NP 5):** À Distância — 30 m (curto) · 60 m (médio, –2) · 120 m (longo, –5); Área Explosão (raio de 9 m)." in expandido
+    assert "- **Testes e CD (NP 5):** Sem teste de ataque; alvos na área fazem Esquiva CD 14 para metade e resistem com Resistência CD 19 (CD 17 se passarem na Esquiva)." in expandido
+
+    resposta = app.app.test_client().get("/livros/fantasia/magias.docx")
+    assert resposta.status_code == 200
+    documento = _texto(resposta.data)
+    assert "Livro das Magias e Dons" in documento and "Bola de fogo" in documento
+
+
 def test_faroeste_e_fantasia_tem_os_dois_livros():
-    assert livros.livros_disponiveis("fantasia") == ["jogador", "mestre", "classes"]
+    assert livros.livros_disponiveis("fantasia") == ["jogador", "mestre", "classes", "magias"]
     assert livros.livros_disponiveis("faroeste") == ["jogador", "mestre"]
     assert livros.livros_disponiveis("cyberpunk") == ["jogador", "mestre"]
     assert livros.livros_disponiveis("escola_de_magia") == ["jogador", "mestre"]

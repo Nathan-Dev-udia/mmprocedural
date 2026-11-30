@@ -5,9 +5,7 @@ Lista dos temas pensados para o gerador, com o que cada um reaproveita e o que f
 As pastas não têm `genero.json`, então o gerador as ignora (`data_loader.generos_disponiveis` só lista as pastas com
 `genero.json`).
 
-Os nomes das pastas são genéricos de propósito: Delta Green, Pacific Rim, Star Wars e Harry Potter são marcas. Para uso na
-mesa não há problema (como já acontece com Cyberpunk e Witcher). Se o projeto um dia for público, os gêneros precisam de
-nome, termos e personagens próprios.
+Os nomes das pastas podem usar o nome original das obras (como já acontece com Star Wars, Cyberpunk e Witcher), já que o projeto é local e pessoal.
 
 ## Resumo
 
@@ -17,9 +15,9 @@ nome, termos e personagens próprios.
 | Escola de magia | `escola_de_magia/` | Harry Potter | **Implementado** (`criar_escola_de_magia_base.py`, escudo com Relacionamentos) | Bestiário e livros do gênero | — |
 | Japão feudal | `samurai/` | Filmes de samurai, Lenda dos Cinco Anéis | Molde realista do faroeste (dano mortal, duelos), armas arcaicas | Honra como trilha, clãs, armas e armaduras japonesas | Médio |
 | Pilotos de mecha contra kaiju | `kaiju/` | Pacific Rim | Livro *Mecha & Mangá* (`referencias/mm/`), bestiário para os kaiju | **Fichas de mecha** (o projeto não tem veículos com ficha), escala de tamanho, ponte neural | Alto |
-| Ópera espacial | `space_opera/` | Star Wars | Raças e magias da fantasia (espécies e a Força), implantes do cyberpunk | **Naves com ficha** (mesmo bloqueio do kaiju), equilíbrio da Força | Alto |
+| Star Wars | `star_wars/` | Star Wars | Raças e magias da fantasia (espécies e a Força), implantes do cyberpunk | **Naves com ficha** (mesmo bloqueio do kaiju), equilíbrio da Força | Alto |
 
-**Ordem sugerida:** Delta Green → Escola de magia ou Samurai → Kaiju e Ópera espacial juntos, depois de decidir o
+**Ordem sugerida:** Delta Green → Escola de magia ou Samurai → Kaiju e Star Wars juntos, depois de decidir o
 sistema de veículos e mechas (os dois dependem dele; vale fazer uma vez só).
 
 ## Passo a passo comum a todo gênero novo

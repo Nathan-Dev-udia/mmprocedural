@@ -11,7 +11,7 @@ ser a última.
 ## O bloqueio: mechas com ficha
 
 O projeto ainda não tem veículos nem mechas com ficha própria (está em "O que ainda não existe" no `README.md`). Este tema
-depende disso, e a ópera espacial (`space_opera/`) também, para as naves. **Decida o sistema de veículos antes, uma vez,
+depende disso, e Star Wars (`star_wars/`) também, para as naves. **Decida o sistema de veículos antes, uma vez,
 para os dois temas.**
 
 Opções:

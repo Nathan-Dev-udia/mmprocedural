@@ -1,4 +1,4 @@
-# Ópera espacial (inspirado em Star Wars): preparação
+# Star Wars: preparação
 
 Nada implementado. Leia antes o passo a passo comum em `dados/generos/IDEIAS_DE_TEMAS.md`.
 
