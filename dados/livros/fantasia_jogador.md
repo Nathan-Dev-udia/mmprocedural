@@ -45,6 +45,7 @@ A tabela abaixo é um "dicionário de bolso". Leia agora e volte a ela sempre qu
 | **Concentração** | Efeitos **sustentados**: você gasta uma ação livre por turno para mantê-los. |
 | **Vantagem e desvantagem** | Modificadores de circunstância: +2 ou –2 (pequenos), +5 ou –5 (grandes). |
 | **Inspiração** | **Pontos heroicos**, mais frequentes e com mais usos. |
+| **Itens mágicos e sintonização** | O item que você acha funciona de graça, sem PP e sem sintonizar. O bônus dele só respeita os limites do NP (seção 14.12). |
 | **Dados de dano** | Não existem. Cada arma ou magia tem uma graduação de **Dano**, e é o alvo quem rola para resistir. |
 | **Antecedente** | Suas **complicações**, sua **Motivação** e as perícias que você escolhe. |
 
@@ -1078,6 +1079,28 @@ O **Parceiro** precisa caber no seu NP (o site desabilita os outros, com "a part
 Os **dons de classe** que trazem uma criatura são o Companheiro animal do Mestre das feras (o lobo; o cão no NP 2), o Invocar elemental da Escola de Invocação, o Defensor de aço do Ferreiro de batalha e o Servo homúnculo do artífice. A criatura aparece com uma ação padrão, age a partir da rodada seguinte com uma ação padrão por rodada e, se for incapacitada, some até se recuperar.
 
 **Na mesa.** O animal age na sua iniciativa. Dar uma ordem é a ação **Comandar**, uma ação de movimento; ordens simples ("ataque", "fique", "busque") ele entende sem teste. Os inimigos podem atacá-lo, e ele usa as defesas da própria ficha. A ficha de cada animal sai num **PDF à parte**, com um botão próprio ao lado do PDF do personagem (no DOCX e no TXT, vem depois da sua ficha), e explica cada poder e a regra da forma de posse. Para montar e lutar a cavalo, veja o quadro de Cavalgar no capítulo 11; a **barda** comprada vai na montaria e soma na Resistência dela.
+
+### 14.12 Tesouros e itens mágicos que você acha [Casa]
+
+Numa dungeon, num covil ou no bolso de um inimigo, você acha quatro tipos de coisa:
+
+| O que você acha | Como funciona |
+|----|----|
+| **Equipamento comum** (uma espada, uma cota de malha, uma corda) | É seu e você usa. É item comum: vale o preço da tabela e conta na sua carga. Não custa PP. |
+| **Item mágico** (espada +1, anel de proteção, botas élficas) | É seu e **funciona de graça**: você não gasta PP nem precisa de nada para usá-lo. O bônus dele respeita os limites do NP (veja abaixo). |
+| **Consumível** (poção, pergaminho, óleo, bomba) | Uso único: acabou, acabou. |
+| **Moedas e joias** | Compram equipamento comum, serviços e montarias. **Ouro não compra PP**: não deixa você mais forte. |
+
+**Como o item mágico entra na sua ficha:**
+
+1. **Achou, é seu.** Perder, ser roubado ou largar para trás vale para qualquer item. Sem o item, o bônus some, e a ficha volta ao que era.
+2. **O item só preenche até o teto.** O bônus soma à ficha, mas o total não passa dos limites do NP da seção 6.4. Se o bônus passaria do limite, você ganha só o que falta para chegar nele.
+3. **Longe do teto, o bônus vale inteiro.** Um anel de +2 em Percepção ajuda quem tem Percepção baixa, e não há limite a estourar.
+4. **Vários itens para a mesma coisa só enchem o teto.** Três anéis de +2 em Percepção não passam do teto da perícia. Você pode carregar quantos itens quiser.
+5. **Itens lendários podem ignorar o teto.** Se a descrição do item disser que o bônus não conta no limite, ele vale só para aquele item. Esses itens são raros, e é o Mestre quem decide quando aparecem.
+6. **O Mestre escolhe os itens pelo NP do grupo.** Você não precisa fazer conta de balanceamento.
+
+> **Exemplo em NP 6** (teto de perícia 16; ataque + efeito até 12): sua Persuasão total é 14 e você acha um anel de +3. A Persuasão vai a 16, e o ponto a mais é perdido; sem o anel, volta a 14. Sua espada tem ataque +7 e Dano 4 (total 11) e você acha uma espada +2 de Dano: o ataque + efeito chega a 12, e o segundo ponto é perdido.
 
 ---
 

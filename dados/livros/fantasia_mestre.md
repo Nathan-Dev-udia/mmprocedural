@@ -214,7 +214,7 @@ Este é o capítulo mais importante para quem chega do D&D. A ficha de um guerre
 | Testes contra a morte | **Moribundo** | Fortitude CD 15 a cada rodada; três graus de falha somados matam (seção 10.4). |
 | Experiência (XP) | **1 PP por aventura** | 15 PP acumulados sobem o NP em 1 (seção 4.8). |
 | Nível de desafio (ND) | **NP do NPC comparado ao dos PJs** | Um vilão 2 NP acima é cerca de duas vezes mais perigoso (seção 13.9). |
-| Sintonização de itens mágicos | **Itens pagos com PP** | Item mágico permanente é um poder com a falha Removível (seção 11.7). |
+| Sintonização de itens mágicos | **Não existe** | O item achado funciona de graça, dentro dos limites do NP (seção 11.7). |
 
 ### 3.2 A grande diferença: não existe "gastar vida"
 
@@ -1154,22 +1154,31 @@ A **barda** comprada pelo dono soma na Resistência da montaria (não na do cava
 
 O preço é o mesmo do Parceiro: 1 PP do herói para cada 5 PP de criatura. A diferença é o Invocar: a criatura aparece com uma ação padrão, age a partir da rodada seguinte **tonta** (só uma ação padrão por rodada, porque o dom não tem o extra Ativo) e, incapacitada, some até se recuperar. O livro deixa o mestre vetar o extra Heroico, porque ele atrasa o combate; sem ele, a criatura vira capanga (cai na primeira falha de Resistência) e o dom fica 2 PP mais barato. Para outro elemento, troque o descritor do elemental (gelo, pedra, ar) e a imunidade.
 
-### 11.7 Itens mágicos [Básico + Casa]
+### 11.7 Itens mágicos [Casa]
 
-No M&M, um item mágico que faz o que um item comum não faz é um **dispositivo**: um poder comprado com PP e a falha **Removível** (o item pode ser tirado do personagem), que barateia o custo. Na prática:
+No M&M do livro básico, um item mágico que faz o que um item comum não faz é um **dispositivo**: um poder comprado com PP e a falha **Removível** (o item pode ser tirado do personagem). Aqui a mesa é de fantasia de aventura, em que o tesouro faz parte do poder do herói, então o projeto **não cobra PP por item achado**. Na prática:
 
-- **Itens permanentes custam PP.** Uma espada +1, um anel de proteção, botas élficas: o jogador paga com os PP do avanço para ficar com eles. Até pagar, o item é emprestado pela história e pode ser perdido.
-- **Respeite o NP.** Uma espada mágica que soma +1 ao Dano conta no limite de ataque + efeito.
-- **Consumíveis custam po.** Poções, pergaminhos e óleos são itens de uso único: o personagem compra ou acha, usa e acaba.
+- **O item achado é do personagem e funciona de graça.** Sem PP pago e sem PP concedido: quem achou a espada +1 na dungeon a usa. Perder, ser roubado ou deixar para trás vale para qualquer item, mágico ou não.
+- **Os limites do NP valem com o item equipado, e o item só preenche até o teto.** O bônus de item soma à ficha, mas o total nunca passa do limite do NP (seção 6.4 do Livro do Jogador). Um item que passaria do teto dá só o que falta para chegar nele; o excesso é perdido. Se o item sai do personagem, a ficha volta ao que era.
+- **Item longe do teto é ganho livre.** Um anel de +2 em Percepção para quem tem Percepção baixa soma inteiro, porque o personagem está longe do teto. É aceito de propósito: o que desequilibra o jogo está nos limites de ataque, dano e defesa, e esses continuam travados.
+- **Vários itens para a mesma coisa só enchem o teto.** Três anéis de +2 em Percepção levam o personagem até o teto da perícia, e o que passar dele não conta. Não há limite de quantos itens mágicos se carrega.
+- **Item lendário pode ignorar o teto.** Um item poderoso pode dizer, na própria descrição, que o bônus dele **não conta no limite**, mas só o bônus daquele item. É exceção: o Mestre decide quando dar um, e ele vale mais que o tesouro de uma aventura comum.
+- **Escolha os itens pelo NP do grupo** (seção 11.8). Quem dosa o tesouro é o Mestre; o jogador não precisa fazer conta.
+- **Consumíveis são de uso único.** Poções, pergaminhos e óleos: o personagem compra ou acha, usa e acaba.
 
-| Item no D&D | No M&M [Casa] |
+**Exemplos em NP 5** (teto de perícia 15; ataque + efeito até 10):
+
+- Persuasão total 13, anel que dá +3: a Persuasão vai a 15, e o 1 que sobra é perdido. Sem o anel, volta a 13.
+- Espada com ataque +6 e Dano 3 (total 9), mais um item de +2 de Dano: o ataque + efeito chega a 10, e o segundo ponto do item é perdido.
+
+| Item no D&D | Efeito na ficha [Casa] |
 |----|----|
-| Arma +1 | A arma com +1 de Dano (1 PP), ou com Acurado 1 (+2 no ataque, 1 PP). Removível. |
-| Armadura +1 | +1 de Proteção (1 PP). Removível. |
-| Anel de proteção | +1 em Esquiva e Aparar (Defesa Aumentada). Removível. |
-| Botas élficas, manto élfico | Perícia Aprimorada em Furtividade, ou Camuflagem limitada. Removível. |
-| Bolsa devoradora | Característica (guarda muito mais do que deveria), 1 PP. |
-| Varinha de mísseis mágicos | Um efeito de magia com a falha Removível; ou um efeito alternativo no arranjo do mago, se ele já tiver o arranjo. |
+| Arma +1 | A arma com +1 de Dano, ou com +2 no ataque. Conta no limite de ataque + efeito. |
+| Armadura +1 | +1 de Proteção. Conta no limite de Esquiva ou Aparar + Resistência. |
+| Anel de proteção | +1 em Esquiva e Aparar (Defesa Aumentada). Conta nos limites de defesa. |
+| Botas élficas, manto élfico | +2 em Furtividade, ou Camuflagem limitada. A perícia respeita o teto. |
+| Bolsa devoradora | Característica (guarda muito mais do que deveria). |
+| Varinha de mísseis mágicos | Um efeito de magia que quem a empunha pode usar, dentro dos limites do NP; ou um efeito alternativo no arranjo do mago, se ele já tiver o arranjo. |
 | Pergaminho de magia | Uma façanha de poder de uso único, sem fadiga; ou um ritual pronto, sem teste de projeto. |
 | Poção de cura | Consumível (seção 10.7). |
 
@@ -1178,7 +1187,7 @@ No M&M, um item mágico que faz o que um item comum não faz é um **dispositivo
 A fantasia gira em torno de tesouros, mas o M&M separa duas moedas que o D&D mistura:
 
 - **Peças de ouro** compram **equipamento comum**, serviços, montarias, subornos, propriedades na história. Use os preços do Livro do Jogador.
-- **Pontos de poder** compram **o que o personagem é**: habilidades, perícias, magias, e também riqueza permanente (Benefício: Riqueza) e itens mágicos permanentes.
+- **Pontos de poder** compram **o que o personagem é**: habilidades, perícias, magias, e também riqueza permanente (Benefício: Riqueza). Os itens mágicos achados não custam PP (seção 11.7).
 
 **Ouro não compra PP.** Um baú com 5.000 po não deixa ninguém mais forte; deixa mais rico **nesta aventura**. Se o jogador quiser manter a fortuna (viver como nobre, comprar uma torre), ele gasta PP em **Benefício (Riqueza)** e sobe de condição financeira (capítulo 12). Se não gastar, o dinheiro vai embora entre as aventuras: festas, dívidas, impostos, o dízimo do templo. Combine isso na sessão zero.
 
@@ -1188,7 +1197,7 @@ A fantasia gira em torno de tesouros, mas o M&M separa duas moedas que o D&D mis
 |----|----|----|
 | 3 a 5 | 50 a 200 po | Equipamento comum melhor (cota de malha, arco longo), 1 ou 2 poções. |
 | 6 a 7 | 200 a 1.000 po | Armaduras pesadas, pratear armas, poções e pergaminhos. |
-| 8 a 10 | 1.000 a 5.000 po | Itens mágicos emprestados pela história, que o personagem paga com PP para manter. |
+| 8 a 10 | 1.000 a 5.000 po | Itens mágicos que o Mestre escolhe pelo NP do grupo e que funcionam de graça, dentro dos limites do NP (seção 11.7). |
 
 **Recompensas de contrato** (caçador de monstros, mercenários, aventureiros contratados): um bando de goblins vale de 50 a 100 po para o grupo; um monstro que aterroriza uma aldeia, de 100 a 500 po; uma ameaça a uma cidade, 1.000 po ou mais, quase sempre com regateio. E o **ponto de poder** do fim da aventura continua sendo a recompensa principal.
 
