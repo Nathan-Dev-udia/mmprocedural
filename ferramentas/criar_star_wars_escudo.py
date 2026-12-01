@@ -19,6 +19,7 @@ sys.path.insert(0, str(RAIZ))
 sys.path.insert(0, str(RAIZ / "ferramentas"))
 
 import escudo_mm as mm  # noqa: E402
+from nucleo import lado_sombrio  # noqa: E402
 
 GENERO = RAIZ / "dados" / "generos" / "star_wars"
 FONTE = GENERO / "fonte" / "saga"
@@ -168,29 +169,12 @@ FORCA = {"id": "forca", "nome": "A Força e o Lado Sombrio", "blocos": [
     tabela("Poderes da Força", ["Poder", "Efeito no M&M", "Descrição"], _linhas_da_forca(False)),
     tabela("Poderes do Lado Sombrio", ["Poder", "Efeito no M&M", "Descrição"], _linhas_da_forca(True),
            nota="Usar qualquer um deles sobe a Pontuação do Lado Sombrio em 1, sempre."),
-    tabela("Pontuação do Lado Sombrio (Saga, cap. 6)", ["Pontuação", "Estado", "Efeito"], [
-        ["0", "Na luz", "Nenhum."],
-        ["1 ou mais", "Manchado", "Ainda pode voltar pela penitência. O Mestre pode usar a tentação como complicação "
-                                  "(e dar o ponto heroico)."],
-        ["Igual ao limite", "Sombrio", "Perdido no lado sombrio: vira personagem do Mestre, a menos que a mesa aceite "
-                                       "um anti-herói. Só volta com heroísmo dramático."],
-    ], nota="**Limite [Casa]:** 10 + 2 × Prontidão (no Saga, o valor de Sabedoria). Começa em 0."),
-    tabela("Transgressões", ["Gravidade", "Ato", "Pontuação"], [
-        ["Maior", "Ato maligno óbvio: matar ou ferir quem não fez nada errado ou quem busca redenção", "+1"],
-        ["Maior", "Usar um poder do Lado Sombrio", "+1"],
-        ["Maior", "Usar a Força com medo, raiva, ódio, inveja ou vingança (quando o jogador declara)", "+1"],
-        ["Moderada", "Usar a Força para causar dano indevido a seres vivos", "+1, se o Mestre decidir"],
-        ["Moderada", "Ato questionavelmente maligno (matar um inimigo rendido e indefeso)", "+1, se o Mestre decidir"],
-        ["Menor", "Ato duvidosamente maligno; só conta se virar um hábito", "normalmente nada"],
-    ]),
-    lista("Voltando para a luz", [
-        "**Penitência:** gastar 1 ponto heroico (meditação e reflexão, entre aventuras) baixa a Pontuação em 1. "
-        "Não funciona para quem já está Sombrio.",
-        "**Heroísmo dramático:** um ato heroico, altruísta e de grande custo pessoal, sem usar o lado sombrio, baixa a "
-        "Pontuação em 1. Para quem está Sombrio, é o único caminho: a Pontuação cai para 1 e ele perde todos os pontos "
-        "heroicos.",
-        "**Campanha:** o Mestre decide se a Pontuação sobe só com as transgressões maiores ou também com as menores.",
-    ]),
+    tabela("Pontuação do Lado Sombrio (Saga, cap. 6)", ["Pontuação", "Estado", "Efeito"],
+           [list(l) for l in lado_sombrio.ESTADOS_LADO_SOMBRIO],
+           nota=lado_sombrio.NOTA_LIMITE),
+    tabela("Transgressões", ["Gravidade", "Ato", "Pontuação"],
+           [list(l) for l in lado_sombrio.TRANSGRESSOES]),
+    lista("Voltando para a luz", lado_sombrio.VOLTANDO_PARA_A_LUZ),
 ]}
 
 # ---------------------------------------------------------------- Naves (do naves.json)

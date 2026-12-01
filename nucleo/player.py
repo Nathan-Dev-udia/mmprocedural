@@ -22,6 +22,7 @@ import random
 from . import companheiros as companheiros_mod
 from . import escalar
 from . import formatter
+from . import lado_sombrio
 from . import poderes as poderes_mod
 from . import rules
 from . import sanidade
@@ -1203,6 +1204,11 @@ def gerar_personagem(dados, arquetipo_id, np, foco_id, riqueza_id, complicacoes,
         sanidade_info = sanidade.sanidade_da_ficha(relatorio["valores"]["defesas"]["Vontade"], ficha)
         ficha["sanidade"] = sanidade_info
 
+    lado_sombrio_info = None
+    if dados["configuracoes"].get("lado_sombrio"):
+        lado_sombrio_info = lado_sombrio.lado_sombrio_da_ficha(relatorio["valores"]["habilidades"]["Pro"], ficha)
+        ficha["lado_sombrio"] = lado_sombrio_info
+
     if not nome:
         lista_de_nomes = dados["nomes"].get((raca or {}).get("nomes", "humano"), dados["nomes"]["humano"])
         nome = rng.choice(lista_de_nomes["nomes"])
@@ -1275,6 +1281,7 @@ def gerar_personagem(dados, arquetipo_id, np, foco_id, riqueza_id, complicacoes,
         "tatica": foco["descricao"],
         "complicacoes": complicacoes,
         "sanidade": sanidade_info,
+        "lado_sombrio": lado_sombrio_info,
         "dinheiro": dinheiro,
         "pontos_de_equipamento": pontos_de_equipamento,
         "implantes": {"instalados": instalados, "fora": implantes_fora} if tem_implantes else None,

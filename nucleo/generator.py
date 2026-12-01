@@ -16,6 +16,7 @@ import random
 from collections import Counter
 
 from . import escalar
+from . import lado_sombrio
 from . import rules
 from . import sanidade
 from . import validator
@@ -285,6 +286,11 @@ def gerar_npc(dados, arquetipo_id, np, estilo_id, rng,
             sanidade_info = sanidade.sanidade_da_ficha(relatorio["valores"]["defesas"]["Vontade"], ficha)
             ficha["sanidade"] = sanidade_info
 
+        lado_sombrio_info = None
+        if dados["configuracoes"].get("lado_sombrio"):
+            lado_sombrio_info = lado_sombrio.lado_sombrio_da_ficha(relatorio["valores"]["habilidades"]["Pro"], ficha)
+            ficha["lado_sombrio"] = lado_sombrio_info
+
         repetida = chave in combinacoes_usadas
         combinacoes_usadas.add(chave)
         principais_usados.add(modulos[0]["id"])
@@ -310,6 +316,7 @@ def gerar_npc(dados, arquetipo_id, np, estilo_id, rng,
             "descricao": " ".join([arquetipo["descricao"]] + [m["descricao"] for m in modulos]),
             "tatica": " ".join(m.get("tatica", "") for m in modulos).strip(),
             "sanidade": sanidade_info,
+            "lado_sombrio": lado_sombrio_info,
             "ficha": ficha,
             "validacao": relatorio,
         }

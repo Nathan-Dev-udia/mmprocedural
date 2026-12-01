@@ -215,6 +215,7 @@ function cartao(ficha, { regerar = false, aberto = false } = {}) {
       <p><strong>Ataques:</strong> Inic ${escapar(e.iniciativa)}; ${e.ataques.map(escapar).join("; ")}</p>
       <p><strong>Defesas:</strong> ${escapar(e.defesas)}</p>
       ${e.sanidade ? `<p><strong>Sanidade:</strong> ${escapar(e.sanidade)}</p>` : ""}
+      ${e.lado_sombrio ? `<p><strong>Lado Sombrio:</strong> ${escapar(e.lado_sombrio)}</p>` : ""}
       <p><strong>Equipamento:</strong> ${escapar(e.equipamento.join(", ") || "nenhum")}</p>
       ${e.carga ? `<p><strong>Carga:</strong> <span class="carga-badge ${escapar(e.carga_dados?.categoria || '')}">${escapar(e.carga)}</span></p>` : ""}
       ${e.dinheiro ? `<p><strong>Dinheiro:</strong> ${escapar(e.dinheiro)}</p>` : ""}

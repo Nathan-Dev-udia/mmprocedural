@@ -193,6 +193,9 @@ def valores_dos_campos(npc, relatorio, genero_nome):
     san = npc.get("sanidade") or ficha.get("sanidade")
     if san:
         condicoes.append(f"Sanidade: {san['atual']} (máx. {san['maxima']}; inicial {san['inicial']})")
+    ls = npc.get("lado_sombrio") or ficha.get("lado_sombrio")
+    if ls:
+        condicoes.append(f"Lado Sombrio: {ls['atual']} / {ls['limite']} ({ls['estado']}; limite 10 + 2×Pro)")
     detalhe_protecao = formatter.detalhe_protecao(val)
     if detalhe_protecao:
         condicoes.append(f"Armadura: {detalhe_protecao}; já incluída na Resistência.")
@@ -554,6 +557,17 @@ def preencher_modelo(caminho_modelo, campos, caminho_imagem=None, formulas=None,
         except Exception:
             # A ficha sai mesmo sem a página de Sanidade, mas o erro fica registrado.
             logging.getLogger(__name__).exception("Falha ao gerar a página de Sanidade da ficha.")
+
+    if npc and (npc.get("lado_sombrio") or npc.get("ficha", {}).get("lado_sombrio") or npc.get("genero") == "star_wars"):
+        try:
+            from . import lado_sombrio_pdf
+            pagina_ls_bytes = lado_sombrio_pdf.gerar_pagina_lado_sombrio(npc)
+            leitor_ls = PdfReader(io.BytesIO(pagina_ls_bytes))
+            for pagina in leitor_ls.pages:
+                writer.add_page(pagina)
+        except Exception:
+            # A ficha sai mesmo sem a página do Lado Sombrio, mas o erro fica registrado.
+            logging.getLogger(__name__).exception("Falha ao gerar a página do Lado Sombrio da ficha.")
 
     for extra in paginas_extras:
         for pagina in PdfReader(io.BytesIO(extra)).pages:

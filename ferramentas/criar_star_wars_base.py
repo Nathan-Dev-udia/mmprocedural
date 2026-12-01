@@ -496,6 +496,7 @@ gravar("genero.json", {
         "rotulo_raca": "Espécie",
         "equipamento": "dinheiro",
         "moeda": "cr",
+        "lado_sombrio": True,
         "np_padrao_jogador": 6,
         "nps_disponiveis": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
         "itens_basicos": ["comlink_curto"],

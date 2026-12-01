@@ -108,6 +108,9 @@ def _adicionar_npc(doc, npc, relatorio):
     _tabela(doc, ["Esquiva", "Aparar", "Fortitude", "Resistência", "Vontade", "Iniciativa"],
             [[d["Esquiva"], d["Aparar"], d["Fortitude"], formatter.texto_da_resistencia(val), d["Vontade"],
               _sinal(val["iniciativa"])]], larguras_centralizadas=True)
+    if exib.get("lado_sombrio"):
+        _paragrafo(doc, "Lado Sombrio",
+                   f"{exib['lado_sombrio']} — limite 10 + 2 × Prontidão; penitência custa 1 ponto heroico.")
 
     # Ataques
     _titulo_de_secao(doc, "Ataques")

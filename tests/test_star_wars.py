@@ -7,7 +7,7 @@ from pathlib import Path
 import pytest
 
 import app
-from nucleo import data_loader, generator, player, poderes as poderes_mod
+from nucleo import data_loader, formatter, generator, lado_sombrio, player, poderes as poderes_mod
 
 FONTE = Path(__file__).resolve().parent.parent / "dados" / "generos" / "star_wars" / "fonte" / "saga"
 
@@ -230,3 +230,70 @@ def test_pagina_do_genero_abre():
     resposta = app.app.test_client().get("/?genero=star_wars")
     assert resposta.status_code == 200
     assert "Star Wars" in resposta.get_data(as_text=True)
+
+
+def test_mecanica_lado_sombrio_limites_e_estados():
+    assert lado_sombrio.limite_lado_sombrio(0) == 10
+    assert lado_sombrio.limite_lado_sombrio(3) == 16
+    assert lado_sombrio.limite_lado_sombrio(-10) == 1
+
+    assert lado_sombrio.estado_lado_sombrio(0, 10) == "Na luz"
+    assert lado_sombrio.estado_lado_sombrio(3, 10) == "Manchado"
+    assert lado_sombrio.estado_lado_sombrio(10, 10) == "Sombrio"
+
+    pj_info = lado_sombrio.lado_sombrio_da_ficha(2, {"poderes": {"mover_objeto": {}}})
+    assert pj_info == {"atual": 0, "limite": 14, "prontidao": 2, "estado": "Na luz"}
+
+    sith_info = lado_sombrio.lado_sombrio_da_ficha(2, {"poderes": {"relampago_da_forca": {}}})
+    assert sith_info == {"atual": 14, "limite": 14, "prontidao": 2, "estado": "Sombrio"}
+
+
+def test_ficha_pj_e_npc_star_wars_incluem_lado_sombrio(dados):
+    rng = random.Random(7)
+    complicacoes = player.sortear_complicacoes(dados, "jedi", rng, foco_id="guardiao")
+    pj = player.gerar_personagem(dados, "jedi", 6, foco_id="guardiao", riqueza_id="classe_media",
+                                 complicacoes=complicacoes, raca="humano", rng=rng)
+    pro_pj = pj["validacao"]["valores"]["habilidades"]["Pro"]
+    assert pj["lado_sombrio"] == lado_sombrio.lado_sombrio_da_ficha(pro_pj, pj["ficha"])
+    assert pj["lado_sombrio"]["atual"] == 0
+    assert pj["lado_sombrio"]["estado"] == "Na luz"
+
+    exib = formatter.exibicao(pj)
+    assert exib["lado_sombrio"] == f"0 / {pj['lado_sombrio']['limite']} (Na luz)"
+    assert f"Lado Sombrio: {exib['lado_sombrio']}." in formatter.texto(pj)
+
+    grupo = generator.gerar_grupo(dados, "sith", 8, "aleatorio", 2, random.Random(3))
+    for npc in grupo["npcs"]:
+        pro_npc = npc["validacao"]["valores"]["habilidades"]["Pro"]
+        esperado = lado_sombrio.lado_sombrio_da_ficha(pro_npc, npc["ficha"])
+        assert npc["lado_sombrio"] == esperado
+        assert npc["lado_sombrio"]["atual"] == npc["lado_sombrio"]["limite"]
+        assert npc["lado_sombrio"]["estado"] == "Sombrio"
+
+
+def test_exportacao_pdf_star_wars_inclui_lado_sombrio(dados):
+    import io
+    import pypdf
+    from nucleo import lado_sombrio_pdf, pdf_export
+
+    rng = random.Random(7)
+    complicacoes = player.sortear_complicacoes(dados, "jedi", rng, foco_id="guardiao")
+    pj = player.gerar_personagem(dados, "jedi", 6, foco_id="guardiao", riqueza_id="classe_media",
+                                 complicacoes=complicacoes, raca="humano", rng=rng)
+    relatorio = pj["validacao"]
+    campos = pdf_export.valores_dos_campos(pj, relatorio, dados["genero"]["nome"])
+    assert "Lado Sombrio:" in campos["Notas & Condições"]
+
+    pagina_ls = lado_sombrio_pdf.gerar_pagina_lado_sombrio(pj)
+    leitor_ls = pypdf.PdfReader(io.BytesIO(pagina_ls))
+    assert len(leitor_ls.pages) == 1
+    texto_ls = leitor_ls.pages[0].extract_text()
+    assert "REGISTRO DO LADO SOMBRIO" in texto_ls
+    assert "TRILHA DE PONTUAÇÃO DO LADO SOMBRIO" in texto_ls
+
+    modelo = Path(__file__).parent.parent / "dados" / "comum" / "ficha_editavel.pdf"
+    if modelo.is_file():
+        pdf_bytes = pdf_export.gerar_pdf(str(modelo), pj, relatorio, dados["genero"]["nome"])
+        reader = pypdf.PdfReader(io.BytesIO(pdf_bytes))
+        assert len(reader.pages) == 3
+        assert "REGISTRO DO LADO SOMBRIO" in reader.pages[2].extract_text()
