@@ -1,0 +1,302 @@
+{
+  "_fonte": "Amostra de itens do The Griffon's Saddlebag, Book One (5e), convertidos para o M&M 3e do projeto. O texto original, em inglês e sem conversão, está em fonte/griffons_saddlebag/itens_extraidos.json. Conversão [Casa].",
+  "_regras": [
+    "O item achado funciona de graça (Livro do Mestre da Fantasia, seção 11.7): não custa PP.",
+    "O bônus do item preenche até o teto do NP e não passa dele, a não ser que o item tenha \"ignora_teto\": true; nesse caso só o bônus listado em \"ignora_teto_do\" fica fora do limite.",
+    "\"conta_no_limite\" diz qual limite o bônus usa: \"ataque + efeito\", \"Esquiva + Resistência\", \"Aparar + Resistência\", \"perícia\" (teto NP + 10), \"efeito de área ou percepção\" (graduação até o NP) ou \"não conta\" (bônus condicional, só contra um tipo de dano ou numa situação; decisão a confirmar na pendência).",
+    "np_sugerido segue a raridade do livro: comum a partir do NP 2, incomum NP 3 a 5, raro NP 6 e 7, muito raro NP 8 a 10, lendário NP 10 em diante.",
+    "Conversão dos testes de resistência de 5e: Força, Destreza e Constituição viram Fortitude, Esquiva e Fortitude; a CD do livro é mantida. \"Vantagem\" e \"desvantagem\" viram +5 e –5 (grandes) ou +2 e –2 (pequenos), como na tabela do Livro do Jogador."
+  ],
+  "itens": [
+    {
+      "id": "aurum_e_argentum",
+      "nome": "Aurum e Argentum",
+      "nome_original": "Aurum and Argentum",
+      "pagina_pdf": 32,
+      "tipo": "Arma (par de adagas)",
+      "raridade": "raro",
+      "np_sugerido": [
+        6,
+        7
+      ],
+      "ignora_teto": false,
+      "consumivel": false,
+      "descricao": "Um par de adagas de ouro e prata que só são mágicas quando usadas juntas, uma em cada mão.",
+      "efeitos": [
+        {
+          "efeito": "Com uma adaga em cada mão: +1 no ataque e +1 de Dano",
+          "conta_no_limite": "ataque + efeito"
+        },
+        {
+          "efeito": "Ao lutar com duas armas, a segunda adaga soma a Força ao Dano",
+          "conta_no_limite": "ataque + efeito"
+        },
+        {
+          "efeito": "Acertar o mesmo alvo com as duas adagas na mesma rodada: +1 de Dano nesse segundo golpe, e o alvo fica vulnerável até o fim do seu turno (sem Esquiva e Aparar)",
+          "conta_no_limite": "ataque + efeito"
+        }
+      ],
+      "conversao": "+1 de ataque e de dano do livro vira o mesmo bônus. O dado extra 1d4 vira +1 de Dano. 'Não pode usar a reação' vira vulnerável, porque o M&M não tem reação.",
+      "revisar": [
+        "Confirmar o termo 'vulnerável' contra a lista de condições do livro."
+      ]
+    },
+    {
+      "id": "adaga_do_basilisco",
+      "nome": "Adaga do Basilisco",
+      "nome_original": "Basilisk Dagger",
+      "pagina_pdf": 34,
+      "tipo": "Arma (adaga)",
+      "raridade": "raro",
+      "np_sugerido": [
+        6,
+        7
+      ],
+      "ignora_teto": false,
+      "consumivel": false,
+      "descricao": "Feita com pedaços de um basilisco morto, ainda guarda um pouco do veneno dele.",
+      "efeitos": [
+        {
+          "efeito": "+1 de Dano (veneno) em todo acerto",
+          "conta_no_limite": "ataque + efeito"
+        },
+        {
+          "efeito": "Crítico contra alvo Grande ou menor: Fortitude CD 13 ou fica impedido até o fim do seu próximo turno",
+          "conta_no_limite": "não conta"
+        }
+      ],
+      "conversao": "O dado extra 1d4 de veneno vira +1 de Dano. O teste de Constituição CD 13 vira Fortitude CD 13. O 'restrained' vira a condição impedido.",
+      "revisar": []
+    },
+    {
+      "id": "tomahawk_de_bico_de_machado",
+      "nome": "Tomahawk de Bico-de-Machado",
+      "nome_original": "Axe Beak Tomahawk",
+      "pagina_pdf": 32,
+      "tipo": "Arma (machadinha)",
+      "raridade": "incomum",
+      "np_sugerido": [
+        3,
+        5
+      ],
+      "ignora_teto": false,
+      "consumivel": false,
+      "descricao": "Machadinha feita dos restos de um bico-de-machado, a ave que não voa.",
+      "efeitos": [
+        {
+          "efeito": "Na primeira vez por turno que acerta uma criatura com Voo: Fortitude CD 13; em cada falha, o Voo dela cai 1 graduação por 1 minuto",
+          "conta_no_limite": "não conta"
+        }
+      ],
+      "conversao": "A velocidade de voo reduzida em 15 pés por falha vira 1 graduação de Voo a menos por falha, porque 15 pés em 5e é pouco mais que uma graduação de Velocidade. O teste de Força vira Fortitude.",
+      "revisar": [
+        "Conferir se 1 graduação de Voo a menos por falha não pesa demais para criaturas com Voo baixo."
+      ]
+    },
+    {
+      "id": "escudo_barricada",
+      "nome": "Escudo Barricada",
+      "nome_original": "Barricade Shield",
+      "pagina_pdf": 34,
+      "tipo": "Armadura (escudo)",
+      "raridade": "incomum",
+      "np_sugerido": [
+        3,
+        5
+      ],
+      "ignora_teto": false,
+      "consumivel": false,
+      "descricao": "Um escudo de ferro robusto que cresce até virar uma parede ou plataforma.",
+      "efeitos": [
+        {
+          "efeito": "Ação padrão: finca o escudo no chão e o estica até 4,5 m de largura e de altura, moldando-se a túneis e corredores. Enquanto o segura assim, a Velocidade do usuário cai a 0 e ele sofre –2 em Agilidade e Destreza (testes e Esquiva)",
+          "conta_no_limite": "não conta"
+        },
+        {
+          "efeito": "O escudo esticado é uma estrutura de ferro sem magia: dá cobertura total a quem está atrás, aguenta como estrutura de ferro e volta ao tamanho normal depois de 1 minuto ou se o usuário se mexer",
+          "conta_no_limite": "não conta"
+        }
+      ],
+      "conversao": "A desvantagem do livro vira –2 (pequeno). A estrutura com CA 14 e pontos de vida vira cobertura total e Resistência de estrutura de ferro do livro básico. O peso não muda.",
+      "revisar": [
+        "Conferir a Resistência da estrutura de ferro no livro básico antes de escrever o número no catálogo."
+      ]
+    },
+    {
+      "id": "broquel_do_cozinheiro_de_batalha",
+      "nome": "Broquel do Cozinheiro de Batalha",
+      "nome_original": "Battlechef Buckler",
+      "pagina_pdf": 36,
+      "tipo": "Armadura (escudo pequeno)",
+      "raridade": "incomum",
+      "np_sugerido": [
+        3,
+        5
+      ],
+      "ignora_teto": false,
+      "consumivel": false,
+      "descricao": "A tampa de panela de um chef aventureiro famoso, reaproveitada como escudo.",
+      "efeitos": [
+        {
+          "efeito": "+5 nos testes de Resistência contra dano de fogo",
+          "conta_no_limite": "não conta"
+        },
+        {
+          "efeito": "Virado de boca para baixo sobre uma panela com até 8 litros de líquido à base de água, o ferve em 10 minutos",
+          "conta_no_limite": "não conta"
+        }
+      ],
+      "conversao": "A vantagem nos salvamentos contra fogo vira +5 (grande). Como só vale contra fogo, é bônus condicional e não conta no teto (decisão a confirmar). O volume de 2 galões vira cerca de 8 litros.",
+      "revisar": [
+        "Decidir se todo bônus condicional (só contra um tipo de dano) deixa de contar no teto."
+      ]
+    },
+    {
+      "id": "pocao_do_banho",
+      "nome": "Poção do Banho",
+      "nome_original": "Bath Potion",
+      "pagina_pdf": 35,
+      "tipo": "Poção",
+      "raridade": "comum",
+      "np_sugerido": [
+        2,
+        10
+      ],
+      "ignora_teto": false,
+      "consumivel": true,
+      "descricao": "Poção borbulhante com cheiro de lavanda. Quem a bebe fica limpo: sujeira, hálito, cabelo e unhas, por 24 horas; bolhas escapam da boca durante o efeito.",
+      "efeitos": [
+        {
+          "efeito": "Sem efeito de regra: só de cena (limpeza por 24 horas)",
+          "conta_no_limite": "não conta"
+        }
+      ],
+      "conversao": "Item de cena. Pode dar +2 em Persuasão numa audiência formal se o Mestre achar que a aparência ajuda.",
+      "revisar": []
+    },
+    {
+      "id": "diadema_aviario",
+      "nome": "Diadema Aviário",
+      "nome_original": "Avian Circlet",
+      "pagina_pdf": 32,
+      "tipo": "Item maravilhoso (tiara)",
+      "raridade": "raro",
+      "np_sugerido": [
+        6,
+        7
+      ],
+      "ignora_teto": false,
+      "consumivel": false,
+      "descricao": "Tiara de prata que dá poder sobre certas criaturas voadoras.",
+      "efeitos": [
+        {
+          "efeito": "À vontade (ação padrão): Compreender 2 (falar e entender), só com feras que têm Voo",
+          "conta_no_limite": "efeito de área ou percepção"
+        },
+        {
+          "efeito": "À vontade (ação padrão): enviar uma mensagem por uma fera com Voo (Comunicação à distância, só com ela)",
+          "conta_no_limite": "efeito de área ou percepção"
+        },
+        {
+          "efeito": "Uma vez por dia: tocando uma fera voadora dócil, vê pelos olhos dela por 1 minuto e fica cego para o que está à sua volta; encerra com uma ação",
+          "conta_no_limite": "efeito de área ou percepção"
+        }
+      ],
+      "conversao": "'Falar com animais' e 'mensagem animal' viram Compreender e Comunicação limitados a feras voadoras. O 'uma vez por dia' vira falha de uso limitado.",
+      "revisar": [
+        "O livro continua o texto na página seguinte (descanso longo)."
+      ]
+    },
+    {
+      "id": "arco_da_muralha",
+      "nome": "Arco da Muralha",
+      "nome_original": "Battlement Bow",
+      "pagina_pdf": 36,
+      "tipo": "Arma (qualquer arco)",
+      "raridade": "incomum",
+      "np_sugerido": [
+        3,
+        5
+      ],
+      "ignora_teto": false,
+      "consumivel": false,
+      "descricao": "Arco com proteções de abjuração passivas.",
+      "efeitos": [
+        {
+          "efeito": "Quando acerta um ataque à distância com o arco, ganha cobertura parcial contra esse alvo (–2 nos ataques à distância e nas magias dele contra você) até o início do seu próximo turno. Se acertar outro alvo, a barreira passa a protegê-lo desse novo alvo",
+          "conta_no_limite": "não conta"
+        }
+      ],
+      "conversao": "Meia cobertura do livro vira cobertura parcial (–2), como na tabela do Livro do Jogador.",
+      "revisar": []
+    },
+    {
+      "id": "bolsa_de_gotas_do_sol",
+      "nome": "Bolsa de Gotas do Sol",
+      "nome_original": "Bag of Sundrops",
+      "pagina_pdf": 32,
+      "tipo": "Item maravilhoso (consumível)",
+      "raridade": "incomum",
+      "np_sugerido": [
+        3,
+        5
+      ],
+      "ignora_teto": false,
+      "consumivel": true,
+      "descricao": "Uma bolsinha colorida cheia de esferas douradas que brilham de leve: 1d6 + 4 gotas do sol (de 5 a 10).",
+      "efeitos": [
+        {
+          "efeito": "Ação padrão: arremessa uma gota num ponto ou objeto que veja a até 9 m. Ela explode num pilar de luz do sol de 1,5 m de raio e 12 m de altura, que dura até o início do seu próximo turno. Dissipar magia contra a luz a encerra antes",
+          "conta_no_limite": "efeito de área ou percepção"
+        }
+      ],
+      "conversao": "O pilar de luz vira um efeito sustentado de 1 rodada. A luz do sol conta como luz do dia para criaturas sensíveis a ela. Cada gota é de uso único.",
+      "revisar": [
+        "Conferir se a luz do sol precisa de graduação de Aflição contra criaturas sensíveis (fotofobia)."
+      ]
+    },
+    {
+      "id": "perfurador_do_mar_astral",
+      "nome": "Perfurador do Mar Astral",
+      "nome_original": "Astral Sea Piercer",
+      "pagina_pdf": 31,
+      "tipo": "Arma (picareta de guerra)",
+      "raridade": "lendário",
+      "np_sugerido": [
+        10,
+        20
+      ],
+      "ignora_teto": true,
+      "ignora_teto_do": "o +3 de ataque e o +3 de Dano da própria arma",
+      "consumivel": false,
+      "descricao": "Uma picareta de guerra dourada, forjada nas profundezas do Plano Astral. Deixa um rastro fraco de energia extraplanar quando brandida.",
+      "efeitos": [
+        {
+          "efeito": "+3 no ataque e +3 de Dano",
+          "conta_no_limite": "ignora o teto (só este bônus)"
+        },
+        {
+          "efeito": "+1 de Dano de Força em todo acerto",
+          "conta_no_limite": "ataque + efeito"
+        },
+        {
+          "efeito": "No Plano Astral, sempre sabe a direção do portal mais próximo para outro plano (Sentido, só isso)",
+          "conta_no_limite": "não conta"
+        },
+        {
+          "efeito": "Portal (4 cargas, recupera 1d3 + 1 por dia ao amanhecer): ação de movimento e 1 carga para abrir uma fenda de 1 minuto numa superfície plana. Com outra carga, uma segunda fenda a até 90 m abre o portal entre as duas até o fim do seu próximo turno, para criaturas e objetos Médios ou menores",
+          "conta_no_limite": "efeito de área ou percepção"
+        },
+        {
+          "efeito": "Ao acertar uma criatura Pequena ou maior, pode gastar 1 carga para +2 de Dano de Força (uma fenda se abre no corpo dela)",
+          "conta_no_limite": "ataque + efeito"
+        }
+      ],
+      "conversao": "O +3 de ataque e dano do livro vira o mesmo bônus e é o item que deixa de contar no teto, como exemplo de lendário. O dado 1d4 de Força vira +1 de Dano e o 1d8 por carga vira +2. As cargas viram usos limitados por dia. O texto lido para aqui; o item continua nas páginas seguintes.",
+      "revisar": [
+        "O livro continua o texto do item (fendas na criatura) além do que foi lido.",
+        "Decidir se o item lendário que ignora o teto precisa de um limite próprio (por exemplo, até +3)."
+      ]
+    }
+  ]
+}
