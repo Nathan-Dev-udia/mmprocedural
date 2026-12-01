@@ -1675,6 +1675,326 @@
           ]
         }
       ]
+    },
+    {
+      "id": "comercio",
+      "nome": "Comércio e contrabando",
+      "blocos": [
+        {
+          "tipo": "formulas",
+          "titulo": "Contas de uma corrida [Casa]",
+          "itens": [
+            "**Preço por tonelada** = preço base × mercado (região que produz ×0,7, comum ×1, que procura ×1,5) × humor do mercado",
+            "**Negociação** = ±10% por grau de Persuasão contra Intuição do comerciante (máximo 30%)",
+            "**Lucro** = venda − compra − tarifa do destino − atracação − combustível (1% do preço da nave por salto)",
+            "**Receptador** paga o preço de mercado × multiplicador do mercado negro do Saga ÷ 2"
+          ]
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Regiões da galáxia",
+          "colunas": [
+            "Região",
+            "Mundos",
+            "Tarifa",
+            "Fiscalização",
+            "Atracação"
+          ],
+          "linhas": [
+            [
+              "Mundos do Núcleo",
+              "Coruscant, Corellia, Alderaan, Kuat",
+              "20%",
+              "+12",
+              "100 cr/dia"
+            ],
+            [
+              "Colônias",
+              "Commenor, Abregado-rae",
+              "15%",
+              "+10",
+              "75 cr/dia"
+            ],
+            [
+              "Orla Interior",
+              "Onderon, Denon, Thyferra",
+              "10%",
+              "+8",
+              "50 cr/dia"
+            ],
+            [
+              "Região de Expansão",
+              "mundos de mineração e indústria pesada",
+              "10%",
+              "+6",
+              "40 cr/dia"
+            ],
+            [
+              "Orla Média",
+              "Naboo, Kashyyyk, Ord Mantell",
+              "5%",
+              "+4",
+              "25 cr/dia"
+            ],
+            [
+              "Orla Exterior",
+              "Tatooine, Kessel, Bespin, Ryloth",
+              "5%",
+              "+2",
+              "10 cr/dia"
+            ],
+            [
+              "Espaço Hutt",
+              "Nal Hutta, Nar Shaddaa",
+              "10%",
+              "+0",
+              "20 cr/dia"
+            ]
+          ],
+          "nota": "Fiscalização: bônus do fiscal em Percepção e Intuição e dos sensores da patrulha. Distância para o frete: Núcleo, Colônias, Orla Interior, Expansão, Orla Média e Orla Exterior/Espaço Hutt são anéis seguidos, uma região por anel."
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Mercadorias",
+          "colunas": [
+            "Mercadoria",
+            "Preço base (t)",
+            "Restrição",
+            "Barata em",
+            "Procurada em"
+          ],
+          "linhas": [
+            [
+              "Grãos e rações",
+              "200 cr",
+              "—",
+              "Orla Interior, Orla Média",
+              "Mundos do Núcleo, Colônias, Orla Exterior"
+            ],
+            [
+              "Minério bruto",
+              "300 cr",
+              "—",
+              "Região de Expansão, Orla Exterior",
+              "Mundos do Núcleo, Colônias"
+            ],
+            [
+              "Metais refinados e duraço",
+              "1.000 cr",
+              "—",
+              "Colônias, Região de Expansão",
+              "Orla Média, Orla Exterior, Espaço Hutt"
+            ],
+            [
+              "Gás tibanna",
+              "1.500 cr",
+              "Licenciada",
+              "Orla Exterior",
+              "Mundos do Núcleo, Colônias"
+            ],
+            [
+              "Peças de nave e maquinário",
+              "2.500 cr",
+              "—",
+              "Mundos do Núcleo, Colônias",
+              "Orla Média, Orla Exterior, Espaço Hutt"
+            ],
+            [
+              "Eletrônicos e dróides",
+              "3.000 cr",
+              "—",
+              "Mundos do Núcleo",
+              "Orla Interior, Orla Exterior, Espaço Hutt"
+            ],
+            [
+              "Bens de luxo (vinhos, sedas, arte)",
+              "4.000 cr",
+              "—",
+              "Mundos do Núcleo, Orla Média",
+              "Colônias, Espaço Hutt"
+            ],
+            [
+              "Medicamentos e bacta",
+              "5.000 cr",
+              "Licenciada",
+              "Orla Interior",
+              "Orla Média, Orla Exterior, Espaço Hutt"
+            ],
+            [
+              "Armas e munição",
+              "6.000 cr",
+              "Militar",
+              "Mundos do Núcleo, Colônias",
+              "Orla Exterior, Espaço Hutt"
+            ],
+            [
+              "Especiaria (glitterstim)",
+              "1.000 cr",
+              "Ilegal",
+              "Orla Exterior",
+              "Mundos do Núcleo, Colônias, Orla Interior"
+            ]
+          ],
+          "nota": "Restrição pela Tabela 8-2 do Saga (aba Galáxia e créditos): sem licença, só no mercado negro."
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Humor do mercado (d20, opcional)",
+          "colunas": [
+            "d20",
+            "Estado",
+            "Fator",
+            "Por quê"
+          ],
+          "linhas": [
+            [
+              "1–2",
+              "Saturado",
+              "×0,5",
+              "Três cargueiros chegaram antes de você."
+            ],
+            [
+              "3–6",
+              "Fraco",
+              "×0,8",
+              "Pouca procura nesta semana."
+            ],
+            [
+              "7–14",
+              "Normal",
+              "×1",
+              "O preço da tabela."
+            ],
+            [
+              "15–18",
+              "Aquecido",
+              "×1,2",
+              "Uma frota ou uma festa de um nobre na cidade."
+            ],
+            [
+              "19–20",
+              "Escassez",
+              "×1,5",
+              "Bloqueio imperial, praga ou guerra no setor."
+            ]
+          ],
+          "nota": "Role uma vez por mercadoria quando a nave chega ao porto; vale até ela partir."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Comprar, vender e fretar",
+          "itens": [
+            "**Achar o mercado:** Investigação CD 15 no porto (1 hora) revela o que a região produz, procura e o humor do mercado. Com Especialidade: Submundo, a mesma CD também acha um contato do mercado negro.",
+            "**Negociar:** Persuasão contra Intuição do comerciante (+4 comum, +8 experiente, +12 Hutt). Cada grau de sucesso melhora o preço em 10% a seu favor (máximo 30%); cada grau de falha piora em 10%. Um teste por carga.",
+            "**Tarifa:** paga no destino sobre o valor de venda da carga declarada. Carga escondida não paga tarifa (é por isso que até grão vira contrabando).",
+            "**Atracação:** a taxa diária da região, por nave. **Combustível:** 1% do preço da nave por salto.",
+            "**Mercado negro:** mercadoria restrita sem licença só é vendida a um receptador, achado com Investigação contra a CD do Saga. Ele paga o preço de mercado × o multiplicador do Saga ÷ 2. No Espaço Hutt não precisa de receptador: vende-se pelo preço de mercado, sem licença.",
+            "**Licença:** quem quer vender restrita às claras paga a taxa do Saga sobre o valor (Especialidade: Política contra a CD do Saga) e vende pelo preço de mercado, com tarifa.",
+            "**Frete legal:** 20 cr por tonelada por região de distância (mínimo 1), pagos na entrega. Sem risco, sem lucro de revenda.",
+            "**Corrida por encomenda:** o patrão (um Hutt, um sindicato, a Aliança) entrega a carga e paga 20% do valor de venda dela na chegada. Perder a carga vira dívida pelo valor de venda inteiro.",
+            "**Passageiros:** cobram como a passagem da tabela de serviços (aba Galáxia e créditos). Passageiro que foge do Império conta como carga Militar se for achado."
+          ]
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Esconderijos na nave",
+          "colunas": [
+            "Esconderijo",
+            "CD da busca",
+            "Guarda",
+            "Preço",
+            "Instalar"
+          ],
+          "linhas": [
+            [
+              "Carga solta no porão",
+              "0",
+              "toda a carga",
+              "0 cr",
+              "—"
+            ],
+            [
+              "Caixotes com etiqueta falsa",
+              "15",
+              "toda a carga",
+              "100 cr",
+              "Enganação CD 10"
+            ],
+            [
+              "Fundo falso improvisado",
+              "20",
+              "2% da carga da nave",
+              "500 cr",
+              "Tecnologia CD 15, 1 dia"
+            ],
+            [
+              "Compartimento profissional",
+              "25",
+              "5% da carga da nave",
+              "5.000 cr",
+              "Tecnologia CD 20, 3 dias"
+            ],
+            [
+              "Compartimento blindado contra sensores",
+              "30",
+              "5% da carga da nave",
+              "20.000 cr",
+              "Tecnologia CD 25, 7 dias"
+            ]
+          ],
+          "nota": "Um YT-1300 (100 t) esconde 5 t num compartimento profissional."
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Inspeção na alfândega",
+          "itens": [
+            "**1. Patrulha:** na chegada a um porto, o Mestre rola d20 + Fiscalização; com 20 ou mais, a nave é chamada para inspeção. Fugir: Veículos contra Percepção dos sensores (d20 + Fiscalização); se falhar, perseguição pelas regras de combate de naves (aba Naves) até saltar para o hiperespaço.",
+            "**2. Papelada:** um manifesto em ordem e boa conversa poupam a busca: Enganação contra Intuição do fiscal (d20 + Fiscalização). Manifesto falsificado: +2 (Tecnologia CD 15 para fazer). Com sucesso, só olham os papéis e a carga solta.",
+            "**3. Busca:** Percepção do fiscal (d20 + Fiscalização) contra a CD do esconderijo. Cada esconderijo é testado à parte.",
+            "**4. Suborno:** antes ou depois da busca, Persuasão contra Intuição do fiscal. Custa 10% do valor da carga escondida (Licenciada e Restrita) ou 25% (Militar e Ilegal). Falhar por 2 ou mais graus é crime: a consequência sobe uma linha.",
+            "**Despejar a carga:** antes da abordagem, ação de movimento e Tecnologia CD 10. A carga se perde no espaço; se era de um patrão, a dívida fica."
+          ]
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Pego com a carga",
+          "colunas": [
+            "Carga",
+            "Consequência"
+          ],
+          "linhas": [
+            [
+              "Livre (fugindo da tarifa)",
+              "Paga a tarifa em dobro. A carga fica retida até pagar."
+            ],
+            [
+              "Licenciada",
+              "Multa de 2× a taxa da licença e a licença em si. Carga retida até pagar."
+            ],
+            [
+              "Restrita",
+              "Carga confiscada e multa igual ao valor dela. O capitão é fichado."
+            ],
+            [
+              "Militar",
+              "Carga confiscada, multa de 2× o valor e nave apreendida até o julgamento. Ganha a complicação Procurado pelo Império se fugir."
+            ],
+            [
+              "Ilegal",
+              "Carga confiscada, nave apreendida, capitão e tripulação presos. Fugir rende Procurado pelo Império e, se a carga era de um Hutt, Dívida."
+            ]
+          ]
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Exemplo: uma corrida do YT-1300",
+          "itens": [
+            "**Ida, legal:** 50 t de grãos em Naboo (Orla Média, produz: 7.000 cr), vendidas em Tatooine (Orla Exterior, procura: 15.000 cr). Tarifa de 5%: 750 cr. Lucro de 7.250 cr, menos atracação e combustível.",
+            "**Volta, por baixo dos panos:** 5 t de especiaria em Kessel (3.500 cr) no compartimento profissional (CD 25), vendidas a um receptador em Denon (Orla Interior, procura, mercado negro ×5 ÷ 2: 18.750 cr). Achar o receptador: Investigação CD 25.",
+            "**O risco:** na Orla Interior o fiscal tem +8. Se a nave for abordada e ele vencer a CD 25 do compartimento, é carga Ilegal: nave apreendida e tripulação presa."
+          ]
+        }
+      ]
     }
   ]
 }

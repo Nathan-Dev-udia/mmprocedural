@@ -187,7 +187,7 @@ def test_escudo_tem_as_abas_e_a_letalidade_equilibrada(dados):
     assert escudo.conferir(montado) == []
     assert montado["letalidade_atual"] == "equilibrada"
     assert [a["id"] for a in montado["abas"]] == ["testes", "combate", "armas", "condicoes", "forca", "naves",
-                                                  "viagem", "galaxia"]
+                                                  "viagem", "galaxia", "comercio"]
     texto = json.dumps(montado, ensure_ascii=False)
     for proibido in ("Transpassado", "Tiro Preciso", "Ataque Total", "Desprevenido"):
         assert proibido not in texto, proibido
@@ -215,6 +215,56 @@ def test_escudo_traz_a_trilha_do_lado_sombrio_do_saga(dados):
     assert ["Maior", "Usar um poder do Lado Sombrio", "+1"] in transgressoes
     lado_sombrio = {l[0] for l in _bloco_do_escudo(montado, "Poderes do Lado Sombrio")["linhas"]}
     assert lado_sombrio == {"Relâmpago da Força", "Aperto da Força", "Fúria Sombria"}
+
+
+def _comercio():
+    caminho = FONTE.parent.parent / "comercio.json"
+    return json.loads(caminho.read_text(encoding="utf-8"))
+
+
+def test_comercio_tem_mercadorias_coerentes_com_as_regioes_e_o_saga():
+    comercio = _comercio()
+    regioes = {r["id"] for r in comercio["regioes"]}
+    assert set(comercio["restricoes"]) == {"Licenciada", "Restrita", "Militar", "Ilegal"}
+    for m in comercio["mercadorias"]:
+        assert m["produz"] and m["procura"], m["id"]
+        assert set(m["produz"]) <= regioes and set(m["procura"]) <= regioes, m["id"]
+        assert not set(m["produz"]) & set(m["procura"]), m["id"]
+        assert m["restricao"] is None or m["restricao"] in comercio["restricoes"], m["id"]
+    # Toda corrida da região que produz para a que procura dá lucro antes das despesas.
+    assert comercio["fatores"]["produz"] < comercio["fatores"]["comum"] < comercio["fatores"]["procura"]
+
+
+def test_comercio_usa_o_mercado_negro_do_saga_e_o_exemplo_fecha_a_conta():
+    import importlib.util
+    caminho = FONTE.parent.parent.parent.parent.parent / "ferramentas" / "criar_star_wars_comercio.py"
+    spec = importlib.util.spec_from_file_location("criar_star_wars_comercio", caminho)
+    modulo = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(modulo)
+    mercadorias = {m["id"]: m for m in modulo.MERCADORIAS}
+    assert modulo.preco_de_mercado(mercadorias["graos"], "orla_media") == 140
+    assert modulo.preco_de_mercado(mercadorias["graos"], "orla_exterior") == 300
+    assert modulo.preco_de_mercado(mercadorias["graos"], "expansao") == 200
+    # Especiaria procurada na Orla Interior: 1.000 × 1,5 × 5 (Ilegal, Saga) ÷ 2.
+    assert modulo.venda_no_mercado_negro(mercadorias["especiaria"], "orla_interior") == 3750
+    assert modulo.distancia("nucleo", "orla_exterior") == 5
+    assert modulo.distancia("orla_exterior", "espaco_hutt") == 1
+    # O JSON gravado é o que o script gera.
+    assert _comercio()["exemplo"] == modulo.COMERCIO["exemplo"]
+    assert "Lucro de 7.250 cr" in modulo.COMERCIO["exemplo"][0]
+
+
+def test_escudo_tem_a_aba_de_comercio_e_contrabando(dados):
+    montado = _escudo(dados)
+    comercio = _comercio()
+    mercadorias = _bloco_do_escudo(montado, "Mercadorias")["linhas"]
+    assert {l[0] for l in mercadorias} == {m["nome"] for m in comercio["mercadorias"]}
+    regioes = _bloco_do_escudo(montado, "Regiões da galáxia")["linhas"]
+    assert ["Mundos do Núcleo", "Coruscant, Corellia, Alderaan, Kuat", "20%", "+12", "100 cr/dia"] in regioes
+    esconderijos = _bloco_do_escudo(montado, "Esconderijos na nave")["linhas"]
+    assert [l[1] for l in esconderijos] == ["0", "15", "20", "25", "30"]
+    pego = {l[0] for l in _bloco_do_escudo(montado, "Pego com a carga")["linhas"]}
+    assert {"Licenciada", "Restrita", "Militar", "Ilegal"} <= pego
 
 
 def test_escudo_aparece_no_site_e_baixa(dados):

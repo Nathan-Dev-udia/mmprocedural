@@ -1,8 +1,9 @@
 """Gera dados/escudo/star_wars.json, o Escudo do Mestre de Star Wars.
 
 Uso: python ferramentas/criar_star_wars_escudo.py
-Rode depois de criar_star_wars_base.py e criar_star_wars_naves.py: as tabelas de armas e de naves são lidas do
-equipment.json e do naves.json, para o escudo nunca ficar diferente do gerador.
+Rode depois de criar_star_wars_base.py, criar_star_wars_naves.py e criar_star_wars_comercio.py: as tabelas de armas,
+de naves e de comércio são lidas do equipment.json, do naves.json e do comercio.json, para o escudo nunca ficar
+diferente do gerador.
 
 - Regras gerais de M&M (ações, manobras, condições, tratamento): ferramentas/escudo_mm.py.
 - A Força, o Lado Sombrio, itens restritos e serviços: Star Wars Edição Saga (dados/generos/star_wars/fonte/saga/),
@@ -29,6 +30,7 @@ tabela, lista = mm.tabela, mm.lista
 EQUIPAMENTO = json.loads((GENERO / "equipment.json").read_text(encoding="utf-8"))
 PODERES = json.loads((GENERO / "powers.json").read_text(encoding="utf-8"))
 NAVES = json.loads((GENERO / "naves.json").read_text(encoding="utf-8"))
+COMERCIO_DADOS = json.loads((GENERO / "comercio.json").read_text(encoding="utf-8"))
 SAGA_EQUIPAMENTO = json.loads((FONTE / "equipamento.json").read_text(encoding="utf-8"))
 
 
@@ -263,6 +265,54 @@ GALAXIA = {"id": "galaxia", "nome": "Galáxia e créditos", "blocos": [
     ]),
 ]}
 
+# ---------------------------------------------------------------- Comércio e contrabando (do comercio.json)
+
+def _fator(valor):
+    return f"×{valor:g}".replace(".", ",")
+
+
+def _nomes_das_regioes(ids):
+    nomes = {r["id"]: r["nome"] for r in COMERCIO_DADOS["regioes"]}
+    return ", ".join(nomes[i] for i in ids)
+
+
+def _percentual(fracao):
+    return "toda a carga" if fracao >= 1 else f"{fracao * 100:g}% da carga da nave"
+
+
+F = COMERCIO_DADOS["fatores"]
+COMERCIO = {"id": "comercio", "nome": "Comércio e contrabando", "blocos": [
+    {"tipo": "formulas", "titulo": "Contas de uma corrida [Casa]", "itens": [
+        f"**Preço por tonelada** = preço base × mercado (região que produz {_fator(F['produz'])}, comum "
+        f"{_fator(F['comum'])}, que procura {_fator(F['procura'])}) × humor do mercado",
+        "**Negociação** = ±10% por grau de Persuasão contra Intuição do comerciante (máximo 30%)",
+        "**Lucro** = venda − compra − tarifa do destino − atracação − combustível (1% do preço da nave por salto)",
+        "**Receptador** paga o preço de mercado × multiplicador do mercado negro do Saga ÷ 2",
+    ]},
+    tabela("Regiões da galáxia", ["Região", "Mundos", "Tarifa", "Fiscalização", "Atracação"],
+           [[r["nome"], r["mundos"], f"{r['tarifa']}%", f"+{r['fiscalizacao']}", f"{creditos(r['atracacao'])}/dia"]
+            for r in COMERCIO_DADOS["regioes"]],
+           nota="Fiscalização: bônus do fiscal em Percepção e Intuição e dos sensores da patrulha. Distância para o "
+                "frete: Núcleo, Colônias, Orla Interior, Expansão, Orla Média e Orla Exterior/Espaço Hutt são anéis "
+                "seguidos, uma região por anel."),
+    tabela("Mercadorias", ["Mercadoria", "Preço base (t)", "Restrição", "Barata em", "Procurada em"],
+           [[m["nome"], creditos(m["preco"]), m["restricao"] or "—", _nomes_das_regioes(m["produz"]),
+             _nomes_das_regioes(m["procura"])] for m in COMERCIO_DADOS["mercadorias"]],
+           nota="Restrição pela Tabela 8-2 do Saga (aba Galáxia e créditos): sem licença, só no mercado negro."),
+    tabela("Humor do mercado (d20, opcional)", ["d20", "Estado", "Fator", "Por quê"],
+           [[h["d20"], h["estado"], _fator(h["fator"]), h["texto"]] for h in COMERCIO_DADOS["humor_do_mercado"]],
+           nota="Role uma vez por mercadoria quando a nave chega ao porto; vale até ela partir."),
+    lista("Comprar, vender e fretar", COMERCIO_DADOS["negociacao"] + COMERCIO_DADOS["frete"]),
+    tabela("Esconderijos na nave", ["Esconderijo", "CD da busca", "Guarda", "Preço", "Instalar"],
+           [[e["nome"], str(e["cd"]), _percentual(e["capacidade"]), creditos(e["preco"]), e["instalar"]]
+            for e in COMERCIO_DADOS["esconderijos"]],
+           nota="Um YT-1300 (100 t) esconde 5 t num compartimento profissional."),
+    lista("Inspeção na alfândega", COMERCIO_DADOS["inspecao"]),
+    tabela("Pego com a carga", ["Carga", "Consequência"],
+           [[c["restricao"], c["efeito"]] for c in COMERCIO_DADOS["consequencias"]]),
+    lista("Exemplo: uma corrida do YT-1300", COMERCIO_DADOS["exemplo"]),
+]}
+
 ESCUDO = {
     "genero": "star_wars",
     "titulo": "Escudo do Mestre — Star Wars",
@@ -277,7 +327,7 @@ ESCUDO = {
         "recuperacao_extras": ["**Bacta:** um tanque de bacta recupera 1 condição de dano por hora em qualquer "
                                "letalidade (300 cr por hora)."],
     },
-    "abas": [TESTES, COMBATE, ARMAS, CONDICOES, FORCA, NAVES_ABA, VIAGEM, GALAXIA],
+    "abas": [TESTES, COMBATE, ARMAS, CONDICOES, FORCA, NAVES_ABA, VIAGEM, GALAXIA, COMERCIO],
 }
 
 DESTINO.write_text(json.dumps(ESCUDO, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

@@ -1,0 +1,368 @@
+{
+  "_fonte": "[Casa] regra de comércio do projeto; restrições e mercado negro do Star Wars Edição Saga (Tabela 8-2)",
+  "fatores": {
+    "produz": 0.7,
+    "comum": 1.0,
+    "procura": 1.5
+  },
+  "regioes": [
+    {
+      "id": "nucleo",
+      "nome": "Mundos do Núcleo",
+      "anel": 0,
+      "mundos": "Coruscant, Corellia, Alderaan, Kuat",
+      "tarifa": 20,
+      "fiscalizacao": 12,
+      "atracacao": 100,
+      "perfil": "Capital imperial e estaleiros. Rica, vigiada e faminta de matéria-prima."
+    },
+    {
+      "id": "colonias",
+      "nome": "Colônias",
+      "anel": 1,
+      "mundos": "Commenor, Abregado-rae",
+      "tarifa": 15,
+      "fiscalizacao": 10,
+      "atracacao": 75,
+      "perfil": "Indústria antiga e leal ao Império. Fábricas de armas e de peças."
+    },
+    {
+      "id": "orla_interior",
+      "nome": "Orla Interior",
+      "anel": 2,
+      "mundos": "Onderon, Denon, Thyferra",
+      "tarifa": 10,
+      "fiscalizacao": 8,
+      "atracacao": 50,
+      "perfil": "Mundos agrícolas e o bacta de Thyferra. Guarnições em cada porto."
+    },
+    {
+      "id": "expansao",
+      "nome": "Região de Expansão",
+      "anel": 3,
+      "mundos": "mundos de mineração e indústria pesada",
+      "tarifa": 10,
+      "fiscalizacao": 6,
+      "atracacao": 40,
+      "perfil": "Minas e fundições exploradas até o fim pelas corporações."
+    },
+    {
+      "id": "orla_media",
+      "nome": "Orla Média",
+      "anel": 4,
+      "mundos": "Naboo, Kashyyyk, Ord Mantell",
+      "tarifa": 5,
+      "fiscalizacao": 4,
+      "atracacao": 25,
+      "perfil": "Fazendas, florestas e entrepostos de comerciantes livres."
+    },
+    {
+      "id": "orla_exterior",
+      "nome": "Orla Exterior",
+      "anel": 5,
+      "mundos": "Tatooine, Kessel, Bespin, Ryloth",
+      "tarifa": 5,
+      "fiscalizacao": 2,
+      "atracacao": 10,
+      "perfil": "Fronteira sem lei: minas de especiaria, gás tibanna e muita falta de tudo."
+    },
+    {
+      "id": "espaco_hutt",
+      "nome": "Espaço Hutt",
+      "anel": 5,
+      "mundos": "Nal Hutta, Nar Shaddaa",
+      "tarifa": 10,
+      "fiscalizacao": 0,
+      "atracacao": 20,
+      "perfil": "O Império não entra. A tarifa é o pedágio do clã Hutt; o mercado negro é o mercado.",
+      "sem_mercado_negro": true
+    }
+  ],
+  "mercadorias": [
+    {
+      "id": "graos",
+      "nome": "Grãos e rações",
+      "preco": 200,
+      "restricao": null,
+      "produz": [
+        "orla_interior",
+        "orla_media"
+      ],
+      "procura": [
+        "nucleo",
+        "colonias",
+        "orla_exterior"
+      ]
+    },
+    {
+      "id": "minerio",
+      "nome": "Minério bruto",
+      "preco": 300,
+      "restricao": null,
+      "produz": [
+        "expansao",
+        "orla_exterior"
+      ],
+      "procura": [
+        "nucleo",
+        "colonias"
+      ]
+    },
+    {
+      "id": "metais",
+      "nome": "Metais refinados e duraço",
+      "preco": 1000,
+      "restricao": null,
+      "produz": [
+        "colonias",
+        "expansao"
+      ],
+      "procura": [
+        "orla_media",
+        "orla_exterior",
+        "espaco_hutt"
+      ]
+    },
+    {
+      "id": "tibanna",
+      "nome": "Gás tibanna",
+      "preco": 1500,
+      "restricao": "Licenciada",
+      "produz": [
+        "orla_exterior"
+      ],
+      "procura": [
+        "nucleo",
+        "colonias"
+      ]
+    },
+    {
+      "id": "pecas",
+      "nome": "Peças de nave e maquinário",
+      "preco": 2500,
+      "restricao": null,
+      "produz": [
+        "nucleo",
+        "colonias"
+      ],
+      "procura": [
+        "orla_media",
+        "orla_exterior",
+        "espaco_hutt"
+      ]
+    },
+    {
+      "id": "eletronicos",
+      "nome": "Eletrônicos e dróides",
+      "preco": 3000,
+      "restricao": null,
+      "produz": [
+        "nucleo"
+      ],
+      "procura": [
+        "orla_interior",
+        "orla_exterior",
+        "espaco_hutt"
+      ]
+    },
+    {
+      "id": "luxo",
+      "nome": "Bens de luxo (vinhos, sedas, arte)",
+      "preco": 4000,
+      "restricao": null,
+      "produz": [
+        "nucleo",
+        "orla_media"
+      ],
+      "procura": [
+        "colonias",
+        "espaco_hutt"
+      ]
+    },
+    {
+      "id": "bacta",
+      "nome": "Medicamentos e bacta",
+      "preco": 5000,
+      "restricao": "Licenciada",
+      "produz": [
+        "orla_interior"
+      ],
+      "procura": [
+        "orla_media",
+        "orla_exterior",
+        "espaco_hutt"
+      ]
+    },
+    {
+      "id": "armas",
+      "nome": "Armas e munição",
+      "preco": 6000,
+      "restricao": "Militar",
+      "produz": [
+        "nucleo",
+        "colonias"
+      ],
+      "procura": [
+        "orla_exterior",
+        "espaco_hutt"
+      ]
+    },
+    {
+      "id": "especiaria",
+      "nome": "Especiaria (glitterstim)",
+      "preco": 1000,
+      "restricao": "Ilegal",
+      "produz": [
+        "orla_exterior"
+      ],
+      "procura": [
+        "nucleo",
+        "colonias",
+        "orla_interior"
+      ]
+    }
+  ],
+  "humor_do_mercado": [
+    {
+      "d20": "1–2",
+      "estado": "Saturado",
+      "fator": 0.5,
+      "texto": "Três cargueiros chegaram antes de você."
+    },
+    {
+      "d20": "3–6",
+      "estado": "Fraco",
+      "fator": 0.8,
+      "texto": "Pouca procura nesta semana."
+    },
+    {
+      "d20": "7–14",
+      "estado": "Normal",
+      "fator": 1.0,
+      "texto": "O preço da tabela."
+    },
+    {
+      "d20": "15–18",
+      "estado": "Aquecido",
+      "fator": 1.2,
+      "texto": "Uma frota ou uma festa de um nobre na cidade."
+    },
+    {
+      "d20": "19–20",
+      "estado": "Escassez",
+      "fator": 1.5,
+      "texto": "Bloqueio imperial, praga ou guerra no setor."
+    }
+  ],
+  "restricoes": {
+    "Licenciada": {
+      "licenca": 5,
+      "mercado_negro": 2,
+      "cd": 10
+    },
+    "Restrita": {
+      "licenca": 10,
+      "mercado_negro": 3,
+      "cd": 15
+    },
+    "Militar": {
+      "licenca": 20,
+      "mercado_negro": 4,
+      "cd": 20
+    },
+    "Ilegal": {
+      "licenca": 50,
+      "mercado_negro": 5,
+      "cd": 25
+    }
+  },
+  "negociacao": [
+    "**Achar o mercado:** Investigação CD 15 no porto (1 hora) revela o que a região produz, procura e o humor do mercado. Com Especialidade: Submundo, a mesma CD também acha um contato do mercado negro.",
+    "**Negociar:** Persuasão contra Intuição do comerciante (+4 comum, +8 experiente, +12 Hutt). Cada grau de sucesso melhora o preço em 10% a seu favor (máximo 30%); cada grau de falha piora em 10%. Um teste por carga.",
+    "**Tarifa:** paga no destino sobre o valor de venda da carga declarada. Carga escondida não paga tarifa (é por isso que até grão vira contrabando).",
+    "**Atracação:** a taxa diária da região, por nave. **Combustível:** 1% do preço da nave por salto.",
+    "**Mercado negro:** mercadoria restrita sem licença só é vendida a um receptador, achado com Investigação contra a CD do Saga. Ele paga o preço de mercado × o multiplicador do Saga ÷ 2. No Espaço Hutt não precisa de receptador: vende-se pelo preço de mercado, sem licença.",
+    "**Licença:** quem quer vender restrita às claras paga a taxa do Saga sobre o valor (Especialidade: Política contra a CD do Saga) e vende pelo preço de mercado, com tarifa."
+  ],
+  "frete": [
+    "**Frete legal:** 20 cr por tonelada por região de distância (mínimo 1), pagos na entrega. Sem risco, sem lucro de revenda.",
+    "**Corrida por encomenda:** o patrão (um Hutt, um sindicato, a Aliança) entrega a carga e paga 20% do valor de venda dela na chegada. Perder a carga vira dívida pelo valor de venda inteiro.",
+    "**Passageiros:** cobram como a passagem da tabela de serviços (aba Galáxia e créditos). Passageiro que foge do Império conta como carga Militar se for achado."
+  ],
+  "esconderijos": [
+    {
+      "nome": "Carga solta no porão",
+      "cd": 0,
+      "capacidade": 1.0,
+      "preco": 0,
+      "instalar": "—",
+      "texto": "Achada assim que o fiscal olha."
+    },
+    {
+      "nome": "Caixotes com etiqueta falsa",
+      "cd": 15,
+      "capacidade": 1.0,
+      "preco": 100,
+      "instalar": "Enganação CD 10",
+      "texto": "Passa numa olhada; não passa se o fiscal abrir um caixote."
+    },
+    {
+      "nome": "Fundo falso improvisado",
+      "cd": 20,
+      "capacidade": 0.02,
+      "preco": 500,
+      "instalar": "Tecnologia CD 15, 1 dia",
+      "texto": "Painel solto atrás de uma antepara."
+    },
+    {
+      "nome": "Compartimento profissional",
+      "cd": 25,
+      "capacidade": 0.05,
+      "preco": 5000,
+      "instalar": "Tecnologia CD 20, 3 dias",
+      "texto": "Como os do Millennium Falcon."
+    },
+    {
+      "nome": "Compartimento blindado contra sensores",
+      "cd": 30,
+      "capacidade": 0.05,
+      "preco": 20000,
+      "instalar": "Tecnologia CD 25, 7 dias",
+      "texto": "Também esconde a carga de varreduras de sensor."
+    }
+  ],
+  "inspecao": [
+    "**1. Patrulha:** na chegada a um porto, o Mestre rola d20 + Fiscalização; com 20 ou mais, a nave é chamada para inspeção. Fugir: Veículos contra Percepção dos sensores (d20 + Fiscalização); se falhar, perseguição pelas regras de combate de naves (aba Naves) até saltar para o hiperespaço.",
+    "**2. Papelada:** um manifesto em ordem e boa conversa poupam a busca: Enganação contra Intuição do fiscal (d20 + Fiscalização). Manifesto falsificado: +2 (Tecnologia CD 15 para fazer). Com sucesso, só olham os papéis e a carga solta.",
+    "**3. Busca:** Percepção do fiscal (d20 + Fiscalização) contra a CD do esconderijo. Cada esconderijo é testado à parte.",
+    "**4. Suborno:** antes ou depois da busca, Persuasão contra Intuição do fiscal. Custa 10% do valor da carga escondida (Licenciada e Restrita) ou 25% (Militar e Ilegal). Falhar por 2 ou mais graus é crime: a consequência sobe uma linha.",
+    "**Despejar a carga:** antes da abordagem, ação de movimento e Tecnologia CD 10. A carga se perde no espaço; se era de um patrão, a dívida fica."
+  ],
+  "consequencias": [
+    {
+      "restricao": "Livre (fugindo da tarifa)",
+      "efeito": "Paga a tarifa em dobro. A carga fica retida até pagar."
+    },
+    {
+      "restricao": "Licenciada",
+      "efeito": "Multa de 2× a taxa da licença e a licença em si. Carga retida até pagar."
+    },
+    {
+      "restricao": "Restrita",
+      "efeito": "Carga confiscada e multa igual ao valor dela. O capitão é fichado."
+    },
+    {
+      "restricao": "Militar",
+      "efeito": "Carga confiscada, multa de 2× o valor e nave apreendida até o julgamento. Ganha a complicação Procurado pelo Império se fugir."
+    },
+    {
+      "restricao": "Ilegal",
+      "efeito": "Carga confiscada, nave apreendida, capitão e tripulação presos. Fugir rende Procurado pelo Império e, se a carga era de um Hutt, Dívida."
+    }
+  ],
+  "exemplo": [
+    "**Ida, legal:** 50 t de grãos em Naboo (Orla Média, produz: 7.000 cr), vendidas em Tatooine (Orla Exterior, procura: 15.000 cr). Tarifa de 5%: 750 cr. Lucro de 7.250 cr, menos atracação e combustível.",
+    "**Volta, por baixo dos panos:** 5 t de especiaria em Kessel (3.500 cr) no compartimento profissional (CD 25), vendidas a um receptador em Denon (Orla Interior, procura, mercado negro ×5 ÷ 2: 18.750 cr). Achar o receptador: Investigação CD 25.",
+    "**O risco:** na Orla Interior o fiscal tem +8. Se a nave for abordada e ele vencer a CD 25 do compartimento, é carga Ilegal: nave apreendida e tripulação presa."
+  ]
+}
