@@ -218,6 +218,8 @@ def _custo_cheio(poder, dados, poder_id):
     if not item:
         return None
     entrada = dados.get("poderes_do_genero", {}).get(poder_id, {})
+    if "custo_pp" in entrada:
+        return entrada["custo_pp"]
     try:
         return poderes_mod.custo(item, poder.get("graduacao"), entrada.get("custo_por_graduacao"))
     except poderes_mod.PoderInvalido:

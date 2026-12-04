@@ -835,7 +835,7 @@
             [
               "Fosso coberto",
               "Queda; Esquiva CD 15 para se agarrar na borda",
-              "6 m de profundidade: Dano 6"
+              "6 m de profundidade: Dano 4"
             ],
             [
               "Lâmina pendular",
@@ -862,11 +862,20 @@
         },
         {
           "tipo": "lista",
-          "titulo": "Escuridão e luz",
+          "titulo": "Escuridão e luz [Casa]",
           "itens": [
-            "**Sem luz:** camuflagem total (–5) para quem não tem visão no escuro.",
-            "**Tocha:** luz numa área pequena e penumbra (–2) além dela. Tochas: 10 por 0,1 po; lanterna coberta: 5 po.",
-            "**Visão no escuro:** anões, elfos, gnomos, meio-elfos, meio-orcs, tieflings e quase todos os goblinoides; a escuridão vira penumbra ou some."
+            "**Luz normal:** sem penalidade. **Penumbra** (luar, estrelas, além da luz da tocha): –2 no ataque e na Percepção visual. **Breu** (masmorra sem tocha, noite sem luar): –5, e a Percepção visual não funciona.",
+            "**Fontes (hex = 1,5 m):** vela 1,5 m (1 hex); lamparina 4,5 m (3); tocha 6 m (4); lanterna coberta 9 m (6); furta-fogo facho de 18 m (12). Além do alcance, penumbra por mais uma vez o alcance. *Luz do dia*: cerca de 8 m (5 hexes).",
+            "**Visão no escuro (1 PP por grau):** todo grau vê o luar como luz normal. No breu: **1** nada; **2** vê até 4,5 m (3 hexes); **3** até 18 m (12 hexes); **4** sem limite. A *Escuridão* mágica bloqueia qualquer grau; só a Visão do diabo a atravessa.",
+            "**Quem tem:** anão, gnomo, meio-orc, tiefling e goblinoides, o grau 3; elfo e meio-elfo, o grau 1; mortos-vivos, aberrações, dragões e demônios, o grau 4."
+          ]
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Cair com jeito e saltar [Casa]",
+          "itens": [
+            "**Cair:** termina caído. **Acrobacia CD 15** reduz o dano em 1 por grau de sucesso (dano 0: levanta de graça). Pegar quem cai: Destreza CD 5, e a Força de quem pega entra como desconto no dano.",
+            "**Saltar:** Atletismo; metros = teste ÷ 3 (distância com corrida), ÷ 6 (parado), ÷ 15 (para cima com corrida), ÷ 30 (para cima parado). Com corrida: ao menos 3 m (2 hexes) em linha reta. Teste 18: 6 m (4 hexes) com corrida."
           ]
         }
       ]

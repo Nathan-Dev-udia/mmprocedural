@@ -86,10 +86,21 @@ def test_raca_aplica_tracos_e_custa_pontos(fantasia):
     elfo = fantasia["jogador"]["racas"]["elfo"]
     pj = gerar_pj(fantasia, "ladino", 5, raca="elfo")
     assert pj["raca"] == {"id": "elfo", "nome": "Elfo"}
-    assert {"visao_escuro", "ancestralidade_feerica", "sentidos_agucados"} <= set(pj["ficha"]["poderes"])
+    assert {"visao_penumbra", "ancestralidade_feerica", "sentidos_agucados"} <= set(pj["ficha"]["poderes"])
     assert pj["ficha"]["habilidades"]["Agi"] >= 1
     assert pj["validacao"]["total_pp"] == rules.orcamento_de_jogador(5)
-    assert player.custo_da_raca(fantasia, elfo, 5) == 2 + 2 + 2 + 1 + 1   # Agi, visão, feérica, sentidos, Percepção
+    # Agi, visão na penumbra (1 PP menos o desconto racial de 1 PP), feérica, sentidos, Percepção
+    assert player.custo_da_raca(fantasia, elfo, 5) == 2 + 0 + 2 + 1 + 1
+    anao = fantasia["jogador"]["racas"]["anao"]
+    assert player.custo_da_raca(fantasia, anao, 5) == 5   # visão no escuro 3 (3 PP menos 1) fica como era
+
+
+def test_escada_da_visao_no_escuro_tem_custo_da_casa(fantasia):
+    poderes = fantasia["poderes_do_genero"]
+    custos = {i: poderes[i]["poder"]["custo_informado"] for i in
+              ("visao_penumbra", "visao_escuro", "olhos_de_gato", "olhos_da_noite", "visao_diabo")}
+    assert custos == {"visao_penumbra": 0, "visao_escuro": 2, "olhos_de_gato": 3, "olhos_da_noite": 3,
+                      "visao_diabo": 4}
 
 
 def test_humano_nao_tem_tracos_e_e_o_padrao(fantasia):

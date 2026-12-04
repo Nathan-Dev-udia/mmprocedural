@@ -140,7 +140,7 @@ POCOES = [
         "cd": 14,
         "tempo": "20 min",
         "duracao": "1 hora",
-        "efeito": "Concede Sentidos: Visão no Escuro (ignora penalidade de escuridão natural e penumbra mágica) e +2 em Percepção visual.",
+        "efeito": "Concede Sentidos: Visão no Escuro 3 (enxerga o breu até 18 m, e o luar como luz normal) e +2 em Percepção visual.",
         "toxicidade": "Média (Pupilas dilatadas: se exposto a luz solar intensa repentina, fica Deslumbrado 1 rodada).",
         "preco": "60 po",
         "peso": 0.25

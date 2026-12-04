@@ -118,16 +118,16 @@ Habitantes das fortalezas subterrâneas e mestres da forja e da cantaria, os an�
 
 - **Porte:** Médio (graduação –2).
 - **Custo:** 5 PP no NP 5.
-- **Traços:** Vigor +1 (2 PP), Visão no Escuro (Sentidos 2, 2 PP), Resiliência Anã (Imunidade a venenos e doenças limitada à metade, 1 PP).
-- **Ideal para:** Guerreiros, bárbaros, clérigos e paladinos da linha de frente que precisam absorver dano e explorar masmorras escuras sem depender de tochas.
+- **Traços:** Vigor +1 (2 PP), Visão no Escuro 3 (breu até 18 m; 3 PP menos 1 PP de desconto racial = 2 PP), Resiliência Anã (Imunidade a venenos e doenças limitada à metade, 1 PP).
+- **Ideal para:** Guerreiros, bárbaros, clérigos e paladinos da linha de frente que precisam absorver dano e explorar masmorras escuras sem depender de tochas (enxergam o breu até 18 m).
 
 ### Elfo
 
 Graciosos, longevos e profundamente conectados à magia e à natureza feérica, os elfos possuem percepção aguçada e agilidade sem igual.
 
 - **Porte:** Médio (graduação –2).
-- **Custo:** 8 PP no NP 5.
-- **Traços:** Agilidade +1 (2 PP), Percepção 2 (1 PP), Visão no Escuro (Sentidos 2, 2 PP), Sentidos Aguçados (Sentidos 1: Audição Estendida, 1 PP), Ancestralidade Feérica (Vontade +2 contra efeitos mentais, 2 PP).
+- **Custo:** 6 PP no NP 5.
+- **Traços:** Agilidade +1 (2 PP), Percepção 2 (1 PP), Visão na Penumbra (luar e estrelas; 1 PP menos 1 PP de desconto racial = 0 PP), Sentidos Aguçados (Sentidos 1: Audição Estendida, 1 PP), Ancestralidade Feérica (Vontade +2 contra efeitos mentais, 2 PP).
 - **Ideal para:** Ladinos, patrulheiros, magos, lâminas cantantes e monges. Dificilmente são pegos de surpresa e resistem a feitiços mentais com naturalidade.
 
 ### Halfling
@@ -154,7 +154,7 @@ Curiosos, inventivos e repletos de entusiasmo pelas ciências e pela ilusão má
 
 - **Porte:** Pequeno (graduação –3).
 - **Custo:** 9 PP no NP 5.
-- **Traços:** Intelecto +1 (2 PP), Visão no Escuro (Sentidos 2, 2 PP), Esperteza Gnômica (Vontade +2 contra efeitos mentais, 2 PP), Tamanho Pequeno (3 PP: Esquiva +2, Aparar +2, Furtividade +4, Força –1, Intimidação –2).
+- **Traços:** Intelecto +1 (2 PP), Visão no Escuro 3 (breu até 18 m, 2 PP com o desconto racial), Esperteza Gnômica (Vontade +2 contra efeitos mentais, 2 PP), Tamanho Pequeno (3 PP: Esquiva +2, Aparar +2, Furtividade +4, Força –1, Intimidação –2).
 - **Ideal para:** Magos, alquimistas, artífices e ilusionistas. A combinação de Intelecto elevado com defesas ativas naturais do tamanho Pequeno gera conjuradores difíceis de derrubar.
 
 ### Meio-elfo
@@ -162,8 +162,8 @@ Curiosos, inventivos e repletos de entusiasmo pelas ciências e pela ilusão má
 Nascidos na encruzilhada entre a graça élfica e a ambição humana, os meio-elfos combinam charme natural, diplomacia e resistência feérica.
 
 - **Porte:** Médio (graduação –2).
-- **Custo:** 7 PP no NP 5.
-- **Traços:** Presença +1 (2 PP), Persuasão 2 (1 PP), Visão no Escuro (Sentidos 2, 2 PP), Ancestralidade Feérica (Vontade +2 contra efeitos mentais, 2 PP).
+- **Custo:** 5 PP no NP 5.
+- **Traços:** Presença +1 (2 PP), Persuasão 2 (1 PP), Visão na Penumbra (luar e estrelas, 0 PP com o desconto racial), Ancestralidade Feérica (Vontade +2 contra efeitos mentais, 2 PP).
 - **Ideal para:** Bardos, bruxos, paladinos e feiticeiros. Sua Presença elevada e bônus de persuasão facilitam tanto os testes sociais quanto a CD de magias baseadas em carisma.
 
 ### Meio-orc
@@ -172,7 +172,7 @@ Fortes, impetuosos e dotados de uma resiliência lendária, os meio-orcs canaliz
 
 - **Porte:** Médio (graduação –2).
 - **Custo:** 6 PP no NP 5.
-- **Traços:** Força +1 (2 PP), Duro de Matar (1 PP), Intimidação 2 (1 PP), Visão no Escuro (Sentidos 2, 2 PP).
+- **Traços:** Força +1 (2 PP), Duro de Matar (1 PP), Intimidação 2 (1 PP), Visão no Escuro 3 (breu até 18 m, 2 PP com o desconto racial).
 - **Ideal para:** Bárbaros e guerreiros. A vantagem Duro de Matar impede que caiam inconscientes no primeiro golpe incapacitante, tornando-os combatentes implacáveis.
 
 ### Tiefling
@@ -181,7 +181,7 @@ Marcados pelo toque de linhagens infernais, os tieflings exibem chifres, olhos s
 
 - **Porte:** Médio (graduação –2).
 - **Custo:** 8 PP no NP 5.
-- **Traços:** Presença +1 (2 PP), Visão no Escuro (Sentidos 2, 2 PP), Legado Infernal (Dano 2 à distância, fogo; 4 PP).
+- **Traços:** Presença +1 (2 PP), Visão no Escuro 3 (breu até 18 m, 2 PP com o desconto racial), Legado Infernal (Dano 2 à distância, fogo; 4 PP).
 - **Ideal para:** Bruxos, feiticeiros e bardos. O ataque inato de fogo garante uma opção confiável de combate à distância mesmo quando desarmados.
 
 ### Golias

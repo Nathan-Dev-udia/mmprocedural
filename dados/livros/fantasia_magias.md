@@ -261,7 +261,7 @@ O bruxo mergulha em uma sombra e emerge de outra a distância média. Teleporte 
 
 ### Visão do diabo
 
-Dádiva permanente do patrono que permite enxergar normalmente na escuridão comum e mágica. Fica fora do arranjo para nunca deixar o bruxo às cegas.
+Dádiva permanente do patrono: visão no escuro de grau 4 (o breu sem limite), que atravessa até a escuridão mágica. Fica fora do arranjo para nunca deixar o bruxo às cegas.
 
 {{poder:visao_diabo}}
 
@@ -403,7 +403,7 @@ A convicção inabalável do paladino fortalece a Vontade contra efeitos mentais
 
 ### Olhos da noite
 
-Bênção do crepúsculo que concede visão no escuro sem depender de tochas. Fica fora do arranjo.
+Bênção do crepúsculo que concede visão no escuro de grau 3 (o breu até 18 m) sem depender de tochas. Fica fora do arranjo.
 
 {{poder:olhos_da_noite}}
 
@@ -677,13 +677,13 @@ Resultado de alquimia extrema e provas físicas, as mutações alteram permanent
 
 ### Sentidos de bruxo
 
-Pupilas fendidas, faro de cão de caça e um arrepio instintivo que denuncia magia próxima (visão no escuro, faro aguçado, rastrear pelo faro e percepção da magia).
+Pupilas fendidas, faro de cão de caça e um arrepio instintivo que denuncia magia próxima (visão no escuro de grau 3, faro aguçado, rastrear pelo faro e percepção da magia).
 
 {{poder:sentidos_de_bruxo}}
 
 ### Olhos de gato
 
-Versão enxuta das mutações oculares, concedendo visão no escuro mesmo em cavernas sem luz.
+Versão enxuta das mutações oculares, concedendo visão no escuro de grau 3 (o breu até 18 m) mesmo em cavernas sem luz.
 
 {{poder:olhos_de_gato}}
 
@@ -701,9 +701,15 @@ Poderes inatos concedidos automaticamente pelas raças jogáveis da fantasia med
 
 ### Visão no escuro
 
-Enxerga na escuridão como se fosse penumbra, evitando penalidades em masmorras e noites sem lua.
+O grau 3 da escada de visão: enxerga o breu até 18 m (12 hexes) e o luar e as estrelas como luz normal. Anões, gnomos, meio-orcs e tieflings.
 
 {{poder:visao_escuro}}
+
+### Visão na penumbra
+
+O grau 1 da escada: enxerga o luar e as estrelas como luz normal, mas não vê nada no breu. Elfos e meio-elfos.
+
+{{poder:visao_penumbra}}
 
 ### Resiliência anã
 

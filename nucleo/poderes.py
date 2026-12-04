@@ -145,7 +145,9 @@ def resolver(entrada, catalogo):
         "nome": nome_completo,
         "descricao": entrada.get("descricao", ""),
         "nome_curto": rotulo,
-        "custo_informado": custo(item, graduacao, entrada.get("custo_por_graduacao")),
+        # "custo_pp" é o preço fixo da casa (a escada da visão no escuro, o desconto racial); vale mais que o do catálogo.
+        "custo_informado": (entrada["custo_pp"] if "custo_pp" in entrada
+                            else custo(item, graduacao, entrada.get("custo_por_graduacao"))),
         "ajustes": {},
         "catalogo": item["id"],
         "graduacao": graduacao,

@@ -257,6 +257,39 @@ Quando um bando de goblins cerca você, a posição de cada um importa. Quatro r
 
 Magias de ataque e efeitos de área não entram nessas regras de tiro e de flanco.
 
+### 3.11 Luz, escuro, quedas e saltos [Casa]
+
+**Luz** (cada hex tem 1,5 m):
+
+| Luz | Quando | Penalidade |
+|----|----|----|
+| **Luz normal** | Dia; perto de uma fonte de luz | Nenhuma. |
+| **Penumbra** | Luar, estrelas, brasas; além do alcance da tocha | **–2** nos ataques e na Percepção visual. |
+| **Breu** | Masmorra sem tocha, caverna, noite sem lua nem estrelas | **–5** no ataque; a Percepção visual não funciona (só audição, faro e tato). |
+
+| Fonte | Luz normal | Penumbra além |
+|----|----|----|
+| Vela | 1,5 m (1 hex) | mais 1 hex |
+| Lamparina | 4,5 m (3 hexes) | mais 3 hexes |
+| Tocha | 6 m (4 hexes) | mais 4 hexes |
+| Lanterna coberta | 9 m (6 hexes) | mais 6 hexes |
+| Lanterna furta-fogo | facho de 18 m (12 hexes) | mais 12 hexes |
+
+**Visão no escuro** é um sentido que você melhora com PP (1 PP por grau). Todo grau enxerga o luar e as estrelas como luz normal; o que muda é o breu:
+
+| Grau | Custo | Luar e estrelas | No breu | Origem |
+|----|----|----|----|----|
+| **1** | 1 PP | Como luz normal | Não vê nada (–5) | **Visão na Penumbra** do livro básico |
+| **2** | 2 PP | Como luz normal | Vê até **4,5 m (3 hexes)** | [Casa] |
+| **3** | 3 PP | Como luz normal | Vê até **18 m (12 hexes)** | [Casa]; é a visão no escuro do D&D |
+| **4** | 4 PP | Como luz normal | Vê **sem limite** | **Visão no Escuro** do livro básico (lá, 2 PP; aqui, 4 PP) |
+
+No breu, dentro do alcance, você enxerga sem penalidade, em tons de cinza. Fora dele, vale o –5. A raça paga o grau menos 1 PP (desconto racial): anão, gnomo, meio-orc e tiefling têm o grau 3 por 2 PP; elfo e meio-elfo têm o grau 1 de graça. A *Escuridão* mágica bloqueia qualquer grau; só a Visão do diabo a atravessa.
+
+**Quedas.** Dano 4 + o dobro da graduação de distância (máximo 16), e você termina caído. Até 2 m não há dano; 4 m dão Dano 2, 8 m dão Dano 4, 15 m dão Dano 6 e 30 m dão Dano 8. **Acrobacia CD 15** reduz o dano em 1 por grau de sucesso (se chegar a 0, você se levanta de graça). Quem tenta pegar você faz Destreza CD 5 e desconta a própria Força do dano.
+
+**Saltos.** Atletismo; a distância em metros é o teste dividido por **3** (distância, com corrida), **6** (distância, parado), **15** (para cima, com corrida) ou **30** (para cima, parado). Com corrida, você precisa de ao menos 3 m (2 hexes) em linha reta. Um teste de 18 dá 6 m (4 hexes) com corrida.
+
 ---
 
 ## 4. Dano, condições e recuperação
@@ -464,25 +497,25 @@ Uma ficha do gerador é um bom ponto de partida. Nada impede você de pegá-la e
 
 ## 7. Raças
 
-Cada raça traz ajustes de habilidade, às vezes vantagens e perícias, e alguns **dons raciais** (poderes). **Tudo isso custa PP do seu orçamento**, como se você tivesse comprado. Em D&D, a raça vem de graça; aqui, um elfo gasta 8 PP sendo elfo, e um humano tem esses pontos livres para a classe.
+Cada raça traz ajustes de habilidade, às vezes vantagens e perícias, e alguns **dons raciais** (poderes). **Tudo isso custa PP do seu orçamento**, como se você tivesse comprado. Em D&D, a raça vem de graça; aqui, um elfo gasta 6 PP sendo elfo, e um humano tem esses pontos livres para a classe.
 
 | Raça | Em uma linha | Traços | Custo no NP 5 |
 |----|----|----|----|
 | **Humano** | Versátil e ambicioso. | Nenhum: todos os pontos ficam livres. | 0 PP |
-| **Anão** | Robusto e teimoso, das montanhas. | Vigor +1, Visão no escuro, Resiliência anã (venenos e doenças). | 5 PP |
-| **Elfo** | Gracioso, de sentidos afiados e sangue feérico. | Agilidade +1, Percepção 2, Visão no escuro, Ancestralidade feérica, Sentidos aguçados. | 8 PP |
+| **Anão** | Robusto e teimoso, das montanhas. | Vigor +1, Visão no escuro 3, Resiliência anã (venenos e doenças). | 5 PP |
+| **Elfo** | Gracioso, de sentidos afiados e sangue feérico. | Agilidade +1, Percepção 2, Visão na penumbra, Ancestralidade feérica, Sentidos aguçados. | 6 PP |
 | **Halfling** | Pequeno, discreto e sortudo. | Agilidade +1, Sorte, tamanho Pequeno. | 6 PP |
 | **Draconato** | Descendente de dragões, com sopro de fogo. | Força +1, Presença +1, Sopro dracônico. | 10 PP |
-| **Gnomo** | Pequeno, curioso e inventivo. | Intelecto +1, Visão no escuro, Esperteza gnômica, tamanho Pequeno. | 9 PP |
-| **Meio-elfo** | Entre dois mundos, à vontade em ambos. | Presença +1, Persuasão 2, Visão no escuro, Ancestralidade feérica. | 7 PP |
-| **Meio-orc** | Forte e difícil de derrubar. | Força +1, Duro de Matar, Intimidação 2, Visão no escuro. | 6 PP |
-| **Tiefling** | Sangue infernal, chifres e chamas nos dedos. | Presença +1, Visão no escuro, Legado infernal. | 8 PP |
+| **Gnomo** | Pequeno, curioso e inventivo. | Intelecto +1, Visão no escuro 3, Esperteza gnômica, tamanho Pequeno. | 9 PP |
+| **Meio-elfo** | Entre dois mundos, à vontade em ambos. | Presença +1, Persuasão 2, Visão na penumbra, Ancestralidade feérica. | 5 PP |
+| **Meio-orc** | Forte e difícil de derrubar. | Força +1, Duro de Matar, Intimidação 2, Visão no escuro 3. | 6 PP |
+| **Tiefling** | Sangue infernal, chifres e chamas nos dedos. | Presença +1, Visão no escuro 3, Legado infernal. | 8 PP |
 | **Golias** | Gigante das montanhas, forte e resistente como pedra. | Vigor +1, Tolerância Maior, Atletismo 2, tamanho Grande. | 7 PP |
 | **Minotauro** | Combatente taurino imponente, brutal e intimidador. | Força +1, Ataque Poderoso, Intimidação 2, tamanho Grande. | 7 PP |
 
 **Alguns dons raciais, explicados:**
 
-- **Visão no escuro** (Sentidos 2, 2 PP): enxerga no escuro como na penumbra. Na masmorra sem tochas, você não sofre a camuflagem total.
+- **Visão no escuro 3** (Sentidos 3, 2 PP com o desconto racial): enxerga o breu até 18 m (12 hexes), e o luar e as estrelas como luz normal. Elfos e meio-elfos têm a **visão na penumbra** (grau 1, de graça): enxergam bem à luz do luar e das estrelas, mas, no breu da masmorra, ainda precisam de tocha. A seção 3.11 explica os graus.
 - **Ancestralidade feérica** e **Esperteza gnômica** (Vontade +2 só contra efeitos mentais, 2 PP): encantamentos, sono mágico e ilusões têm mais dificuldade com você.
 - **Resiliência anã** (Imunidade a venenos e doenças pela metade, 1 PP).
 - **Sopro dracônico** (Dano em cone de fogo): a graduação acompanha o NP (NP – 2, mínimo 1). Por isso o draconato custa mais quanto maior o NP: 6 PP no NP 2, 10 PP no NP 5, 16 PP no NP 8 e 20 PP no NP 10.
@@ -550,7 +583,7 @@ O Caçador de monstros é a subclasse do bruxo inspirada nos bruxos da série *T
 - **Conceito:** caçador de monstros mutante, que cobra pelas caçadas.
 - **Vantagens essenciais:** Ritualista, Artífice, Rastrear, Saque Rápido e Destemido. Opcionais: Ataque Poderoso, Ataque Acurado, Iniciativa Aprimorada, Rolamento Defensivo, Inimigo Favorito e Esquiva Fabulosa.
 - **Uma perícia única, Especialidade: Bruxo,** que cobre magia, alquimia, ervas e o saber sobre monstros. Com Ritualista, ela serve para rituais (um círculo contra espíritos); com Artífice, para preparar elixires e óleos.
-- **Mutações:** **Sentidos de bruxo** (Sentidos 5: visão no escuro, faro aguçado, rastrear pelo faro e perceber magia) e **Metabolismo mutante** (Imunidade a venenos e doenças pela metade).
+- **Mutações:** **Sentidos de bruxo** (Sentidos 6: visão no escuro 3, faro aguçado, rastrear pelo faro e perceber magia) e **Metabolismo mutante** (Imunidade a venenos e doenças pela metade).
 - **Os Sinais,** magias simples num arranjo próprio, atacando com **Combate à Distância: Sinais**:
 
 | Sinal | O que faz | Graduação | Papel no arranjo |
@@ -1156,9 +1189,9 @@ O site lembra o nível da campanha no seu navegador, separado por gênero.
 
 **Sariel Brisa-da-Lua**, elfo mago da Escola de Evocação, montado pelo gerador do site em **NP 5 com 75 PP**, condição financeira Aventureiro (150 po). Motivação: Conhecimento.
 
-### 16.1 Raça (8 PP, já incluídos nas seções abaixo)
+### 16.1 Raça (6 PP, já incluídos nas seções abaixo)
 
-Ser elfo custa 8 PP: Agilidade +1 (2 PP), Percepção 2 (1 PP), Visão no escuro (2 PP), Ancestralidade feérica (2 PP) e Sentidos aguçados (1 PP). Esses pontos aparecem dentro das habilidades, das perícias e dos dons de Sariel.
+Ser elfo custa 6 PP: Agilidade +1 (2 PP), Percepção 2 (1 PP), Visão na penumbra (0 PP: 1 PP menos o desconto racial), Ancestralidade feérica (2 PP) e Sentidos aguçados (1 PP). Esses pontos aparecem dentro das habilidades, das perícias e dos dons de Sariel.
 
 ### 16.2 Habilidades (22 PP)
 
@@ -1199,17 +1232,17 @@ São 11 graduações × 2 PP = **22 PP**. A Agilidade 1 é o +1 élfico.
 
 São 21 graduações ÷ 2 = 10,5, arredondado para **11 PP**. Quem monta à mão pode aproveitar a meia graduação que sobrou e pôr mais 1 graduação em qualquer perícia, sem custo extra.
 
-### 16.5 Vantagens (8 PP)
+### 16.5 Vantagens (10 PP)
 
-Artífice, Bem Informado, Esforço Extraordinário, Idiomas, Memória Eidética, Mira Aprimorada, Ritualista, Rolamento Defensivo.
+Artífice, Bem Informado, Esforço Extraordinário, Idiomas, Memória Eidética, Mira Aprimorada, Ritualista, Rolamento Defensivo e Sorte 2.
 
-São 8 graduações = **8 PP**.
+São 10 graduações = **10 PP**. A Sorte 2 é escolha de mesa: com o elfo custando 2 PP a menos, esses pontos sobraram.
 
-### 16.6 Magias e dons (23 PP)
+### 16.6 Magias e dons (21 PP)
 
 | Magia ou dom | Efeito | Custo |
 |----|----|----|
-| Visão no escuro (raça) | Sentidos 2 | 2 PP |
+| Visão na penumbra (raça) | Sentidos 1 (luar e estrelas) | 0 PP |
 | Ancestralidade feérica (raça) | Vontade +2, só contra efeitos mentais | 2 PP |
 | Sentidos aguçados (raça) | Sentidos 1 (visão estendida) | 1 PP |
 | **Arranjo Magia arcana:** Bola de fogo 4 | Dano à Distância, Área Explosão (fogo): efeito principal | 14 PP |
@@ -1217,7 +1250,7 @@ São 8 graduações = **8 PP**.
 | Relâmpago 5 | Dano à Distância (elétrico): alternativo | 1 PP |
 | Armadura arcana 2 (fora do arranjo) | Proteção 2, Sustentado | 2 PP |
 
-5 PP de dons raciais + 16 PP de arranjo + 2 PP de Armadura arcana = **23 PP**.
+3 PP de dons raciais + 16 PP de arranjo + 2 PP de Armadura arcana = **21 PP**.
 
 ### 16.7 Ataques
 
@@ -1246,7 +1279,7 @@ O bônus do Raio de fogo é Destreza 2 + Combate à Distância: Magia 2 = +4. Mi
 | Fortitude + Vontade | 3 + 3 (3 + 5 contra efeitos mentais) | 6 (8) ✔ |
 | Maior perícia (máximo 15) | Percepção +7 | ✔ |
 
-**Total: 22 + 11 + 11 + 8 + 23 = 75 PP.** ✔
+**Total: 22 + 11 + 11 + 10 + 21 = 75 PP.** ✔
 
 Repare que Sariel tem folga em quase todos os limites. O ponto fraco é a Resistência 3: um golpe de machado de orc (Dano 5 ou 6) é perigoso. Os próximos PP podem ir para Vigor ou Rolamento Defensivo.
 

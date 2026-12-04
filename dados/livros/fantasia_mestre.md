@@ -467,14 +467,14 @@ No D&D, a raça é "de graça": todo mundo ganha alguma coisa. No M&M, **tudo o 
 | Raça | Traços no gerador | Custo no NP 5 |
 |----|----|----|
 | **Humano** | Nenhum. | 0 PP |
-| **Anão** | Vigor +1; visão no escuro; Resiliência anã (Imunidade a doenças e venenos, limitada a metade do efeito). | 5 PP |
-| **Elfo** | Agilidade +1; Percepção 2; visão no escuro; Ancestralidade feérica (+2 de Vontade contra efeitos mentais); Sentidos aguçados (visão estendida). | 8 PP |
+| **Anão** | Vigor +1; visão no escuro 3 (breu até 18 m); Resiliência anã (Imunidade a doenças e venenos, limitada a metade do efeito). | 5 PP |
+| **Elfo** | Agilidade +1; Percepção 2; visão na penumbra (luar e estrelas, 0 PP); Ancestralidade feérica (+2 de Vontade contra efeitos mentais); Sentidos aguçados (visão estendida). | 6 PP |
 | **Halfling** | Agilidade +1; Sorte 1; tamanho Pequeno (Furtividade +4, Intimidação –2, Esquiva e Aparar +2, Força –1, 3 PP). | 6 PP |
 | **Draconato** | Força +1; Presença +1; Sopro dracônico (Dano em cone, NP – 2). | 10 PP |
-| **Gnomo** | Intelecto +1; visão no escuro; Esperteza gnômica (+2 de Vontade contra efeitos mentais); tamanho Pequeno (3 PP). | 9 PP |
-| **Meio-elfo** | Presença +1; Persuasão 2; visão no escuro; Ancestralidade feérica. | 7 PP |
-| **Meio-orc** | Força +1; Duro de Matar; Intimidação 2; visão no escuro. | 6 PP |
-| **Tiefling** | Presença +1; visão no escuro; Legado infernal (Dano 2 à distância, fogo infernal). | 8 PP |
+| **Gnomo** | Intelecto +1; visão no escuro 3 (breu até 18 m); Esperteza gnômica (+2 de Vontade contra efeitos mentais); tamanho Pequeno (3 PP). | 9 PP |
+| **Meio-elfo** | Presença +1; Persuasão 2; visão na penumbra (luar e estrelas, 0 PP); Ancestralidade feérica. | 5 PP |
+| **Meio-orc** | Força +1; Duro de Matar; Intimidação 2; visão no escuro 3 (breu até 18 m). | 6 PP |
+| **Tiefling** | Presença +1; visão no escuro 3 (breu até 18 m); Legado infernal (Dano 2 à distância, fogo infernal). | 8 PP |
 
 O custo é fixo, menos o do **draconato**: o sopro acompanha o NP, então a raça custa 6 PP no NP 3, 10 no NP 5, 16 no NP 8 e 20 no NP 10.
 
@@ -482,19 +482,19 @@ O custo é fixo, menos o do **draconato**: o sopro acompanha o NP, então a raç
 
 O humano não tem traço nenhum, e isso é a vantagem dele: todos os PP ficam livres para a classe. No NP 5, um humano tem 5 a 10 PP a mais para habilidades, perícias e vantagens do que um anão ou um elfo. É o equivalente do humano variante do D&D, que troca os bônus por um talento.
 
-> **Conversa com a mesa:** explique isso na sessão zero. Jogadores do D&D tendem a achar que o humano "não tem nada". Ele tem: pontos. Um elfo mago gasta 8 PP em sentidos aguçados e resistência a encantamento; um humano mago gasta os mesmos 8 PP em Intelecto +4.
+> **Conversa com a mesa:** explique isso na sessão zero. Jogadores do D&D tendem a achar que o humano "não tem nada". Ele tem: pontos. Um elfo mago gasta 6 PP em sentidos aguçados e resistência a encantamento; um humano mago gasta os mesmos 6 PP em Intelecto +3.
 
 ### 6.3 Como criar uma raça [Casa]
 
 1. **Escolha de dois a quatro traços que definem a raça.** Não copie a lista do D&D inteira; escolha o que aparece na mesa.
-2. **Converta cada traço num item de ficha:** +1 numa habilidade (2 PP), uma perícia (1 PP a cada 2 graduações), uma vantagem (1 PP) ou um poder do catálogo (visão no escuro é Sentidos 2, 2 PP).
+2. **Converta cada traço num item de ficha:** +1 numa habilidade (2 PP), uma perícia (1 PP a cada 2 graduações), uma vantagem (1 PP) ou um poder do catálogo (a visão no escuro é uma escada de 1 a 4 PP, seção 14.3).
 3. **Some o custo.** Uma raça entre 4 e 8 PP fica na faixa das do Livro do Jogador.
 4. **Evite traços que crescem com o NP**, a menos que sejam o coração da raça (o sopro do draconato).
 5. **Cadastre** a raça no script do gênero (seção 15.2) e os poderes raciais com `so_racial`, para não aparecerem na lista de magias.
 
 **Exemplo: Goliath.** Força +1 (2 PP), Atletismo 2 (1 PP) e Tolerância Maior (1 PP) para o frio das montanhas: 4 PP.
 
-**Raças monstruosas como PJ.** Um goblin aventureiro pode usar o pacote dos goblins do bestiário: Encolhimento 4, Permanente e Inato (pelo livro básico: +2 em Esquiva e Aparar, +4 em Furtividade, –1 em Força e –2 em Intimidação), mais visão no escuro. Na ficha dos goblins do gerador, isso custa 11 PP (9 do Encolhimento e 2 da visão no escuro), mais caro que qualquer raça do Livro do Jogador: o bônus nas defesas ativas é forte e conta para os limites do NP.
+**Raças monstruosas como PJ.** Um goblin aventureiro pode usar o pacote dos goblins do bestiário: Encolhimento 4, Permanente e Inato (pelo livro básico: +2 em Esquiva e Aparar, +4 em Furtividade, –1 em Força e –2 em Intimidação), mais visão no escuro 3. Na ficha dos goblins do gerador, isso custa 11 PP (9 do Encolhimento e 2 da visão no escuro, já com o desconto de 1 PP da raça), mais caro que qualquer raça do Livro do Jogador: o bônus nas defesas ativas é forte e conta para os limites do NP.
 
 ---
 
@@ -523,7 +523,7 @@ O livro básico (cap. 6, modificador **Efeito Alternativo**) permite agrupar efe
 
 No gerador, as magias de cada tradição formam um arranjo com o nome da tradição: *Magia arcana*, *Magia divina*, *Magia da natureza*, *Magia de pacto*, *Magia bárdica* e *Sinais*. A ficha mostra "Arranjo Magia arcana: efeito principal" e "efeito alternativo (1 PP)".
 
-**Exemplo:** um mago elfo de Evocação, no NP 5, sai do gerador com Bola de fogo 4 (14 PP, efeito principal), Raio de fogo 5 (1 PP), Relâmpago 5 (1 PP) e Armadura arcana 2 (2 PP, fora do arranjo): 18 PP em magia. Os traços raciais do elfo somam mais 5 PP de poderes, e a ficha mostra 23 PP em "Magias e dons".
+**Exemplo:** um mago elfo de Evocação, no NP 5, sai do gerador com Bola de fogo 4 (14 PP, efeito principal), Raio de fogo 5 (1 PP), Relâmpago 5 (1 PP) e Armadura arcana 2 (2 PP, fora do arranjo): 18 PP em magia. Os traços raciais do elfo somam mais 3 PP de poderes, e a ficha mostra 21 PP em "Magias e dons".
 
 **Defesas ficam fora do arranjo.** *Armadura arcana*, *Escudo da fé*, *Pele de casca*, *Escamas dracônicas*, *Pele de pedra* e *Aura de coragem* não estão em arranjo nenhum, de propósito: elas continuam valendo enquanto o personagem conjura outras magias. Pagam o custo cheio por isso. A exceção é o **Quen** do caçador de monstros, que está no arranjo dos Sinais (seção 8.3).
 
@@ -711,7 +711,7 @@ O foco usa `substitui` e troca quase tudo da classe:
 | **Aard** | Aflição, Área Cone (Esquiva, superada por Fortitude; impedido e vulnerável, depois indefeso e caído). Alternativo. | NP – 1 | 6 · CD 16 · 1 PP |
 | **Axii** | Aflição com Distância de Percepção (Resistida e Superada por Vontade; em Transe, Compelido), Grau Limitado, Depende de Visão. Alternativo. | NP – 1 | 6 · CD 16 · 1 PP |
 | **Yrden** (opcional) | Aflição à Distância (Esquiva; impedido e vulnerável, depois indefeso e imóvel), um círculo no chão. Alternativo. | NP – 2 | 5 · CD 15 · 1 PP |
-| **Sentidos de bruxo** | Sentidos 5: visão no escuro, faro aguçado, rastrear pelo faro e percepção da magia. Mutação. | 5 | 5 PP |
+| **Sentidos de bruxo** | Sentidos 6: visão no escuro 3 (breu até 18 m), faro aguçado, rastrear pelo faro e percepção da magia. Mutação. | 6 | 6 PP |
 | **Metabolismo mutante** | Imunidade 2 (doenças e venenos), limitada a metade do efeito. Mutação. | 2 | 1 PP |
 
 Com o Yrden, o caçador de NP 7 gasta 24 PP em "Magias e dons": 14 do Igni, 4 dos alternativos e 6 das mutações.
@@ -803,7 +803,7 @@ Um arco longo (Dano 4) atira sem penalidade até 30 m e alcança no máximo 120 
 
 A cobertura também dá o mesmo valor como **bônus na Esquiva contra áreas**, desde que esteja entre o alvo e o centro da explosão: atrás de uma parede de pedra, +5 contra a bola de fogo.
 
-> **Visão no escuro** (Sentidos 2 no gerador) deixa o personagem enxergar no escuro como se fosse penumbra: a camuflagem total da escuridão cai para parcial ou some, a critério do mestre. Anões, elfos, gnomos, meio-elfos, meio-orcs, tieflings e quase todos os goblinoides têm esse traço.
+> **Visão no escuro** é uma escada de graus (seção 14.3): do grau 1, que só ajuda na penumbra, ao grau 4, que enxerga o breu sem limite. Anões, gnomos, meio-orcs, tieflings e quase todos os goblinoides têm o grau 3; elfos e meio-elfos têm o grau 1.
 
 **Resistência dos materiais** (para alguns centímetros de espessura; +1 a cada vez que a espessura dobra):
 
@@ -1519,7 +1519,7 @@ Use o mesmo método do Goblestiário:
 
 | Traço no D&D | No M&M |
 |----|----|
-| Visão no escuro | Sentidos 2 (visão no escuro), 2 PP. |
+| Visão no escuro | Visão no escuro, grau 3 (goblinoides, ogros, trolls) ou 4 (mortos-vivos, aberrações, dragões, demônios), seção 14.3. A criatura paga no máximo 2 PP. |
 | Tamanho Grande, Enorme | Crescimento (o urso tem Crescimento 4; o dragão, 12): mais Força e Vigor, menos Esquiva e Aparar. |
 | Tamanho Pequeno | Encolhimento 4. |
 | Armadura natural | Proteção. |
@@ -1638,17 +1638,61 @@ Todos os perigos de desgaste usam **Fortitude**, com testes progressivos:
 - **Calor e frio:** desconfortável (verão no deserto, noite na montanha): um teste por hora; intenso (deserto sem sombra, nevasca): a cada 10 minutos; extremo (a forja do anão, a geleira do dragão branco): a cada minuto.
 - **Proteção:** a vantagem **Tolerância Maior** dá +5 nesses testes; Imunidade (calor, frio, fome e sede) resolve de vez. O goblin quebra-gelo tem Imunidade ao frio.
 
-### 14.3 Escuridão e luz [Básico + Casa]
+### 14.3 Escuridão, luz e visão [Básico + Casa]
 
-As masmorras são escuras. Sem luz, tudo tem **camuflagem total (–5)** para quem não tem visão no escuro; com uma tocha, há luz numa área pequena e **penumbra (–2)** além dela.
+**Os três níveis de luz** (cada hex tem 1,5 m):
 
-- **Tochas (10 por 0,1 po)** e **lanterna coberta (5 po)** estão no equipamento.
-- A **visão no escuro** dos anões, elfos e goblinoides elimina ou reduz essa penalidade (seção 9.3).
-- A magia *Luz do dia* do clérigo (Ambiente: luz do dia) ilumina a área toda.
+| Luz | Quando | Penalidade |
+|----|----|----|
+| **Luz normal** | Dia; perto de uma fonte de luz | Nenhuma. |
+| **Penumbra** | Luar, estrelas, brasas; além do alcance de uma tocha | Camuflagem parcial: **–2** nos ataques e nos testes de Percepção visual. |
+| **Breu** | Masmorra sem tocha, caverna, noite sem lua nem estrelas | Camuflagem total: **–5** no ataque, e a Percepção visual não funciona (só audição, faro e tato). O atacante precisa saber onde o alvo está. |
 
-### 14.4 Quedas, afogamento, venenos e doenças [Básico]
+**Fontes de luz** [Casa]. A luz normal vai até o alcance da fonte; **além dele, a penumbra vai por mais uma vez o alcance**. Os alcances estão no equipamento:
 
-- **Queda:** Dano 4 + o dobro da graduação de distância da queda (máximo Dano 16). Cair de 4 m (distância –1) é Dano 2; de um penhasco de 30 m (distância 2), Dano 8.
+| Fonte | Luz normal | Penumbra além | Dura |
+|----|----|----|----|
+| Vela | 1,5 m (1 hex) | mais 1 hex | 1 hora |
+| Lamparina | 4,5 m (3 hexes) | mais 3 hexes | 6 horas por frasco de óleo |
+| Tocha | 6 m (4 hexes) | mais 4 hexes | 1 hora |
+| Lanterna coberta | 9 m (6 hexes) | mais 6 hexes | 6 horas por frasco de óleo; não apaga com vento |
+| Lanterna furta-fogo | facho de 18 m (12 hexes) | mais 12 hexes | 6 horas por frasco de óleo; fecha num instante |
+
+A magia *Luz do dia* do clérigo (Ambiente: luz do dia) dá luz normal num raio de cerca de 8 m (5 hexes) e afasta a escuridão comum. A *Escuridão* mágica bloqueia qualquer visão no escuro; só a **Visão do diabo** e a visão da verdade a atravessam.
+
+**Visão no escuro** [Casa]. É um só sentido (Sentidos, **1 PP por grau**) que o personagem melhora gastando mais PP. Todo grau enxerga o luar e as estrelas como luz normal; o que muda é o breu:
+
+| Grau | Custo | Luar e estrelas | No breu | Origem |
+|----|----|----|----|----|
+| **1** | 1 PP | Como luz normal | Não vê nada (–5) | **Visão na Penumbra** do livro básico |
+| **2** | 2 PP | Como luz normal | Vê até **4,5 m (3 hexes)** | [Casa] |
+| **3** | 3 PP | Como luz normal | Vê até **18 m (12 hexes)** | [Casa]; é a visão no escuro do D&D |
+| **4** | 4 PP | Como luz normal | Vê **sem limite** | **Visão no Escuro** do livro básico (lá, 2 PP; aqui, 4 PP) |
+
+No breu, dentro do alcance, o personagem enxerga sem penalidade (em tons de cinza). Fora do alcance, vale o breu de sempre (–5). O grau 1 é a Visão na Penumbra do livro básico; o grau 4 é a Visão no Escuro dele. Os graus 2 e 3 são da casa.
+
+- **Raças:** pagam o grau menos **1 PP** (desconto racial). Anão, gnomo, meio-orc e tiefling têm o **grau 3**, por 2 PP. Elfo e meio-elfo têm o **grau 1**, de graça. Quem quiser mais paga a diferença, 1 PP por grau.
+- **Criaturas:** o mestre diz o grau de cada uma, e a criatura paga **no máximo 2 PP**. Goblinoides, ogros e trolls têm o grau 3; mortos-vivos, aberrações, dragões e demônios, o grau 4; animais de caça, o grau 1.
+- **Dons:** Olhos de gato e Olhos da noite dão o grau 3 (3 PP); a Visão do diabo, o grau 4 (4 PP), e atravessa a escuridão mágica. A poção de visão no escuro dá o grau 3 por uma hora.
+
+### 14.4 Quedas, saltos, afogamento, venenos e doenças [Básico + Casa]
+
+- **Queda:** Dano 4 + o dobro da graduação de distância da queda (máximo Dano 16). O personagem termina **caído**. Uma queda de dano 0 ou menos não causa dano; superfície perigosa (estacas, lava, ácido) soma dano a critério do mestre.
+
+| Altura | Graduação de distância | Dano |
+|----|----|----|
+| até 2 m | –2 | 0 (sem dano) |
+| 4 m | –1 | 2 |
+| 8 m | 0 | 4 |
+| 15 m | 1 | 6 |
+| 30 m | 2 | 8 |
+| 60 m | 3 | 10 |
+| 120 m | 4 | 12 |
+| 250 m ou mais | 5 ou mais | 14 a 16 |
+
+- **Cair com jeito:** Acrobacia CD 15 reduz o dano da queda em 1 por grau de sucesso. Se o dano chegar a 0, o personagem rola e se levanta como ação livre; se falhar, termina caído.
+- **Pegar quem cai:** Destreza CD 5. Quem pega desconta a própria Força do dano da queda, e os dois resistem ao que sobrar.
+- **Saltar:** Atletismo, sem ação própria (o salto é parte do movimento). A distância em metros é o resultado do teste dividido por: **3** no salto em distância com corrida, **6** sem corrida, **15** no salto para cima com corrida e **30** para cima sem corrida. Um teste de 18 dá 6 m (4 hexes) com corrida e 3 m (2 hexes) parado. A corrida [Casa] pede ao menos 3 m (2 hexes) em linha reta antes do salto.
 - **Afogamento:** prenda a respiração por 10 rodadas + 2 × Vigor. Depois, Fortitude CD 10 (+1 por teste) a cada rodada; com uma falha, incapacitado; na rodada seguinte, moribundo.
 - **Venenos:** o veneno de cobra do livro é Enfraquecer Vigor; se o Vigor cair abaixo de –5, a vítima morre. Venenos de aranha gigante, de wyvern, de lâmina: Aflição ou Enfraquecer resistidos por Fortitude, com graduação de 2 a NP + 2. Tratamento e Cura ajudam no salvamento; a Resiliência anã e o Metabolismo mutante reduzem o efeito à metade.
 - **Doenças:** Fortitude CD 10 + graduação da doença para não pegar (gripe 3 a 5, febre do pântano 4, peste 6 a 11).
@@ -1664,7 +1708,7 @@ Trate uma armadilha como um **efeito com gatilho**:
 | Armadilha | Efeito | Exemplo no NP 5 |
 |----|----|----|
 | Agulha envenenada na fechadura | Aflição (Fortitude; prejudicado, desabilitado, incapacitado) | Graduação 5, CD 15 |
-| Fosso coberto | Queda (Dano 4 + 2 × distância); Esquiva CD 15 para se agarrar na borda | 6 m de profundidade: Dano 6 |
+| Fosso coberto | Queda (Dano 4 + 2 × distância); Esquiva CD 15 para se agarrar na borda | 6 m de profundidade: Dano 4 |
 | Lâmina pendular | Ataque +6, Dano 6 | Percepção CD 20 para notar |
 | Runa de fogo | Dano 5 em área (Esquiva CD 15 para metade) | Investigação CD 20 para notar; Especialidade: Magia CD 20 para apagar |
 | Rede que cai do teto | Aflição em área (Esquiva; impedido e vulnerável, depois indefeso e imóvel) | Graduação 5 |
