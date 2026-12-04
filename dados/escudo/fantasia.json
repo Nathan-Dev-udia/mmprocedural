@@ -891,6 +891,217 @@
       ]
     },
     {
+      "id": "batalha",
+      "nome": "Batalha",
+      "blocos": [
+        {
+          "tipo": "tabela",
+          "titulo": "Combate em massa: tamanho da força [Guia do Mestre]",
+          "colunas": [
+            "Unidade",
+            "Soldados",
+            "Força"
+          ],
+          "linhas": [
+            [
+              "Patrulha",
+              "8 a 10",
+              "3"
+            ],
+            [
+              "Bando, lança de cavaleiros",
+              "30 a 50",
+              "5"
+            ],
+            [
+              "Companhia",
+              "120 a 150",
+              "7"
+            ],
+            [
+              "Hoste, batalhão",
+              "500 a 1.000",
+              "9"
+            ],
+            [
+              "Regimento, horda",
+              "3.000 a 4.000",
+              "11"
+            ],
+            [
+              "Exército de um reino",
+              "6.000 a 8.000",
+              "12"
+            ]
+          ],
+          "nota": "Força = graduação de volume do número de soldados (2 = 1, 4 = 2, 8 = 3...). Tropas misturadas usam a pior qualidade."
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Qualidade da tropa",
+          "colunas": [
+            "Qualidade",
+            "Exemplos",
+            "Atq",
+            "Dano",
+            "Def",
+            "Res",
+            "Inic",
+            "Moral"
+          ],
+          "linhas": [
+            [
+              "Novata",
+              "Milícia, turba, goblins",
+              "1",
+              "4",
+              "1",
+              "0",
+              "0",
+              "–3"
+            ],
+            [
+              "Treinada",
+              "Soldados, guarda, orcs de guerra",
+              "2",
+              "5",
+              "2",
+              "1",
+              "2",
+              "0"
+            ],
+            [
+              "Veterana",
+              "Cavaleiros, guarda real, legião hobgoblin",
+              "4",
+              "6",
+              "4",
+              "2",
+              "4",
+              "+3"
+            ]
+          ],
+          "nota": "Ataque, Dano e Resistência somam a Força; Defesa, Iniciativa e Moral não. Rodada de batalha = 1 minuto; ataques simultâneos (o dano vale na rodada seguinte). Ataque contra Defesa + 10; Dano sempre letal, CD 15 + Dano."
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Dano à força",
+          "colunas": [
+            "Salvamento de Resistência",
+            "Efeito"
+          ],
+          "linhas": [
+            [
+              "Sucesso",
+              "Sem efeito."
+            ],
+            [
+              "1 grau de falha",
+              "Bagunçada: –1 em todos os testes (cumulativo)."
+            ],
+            [
+              "2 graus",
+              "Bagunçada e tonta."
+            ],
+            [
+              "3 graus",
+              "Bagunçada, atordoada e desmoralizada (não ataca; só resiste e recua)."
+            ],
+            [
+              "4 graus ou mais",
+              "Destruída: foge ou se rende."
+            ]
+          ]
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Moral, manobras e heróis",
+          "itens": [
+            "**Moral:** d20 + Moral contra CD 10, –1 por bagunça; a falha usa a tabela de dano. Testa ao falhar na Resistência, ao passar 2 rodadas sem causar dano e num revés sério. Dragão, Intimidação ou magia espetacular: –2 ou mais. Líder com Táticas ou Persuasão CD 15: +2. Mortos-vivos sem mente e construtos não testam [Casa].",
+            "**Manobras:** imprudente/defensivo (novata até 2, outras até 5); carga –2 no ataque (cavalaria +2 no Dano [Casa]); dividir e combinar (ação padrão; combinada fica com o pior dano); assalto coordenado (como Ajudar); flanco +2.",
+            "**Fortificação [Casa]:** paliçada ou trincheira –2 nos ataques contra; muralha –5. **Arqueiros [Casa]:** atacam de longe; contra força engajada com aliada, –2 e o 1 natural acerta a aliada.",
+            "**Heróis:** não fazem parte da força; o dano à força não os atinge. Magia de dano atinge a força inteira; com Área, +2 de Dano (+1 por Área extra, até a Força do alvo). Magia sem dano e sem área não afeta a força. Resistência Impenetrável compara com o Dano total."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desastres",
+      "nome": "Desastres",
+      "blocos": [
+        {
+          "tipo": "lista",
+          "titulo": "Avalanche, desabamento e terremoto [Guia do Mestre]",
+          "itens": [
+            "**Avalanche:** Percepção CD 5 para ver (CD 15 para ouvir). Velocidade 5 (250 m por rodada). Soterramento (metade central): Dano 8, Esquiva CD 15 para metade, e enterrado. Deslizamento: Dano 4, Esquiva CD 15 evita; quem falha é enterrado.",
+            "**Enterrado:** Resistência a cada minuto, CD 15 +1 por teste; incapacitado que falha fica moribundo. Sair: Força CD 25. Cavar: volume da Força por minuto (+1 com pá).",
+            "**Desabamento:** como a avalanche (centro soterra, borda desliza). **Terremoto:** Esquiva CD 15 para não cair; fendas, Esquiva CD 20."
+          ]
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Incêndio, água e lava",
+          "itens": [
+            "**Calor:** calor extremo; armadura média/pesada –5. **Chamas:** Esquiva CD 15 por rodada; falha, pega fogo: Dano 1, +1 por rodada (máx. 6) até um salvamento. Rolar ou abafar: +5; água apaga.",
+            "**Fumaça:** Fortitude CD 15 por rodada (+1, máx. 23) ou atordoado; 2 rodadas seguidas: Fortitude contra Dano 1. Camuflagem parcial.",
+            "**Enchente:** Atletismo –5; falha, arrastado 15 m por rodada; 2 graus de sucesso agarram algo; sair: 3 graus de sucesso antes de 3 de falha.",
+            "**Lava:** tocar Dano 4; parte do corpo Dano 15; mais da metade Dano 18. **Debaixo d'água:** ataques –2.",
+            "**Areia movediça:** Percepção CD 15 para notar. Atletismo CD 10 por rodada (CD 15 para andar 1,5 m); 2 graus de falha, afunda. Puxar: Força CD 15 (vítima Força CD 10)."
+          ]
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Vento e tempo",
+          "colunas": [
+            "Condição",
+            "Efeito"
+          ],
+          "linhas": [
+            [
+              "Chuva forte",
+              "–5 em Percepção visual."
+            ],
+            [
+              "Neve / nevasca",
+              "Como a chuva, –1 na velocidade a pé; nevasca: camuflagem e –2 na velocidade."
+            ],
+            [
+              "Granizo",
+              "–5 na Percepção auditiva; granizo grande: Dano 0."
+            ],
+            [
+              "Raios",
+              "Um por minuto no centro: Dano d20 ÷ 2."
+            ],
+            [
+              "Vento forte",
+              "Apaga tochas e velas; arco, besta e arremesso –2; audição –2."
+            ],
+            [
+              "Vento severo",
+              "50% de apagar lamparinas; ataques à distância –5; audição –5."
+            ],
+            [
+              "Vendaval",
+              "Arco e arremesso impossíveis; magia à distância –5; audição –10."
+            ],
+            [
+              "Furacão",
+              "Arco e arremesso impossíveis; magia à distância –10; desaba casas."
+            ],
+            [
+              "Tornado",
+              "Força CD 20 para não ser puxado; Dano 4 por rodada por d20 ÷ 2 rodadas, depois queda."
+            ],
+            [
+              "Nevoeiro",
+              "Camuflagem parcial (–2)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
       "id": "objetos",
       "nome": "Objetos e medidas",
       "blocos": [

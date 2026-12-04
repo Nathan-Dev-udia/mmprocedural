@@ -290,6 +290,12 @@ No breu, dentro do alcance, você enxerga sem penalidade, em tons de cinza. Fora
 
 **Saltos.** Atletismo; a distância em metros é o teste dividido por **3** (distância, com corrida), **6** (distância, parado), **15** (para cima, com corrida) ou **30** (para cima, parado). Com corrida, você precisa de ao menos 3 m (2 hexes) em linha reta. Um teste de 18 dá 6 m (4 hexes) com corrida.
 
+### 3.12 Batalhas e desastres [Guia do Mestre]
+
+**Batalhas.** Quando há exércitos em campo, o mestre usa o **combate em massa**: um bando inteiro de goblins ou uma companhia de soldados vira uma única **força**, com Ataque, Dano, Defesa, Resistência e Moral próprios. A rodada de batalha dura um minuto, e você faz seu turno normal: ataca a força (contra a Defesa dela + 10), lança magias, lidera. O dano à força não atinge você; o mestre resolve o que acontece com cada herói. Uma **magia de área** faz +2 de Dano contra uma força, e quem lidera com sucesso em **Especialidade: Táticas** ou **Persuasão** (CD 15) dá +2 no moral dos seus soldados. Forças que perdem o moral debandam.
+
+**Desastres.** Avalanches, desabamentos, incêndios, enchentes, tempestades e areia movediça têm regras próprias no Livro do Mestre. O essencial: no incêndio, armadura pesada dá –5 contra o calor e a fumaça deixa atordoado; no vento forte, arcos e bestas sofrem –2 (e ficam impossíveis no vendaval); quem salva inocentes em vez de perseguir o vilão costuma ganhar um ponto heroico.
+
 ---
 
 ## 4. Dano, condições e recuperação
@@ -887,6 +893,24 @@ As demais vantagens do livro básico (Agarrar Aprimorado, Ambiente Favorito, Con
 - **Status:** cavaleiro sagrado de uma ordem, sacerdote de um templo, nobre menor.
 - **Renome:** o nome conhecido nas canções (+2 de reputação por graduação).
 - **Ambidestria:** sem penalidade por usar a mão inábil (lutar com duas espadas).
+
+**Estilos de combate [Guia do Mestre].** Um estilo é um **conjunto de vantagens** com um tema: não custa nada a mais, você só compra as vantagens dele aos poucos, com os PP de sempre. Cerca de seis vantagens fazem um estilo completo. Escolha um para dar rumo às vantagens do seu guerreiro, do seu ladino ou do seu monge:
+
+| Estilo | Tipo | Vantagens | Perícias | Quem usa |
+|----|----|----|----|----|
+| **Esgrima** (espada longa, rapieira) | Maleável | Ataque Acurado, Ataque Defensivo, Defesa Aprimorada, Desarmar Aprimorado, Iniciativa Aprimorada, Zombar | Enganação (fintar) | Duelista, bardo da espada, nobre |
+| **Espada e escudo** | Maleável | Ataque Defensivo, Defesa Aprimorada, Interpor-se, Quebrar Arma, Rolamento Defensivo, De Pé | Intuição | Guerreiro de escudo, paladino, guarda |
+| **Duas armas** | Rígido | Ação em Movimento, Ataque Dominó, Ataque Imprudente, Finta Ágil, Saque Rápido, Benefício (Ambidestria) | Acrobacia | Ladino, patrulheiro, gladiador |
+| **Arma grande** (montante, machado de guerra, malho) | Rígido | Ataque Imprudente, Ataque Poderoso, Ataque Dominó, Crítico Aprimorado, Quebrar Aprimorado, Destemido | Intimidação | Bárbaro, campeão, mercenário |
+| **Haste e lança** (lança, alabarda, pique) | Maleável | Ataque Defensivo, Derrubar Aprimorado, Prender Arma, Iniciativa Aprimorada, Interpor-se, Trabalho em Equipe | Percepção | Soldado de linha, guarda da muralha |
+| **Arquearia** (arco, besta) | — | Ataque à Distância, Mira Aprimorada, Ataque Preciso, Crítico Aprimorado, Saque Rápido, Ação em Movimento | Percepção, Furtividade | Arqueiro, patrulheiro, caçador |
+| **Cavalaria** | Rígido | Ação em Movimento, Ataque Poderoso, Ataque Imprudente, Derrubar Aprimorado, Iniciativa Aprimorada, Destemido | Especialidade: Cavalgar | Cavaleiro, ginete |
+| **Briga de taverna** | Rígido | Arma Improvisada, Ataque Poderoso, Ataque Dominó, Defesa Aprimorada, Quebrar Aprimorado, De Pé | Intimidação | Marinheiro, mercenário, meio-orc |
+| **Luta agarrada** (luta livre do norte, ringen) | Maleável | Agarrar Aprimorado, Agarrar Rápido, Imobilizar Aprimorado, Estrangular, Derrubar Aprimorado, Luta no Chão | Atletismo | Lutador de feira, bárbaro, monge |
+| **Punho aberto** (o monge) | Maleável | Ação em Movimento, Derrubar Aprimorado, Esquiva Fabulosa, Evasão, Iniciativa Aprimorada, Rolamento Defensivo | Acrobacia, Intuição | Monge, artista marcial |
+| **Lâmina das sombras** | Rígido | Esconder-se à Plena Vista, Esquiva Fabulosa, Evasão, Estrangular, Finta Ágil, Saque Rápido | Furtividade, Enganação | Assassino, ladino, bruxo da Víbora |
+
+"Rígido" ataca forte e cedo; "maleável" defende, desvia e derruba. As vantagens valem com qualquer arma, salvo se o mestre usar a opção de elementos de arma.
 
 ---
 

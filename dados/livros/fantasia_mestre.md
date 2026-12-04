@@ -953,6 +953,106 @@ O M&M não tem posição tática no livro básico. Para a fantasia, onde bandos 
 
 Um goblin que arremessa a lança de longe, num herói cercado por outros goblins, sofre o –2 e pode acertar um dos próprios. O Guia aplica o "1 natural atinge um aliado" só a granadas, morteiros e artilharia; aqui ele vale também para armas de disparo e de arremesso. **Magias de ataque** e **efeitos de área** não entram: a área já atinge quem estiver nela, e o mestre decide quem está nela.
 
+### 9.12 Estilos de combate [Guia do Mestre + Casa]
+
+O **Guia do Mestre** (cap. 7) monta estilos de luta como **listas de vantagens**: não há regra nova, nem custo novo. O personagem treinado num estilo compra as vantagens dele aos poucos, com os PP de sempre, e o estilo vira o nome do jeito dele lutar. Um estilo completo tem **cerca de seis vantagens**; quem domina todas é mestre da escola. O gerador não sorteia estilos: eles servem para o jogador e o mestre escolherem as vantagens com um tema.
+
+- **Rígido ou maleável** é só descrição. O rígido ataca forte e cedo (Ataque Imprudente, Ataque Poderoso); o maleável defende, desvia e derruba (Ataque Acurado, Ataque Defensivo, Derrubar Aprimorado).
+- **Armado ou desarmado** também é descrição: as vantagens de combate valem igual com a espada, com o punho ou com uma magia de ataque.
+- O **estilo de luta do guerreiro do D&D** (Arquearia, Defesa, Duelismo, Duas Armas, Armas Grandes, Proteção) cabe num dos estilos abaixo: Arquearia, Espada e escudo, Esgrima, Duas armas, Arma grande e, para a Proteção, Interpor-se.
+- As **escolas de bruxo** do caçador de monstros (Livro do Jogador, seção 8) são estilos prontos: o Gato é a Lâmina das sombras, o Urso é a Arma grande, o Lince é a Arquearia.
+
+| Estilo | Tipo | Vantagens | Perícias | Quem usa |
+|----|----|----|----|----|
+| **Esgrima** (espada longa, rapieira) | Maleável | Ataque Acurado, Ataque Defensivo, Defesa Aprimorada, Desarmar Aprimorado, Iniciativa Aprimorada, Zombar | Enganação (fintar) | Duelista, bardo da espada, nobre |
+| **Espada e escudo** | Maleável | Ataque Defensivo, Defesa Aprimorada, Interpor-se, Quebrar Arma, Rolamento Defensivo, De Pé | Intuição | Guerreiro de escudo, paladino, guarda |
+| **Duas armas** | Rígido | Ação em Movimento, Ataque Dominó, Ataque Imprudente, Finta Ágil, Saque Rápido, Benefício (Ambidestria) | Acrobacia | Ladino, patrulheiro, gladiador |
+| **Arma grande** (montante, machado de guerra, malho) | Rígido | Ataque Imprudente, Ataque Poderoso, Ataque Dominó, Crítico Aprimorado, Quebrar Aprimorado, Destemido | Intimidação | Bárbaro, campeão, mercenário |
+| **Haste e lança** (lança, alabarda, pique) | Maleável | Ataque Defensivo, Derrubar Aprimorado, Prender Arma, Iniciativa Aprimorada, Interpor-se, Trabalho em Equipe | Percepção | Soldado de linha, guarda da muralha |
+| **Arquearia** (arco, besta) | — | Ataque à Distância, Mira Aprimorada, Ataque Preciso, Crítico Aprimorado, Saque Rápido, Ação em Movimento | Percepção, Furtividade | Arqueiro, patrulheiro, caçador |
+| **Cavalaria** | Rígido | Ação em Movimento, Ataque Poderoso, Ataque Imprudente, Derrubar Aprimorado, Iniciativa Aprimorada, Destemido | Especialidade: Cavalgar | Cavaleiro, ginete |
+| **Briga de taverna** | Rígido | Arma Improvisada, Ataque Poderoso, Ataque Dominó, Defesa Aprimorada, Quebrar Aprimorado, De Pé | Intimidação | Marinheiro, mercenário, meio-orc |
+| **Luta agarrada** (luta livre do norte, ringen) | Maleável | Agarrar Aprimorado, Agarrar Rápido, Imobilizar Aprimorado, Estrangular, Derrubar Aprimorado, Luta no Chão | Atletismo | Lutador de feira, bárbaro, monge |
+| **Punho aberto** (o monge) | Maleável | Ação em Movimento, Derrubar Aprimorado, Esquiva Fabulosa, Evasão, Iniciativa Aprimorada, Rolamento Defensivo | Acrobacia, Intuição | Monge, artista marcial |
+| **Lâmina das sombras** | Rígido | Esconder-se à Plena Vista, Esquiva Fabulosa, Evasão, Estrangular, Finta Ágil, Saque Rápido | Furtividade, Enganação | Assassino, ladino, bruxo da Víbora |
+
+**Opção: elementos de arma [Guia do Mestre].** Para uma mesa que quer separar escolas parecidas, cada estilo trabalha com **uma arma** (ou uma família estreita, como "lâminas") sem custo. Usar as vantagens do estilo com outra arma pede a vantagem **Elemento de arma** (1 PP por arma a mais); um ponto heroico emula o Elemento de arma uma vez, como qualquer vantagem. Por padrão esta mesa **não usa** a opção: as vantagens valem com qualquer arma.
+
+### 9.13 Combate em massa [Guia do Mestre + Casa]
+
+Quando o grupo enfrenta um bando de cem goblins, defende a muralha contra uma horda de orcs ou lidera a cavalaria do barão, rolar cada soldado é inviável. O **Guia do Mestre** (cap. 7) trata um grupo inteiro como um único personagem: a **força**.
+
+**Tamanho da força.** A graduação de Força é a graduação de **volume** do número de soldados: 2 soldados são Força 1, 4 são Força 2, 8 são Força 3, e assim por diante, dobrando.
+
+| Unidade | Soldados | Graduação de Força |
+|----|----|----|
+| Patrulha, esquadra | 8 a 10 | 3 |
+| Bando, lança de cavaleiros | 30 a 50 | 5 |
+| Companhia | 120 a 150 | 7 |
+| Hoste, batalhão | 500 a 1.000 | 9 |
+| Regimento, horda | 3.000 a 4.000 | 11 |
+| Exército de um reino | 6.000 a 8.000 | 12 |
+| Grande exército | 20.000 a 50.000 | 14 |
+
+**Qualidade da tropa.** A base vem da qualidade; **Ataque, Dano e Resistência** somam a graduação de Força; **Defesa, Iniciativa e Moral** não somam.
+
+| Qualidade | Exemplos na fantasia | Ataque | Dano | Defesa | Resistência | Iniciativa | Moral |
+|----|----|----|----|----|----|----|----|
+| **Novata** | Milícia camponesa, turba, horda de goblins ou kobolds | 1 | 4 | 1 | 0 | 0 | –3 |
+| **Treinada** | Soldados de linha, guarda da cidade, orcs de guerra, bandoleiros | 2 | 5 | 2 | 1 | 2 | 0 |
+| **Veterana** | Cavaleiros, guarda real, mercenários veteranos, legião hobgoblin | 4 | 6 | 4 | 2 | 4 | +3 |
+
+Uma força de tropas misturadas usa a **pior** qualidade; para diferenciar, divida-a (os 50 cavaleiros veteranos numa força, os 500 milicianos noutra).
+
+**A rodada de batalha.** Dura **um minuto** (dez rodadas comuns). Cada força e cada personagem faz o turno normal: uma ação de movimento e uma padrão, na ordem de iniciativa. Os ataques da rodada são **simultâneos**: o dano só vale a partir da rodada seguinte.
+
+- **Atacar:** d20 + Ataque da força contra **Defesa do alvo + 10**, seja o alvo outra força ou um herói. Um herói que ataca uma força usa o ataque dele contra **Defesa da força + 10**.
+- **Dano:** o alvo faz o salvamento de Resistência contra **15 + Dano**. O Dano de uma força é sempre **letal**.
+- **Movimento:** a força anda como a tropa a pé (ou como a montaria, se for cavalaria).
+
+**Dano à força.**
+
+| Salvamento de Resistência | Efeito |
+|----|----|
+| Sucesso | Sem efeito. |
+| 1 grau de falha | **Bagunçada**: –1 em todos os testes da força (cumulativo). |
+| 2 graus | Bagunçada e **tonta**. |
+| 3 graus | Bagunçada, **atordoada** e **desmoralizada** (não ataca; só resiste e recua). |
+| 4 graus ou mais | **Destruída**: os sobreviventes fogem ou se rendem; a força sai da batalha. |
+
+**Teste de moral.** d20 + Moral contra **CD 10**, com –1 por condição bagunçada. A falha usa a mesma tabela de dano. A força testa quando:
+
+- falha num salvamento de Resistência;
+- passa duas rodadas de batalha seguidas sem causar dano a ninguém;
+- sofre um revés sério, a critério do mestre (o comandante cai, a ponte desaba, o dragão aparece).
+
+Modificadores: o **rugido de um dragão**, uma Intimidação impressionante ou uma magia espetacular dão **–2 ou mais** à força inimiga. Um **líder** com sucesso em **Especialidade: Táticas** ou **Persuasão** (CD 15, ação padrão) dá **+2** à própria força. **Mortos-vivos sem mente e construtos** nunca testam moral [Casa].
+
+**Manobras de força.**
+
+| Manobra | Efeito |
+|----|----|
+| **Ataque imprudente / defensivo** | Troca Defesa por Ataque, ou o contrário, ponto a ponto. Novatas até 2; treinadas e veteranas até 5. |
+| **Carga** | Ação padrão: avança e ataca com –2. **Cavalaria** soma +2 no Dano da carga [Casa]. |
+| **Dividir** | Ação padrão: vira duas forças menores (recalcule a graduação). As duas mantêm o dano da original. |
+| **Combinar** | Ação padrão, forças adjacentes: uma força maior. Fica com o pior dano entre as duas; desmoralizadas não combinam. |
+| **Assalto coordenado** | Como Ajudar: as forças auxiliares atacam o alvo; cada acerto dá bônus de circunstância ao ataque da força principal. Não soma dano. |
+| **Flanco** | Duas forças em lados opostos do alvo: +2 no ataque de cada uma. |
+| **Fortificação** [Casa] | Força atrás de paliçada, barricada ou trincheira: ataques contra ela com –2. Atrás de muralha ou ameia: –5. |
+| **Arqueiros** [Casa] | Uma força de arqueiros ataca outra força no alcance do arco sem entrar no corpo a corpo. Se o alvo estiver lutando com uma força aliada, aplica o tiro em corpo a corpo (seção 9.11): –2, e o 1 natural acerta a aliada. |
+
+**Heróis, magias e monstros na batalha.**
+
+- **Os PJs não fazem parte da força.** O dano à força não os atinge; o mestre resolve o que acontece com cada herói pelas regras normais, com o nível de letalidade da mesa (seção 10.9). Uma chuva de flechas sobre a força vira, para o herói, um ataque de área com Esquiva e Resistência.
+- **Magias de dano** atingem a força inteira, mesmo sem área (o conjurador lança várias vezes durante o minuto). Com **Área**, somam **+2 de Dano** contra a força, **+1 por graduação de Área extra**, até no máximo a graduação de Força do alvo. A bola de fogo é a arma de cerco do mago.
+- **Magias sem dano e sem área** (Enfeitiçar pessoa, Sono num alvo só) não mudam a batalha: só servem contra uma força se a área cobrir a força inteira.
+- **Resistência Impenetrável** é comparada com o **Dano total** da força: muitos soldados acabam achando a brecha.
+- **Um monstro grande** (dragão, gigante, troll) luta como um personagem contra as forças, como um herói. Não faz teste de moral, mas o mestre pode fazê-lo fugir quando a batalha estiver perdida.
+
+**Como usar bem.** Dê a cada PJ uma força ou um inimigo à altura; não deixe o grupo inteiro esmagar uma força só. Se a batalha acabar rápido demais, divida a horda em forças menores. E lembre que o sistema não é um jogo de guerra: ele diz quem venceu e por quanto, e o mestre narra o resto. Uma batalha que é só cenário pode ficar só na narração.
+
+> **Exemplo:** o guerreiro (Ataque +8, Dano 6, Aparar 7, Resistência 8) segura a ponte contra **32 goblins**, um bando novato de **Força 5**: Ataque 6, Dano 9, Defesa 1, Resistência 5, Iniciativa 0, Moral –3. Os goblins rolam 12 + 6 = 18 contra 17 e acertam: o guerreiro tira 13 + 8 = 21 contra CD 24 e fica ferido (1 grau). Ele acerta de volta (CD 11, quase automático), e o bando tira 10 + 5 = 15 contra CD 21: dois graus, **bagunçado e tonto**. Moral: 9 – 3 – 1 = 5 contra 10, mais uma bagunça. Na rodada seguinte, a maga lança a bola de fogo (Dano 6 em área, +2 contra a força = Dano 8): o bando, com –2, tira 8 + 3 = 11 contra CD 23 e falha por 12, **desmoralizado**. Os goblins largam as lanças e fogem pela ravina.
+
 ---
 
 ## 10. Dano, aflições, morte e recuperação
@@ -1597,7 +1697,7 @@ Este NPC foi gerado com o arquétipo **Dragão**, NP **9**, estilo Aleatório, t
 
 Pelo Guia do Mestre (seção 13.9), um vilão NP 9 sozinho é uma **luta difícil para quatro heróis NP 5**. É o clímax de uma campanha, não um encontro aleatório. Para grupos de NP 6 ou mais, gere o dragão no NP 10: o gerador sobe a ficha do livro até a meta sorteada.
 
-### 13.9 Montando encontros [Guia do Mestre + Casa]
+### 13.9 Montando e balanceando encontros [Guia do Mestre + Casa]
 
 O Guia do Mestre (p. 310) dá a referência: um herói tem cerca de 55% de chance de vencer um vilão do mesmo NP, e **cada +2 de NP dobra o perigo** do vilão. Assim, um vilão 2 NP acima é uma luta difícil para dois heróis, e um vilão 4 NP acima é uma luta difícil para quatro. O mesmo trecho diz que um vilão 2 NP acima com oito capangas 4 NP abaixo é uma luta respeitável para quatro heróis.
 
@@ -1617,6 +1717,19 @@ Para um grupo de **quatro PJs de NP N**:
 - **Fraquezas e descritores.** Um elemental do fogo contra um druida de gelo dura pouco.
 - **Ações por lado.** Como no D&D, o lado com mais ações por rodada costuma vencer. Um chefe solo precisa de capangas, do terreno ou de efeitos de área para não ser cercado e derrubado.
 - **O mestre pode "trapacear" com complicações.** Se o chefe cair no primeiro turno por azar, o Guia do Mestre sugere dar um ponto heroico ao jogador e dizer que o golpe só raspou; reserve isso para o clímax.
+
+**Batalhas.** Com mais de uns vinte inimigos de uma vez, saia dos capangas e use o **combate em massa** (seção 9.13): a horda vira uma ou mais forças.
+
+**Nem toda cena é luta [Guia do Mestre].** Alterne quatro tipos de cena para dar ritmo à sessão:
+
+| Cena | O que os heróis fazem | Na fantasia |
+|----|----|----|
+| **Desafio** | Vencem um obstáculo com perícias e magia | Atravessar o rio na cheia, salvar a aldeia do incêndio, escapar da avalanche (seção 14.11) |
+| **Conflito** | Lutam | A emboscada, o chefe no covil, a batalha na muralha |
+| **Investigação** | Juntam pistas | Quem envenenou o barão? Que monstro deixa essas marcas? |
+| **Interpretação** | Conversam, negociam, convencem | O conselho do rei, a taverna dos contrabandistas, o contrato do bruxo |
+
+**Quando o grupo perde [Guia do Mestre].** Decida antes o que a derrota significa em cada cena. A derrota deve ser um **desvio, não um beco sem saída**: o grupo derrotado acorda numa cela (e foge), o vilão escapa com o tesouro (e é preciso persegui-lo), a pista perdida dá mais tempo ao inimigo (e a próxima cena é mais difícil). Um ponto heroico pela derrota ajuda o grupo a voltar com tudo. No nível de letalidade Mortal (seção 10.9), deixe claro aos jogadores quando uma luta pode matar.
 
 ### 13.10 Exemplo de encontro: Emboscada no Desfiladeiro do Corvo
 
@@ -1821,6 +1934,63 @@ O peso do equipamento está no catálogo e na ficha do gerador. Compare o peso q
 - **Carga pesada** (até a massa da Força): –1 na graduação de Velocidade.
 - **Sobrecarregado** (acima disso): impedido.
 - **Montaria:** sela, alforjes e barda vão no animal. O catálogo traz a carga de cada montaria: pônei 115 kg, cavalo de montaria 220 kg, mula 210 kg, cavalo de guerra 270 kg.
+
+### 14.11 Desastres [Guia do Mestre + Casa]
+
+O **Guia do Mestre** (cap. 5) amplia os perigos do livro básico com desastres de verdade. Eles servem como cena de desafio (salvar a aldeia da enchente) e como distração armada por um vilão: o necromante provoca o desabamento da mina e foge enquanto os heróis tiram os mineiros dos escombros. Quem escolhe salvar os inocentes em vez de perseguir o vilão merece um **ponto heroico**.
+
+As distâncias usam a tabela de medidas: velocidade 1 é 15 m por rodada (10 hexes); 3 é 60 m; 5 é 250 m.
+
+**Avalanche e deslizamento.** Percepção CD 5 para ver chegando (CD 15 para ouvir, sem barulho em volta). Largura de 30 a 120 m; a **zona de soterramento** é a metade central, o resto é a **zona de deslizamento**. Avança a velocidade 5: não dá para fugir correndo.
+
+- **Soterramento:** Dano 8 (Esquiva CD 15 reduz à metade) e a pessoa fica **enterrada**.
+- **Deslizamento:** Dano 4 (Esquiva CD 15 evita); quem falha também fica enterrado.
+- **Enterrado:** salvamento de Resistência a cada minuto, CD 15, +1 por teste. Incapacitado que falha fica moribundo. Sai sozinho com Força CD 25.
+- **Desenterrar:** por minuto, cada pessoa tira escombros na graduação de volume da Força dela (Força 2: 120 litros); com pá ou picareta, +1 graduação.
+
+**Desabamento** (túnel de masmorra, mina, torre, ponte). Funciona como a avalanche: no centro, soterramento; em volta (metade do raio), deslizamento. Quem é forte o bastante pode segurar o teto por um tempo, até a estrutura ceder. Um terremoto (natural ou mágico) e o golpe de um gigante na pilastra causam desabamentos.
+
+**Terremoto.** Esquiva CD 15 para não cair; fendas se abrem (Esquiva CD 20 para não cair nelas, e a queda usa a seção 14.4). Prédios desabam e incêndios começam.
+
+**Incêndio** (a taverna em chamas, a floresta que pega fogo com o sopro do dragão):
+
+- **Calor:** é calor extremo (seção 14.2). Armadura média ou pesada e roupas grossas dão –5 nos salvamentos.
+- **Chamas:** dentro do fogo, Esquiva CD 15 a cada rodada; falha, a roupa pega fogo: Dano 1 na hora e, a cada rodada, um salvamento; cada falha aumenta o Dano em 1 (máximo Dano 6), um sucesso apaga. Pular na água apaga na hora; rolar no chão ou abafar com um manto dá +5 no salvamento.
+- **Fumaça:** Fortitude CD 15 a cada rodada (+1 por teste, máximo CD 23); falha, a pessoa fica **atordoada** tossindo. Duas rodadas seguidas engasgando: Fortitude contra Dano 1. A fumaça dá camuflagem parcial (–2).
+
+**Enchente.** Nadar no rio cheio dá –5 em Atletismo. Quem falha é arrastado a velocidade 1 (15 m por rodada); dois graus de sucesso num teste de Atletismo agarram uma pedra ou um galho. Sair da correnteza exige somar três graus de sucesso antes de três graus de falha (seção 14.4 para o afogamento).
+
+**Nevoeiro.** Camuflagem parcial (–2) para tudo dentro dele. Névoa mágica ou de pântano pode ser mais densa (total, –5).
+
+**Lava** (o covil do dragão vermelho, o vulcão dos anões). Tocar: Dano 4. Mergulhar parte do corpo: Dano 15; mais da metade do corpo: Dano 18. Imunidade a fogo vale contra a lava, mas não contra o sufocamento.
+
+**Mau tempo.**
+
+| Tempo | Efeito |
+|----|----|
+| **Chuva forte** | –5 em Percepção visual. |
+| **Neve** | Como a chuva, e –1 na graduação de velocidade a pé. **Nevasca:** também camuflagem como névoa, e –2 na velocidade. |
+| **Gelo no chão** | –5 na Percepção visual (com gelo caindo) e –1 na velocidade a pé. |
+| **Granizo** | –5 na Percepção auditiva. Granizo grande (o mestre decide, ou um 20 natural): Dano 0 em quem está desprotegido. |
+| **Tempestade de areia** | –5 em Percepção e Dano 0 por hora em campo aberto. |
+| **Tempestade com raios** | No centro, um raio por minuto durante uma hora: Dano d20 ÷ 2 (arredondado para cima). Com 1 ou 2 no d20, vem um tornado. |
+
+**Vento.**
+
+| Vento | Chamas | Ataques à distância | Percepção auditiva |
+|----|----|----|----|
+| **Moderado** | 50% de apagar velas e chamas pequenas | — | — |
+| **Forte** | Apaga chamas descobertas (tochas, velas) | –2 com arcos, bestas e armas arremessadas | –2 |
+| **Severo** | 50% de apagar lamparinas e lanternas | –5 | –5 |
+| **Vendaval** | 75% de apagar lamparinas e lanternas | Impossível com arco, besta e arremesso; magia à distância –5 | –10 |
+| **Furacão** | Apaga toda chama comum | Impossível com arco, besta e arremesso; magia à distância –10 | –20; árvores e casas desabam |
+| **Tornado** | Apaga toda chama | Impossível | Impossível |
+
+Perto de um tornado, Força CD 20 para não ser puxado. Quem é pego gira por d20 ÷ 2 rodadas, com Dano 4 por rodada, e depois é arremessado (queda da seção 14.4). O funil anda a velocidade 3 (60 m por rodada).
+
+**Areia movediça.** Percepção CD 15 para notar antes de pisar (quem corre não tem teste). Dentro dela: Atletismo CD 10 por rodada para não afundar, CD 15 para andar 1,5 m (1 hex). Dois graus de falha: afunda e começa a se afogar; para voltar à tona, Atletismo CD 15 (+1 por rodada submerso, até +10). Para puxar alguém, precisa de um galho, uma vara ou uma corda: o socorrista faz Força CD 15 e a vítima Força CD 10 para segurar; cada sucesso duplo puxa 1,5 m.
+
+**Debaixo d'água.** Ataques corpo a corpo e à distância com –2 (além do alcance). Quem tem Movimento (ambiente aquático), como criaturas do mar, ignora a penalidade.
 
 ---
 
