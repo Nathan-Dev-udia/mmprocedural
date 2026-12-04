@@ -304,6 +304,11 @@
               "Uma ordem a um capanga, companheiro animal ou montaria."
             ],
             [
+              "Recuar [Casa]",
+              "Movimento",
+              "1,5 m para longe do inimigo sem provocar; sobra a ação padrão."
+            ],
+            [
               "Sacar ou guardar",
               "Movimento",
               "Livre com Saque Rápido."
@@ -434,6 +439,16 @@
             "**Surpresa:** quem é pego desprevenido fica atordoado e vulnerável na rodada de surpresa.",
             "**Capangas:** não fazem crítico contra heróis; os heróis os atacam com testes de rotina; qualquer falha num salvamento aplica o pior grau.",
             "**Áreas:** Esquiva contra 10 + graduação; com sucesso, metade da graduação. Melhor arma contra capangas."
+          ]
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Cerco, flanco e fuga [Casa]",
+          "itens": [
+            "**Oportunidade:** quem sai do alcance corpo a corpo de um inimigo que o vê provoca um ataque dele (reação, um por rodada; capanga não faz mais nada na rodada). Empurrão e teleporte não provocam. Base: Guia do Mestre.",
+            "**Recuar:** ação de movimento; 1,5 m (1 hex) sem provocar e sem teste; sobra a ação padrão. Mais longe, é Mover-se: provoca, e o alvo usa o Aparar.",
+            "**Flanco:** aliados em lados opostos do alvo: +2 no ataque corpo a corpo de cada um.",
+            "**Tiro em corpo a corpo:** disparo ou arremesso contra alvo em luta com aliado do atacante: –2. Com 1 natural, um aliado faz direto o salvamento de Resistência contra o dano, sem ataque. Não vale para magia nem área."
           ]
         },
         {

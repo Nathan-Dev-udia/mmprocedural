@@ -119,7 +119,7 @@ Uma rodada dura cerca de 6 segundos, como no D&D. Em seu turno, cada personagem 
 - **Ações livres** à vontade (falar, largar um objeto, trocar o efeito ativo de um arranjo de magia uma vez por turno).
 - **Reações**, quando algo as dispara, mesmo fora do seu turno.
 
-Não existe ação bônus nem ataque de oportunidade. O que no D&D é ação bônus costuma virar ação livre, de movimento ou uma vantagem (Saque Rápido, Ação em Movimento).
+Não existe ação bônus. O que no D&D é ação bônus costuma virar ação livre, de movimento ou uma vantagem (Saque Rápido, Ação em Movimento). O **ataque de oportunidade** não está no livro básico, mas esta mesa o adota (regra opcional do Guia do Mestre de Jogo, estendida a todos): sair do alcance de um inimigo provoca um golpe, e a ação **Recuar** evita isso. Veja a seção 9.11, que também traz o flanco e o tiro contra quem luta corpo a corpo.
 
 **Iniciativa:** d20 + Agilidade + Iniciativa Aprimorada (+4 por graduação). Empate: maior Esquiva, depois Agilidade, depois Prontidão. Capangas rolam uma vez para o grupo todo.
 
@@ -829,7 +829,8 @@ Uma porta de carvalho grossa fica em torno de Resistência 5; uma muralha de cas
 | **Quebrar** | Padrão | Ataque com –5 contra um objeto segurado. |
 | **Recuperar-se** | Padrão | Uma vez por conflito: remove a pior condição de dano ou fadiga (ou dá um salvamento extra contra um efeito em andamento) e +2 nas defesas ativas até o próximo turno. |
 | **Preparar** | Padrão | Define uma ação e o gatilho; age como reação quando ele acontecer (inclusive contramágica). |
-| **Mover-se** | Movimento | Move-se até a sua velocidade. |
+| **Mover-se** | Movimento | Move-se até a sua velocidade. Sair do alcance de um inimigo provoca um ataque de oportunidade (9.11). |
+| **Recuar** [Casa] | Movimento | Afasta-se 1,5 m (1 hex) de um inimigo sem provocar e sem teste; sobra a ação padrão. Mais longe, é Mover-se e provoca (9.11). |
 | **Sacar ou guardar uma arma** | Movimento | Livre com a vantagem Saque Rápido. |
 | **Levantar-se** | Movimento | Livre com Acrobacia CD 20 ou com a vantagem De Pé. |
 | **Escapar** | Movimento | Acrobacia ou Atletismo contra a Força de quem agarra. |
@@ -914,6 +915,23 @@ Muitos monstros do D&D têm resistências e vulnerabilidades. Em M&M:
 Quem está numa área (Bola de fogo, Sono, Igni, sopro do draconato) pode fazer um teste de **Esquiva contra CD 10 + graduação**. Com sucesso, sofre o efeito com **metade da graduação**; depois, faz o salvamento normal. O gerador já escreve a CD na ficha: "Bola de fogo (Dano 4 em área, Esquiva CD 14)".
 
 Efeitos de área não têm teste de ataque, por isso são a melhor arma contra **capangas**: cada goblin na área faz o salvamento, e qualquer falha o derruba.
+
+### 9.11 Cerco, flanco e fuga [Guia do Mestre + Casa]
+
+O M&M não tem posição tática no livro básico. Para a fantasia, onde bandos de goblins cercam o herói, a mesa usa quatro regras. A primeira vem do **Guia do Mestre de Jogo** (regra opcional de capangas); as outras são da casa.
+
+**Ataque de oportunidade** [Guia do Mestre, estendido a todos]. Quem **sai do alcance corpo a corpo** de um inimigo que o vê, andando por vontade própria, provoca um ataque dele. É uma **reação**, um ataque normal, e cada criatura faz **no máximo um por rodada**. O inimigo que o faz não realiza nenhuma das outras ações dele nessa rodada; no caso de um capanga, a reação é tudo o que ele faz. Não provocam: quem usa **Recuar**, quem é empurrado, carregado ou teleportado, e quem passa por uma criatura que não pode agir (inconsciente, paralisada). O Guia só prevê o golpe contra capangas; aqui vale para todo mundo.
+
+**Recuar** [Casa]. É o passo de ajuste do D&D: uma **ação de movimento** que afasta o personagem **1,5 m (1 hex)** de um inimigo **sem provocar** e sem teste. Gasta a ação de movimento inteira (não dá para andar mais), mas o personagem **ainda tem a ação padrão** no turno. Quem quiser ir **mais longe** usa **Mover-se** normalmente, provoca o ataque de oportunidade e se defende com o **Aparar** de sempre contra o ataque do inimigo.
+
+**Flanco** [Casa]. Quando você ataca corpo a corpo e um **aliado seu está do lado oposto do alvo** (os dois alinhados com ele no meio), você ganha **+2 de circunstância no ataque**. O mesmo vale para o aliado, se ele atacar. O Guia só dá esse +2 a **forças** (unidades inteiras na regra de combate em massa); aqui ele vale para indivíduos. Não vale contra um alvo que não vê um dos dois atacantes, nem para magias.
+
+**Tiro em corpo a corpo** [Guia do Mestre + Casa]. Quando um ataque à distância com **arma de disparo ou de arremesso** (arcos, bestas, fundas, lanças e adagas arremessadas) mira alguém que está em combate corpo a corpo com um **aliado do atacante** (a 1,5 m do alvo), o atacante está atirando por entre os próprios companheiros:
+
+- **–2 no ataque**, como cobertura parcial dos aliados;
+- **1 natural:** o ataque não só erra, ele **atinge um aliado do atacante** perto do alvo (o mestre escolhe o mais próximo da linha de tiro). Sem teste de ataque: o aliado faz **direto o salvamento de Resistência** contra o dano da arma (CD 15 + Dano).
+
+Um goblin que arremessa a lança de longe, num herói cercado por outros goblins, sofre o –2 e pode acertar um dos próprios. O Guia aplica o "1 natural atinge um aliado" só a granadas, morteiros e artilharia; aqui ele vale também para armas de disparo e de arremesso. **Magias de ataque** e **efeitos de área** não entram: a área já atinge quem estiver nela, e o mestre decide quem está nela.
 
 ---
 
