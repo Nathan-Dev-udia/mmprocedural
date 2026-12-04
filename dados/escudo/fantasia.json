@@ -862,6 +862,16 @@
         },
         {
           "tipo": "lista",
+          "titulo": "Toxicidade dos elixires [Casa]",
+          "itens": [
+            "**Dose segura:** elixires ativos ≤ Vigor (mín. 1). Poção de cura e itens de toxicidade Nenhuma não contam. Acima: Fortitude contra a CD do elixir (Baixa 12, Média 14, Alta 16, Muito Alta 18) + 2 por dose acima do limite.",
+            "**Falha (cada 5 abaixo da CD):** fatigado, exausto, incapacitado. **3 doses acima do limite:** desmaia sem teste. **Mel Branco:** zera tudo.",
+            "**Heroica:** limite Vigor + 1 (mín. 2), +1 por dose, teto de 4, falha tonto/fatigado/exausto. **Mortal:** +3 por dose, teto de 2, o 3º grau deixa moribundo.",
+            "**Bruxo (Metabolismo mutante):** +2 ao limite e –1 grau de falha. Tolerância Maior: +5 no teste."
+          ]
+        },
+        {
+          "tipo": "lista",
           "titulo": "Escuridão e luz [Casa]",
           "itens": [
             "**Luz normal:** sem penalidade. **Penumbra** (luar, estrelas, além da luz da tocha): –2 no ataque e na Percepção visual. **Breu** (masmorra sem tocha, noite sem luar): –5, e a Percepção visual não funciona.",

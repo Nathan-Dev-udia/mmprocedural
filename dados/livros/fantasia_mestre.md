@@ -712,7 +712,7 @@ O foco usa `substitui` e troca quase tudo da classe:
 | **Axii** | Aflição com Distância de Percepção (Resistida e Superada por Vontade; em Transe, Compelido), Grau Limitado, Depende de Visão. Alternativo. | NP – 1 | 6 · CD 16 · 1 PP |
 | **Yrden** (opcional) | Aflição à Distância (Esquiva; impedido e vulnerável, depois indefeso e imóvel), um círculo no chão. Alternativo. | NP – 2 | 5 · CD 15 · 1 PP |
 | **Sentidos de bruxo** | Sentidos 6: visão no escuro 3 (breu até 18 m), faro aguçado, rastrear pelo faro e percepção da magia. Mutação. | 6 | 6 PP |
-| **Metabolismo mutante** | Imunidade 2 (doenças e venenos), limitada a metade do efeito. Mutação. | 2 | 1 PP |
+| **Metabolismo mutante** | Imunidade 2 (doenças e venenos), limitada a metade do efeito. Mutação. Também soma +2 ao limite de elixires e reduz em 1 grau a falha de toxicidade (seção 8.5.1). | 2 | 1 PP |
 
 Com o Yrden, o caçador de NP 7 gasta 24 PP em "Magias e dons": 14 do Igni, 4 dos alternativos e 6 das mutações.
 
@@ -736,7 +736,27 @@ Uma perícia única que reúne **magia dos Sinais, alquimia, ervas e saber sobre
 
 O **Kit de bruxo** custa **120 po** e traz espada de prata, espada de aço (espada longa), couro batido (Proteção 2), 3 elixires (Andorinha, Trovoada e Gato), 2 óleos (Necrófago e Fera), kit de herbalismo e bolsa de componentes. Avulsos, os itens somariam **465 po**; o bruxo sai da escola com ele: na ficha sorteada, em vez do preço, deixa metade do dinheiro inicial (no máximo o preço do kit; 75 po para o Aventureiro, 15 po para o Camponês). Na escolha manual de itens, o kit custa o preço da tabela. Se um item do kit estourar o NP, ele sai da ficha sem reembolso.
 
-Cada elixir, óleo e reagente tem preço, peso, efeito, duração e toxicidade na planilha **Poções e Alquimia** e no catálogo de itens (comércio: Alquimista). O gerador compra e lista esses itens, mas não aplica o efeito na ficha: beber o elixir ou untar a lâmina é com a mesa.
+Cada elixir, óleo e reagente tem preço, peso, efeito, duração e toxicidade na planilha **Poções e Alquimia** e no catálogo de itens (comércio: Alquimista). O gerador compra e lista esses itens, mas não aplica o efeito na ficha: beber o elixir ou untar a lâmina é com a mesa. Quantos elixires o corpo aguenta está na seção 8.5.1.
+
+### 8.5.1 Toxicidade dos elixires [Casa]
+
+Elixir de bruxo é veneno controlado. O corpo aguenta um número de elixires ativos ao mesmo tempo; passou disso, cobra o preço.
+
+1. **Dose segura:** o número de elixires **ainda em efeito** não pode passar do **Vigor** do personagem (mínimo 1). Poção de cura, Antitoxina e itens de toxicidade **Nenhuma** não contam e não pedem teste.
+2. **Dose excedente:** ao beber um elixir acima do limite, Fortitude na hora contra a CD do elixir: **Baixa 12, Média 14, Alta 16, Muito Alta 18**, mais **2 por dose acima do limite** (a 1ª dose excedente soma 2, a 2ª soma 4, a 3ª soma 6).
+3. **Falha:** cada 5 pontos abaixo da CD é um grau. **1º grau:** fatigado. **2º grau:** exausto. **3º grau:** incapacitado. A fadiga some com descanso, como de costume.
+4. **Teto:** com **3 doses acima do limite**, o personagem **desmaia na hora**, sem teste (e o elixir não faz efeito). Beber além é pedir para morrer.
+5. **Mel Branco:** zera a toxicidade e encerra todos os elixires ativos.
+
+**Quem aguenta mais.** O **Metabolismo mutante** do caçador de monstros soma **+2 ao limite de doses** e **reduz em 1 grau** a falha na toxicidade. **Tolerância Maior** (+5 contra fadiga e tolerância) conta no teste. O bruxo não precisa gastar PP em Fortitude para beber seus elixires: com Vigor 3 e o Metabolismo mutante, ele segura 5 elixires sem teste. Um mago de Vigor 3 e Fortitude 3 que beba o 4º elixir (CD 16 +2) passa em 30% das vezes; é de propósito, porque o mago não foi feito para viver de poção.
+
+| Letalidade | Limite sem teste | Aumento por dose | Teto (desmaia) | Falha |
+|---|---|---|---|---|
+| Heroica | Vigor + 1 (mínimo 2) | +1 | 4 doses acima | Tonto, fatigado, exausto (nunca incapacitado pelo teste) |
+| Equilibrada (padrão) | Vigor (mínimo 1) | +2 | 3 doses acima | Fatigado, exausto, incapacitado |
+| Mortal | Vigor (mínimo 1) | +3 | 2 doses acima | Fatigado, exausto, incapacitado e moribundo (Tratamento CD 15 para estabilizar) |
+
+A lista de itens com a toxicidade de cada um fica na planilha **Poções e Alquimia**.
 
 ### 8.6 Rodando contratos de caça [Casa]
 

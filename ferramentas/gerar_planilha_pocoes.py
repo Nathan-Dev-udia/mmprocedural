@@ -66,15 +66,16 @@ REGRAS = [
      "• Falha (< CD): Os ingredientes são consumidos sem efeito.\n"
      "• Falha Crítica (1 natural ou 5+ abaixo da CD): Reação instável; o frasco quebra ou libera vapor tóxico (o criador fica Tonto/Enjoado por 10 minutos)."),
     
-    ("4. Regra de Toxicidade e Consumo de Elixires",
-     "Diferente de remédios comuns, elixires de monstros possuem alta carga mutagênica e tóxica:\n"
-     "• Poções Medicinais Comuns (ex: Poção de Cura tradicional): Seguras para qualquer um tomar, sem risco de toxicidade.\n"
-     "• Elixires de Combate (Trovoada, Lua Cheia, Nevasca...): Feitos para organismos resistentes.\n"
-     "  - Caçadores de Monstros / Bruxos Mutantes: Podem manter até 3 elixires ativos ao mesmo tempo. A partir do 4º, sofrem náusea temporária.\n"
-     "  - Personagens Comuns (humanos, elfos, anões normais): Ao ingerir um elixir forte, devem fazer teste de Fortitude (CD 14 a 18 da poção). "
-     "Se passarem, ganham o benefício; se falharem, ficam Enjoados/Abalados e sofrem as veias escuras e náusea da intoxicação.\n"
-     "• Elixir Mel Branco: Remove instantaneamente a toxicidade e encerra todos os elixires ativos."),
-    
+    ("4. Regra de Toxicidade e Consumo de Elixires [Casa]",
+     "Elixires de monstros têm alta carga mutagênica e tóxica. O corpo aguenta tantos elixires ativos quanto o Vigor (mínimo 1):\n"
+     "• Poções medicinais comuns (Poção de Cura, Antitoxina) e itens de toxicidade Nenhuma não contam e não pedem teste.\n"
+     "• Dose excedente: ao beber um elixir acima do limite, Fortitude contra a CD dele (Baixa 12, Média 14, Alta 16, Muito Alta 18) + 2 por dose acima do limite.\n"
+     "• Falha: cada 5 pontos abaixo da CD é um grau: Fatigado, Exausto, Incapacitado.\n"
+     "• Teto: com 3 doses acima do limite, desmaia sem teste e o elixir não faz efeito.\n"
+     "• Caçadores de Monstros (Metabolismo mutante): +2 ao limite de doses e -1 grau de falha. Tolerância Maior soma +5 no teste.\n"
+     "• Letalidade Heroica: limite Vigor+1, +1 por dose, teto de 4, falha Tonto/Fatigado/Exausto. Mortal: +3 por dose, teto de 2, o 3º grau deixa moribundo.\n"
+     "• Elixir Mel Branco: zera a toxicidade e encerra todos os elixires ativos."),
+
     ("5. Bombas",
      "• Bombas são frascos arremessados com Combate à Distância: Arremesso (distância de arremesso, como o fogo alquímico).\n"
      "• Estouram numa Explosão de 3 m onde caem: quem está na área resiste ao efeito (a CD está na aba Bombas).\n"
@@ -99,7 +100,7 @@ POCOES = [
         "tempo": "20 min",
         "duracao": "5 rodadas",
         "efeito": "Recupera 1 grau de dano imediatamente e permite 1 teste de Recuperação por rodada durante 5 rodadas (a regeneração pausa na rodada em que sofrer novo golpe).",
-        "toxicidade": "Média (Fortitude CD 14 para não-mutantes).",
+        "toxicidade": "Média (CD base 14).",
         "preco": "60 po",
         "peso": 0.25
     },
@@ -127,7 +128,7 @@ POCOES = [
         "tempo": "30 min",
         "duracao": "1 combate (10 rodadas)",
         "efeito": "+2 de bônus de circunstância em Dano de ataques corpo a corpo e +2 em testes de Atletismo/Força bruta.",
-        "toxicidade": "Alta (Fortitude CD 16 para não-mutantes; impõe -2 em testes de Percepção pela fúria).",
+        "toxicidade": "Alta (CD base 16; impõe -2 em testes de Percepção pela fúria).",
         "preco": "75 po",
         "peso": 0.25
     },
@@ -155,7 +156,7 @@ POCOES = [
         "tempo": "30 min",
         "duracao": "1 cena (10 min)",
         "efeito": "Concede Proteção 2 (bônus de circunstância em Resistência) e +2 em testes de Fortitude.",
-        "toxicidade": "Alta (Fortitude CD 16 para não-mutantes; batimentos cardíacos violentamente acelerados).",
+        "toxicidade": "Alta (CD base 16; batimentos cardíacos violentamente acelerados).",
         "preco": "90 po",
         "peso": 0.25
     },
@@ -169,7 +170,7 @@ POCOES = [
         "tempo": "30 min",
         "duracao": "5 rodadas após o 1º golpe",
         "efeito": "+2 em Esquiva, +2 em Iniciativa e permite realizar 1 ação de Movimento adicional por turno (aceleração temporal reflexa).",
-        "toxicidade": "Alta (Fortitude CD 16 para não-mutantes; foco de túnel: -2 em Intuição e testes sociais).",
+        "toxicidade": "Alta (CD base 16; foco de túnel: -2 em Intuição e testes sociais).",
         "preco": "80 po",
         "peso": 0.25
     },
@@ -183,7 +184,7 @@ POCOES = [
         "tempo": "30 min",
         "duracao": "1 combate",
         "efeito": "O sangue do alquimista se torna ácido e cáustico: qualquer criatura que morder ou beber seu sangue sofre Dano 5 (Fortitude CD 15 reduz) por rodada.",
-        "toxicidade": "Muito Alta (Fortitude CD 18 para não-mutantes; causa palidez cadavérica durante o efeito).",
+        "toxicidade": "Muito Alta (CD base 18; causa palidez cadavérica durante o efeito).",
         "preco": "100 po",
         "peso": 0.25
     },
@@ -225,7 +226,7 @@ POCOES = [
         "tempo": "45 min",
         "duracao": "1 combate (10 rodadas)",
         "efeito": "+2 na graduação de efeito de Magias e Dons (respeitando o limite de NP) ou +2 de bônus em testes de Ataque Mágico.",
-        "toxicidade": "Alta (Fortitude CD 16 para não-mutantes; leve enxaqueca arcana após o término).",
+        "toxicidade": "Alta (CD base 16; leve enxaqueca arcana após o término).",
         "preco": "120 po",
         "peso": 0.25
     },

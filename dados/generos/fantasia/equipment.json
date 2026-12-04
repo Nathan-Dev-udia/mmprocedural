@@ -2043,7 +2043,7 @@
     "comercio": "Alquimista",
     "custo": 1,
     "preco": 60,
-    "descricao": "Recupera 1 grau de dano imediatamente e permite 1 teste de Recuperação por rodada durante 5 rodadas (a regeneração pausa na rodada em que sofrer novo golpe). Duração: 5 rodadas. Toxicidade: Média (Fortitude CD 14 para não-mutantes).",
+    "descricao": "Recupera 1 grau de dano imediatamente e permite 1 teste de Recuperação por rodada durante 5 rodadas (a regeneração pausa na rodada em que sofrer novo golpe). Duração: 5 rodadas. Toxicidade: Média (CD base 14).",
     "fonte": "Livro básico de M&M, cap. 7: itens de equipamento geral são uma Característica de 1 graduação (1 ponto); receita, preço e peso de ferramentas/gerar_planilha_pocoes.py",
     "peso": 0.25,
     "peso_estimado": true
@@ -2066,7 +2066,7 @@
     "comercio": "Alquimista",
     "custo": 1,
     "preco": 75,
-    "descricao": "+2 de bônus de circunstância em Dano de ataques corpo a corpo e +2 em testes de Atletismo/Força bruta. Duração: 1 combate (10 rodadas). Toxicidade: Alta (Fortitude CD 16 para não-mutantes; impõe -2 em testes de Percepção pela fúria).",
+    "descricao": "+2 de bônus de circunstância em Dano de ataques corpo a corpo e +2 em testes de Atletismo/Força bruta. Duração: 1 combate (10 rodadas). Toxicidade: Alta (CD base 16; impõe -2 em testes de Percepção pela fúria).",
     "fonte": "Livro básico de M&M, cap. 7: itens de equipamento geral são uma Característica de 1 graduação (1 ponto); receita, preço e peso de ferramentas/gerar_planilha_pocoes.py",
     "peso": 0.25,
     "peso_estimado": true
@@ -2090,7 +2090,7 @@
     "comercio": "Alquimista",
     "custo": 1,
     "preco": 90,
-    "descricao": "Concede Proteção 2 (bônus de circunstância em Resistência) e +2 em testes de Fortitude. Duração: 1 cena (10 min). Toxicidade: Alta (Fortitude CD 16 para não-mutantes; batimentos cardíacos violentamente acelerados).",
+    "descricao": "Concede Proteção 2 (bônus de circunstância em Resistência) e +2 em testes de Fortitude. Duração: 1 cena (10 min). Toxicidade: Alta (CD base 16; batimentos cardíacos violentamente acelerados).",
     "fonte": "Livro básico de M&M, cap. 7: itens de equipamento geral são uma Característica de 1 graduação (1 ponto); receita, preço e peso de ferramentas/gerar_planilha_pocoes.py",
     "peso": 0.25,
     "peso_estimado": true
@@ -2102,7 +2102,7 @@
     "comercio": "Alquimista",
     "custo": 1,
     "preco": 80,
-    "descricao": "+2 em Esquiva, +2 em Iniciativa e permite realizar 1 ação de Movimento adicional por turno (aceleração temporal reflexa). Duração: 5 rodadas após o 1º golpe. Toxicidade: Alta (Fortitude CD 16 para não-mutantes; foco de túnel: -2 em Intuição e testes sociais).",
+    "descricao": "+2 em Esquiva, +2 em Iniciativa e permite realizar 1 ação de Movimento adicional por turno (aceleração temporal reflexa). Duração: 5 rodadas após o 1º golpe. Toxicidade: Alta (CD base 16; foco de túnel: -2 em Intuição e testes sociais).",
     "fonte": "Livro básico de M&M, cap. 7: itens de equipamento geral são uma Característica de 1 graduação (1 ponto); receita, preço e peso de ferramentas/gerar_planilha_pocoes.py",
     "peso": 0.25,
     "peso_estimado": true
@@ -2114,7 +2114,7 @@
     "comercio": "Alquimista",
     "custo": 1,
     "preco": 100,
-    "descricao": "O sangue do alquimista se torna ácido e cáustico: qualquer criatura que morder ou beber seu sangue sofre Dano 5 (Fortitude CD 15 reduz) por rodada. Duração: 1 combate. Toxicidade: Muito Alta (Fortitude CD 18 para não-mutantes; causa palidez cadavérica durante o efeito).",
+    "descricao": "O sangue do alquimista se torna ácido e cáustico: qualquer criatura que morder ou beber seu sangue sofre Dano 5 (Fortitude CD 15 reduz) por rodada. Duração: 1 combate. Toxicidade: Muito Alta (CD base 18; causa palidez cadavérica durante o efeito).",
     "fonte": "Livro básico de M&M, cap. 7: itens de equipamento geral são uma Característica de 1 graduação (1 ponto); receita, preço e peso de ferramentas/gerar_planilha_pocoes.py",
     "peso": 0.25,
     "peso_estimado": true
@@ -2150,7 +2150,7 @@
     "comercio": "Alquimista",
     "custo": 1,
     "preco": 120,
-    "descricao": "+2 na graduação de efeito de Magias e Dons (respeitando o limite de NP) ou +2 de bônus em testes de Ataque Mágico. Duração: 1 combate (10 rodadas). Toxicidade: Alta (Fortitude CD 16 para não-mutantes; leve enxaqueca arcana após o término).",
+    "descricao": "+2 na graduação de efeito de Magias e Dons (respeitando o limite de NP) ou +2 de bônus em testes de Ataque Mágico. Duração: 1 combate (10 rodadas). Toxicidade: Alta (CD base 16; leve enxaqueca arcana após o término).",
     "fonte": "Livro básico de M&M, cap. 7: itens de equipamento geral são uma Característica de 1 graduação (1 ponto); receita, preço e peso de ferramentas/gerar_planilha_pocoes.py",
     "peso": 0.25,
     "peso_estimado": true

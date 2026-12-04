@@ -369,6 +369,7 @@ Ao contrário de D&D, a cura não gasta espaço de magia. O limite é a ação: 
 - **Cada falha** piora um passo: fatigado → exausto → incapacitado → moribundo.
 - **Venenos e doenças** pedem testes de Fortitude. O anão (Resiliência anã) e o caçador de monstros (Metabolismo mutante) resistem melhor a eles.
 - A vantagem **Tolerância Maior** dá +5 em todos esses testes.
+- **Elixires de bruxo [Casa]:** você aguenta tantos elixires ao mesmo tempo quanto o seu **Vigor** (mínimo 1). Do limite em diante, cada elixir pede Fortitude contra a CD dele (12 a 18) **+2 por dose acima do limite**; cada 5 pontos de falha é um grau: fatigado, exausto, incapacitado. Com 3 doses acima do limite, você desmaia. Poção de cura e itens de toxicidade Nenhuma não contam; o Mel Branco zera tudo. O Metabolismo mutante do caçador de monstros soma +2 ao limite e reduz a falha em 1 grau. O Mestre pode usar a regra mais branda (Heroica) ou mais dura (Mortal).
 
 ---
 

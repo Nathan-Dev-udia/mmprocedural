@@ -62,8 +62,9 @@ def planilhas_disponiveis(genero_id):
 # 1.18 referência do personagem no fim do PDF, do DOCX e do TXT,
 # 1.19 NP mínimo por subclasse, nível da campanha e livros atualizados com os dois,
 # 1.20 ataque de oportunidade, Recuar, flanco e tiro em corpo a corpo em todos os gêneros, e versão no canto do site,
-# 1.21 escada da visão no escuro (graus 1 a 4), luz, quedas e saltos na fantasia.
-VERSAO = "1.21.0"
+# 1.21 escada da visão no escuro (graus 1 a 4), luz, quedas e saltos na fantasia,
+# 1.22 toxicidade dos elixires na fantasia (livros, Escudo e planilha).
+VERSAO = "1.22.0"
 
 
 def _commit_atual():
