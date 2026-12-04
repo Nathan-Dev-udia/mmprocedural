@@ -105,6 +105,8 @@ Uma rodada dura cerca de 6 segundos. Em seu turno, cada personagem tem:
 - **Ações livres** à vontade (falar, largar um objeto, trocar o feitiço ativo do arranjo da **Varinha** uma vez por turno).
 - **Reações**, quando algo as dispara, mesmo fora do seu turno.
 
+O **ataque de oportunidade** não está no livro básico, mas esta mesa o adota (regra opcional do Guia do Mestre de Jogo, estendida a todos): sair do alcance de um inimigo provoca um golpe, e a ação **Recuar** evita isso. Veja a seção 5.4, que também traz o flanco e o tiro contra quem luta corpo a corpo.
+
 ---
 
 ## 3. Estruturando a campanha escolar e a progressão [Casa]
@@ -229,6 +231,23 @@ No catálogo do gerador (`powers.json`), três magias possuem a marcação exclu
 1. **Imperio (*Maldição Imperius*, 4 PP/graduação):** Aflição Cumulativa de Percepção (resistida por Vontade; 1º grau *Tonto*, 2º grau *Compelido*, 3º grau *Controlado*), Sutil. Não exige teste de ataque — basta o bruxo das trevas perceber a vítima. Personagens com grande força de vontade (ou que gastem *Esforço Extra* / *Pontos Heroicos* para resistir à voz mansa na cabeça) podem lutar contra o controle.
 2. **Crucio (*Maldição Cruciatus*, 3 PP/graduação):** Aflição Cumulativa de Percepção (resistida por Vontade; 1º grau *Tonto*, 2º grau *Atordoado* — ou *Abatido* na linha de condições —, 3º grau *Incapacitado* pela dor excruciante).
 3. **Avada Kedavra (*Maldição da Morte*, 4 PP/graduação):** Dano à Distância agravado/letal (combinado ou tratado no modo **Mortal** de letalidade; veja a seção 8.4) que ignora armaduras físicas e escudos mágicos comuns (*Protego* não bloqueia a luz verde; apenas cobertura física sólida, esquiva direta ou sacrifício de amor antigo podem interpor-se). Se uma vítima sofrer **3º grau de falha** no salvamento de Resistência contra *Avada Kedavra*, ela não fica apenas incapacitada — ela cai **Moribunda** imediatamente (ou morre instantaneamente se já estiver abatida ou se a mesa adotar letalidade total para a Maldição da Morte).
+
+### 5.4 Cerco, flanco e fuga [Guia do Mestre + Casa]
+
+O M&M não tem posição tática no livro básico. Para as brigas nos corredores e os duelos em que um bando de alunos cerca o herói, a mesa usa quatro regras. A primeira vem do **Guia do Mestre de Jogo** (regra opcional de capangas); as outras são da casa.
+
+**Ataque de oportunidade** [Guia do Mestre, estendido a todos]. Quem **sai do alcance corpo a corpo** de um inimigo que o vê, andando por vontade própria, provoca um ataque dele. É uma **reação**, um ataque normal, e cada criatura faz **no máximo um por rodada**. O inimigo que o faz não realiza nenhuma das outras ações dele nessa rodada; no caso de um capanga, a reação é tudo o que ele faz. Não provocam: quem usa **Recuar**, quem é empurrado, carregado ou teleportado, e quem passa por uma criatura que não pode agir (inconsciente, paralisada). O Guia só prevê o golpe contra capangas; aqui vale para todo mundo.
+
+**Recuar** [Casa]. É o passo de ajuste do D&D: uma **ação de movimento** que afasta o personagem **1,5 m (1 hex)** de um inimigo **sem provocar** e sem teste. Gasta a ação de movimento inteira (não dá para andar mais), mas o personagem **ainda tem a ação padrão** no turno. Quem quiser ir **mais longe** usa **Mover-se** normalmente, provoca o ataque de oportunidade e se defende com o **Aparar** de sempre contra o ataque do inimigo.
+
+**Flanco** [Casa]. Quando você ataca corpo a corpo e um **aliado seu está do lado oposto do alvo** (os dois alinhados com ele no meio), você ganha **+2 de circunstância no ataque**. O mesmo vale para o aliado, se ele atacar. O Guia só dá esse +2 a **forças** (unidades inteiras na regra de combate em massa); aqui ele vale para indivíduos. Não vale contra um alvo que não vê um dos dois atacantes.
+
+**Tiro em corpo a corpo** [Guia do Mestre + Casa]. Quando um ataque à distância com **arma de disparo ou de arremesso** (pedras, livros, vassouras e outros objetos atirados com a mão) mira alguém que está em combate corpo a corpo com um **aliado do atacante** (a 1,5 m do alvo), o atacante está atirando por entre os próprios companheiros:
+
+- **–2 no ataque**, como cobertura parcial dos aliados;
+- **1 natural:** o ataque não só erra, ele **atinge um aliado do atacante** perto do alvo (o mestre escolhe o mais próximo da linha de tiro). Sem teste de ataque: o aliado faz **direto o salvamento de Resistência** contra o dano da arma (CD 15 + Dano).
+
+O Guia aplica o "1 natural atinge um aliado" só a granadas, morteiros e artilharia; aqui ele vale também para armas de disparo e de arremesso. **Feitiços de varinha** e **efeitos de área** não entram: o feitiço mira o alvo pelo Arranjo da Varinha, e a área já atinge quem estiver nela. A regra vale para o que é atirado ou arremessado com a mão (pedras, livros, vassouras, objetos).
 
 ---
 

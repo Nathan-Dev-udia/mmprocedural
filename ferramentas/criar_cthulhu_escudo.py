@@ -351,6 +351,7 @@ PERIGOS = {
                 "**Escuridão total:** camuflagem total (–5 em ataques e testes visuais).",
             ],
         },
+        mm.cerco("revólver, rifle, escopeta, faca ou machado arremessado", "Não vale para dinamite nem rajada de Thompson."),
     ],
 }
 

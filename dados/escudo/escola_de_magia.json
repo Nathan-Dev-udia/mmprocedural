@@ -278,7 +278,12 @@
             [
               "Mover-se",
               "Movimento",
-              "Até a sua velocidade. Atletismo CD 15 (livre) dá +1 de velocidade por uma rodada."
+              "Até a sua velocidade. Atletismo CD 15 (livre) dá +1 de velocidade por uma rodada. Sair do alcance de um inimigo provoca ataque de oportunidade."
+            ],
+            [
+              "Recuar [Casa]",
+              "Movimento",
+              "1,5 m para longe do inimigo sem provocar; sobra a ação padrão."
             ],
             [
               "Sacar ou guardar arma",
@@ -392,6 +397,16 @@
               "–5",
               "Muro de alvenaria, estátua grande, parede do castelo"
             ]
+          ]
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Cerco, flanco e fuga [Casa]",
+          "itens": [
+            "**Oportunidade:** quem sai do alcance corpo a corpo de um inimigo que o vê provoca um ataque dele (reação, um por rodada; capanga não faz mais nada na rodada). Empurrão e teleporte não provocam. Base: Guia do Mestre.",
+            "**Recuar:** ação de movimento; 1,5 m (1 hex) sem provocar e sem teste; sobra a ação padrão. Mais longe, é Mover-se: provoca, e o alvo usa o Aparar.",
+            "**Flanco:** aliados em lados opostos do alvo: +2 no ataque corpo a corpo de cada um.",
+            "**Tiro em corpo a corpo:** disparo ou arremesso (pedra, livro ou objeto atirado com a mão) contra alvo em luta com aliado do atacante: –2. Com 1 natural, um aliado faz direto o salvamento de Resistência contra o dano, sem ataque. Não vale para feitiços de varinha nem para área."
           ]
         }
       ]

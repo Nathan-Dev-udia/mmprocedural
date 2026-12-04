@@ -106,6 +106,7 @@ COMBATE = {"id": "combate", "nome": "Combate", "blocos": [
         ["Cobertura parcial", "–2", "Caixotes de carga, painel de controle, porta meio aberta"],
         ["Cobertura total", "–5", "Antepara blindada, casco de nave"],
     ]),
+    mm.cerco("blaster, arco ou lâmina arremessada", "Não vale para poderes da Força, granadas nem fogo em área."),
 ]}
 
 # ---------------------------------------------------------------- Armas (do equipment.json)

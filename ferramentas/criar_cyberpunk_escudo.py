@@ -9,9 +9,12 @@ Uso: python ferramentas/criar_cyberpunk_escudo.py
 """
 
 import json
+import sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(RAIZ / "ferramentas"))
+import escudo_mm as mm  # noqa: E402
 DESTINO = RAIZ / "dados" / "escudo" / "cyberpunk.json"
 
 
@@ -112,7 +115,9 @@ COMBATE = {"id": "combate", "nome": "Combate", "blocos": [
         ["Recuperar-se", "Padrão", "Uma vez por conflito: remove a pior condição de dano ou fadiga (ou dá um "
                                    "salvamento extra) e +2 nas defesas ativas até o próximo turno."],
         ["Preparar", "Padrão", "Define uma ação e o gatilho; age como reação quando ele acontecer."],
-        ["Mover-se", "Movimento", "Até a sua velocidade. Atletismo CD 15 (livre) dá +1 de velocidade por uma rodada."],
+        ["Mover-se", "Movimento", "Até a sua velocidade. Atletismo CD 15 (livre) dá +1 de velocidade por uma rodada. "
+                                  "Sair do alcance de um inimigo provoca ataque de oportunidade."],
+        ["Recuar [Casa]", "Movimento", "1,5 m para longe do inimigo sem provocar; sobra a ação padrão."],
         ["Sacar ou guardar arma", "Movimento", "Livre com a vantagem Saque Rápido."],
         ["Recarregar", "Movimento", "Troca o carregador. Livre com Saque Rápido."],
         ["Levantar-se", "Movimento", "Livre com Acrobacia CD 20 ou com a vantagem De Pé."],
@@ -199,6 +204,7 @@ ARMAS = {"id": "armas", "nome": "Armas e armaduras", "blocos": [
         "corporal e implantes protegem contra tudo.",
         "**Armaduras pesadas [Casa]:** –1 ou –2 em Esquiva, Acrobacia e Furtividade; –1 de velocidade na flak.",
     ]),
+    mm.cerco("pistola, fuzil, arco ou faca arremessada", "Não vale para rajada, supressão nem explosivos."),
 ]}
 
 # ---------------------------------------------------------------- Condições, dano e cura (seções 2.8, 5.1, 6 e 7)

@@ -436,6 +436,8 @@ details summary { cursor: pointer; font-weight: 600; color: var(--destaque); }
 .rodape { text-align: center; padding: 8px 16px 24px; font-size: 0.8rem; color: var(--tinta-suave); }
 .rodape a { color: var(--destaque); }
 .rodape-livros { margin: 0 0 6px; }
+.versao-canto { position: fixed; right: 10px; bottom: 8px; z-index: 50; padding: 2px 8px; border-radius: 10px; font-size: 0.72rem; color: var(--tinta-suave); background: var(--papel); border: 1px solid var(--borda); opacity: 0.9; pointer-events: none; }
+@media print { .versao-canto { display: none; } }
 .livros-do-genero { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
 .livros-do-genero span { font-weight: 600; }
 a.botao { text-decoration: none; display: inline-block; }

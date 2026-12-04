@@ -176,7 +176,8 @@ A cobertura também dá o mesmo valor como **bônus na Esquiva contra explosões
 | **Desarmar** | Padrão | Ataque com –2 (–5 à distância); depois, o dano contra a Força do alvo. Atirar no revólver da mão do rival é isto. |
 | **Recuperar-se** | Padrão | Uma vez por combate: remove a pior condição de dano ou fadiga e dá +2 nas defesas até o próximo turno. |
 | **Preparar** | Padrão | Define uma ação e um gatilho ("se ele levar a mão ao coldre, eu atiro") e age como reação quando ele acontecer. |
-| **Mover-se** | Movimento | Move-se até a sua velocidade. Atletismo CD 15 (ação livre) dá +1 de velocidade nesta rodada. |
+| **Mover-se** | Movimento | Move-se até a sua velocidade. Atletismo CD 15 (ação livre) dá +1 de velocidade nesta rodada. Sair do alcance de um inimigo provoca um ataque de oportunidade (3.10). |
+| **Recuar** [Casa] | Movimento | Afasta-se 1,5 m (1 hex) de um inimigo sem provocar e sem teste; sobra a ação padrão. Mais longe, é Mover-se e provoca (3.10). |
 | **Sacar ou guardar a arma** | Movimento | Livre com a vantagem Saque Rápido. |
 | **Recarregar** | Movimento | Veja a seção 3.9. |
 | **Levantar-se** | Movimento | Livre com Acrobacia CD 20 ou com a vantagem De Pé. |
@@ -222,6 +223,17 @@ Bandidos sem nome e pistoleiros de aluguel são **capangas**: você pode atacá-
 | **Esvaziar o tambor** | 4 a 6 (a arma fica vazia) | –5 | +5, se o ataque passar a defesa por três graus de sucesso |
 | **Leque** | 1 por alvo | –1 por alvo, em cada ataque | nenhum |
 | **Fogo de cobertura** | 3 ou mais | — | Um aliado à vista ganha cobertura contra os inimigos que você mantém de cabeça baixa. |
+
+### 3.10 Cerco, flanco e fuga [Casa]
+
+Quando um bando de bandidos cerca você numa briga de saloon, a posição de cada um importa. Quatro regras (a primeira vem do Guia do Mestre de Jogo; as outras são da mesa):
+
+- **Ataque de oportunidade.** Se você **sai do alcance corpo a corpo** de um inimigo que o vê, andando por vontade própria, ele ganha um ataque contra você como **reação** (no máximo um por rodada por criatura; um capanga que o faz não realiza mais nada nessa rodada). Vale para você e para os inimigos. Empurrões e teleportes não provocam.
+- **Recuar.** É o passo de ajuste do D&D: uma ação de movimento que leva você **1,5 m (1 hex)** para longe do inimigo **sem provocar** e sem teste. Gasta a ação de movimento inteira, mas você **ainda tem a ação padrão**. Para ir mais longe, use **Mover-se**: o inimigo ganha o ataque de oportunidade e você se defende com o seu **Aparar**, como em qualquer ataque.
+- **Flanco.** Você e um aliado em **lados opostos** do alvo ganham **+2 de circunstância no ataque corpo a corpo**.
+- **Tiro em corpo a corpo.** Se você atira ou arremessa (revólver, rifle, arco, faca ou machado) num alvo que está lutando com **um aliado seu** a 1,5 m dele, sofre **–2**. Com **1 natural**, o ataque **acerta um aliado** perto do alvo, que faz direto o salvamento de Resistência contra o dano, sem teste de ataque. O mesmo vale para os inimigos que atiram em você enquanto você luta com os outros.
+
+Fogo em área, rajadas e explosivos não entram nas regras de tiro e de flanco.
 
 ---
 

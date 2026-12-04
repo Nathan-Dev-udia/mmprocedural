@@ -37,7 +37,9 @@ def acoes(extras=(), comandar="um capanga ou animal treinado"):
         ["Preparar", "Padrão", "Define uma ação e o gatilho; age como reação quando ele acontecer."],
     ]
     movimento = [
-        ["Mover-se", "Movimento", "Até a sua velocidade. Atletismo CD 15 (livre) dá +1 de velocidade por uma rodada."],
+        ["Mover-se", "Movimento", "Até a sua velocidade. Atletismo CD 15 (livre) dá +1 de velocidade por uma rodada. "
+                                  "Sair do alcance de um inimigo provoca ataque de oportunidade."],
+        ["Recuar [Casa]", "Movimento", "1,5 m para longe do inimigo sem provocar; sobra a ação padrão."],
         ["Sacar ou guardar arma", "Movimento", "Livre com a vantagem Saque Rápido."],
         ["Levantar-se", "Movimento", "Livre com Acrobacia CD 20 ou com a vantagem De Pé."],
         ["Escapar", "Movimento", "Acrobacia ou Atletismo contra a Força de quem agarra."],
@@ -46,6 +48,20 @@ def acoes(extras=(), comandar="um capanga ou animal treinado"):
         ["Atrasar", "Nenhuma", "Age mais tarde na ordem de iniciativa."],
     ]
     return tabela("Ações", ["Ação", "Tipo", "Efeito"], padrao + list(extras) + movimento)
+
+
+def cerco(armas, nao_vale="Não vale para fogo em área nem rajadas."):
+    """Bloco "Cerco, flanco e fuga" (seção de combate dos Livros do Mestre); `armas` diz o que conta como disparo ou
+    arremesso no gênero e `nao_vale` o que fica de fora do tiro em corpo a corpo."""
+    return lista("Cerco, flanco e fuga [Casa]", [
+        "**Oportunidade:** quem sai do alcance corpo a corpo de um inimigo que o vê provoca um ataque dele (reação, um "
+        "por rodada; capanga não faz mais nada na rodada). Empurrão e teleporte não provocam. Base: Guia do Mestre.",
+        "**Recuar:** ação de movimento; 1,5 m (1 hex) sem provocar e sem teste; sobra a ação padrão. Mais longe, é "
+        "Mover-se: provoca, e o alvo usa o Aparar.",
+        "**Flanco:** aliados em lados opostos do alvo: +2 no ataque corpo a corpo de cada um.",
+        f"**Tiro em corpo a corpo:** disparo ou arremesso ({armas}) contra alvo em luta com aliado do atacante: –2. "
+        f"Com 1 natural, um aliado faz direto o salvamento de Resistência contra o dano, sem ataque. {nao_vale}",
+    ])
 
 
 def manobras(encontrao="a cavalo, por exemplo", extras=()):

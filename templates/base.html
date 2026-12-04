@@ -29,8 +29,8 @@
       {% endfor %}{% if not loop.last %} · {% endif %}{% endfor %}
     </p>
     {% endif %}
-    Versão {{ versao }}{% if commit %} · <span title="Commit em execução">{{ commit }}</span>{% endif %}
   </footer>
+  <div class="versao-canto" title="{% if commit %}Commit em execução: {{ commit }}{% else %}Versão do site{% endif %}">v{{ versao }}</div>
 
   <div id="carregando" class="carregando" role="status" aria-live="polite" hidden>
     <div class="carregando-caixa">

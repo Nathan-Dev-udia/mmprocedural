@@ -241,6 +241,23 @@ Os oponentes humanos mais frequentes já estão cadastrados no gerador automáti
 
 > **Lembrando a regra de Capangas `[Básico]`:** cultistas rasos e policiais de ronda são capangas — eles não acertam golpes críticos nos jogadores, podem atacar em teste de rotina (como bônus fixo, se preferir acelerar combates de horda) e caem fora de combate diante de qualquer falha em salvamento contra um ataque dos investigadores.
 
+### Cerco, flanco e fuga `[Guia do Mestre]` `[Casa]`
+
+O M&M não tem posição tática no livro básico. Para os cultos em bando e as brigas de rua dos anos 1920, quando os cultistas cercam os investigadores, a mesa usa quatro regras. A primeira vem do **Guia do Mestre de Jogo** (regra opcional de capangas); as outras são da casa.
+
+**Ataque de oportunidade** `[Guia do Mestre]`, estendido a todos. Quem **sai do alcance corpo a corpo** de um inimigo que o vê, andando por vontade própria, provoca um ataque dele. É uma **reação**, um ataque normal, e cada criatura faz **no máximo um por rodada**. O inimigo que o faz não realiza nenhuma das outras ações dele nessa rodada; no caso de um capanga, a reação é tudo o que ele faz. Não provocam: quem usa **Recuar**, quem é empurrado, carregado ou teleportado, e quem passa por uma criatura que não pode agir (inconsciente, paralisada). O Guia só prevê o golpe contra capangas; aqui vale para todo mundo.
+
+**Recuar** `[Casa]`. É o passo de ajuste do D&D: uma **ação de movimento** que afasta o personagem **1,5 m (1 hex)** de um inimigo **sem provocar** e sem teste. Gasta a ação de movimento inteira (não dá para andar mais), mas o personagem **ainda tem a ação padrão** no turno. Quem quiser ir **mais longe** usa **Mover-se** normalmente, provoca o ataque de oportunidade e se defende com o **Aparar** de sempre contra o ataque do inimigo.
+
+**Flanco** `[Casa]`. Quando você ataca corpo a corpo e um **aliado seu está do lado oposto do alvo** (os dois alinhados com ele no meio), você ganha **+2 de circunstância no ataque**. O mesmo vale para o aliado, se ele atacar. O Guia só dá esse +2 a **forças** (unidades inteiras na regra de combate em massa); aqui ele vale para indivíduos. Não vale contra um alvo que não vê um dos dois atacantes.
+
+**Tiro em corpo a corpo** `[Guia do Mestre]` `[Casa]`. Quando um ataque à distância com **arma de disparo ou de arremesso** (revólveres, rifles, escopetas, arcos e facas arremessadas) mira alguém que está em combate corpo a corpo com um **aliado do atacante** (a 1,5 m do alvo), o atacante está atirando por entre os próprios companheiros:
+
+- **–2 no ataque**, como cobertura parcial dos aliados;
+- **1 natural:** o ataque não só erra, ele **atinge um aliado do atacante** perto do alvo (o mestre escolhe o mais próximo da linha de tiro). Sem teste de ataque: o aliado faz **direto o salvamento de Resistência** contra o dano da arma (CD 15 + Dano).
+
+O Guia aplica o "1 natural atinge um aliado" só a granadas, morteiros e artilharia; aqui ele vale também para armas de disparo e de arremesso. **Rajadas, fogo em área e explosivos** não entram nessa regra: a área já atinge quem estiver nela, e o mestre decide quem está nela.
+
 ---
 
 ## 12. Bestiário do Mythos e Escala por NP `[Básico]` `[CoC]` `[Casa]`

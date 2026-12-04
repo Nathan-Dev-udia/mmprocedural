@@ -113,6 +113,8 @@ Uma rodada dura cerca de 6 segundos. Em seu turno, cada personagem tem:
 
 **Surpresa:** quem foi pego desprevenido fica atordoado e vulnerável na rodada de surpresa. Os demais têm apenas uma ação padrão (ou de movimento) nessa rodada.
 
+O **ataque de oportunidade** não está no livro básico, mas esta mesa o adota (regra opcional do Guia do Mestre de Jogo, estendida a todos): sair do alcance de um inimigo provoca um golpe, e a ação **Recuar** evita isso. Veja a seção 5.9, que também traz o flanco e o tiro contra quem luta corpo a corpo.
+
 ### 2.6 Esforço extra
 
 Uma vez por turno, como ação livre, o personagem força o limite e escolhe um benefício:
@@ -442,7 +444,8 @@ A cobertura também dá o mesmo valor como **bônus na Esquiva contra efeitos de
 | **Quebrar** | Padrão | Ataque com –5 contra um objeto segurado. |
 | **Recuperar-se** | Padrão | Uma vez por conflito: remove a pior condição de dano ou fadiga (ou dá um salvamento extra contra um efeito em andamento) e +2 nas defesas ativas até o próximo turno. |
 | **Preparar** | Padrão | Define uma ação e o gatilho; age como reação quando ele acontecer ("se ele levar a mão ao coldre, eu atiro"). |
-| **Mover-se** | Movimento | Move-se até a sua velocidade. Atletismo CD 15 (ação livre) dá +1 de velocidade por uma rodada. |
+| **Mover-se** | Movimento | Move-se até a sua velocidade. Atletismo CD 15 (ação livre) dá +1 de velocidade por uma rodada. Sair do alcance de um inimigo provoca um ataque de oportunidade (5.9). |
+| **Recuar** [Casa] | Movimento | Afasta-se 1,5 m (1 hex) de um inimigo sem provocar e sem teste; sobra a ação padrão. Mais longe, é Mover-se e provoca (5.9). |
 | **Sacar ou guardar uma arma** | Movimento | Livre com a vantagem Saque Rápido. |
 | **Levantar-se** | Movimento | Livre com Acrobacia CD 20 ou com a vantagem De Pé. |
 | **Rastejar** | Movimento | Caído, move-se com –1 de velocidade. |
@@ -530,6 +533,23 @@ A regra abaixo usa a mesma lógica do modificador **Multiataque** do livro bási
 - **Cavalo sem treino de combate:** cavalo comum e mula se assustam com tiros. No turno em que há tiroteio ou luta perto, o cavaleiro faz Cavalgar CD 10 (ação livre); se falhar, o animal não obedece nesse turno (empina ou recua). Cavalo de cavalaria, treinado para o fogo, não testa.
 - **Atacar a montaria:** os inimigos podem mirar no cavalo, que usa as defesas da própria ficha. Montaria incapacitada derruba o cavaleiro: Cavalgar ou Acrobacia CD 15 para saltar a tempo; se falhar, fica caído e sofre Dano 2 (a queda a galope).
 - **Rifle na sela:** sacar o rifle do coldre da sela é uma ação de movimento, como sacar qualquer arma.
+
+### 5.9 Cerco, flanco e fuga [Guia do Mestre + Casa]
+
+O M&M não tem posição tática no livro básico. Para as brigas de saloon e os tiroteios em que um bando cerca o herói, a mesa usa quatro regras. A primeira vem do **Guia do Mestre de Jogo** (regra opcional de capangas); as outras são da casa.
+
+**Ataque de oportunidade** [Guia do Mestre, estendido a todos]. Quem **sai do alcance corpo a corpo** de um inimigo que o vê, andando por vontade própria, provoca um ataque dele. É uma **reação**, um ataque normal, e cada criatura faz **no máximo um por rodada**. O inimigo que o faz não realiza nenhuma das outras ações dele nessa rodada; no caso de um capanga, a reação é tudo o que ele faz. Não provocam: quem usa **Recuar**, quem é empurrado, carregado ou teleportado, e quem passa por uma criatura que não pode agir (inconsciente, paralisada). O Guia só prevê o golpe contra capangas; aqui vale para todo mundo.
+
+**Recuar** [Casa]. É o passo de ajuste do D&D: uma **ação de movimento** que afasta o personagem **1,5 m (1 hex)** de um inimigo **sem provocar** e sem teste. Gasta a ação de movimento inteira (não dá para andar mais), mas o personagem **ainda tem a ação padrão** no turno. Quem quiser ir **mais longe** usa **Mover-se** normalmente, provoca o ataque de oportunidade e se defende com o **Aparar** de sempre contra o ataque do inimigo.
+
+**Flanco** [Casa]. Quando você ataca corpo a corpo e um **aliado seu está do lado oposto do alvo** (os dois alinhados com ele no meio), você ganha **+2 de circunstância no ataque**. O mesmo vale para o aliado, se ele atacar. O Guia só dá esse +2 a **forças** (unidades inteiras na regra de combate em massa); aqui ele vale para indivíduos. Não vale contra um alvo que não vê um dos dois atacantes.
+
+**Tiro em corpo a corpo** [Guia do Mestre + Casa]. Quando um ataque à distância com **arma de disparo ou de arremesso** (revólveres, rifles, arcos e facas ou machados arremessados) mira alguém que está em combate corpo a corpo com um **aliado do atacante** (a 1,5 m do alvo), o atacante está atirando por entre os próprios companheiros:
+
+- **–2 no ataque**, como cobertura parcial dos aliados;
+- **1 natural:** o ataque não só erra, ele **atinge um aliado do atacante** perto do alvo (o mestre escolhe o mais próximo da linha de tiro). Sem teste de ataque: o aliado faz **direto o salvamento de Resistência** contra o dano da arma (CD 15 + Dano).
+
+O Guia aplica o "1 natural atinge um aliado" só a granadas, morteiros e artilharia; aqui ele vale também para armas de disparo e de arremesso. **Rajadas, fogo em área e explosivos** não entram nessa regra: a área já atinge quem estiver nela, e o mestre decide quem está nela.
 
 ---
 

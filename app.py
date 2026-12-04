@@ -60,8 +60,9 @@ def planilhas_disponiveis(genero_id):
 # 1.16 mais 26 subclasses do compêndio (clérigo, ladino, paladino, bruxo, patrulheiro, bardo, feiticeiro e druida),
 # 1.17 classe Artífice (Alquimista, Armeiro, Artilheiro e Ferreiro de batalha),
 # 1.18 referência do personagem no fim do PDF, do DOCX e do TXT,
-# 1.19 NP mínimo por subclasse, nível da campanha e livros atualizados com os dois.
-VERSAO = "1.19.0"
+# 1.19 NP mínimo por subclasse, nível da campanha e livros atualizados com os dois,
+# 1.20 ataque de oportunidade, Recuar, flanco e tiro em corpo a corpo em todos os gêneros, e versão no canto do site.
+VERSAO = "1.20.0"
 
 
 def _commit_atual():

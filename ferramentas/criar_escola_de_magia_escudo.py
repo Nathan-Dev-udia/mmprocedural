@@ -127,6 +127,7 @@ COMBATE = {
                 ["Cobertura total", "–5", "Muro de alvenaria, estátua grande, parede do castelo"],
             ],
         },
+        mm.cerco("pedra, livro ou objeto atirado com a mão", "Não vale para feitiços de varinha nem para área."),
     ],
 }
 
