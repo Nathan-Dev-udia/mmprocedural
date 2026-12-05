@@ -448,7 +448,8 @@
             "**Oportunidade:** quem sai do alcance corpo a corpo de um inimigo que o vê provoca um ataque dele (reação, um por rodada; capanga não faz mais nada na rodada). Empurrão e teleporte não provocam. Base: Guia do Mestre.",
             "**Recuar:** ação de movimento; 1,5 m (1 hex) sem provocar e sem teste; sobra a ação padrão. Mais longe, é Mover-se: provoca, e o alvo usa o Aparar.",
             "**Flanco:** aliados em lados opostos do alvo: +2 no ataque corpo a corpo de cada um.",
-            "**Tiro em corpo a corpo:** disparo ou arremesso contra alvo em luta com aliado do atacante: –2. Com 1 natural, um aliado faz direto o salvamento de Resistência contra o dano, sem ataque. Não vale para magia nem área."
+            "**Tiro em corpo a corpo:** disparo ou arremesso contra alvo em luta com aliado do atacante: –2. Com 1 natural, um aliado faz direto o salvamento de Resistência contra o dano, sem ataque. Não vale para magia nem área.",
+            "**Capangas como cobertura / Recuo [Guia do Mestre]:** capangas na frente do chefe dão –2/–5 de cobertura (erro pela cobertura atinge o capanga). **Recuo:** falha de 2+ graus no Dano arremessa `Dano – Res – tam.` na Tabela de Medidas (ataques letais usam metade do Dano)."
           ]
         },
         {
@@ -786,8 +787,8 @@
           "titulo": "Afogamento, venenos e doenças",
           "itens": [
             "**Afogamento:** prende a respiração por 10 rodadas + 2 × Vigor. Depois, Fortitude CD 10 (+1 por teste) a cada rodada; uma falha, incapacitado; na rodada seguinte, moribundo.",
-            "**Veneno:** Aflição ou Enfraquecer resistido por Fortitude, graduação de 2 a NP + 2. Veneno de cobra: Enfraquecer Vigor; abaixo de –5, morte.",
-            "**Doença:** Fortitude contra 10 + graduação para não pegar. Gripe 3 a 5, febre do pântano 4, peste 6 a 11.",
+            "**Veneno:** contato, ferimento, inalação (cubo 1,5 m) ou ingestão; Fortitude (CD 12 a 23; ex.: veneno drow CD 13, wyvern Dano 6 CD 21, verme púrpura Dano 8 CD 23). Extrair de criatura: 1d6 min, Natureza/Bruxo ou Kit de envenenador **CD 20** (falha por 2+ graus expõe).",
+            "**Doença:** Fortitude contra 10 + graduação. Exemplos: **Febre tagarelante** (CD 13, fatigado + surtos de risada, 3 falhas = loucura), **Praga do esgoto** (CD 11, fadiga sem cura no descanso), **Decomposição ocular** (CD 15, –1/dia em visão até cegar; cura com Eufrásia).",
             "**Fogo direto:** tocha Dano 1, fogueira Dano 2."
           ]
         },
@@ -1022,6 +1023,62 @@
             "**Fortificação [Casa]:** paliçada ou trincheira –2 nos ataques contra; muralha –5. **Arqueiros [Casa]:** atacam de longe; contra força engajada com aliada, –2 e o 1 natural acerta a aliada.",
             "**Heróis:** não fazem parte da força; o dano à força não os atinge. Magia de dano atinge a força inteira; com Área, +2 de Dano (+1 por Área extra, até a Força do alvo). Magia sem dano e sem área não afeta a força. Resistência Impenetrável compara com o Dano total."
           ]
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Armas de cerco [D&D + Casa]",
+          "colunas": [
+            "Arma",
+            "Tam. / Res.",
+            "Ações / Trip.",
+            "Alcance",
+            "Ataque / Efeito"
+          ],
+          "linhas": [
+            [
+              "Aríete",
+              "Grande / 7",
+              "4 operadores",
+              "1,5 m",
+              "Atq +6, Dano 6 (objetos; ignora 2 Res. de portões)"
+            ],
+            [
+              "Balestra",
+              "Grande / 6",
+              "3 ações",
+              "36/144 m",
+              "Atq +6, Dano 6 perfuração"
+            ],
+            [
+              "Caldeirão suspenso",
+              "Grande / 9",
+              "3 encher, 1 virar",
+              "3 m abaixo",
+              "Dano 5 fogo (Esquiva CD 15 metade, Res. CD 20)"
+            ],
+            [
+              "Manganela",
+              "Grande / 7",
+              "5 ações (2+2+1)",
+              "60/240 m (mín. 18)",
+              "Dano 8, Explosão 3 m (Esquiva CD 18 metade, Res. CD 23)"
+            ],
+            [
+              "Trabuco",
+              "Enorme / 9",
+              "5 ações (2+2+1)",
+              "90/360 m (mín. 18)",
+              "Dano 10, Explosão 4,5 m (Esquiva CD 20 metade, Res. CD 25)"
+            ],
+            [
+              "Torre de cerco",
+              "Imensa / 10",
+              "Tropa/bestas",
+              "—",
+              "Cobertura total; alcança muralha até 12 m"
+            ]
+          ],
+          "nota": "No combate em massa (1 min): dispara 1x por rodada. Manganela e trabuco somam +2 Dano em forças (Área) e 2 acertos seguidos anulam o –5 de muralha."
         }
       ]
     },
@@ -1102,6 +1159,56 @@
       ]
     },
     {
+      "id": "perseguicoes_horror",
+      "nome": "Perseguições e horror",
+      "blocos": [
+        {
+          "tipo": "lista",
+          "titulo": "Perseguições [Guia do Mestre + Casa]",
+          "itens": [
+            "**Testes opostos por rodada:** **Atletismo** (a pé), **Acrobacia** (telhados, becos, saltos, voo) ou **Cavalgar / Veículos** (montado ou embarcado, usando a velocidade da montaria/veículo).",
+            "**Velocidade:** vantagem de **2–4 graduações** dá **+2** de circunstância; **5+ graduações** dá **+5**. Cada vitória soma **1 grau** (+1 por 5 pontos de margem). **6 graus** vence (alcança e rola Iniciativa, ou escapa; 1 ponto heroico se o alvo fugir).",
+            "**Fuga por Furtividade (opcional):** fora da vista do líder, **Furtividade vs Percepção** (ou 10 + Percepção); +2/+5 com esconderijos/multidão, –2/–5 campo aberto/Rastrear.",
+            "**Complicações (1d20/rodada; 11–20 livre; falha perde 1 grau):** **Urbana:** carroça (Acrob. 15), multidão (10), barreira (Força 10), barris (Acrob./Int 10), chão liso (Esq. 10), cães (Dano 1), briga (Dano 2), mendigo (10/moeda), guarda (Atq +3, Dano 3), curva (Esq. 10). **Natureza:** espinheiro/chão/córrego (10), enxame (Atq +3, Dano 2), poeira (Fort. 10), queda (Esq. 10), rede (Esq. 15), estouro (Dano 2), cipós (Dano 3), fera."
+          ]
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Medo e loucura [D&D + Casa]",
+          "colunas": [
+            "Efeito",
+            "Regra / Duração"
+          ],
+          "linhas": [
+            [
+              "Medo (Vontade)",
+              "1º grau prejudicado (–2); 2º compelido a fugir; 3º incapacitado. Destemido é imune."
+            ],
+            [
+              "Loucura curta (1d10 min)",
+              "1–2 atordoado; 3–4 foge; 5–6 prejudicado (–2); 7–8 desatento (alucina); 9 ataca perto; 10 incapacitado."
+            ],
+            [
+              "Loucura longa (1d10 × 10 h)",
+              "Complicação temporária (paranoia, tremor –2, mudez, fobia, amnésia, compulsão)."
+            ],
+            [
+              "Loucura permanente",
+              "Vira complicação permanente na ficha (cura só com ritual de restauração maior)."
+            ]
+          ]
+        },
+        {
+          "tipo": "lista",
+          "titulo": "Corrupção e mácula (opcionais) [Guia do Mestre]",
+          "itens": [
+            "**Corrupção (troca pontos heroicos; Sorte proibida):** cada benefício que custaria ponto heroico soma +1. **Tentado (≥ ½ NP):** só dano letal; teste puro CD 5/10/15 para evitar violência. **Perdido (= NP):** vira NPC. –1/sessão e por complicação; não zera entre sessões.",
+            "**Mácula:** pontos por magia proibida ou maldição; geram complicações crescentes ou perda de habilidade. Sai com abstinência (1 semana/ponto), penitência ou ritual caro."
+          ]
+        }
+      ]
+    },
+    {
       "id": "objetos",
       "nome": "Objetos e medidas",
       "blocos": [
@@ -1110,7 +1217,7 @@
           "titulo": "Fórmulas",
           "itens": [
             "**Arremesso:** distância = Força – massa do objeto",
-            "**Quebrar um objeto:** dano contra a Resistência do material"
+            "**Quebrar um objeto:** dano contra a Resistência do material. Objeto parado é **indefeso** (rotina ou Ataque Final +5 Dano); 2 graus de falha = quebrado, 3+ = destruído."
           ]
         },
         {
@@ -1221,6 +1328,76 @@
         {
           "tipo": "gerado",
           "fonte": "medidas"
+        },
+        {
+          "tipo": "tabela",
+          "titulo": "Veículos medievais [Básico + Casa]",
+          "colunas": [
+            "Veículo",
+            "Tam.",
+            "For",
+            "Vel.",
+            "Def",
+            "Res",
+            "Eq."
+          ],
+          "linhas": [
+            [
+              "Carroça",
+              "Grande",
+              "4",
+              "1 (8 km/h)",
+              "8",
+              "7",
+              "2"
+            ],
+            [
+              "Carruagem",
+              "Grande",
+              "4",
+              "2 (15 km/h)",
+              "8",
+              "7",
+              "3"
+            ],
+            [
+              "Barco a remo",
+              "Grande",
+              "4",
+              "2 (Nat. 15 km/h)",
+              "8",
+              "7",
+              "3"
+            ],
+            [
+              "Barcaça fluvial",
+              "Enorme",
+              "8",
+              "2 (Nat. 15 km/h)",
+              "6",
+              "9",
+              "4"
+            ],
+            [
+              "Caravela / Veleiro",
+              "Descomunal",
+              "12",
+              "3 (Nat. 30 km/h)",
+              "4",
+              "11",
+              "6"
+            ],
+            [
+              "Galé / Navio de guerra",
+              "Colossal",
+              "16",
+              "3 (Nat. 30 km/h)",
+              "2",
+              "13",
+              "7+"
+            ]
+          ],
+          "nota": "Conduzir: ação de movimento; manobra: Veículos, Navegação ou Cavalgar (CD 10–20). Subaquático: corte/esmag./distância –2 (perfuração perto sem penalidade)."
         }
       ]
     },

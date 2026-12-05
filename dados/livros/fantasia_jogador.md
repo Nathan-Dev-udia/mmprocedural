@@ -255,7 +255,7 @@ Quando um bando de goblins cerca você, a posição de cada um importa. Quatro r
 - **Flanco.** Você e um aliado em **lados opostos** do alvo ganham **+2 de circunstância no ataque corpo a corpo**.
 - **Tiro em corpo a corpo.** Se você atira ou arremessa (arco, besta, funda, lança) num alvo que está lutando com **um aliado seu** a 1,5 m dele, sofre **–2**. Com **1 natural**, o ataque **acerta um aliado** perto do alvo, que faz direto o salvamento de Resistência contra o dano, sem teste de ataque. O mesmo vale para os goblins que arremessam lanças de longe em você, cercado pelos outros: eles sofrem o –2 e podem acertar um dos próprios.
 
-Magias de ataque e efeitos de área não entram nessas regras de tiro e de flanco.
+Magias de ataque e efeitos de área não entram nessas regras de tiro e de flanco. Nas regras opcionais do Guia do Mestre, **capangas entre você e o chefe** podem dar cobertura a ele (se o ataque errar pela cobertura, atinge o capanga), e golpes muito fortes (2+ graus de falha no salvamento de Dano) podem causar **recuo**, arremessando o alvo para trás.
 
 ### 3.11 Luz, escuro, quedas e saltos [Casa]
 
@@ -295,6 +295,8 @@ No breu, dentro do alcance, você enxerga sem penalidade, em tons de cinza. Fora
 **Batalhas.** Quando há exércitos em campo, o mestre usa o **combate em massa**: um bando inteiro de goblins ou uma companhia de soldados vira uma única **força**, com Ataque, Dano, Defesa, Resistência e Moral próprios. A rodada de batalha dura um minuto, e você faz seu turno normal: ataca a força (contra a Defesa dela + 10), lança magias, lidera. O dano à força não atinge você; o mestre resolve o que acontece com cada herói. Uma **magia de área** faz +2 de Dano contra uma força, e quem lidera com sucesso em **Especialidade: Táticas** ou **Persuasão** (CD 15) dá +2 no moral dos seus soldados. Forças que perdem o moral debandam.
 
 **Desastres.** Avalanches, desabamentos, incêndios, enchentes, tempestades e areia movediça têm regras próprias no Livro do Mestre. O essencial: no incêndio, armadura pesada dá –5 contra o calor e a fumaça deixa atordoado; no vento forte, arcos e bestas sofrem –2 (e ficam impossíveis no vendaval); quem salva inocentes em vez de perseguir o vilão costuma ganhar um ponto heroico.
+
+**Perseguições e cerco.** Numa **perseguição**, fugitivo e perseguidor rolam testes opostos por rodada (**Atletismo** a pé, **Acrobacia** em telhados/becos/voo ou **Especialidade: Cavalgar / Veículos** montado ou embarcado, usando a velocidade da montaria ou do veículo). Quem tiver **+2 graduações de Velocidade** ganha +2 de bônus de circunstância (**+5** com 5+ graduações de diferença); quem acumular **6 graus de sucesso** primeiro vence (ou foge com **Furtividade** se quebrar a linha de visão). Em cercos e viagens de barco, **armas de cerco** disparam uma vez por minuto de batalha, **veículos** (carroça, barco, caravela) seguem as regras do livro básico e ataques **debaixo d'água** sofrem –2 (exceto armas de perfuração de perto ou criaturas aquáticas).
 
 ---
 
@@ -373,7 +375,8 @@ Ao contrário de D&D, a cura não gasta espaço de magia. O limite é a ação: 
 - **Fome:** 3 dias sem comida sem problema. Depois, um teste de Fortitude por dia (CD 10, +1 por teste). Por isso todo personagem leva rações de viagem (seção 14).
 - **Frio intenso** (nevasca no passo da montanha) ou **calor extremo** (deserto, forja): um teste de Fortitude a cada 10 minutos.
 - **Cada falha** piora um passo: fatigado → exausto → incapacitado → moribundo.
-- **Venenos e doenças** pedem testes de Fortitude. O anão (Resiliência anã) e o caçador de monstros (Metabolismo mutante) resistem melhor a eles.
+- **Venenos e doenças** pedem testes de Fortitude. O anão (Resiliência anã) e o caçador de monstros (Metabolismo mutante) resistem melhor a eles. Venenos podem agir por **contato**, **ferimento** (em lâminas ou flechas), **inalação** ou **ingestão**; com **Kit de envenenador** e perícia adequada é possível extrair ou preparar toxinas no descanso.
+- **Medo, loucura e corrupção [Casa]:** efeitos de medo são resistidos por **Vontade** (a vantagem **Destemido** garante imunidade total). Em campanhas sombrias, o mestre pode aplicar regras opcionais de **loucura** (curta, longa ou permanente como complicação) e de **corrupção ou mácula** para magia proibida.
 - A vantagem **Tolerância Maior** dá +5 em todos esses testes.
 - **Elixires de bruxo [Casa]:** você aguenta tantos elixires ao mesmo tempo quanto o seu **Vigor** (mínimo 1). Do limite em diante, cada elixir pede Fortitude contra a CD dele (12 a 18) **+2 por dose acima do limite**; cada 5 pontos de falha é um grau: fatigado, exausto, incapacitado. Com 3 doses acima do limite, você desmaia. Poção de cura e itens de toxicidade Nenhuma não contam; o Mel Branco zera tudo. O Metabolismo mutante do caçador de monstros soma +2 ao limite e reduz a falha em 1 grau. O Mestre pode usar a regra mais branda (Heroica) ou mais dura (Mortal).
 
@@ -396,7 +399,7 @@ Uma vez por turno, como ação livre, você pode forçar o limite e ganhar um de
 
 A vantagem **Esforço Extraordinário**, comum entre conjuradores, dá **dois** benefícios de uma vez (mas a fadiga também dobra: você fica exausto).
 
-Esforço extra é do personagem: não deixa a espada mais afiada nem o cavalo mais rápido.
+Esforço extra é do personagem: não deixa a espada mais afiada nem o cavalo mais rápido. Com a regra opcional **Forçar habilidades**, o mestre também pode deixar você trocar –1 a –5 temporário numa habilidade por +1 a +5 num teste imediato (recuperando 1 ponto por hora).
 
 ### 5.2 Pontos heroicos
 
@@ -960,7 +963,7 @@ O que faz seu personagem continuar quando tudo dá errado. Quando você age de a
 | **Fama** | Todos conhecem o matador do troll da ponte, e alguns querem desafiá-lo. |
 | **Maldição** | Uma bruxa amaldiçoou sua família até a sétima geração. |
 
-Cada classe sugere complicações que combinam com ela: o mago pode ter **Perda de Poder** (sem grimório, sem magias preparadas) ou **Rivalidade** com um colega; o guerreiro, **Honra** ou um mercenário que quer revanche.
+Cada classe sugere complicações que combinam com ela: o mago pode ter **Perda de Poder** (sem grimório, sem magias preparadas) ou **Rivalidade** com um colega; o guerreiro, **Honra** ou um mercenário que quer revanche. Para paladinos e clérigos, violar o juramento ou trair o dogma também funciona como **Perda de Poder**: os poderes divinos somem (rendendo 1 ponto heroico na cena) até uma penitência, ou o jogador realoca os PP para outra trilha (como o *Quebrador de juramento*).
 
 ### 13.3 Complicações fixas [Casa]
 

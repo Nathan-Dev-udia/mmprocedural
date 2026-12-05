@@ -139,6 +139,8 @@ Uma vez por turno, como ação livre, o personagem força o limite e escolhe um 
 
 > A vantagem **Esforço Extraordinário** (essencial para mago, feiticeiro e bruxo no gerador) dá dois benefícios no mesmo esforço extra. É o mais próximo que o M&M tem da metamagia do feiticeiro.
 
+**Forçando habilidades [Guia do Mestre — opcional].** Ao tentar um teste de habilidade, o personagem pode aceitar uma penalidade temporária de **–1 a –5** na habilidade (sem reduzi-la a 0 ou menos) para ganhar o mesmo bônus de **+1 a +5** nesse teste. A penalidade entra na rodada seguinte (tenha o teste passado ou não) e recupera **1 graduação por hora**; enquanto não voltar ao normal, não pode forçar a mesma habilidade de novo. A critério do mestre, essa penalidade pode substituir a fadiga do *esforço extra* ou valer para um efeito de poder (ex.: +3 no Dano agora, –3 na graduação depois, recuperando 1 por hora).
+
 ### 2.7 Pontos heroicos
 
 Cada jogador começa **cada sessão com 1 ponto heroico**. Pontos não gastos não passam para a próxima aventura. Gastar um ponto é uma reação e pode ser usado para:
@@ -151,6 +153,11 @@ Cada jogador começa **cada sessão com 1 ponto heroico**. Pontos não gastos n�
 - **Repelir instantaneamente** um efeito, como reação.
 
 Os jogadores **ganham** pontos heroicos quando suas complicações atrapalham a vida do personagem, por atos de heroísmo e por boa interpretação. É o equivalente da *inspiração* do D&D, só que mais frequente e mais importante: em M&M o mestre **paga** com pontos heroicos cada vez que usa uma complicação contra um personagem.
+
+### 2.7.1 Opções de pontos heroicos e rolagens [Guia do Mestre]
+
+- **Trocando pontos heroicos:** sem pontos na reserva, o jogador pode pedir **1 ponto heroico** ao mestre em troca de sofrer uma **complicação imediata** logo após usá-lo (a arma emperra, a magia chama atenção indesejada). Também é possível usar uma **Reserva compartilhada** (pote comum do grupo, começando com 1 por jogador, para decidirem juntos quando gastar).
+- **Os jogadores fazem todas as rolagens:** o mestre não rola dados em combate. Quando um NPC ataca, o jogador rola **1d20 + Defesa ativa** (Esquiva ou Aparar) contra **CD 12 + bônus de ataque do NPC** (mantém a probabilidade exata; ou **10 + ataque** se quiser favorecer os heróis). Quando o PJ ataca ou aplica um efeito, rola **1d20 + graduação** contra **CD 10 + defesa do NPC** (ou **15 + Resistência** para causar Dano).
 
 ### 2.8 Condições
 
@@ -456,6 +463,21 @@ Há focos que não existem no Livro do Jogador e foram criados para o gerador (G
 - **Multiclasse:** não existe como regra; em M&M, basta gastar PP. Um guerreiro que quer magia compra *Armadura arcana* e um arranjo arcano pequeno com os PP do avanço. Exija só que faça sentido na história (um mestre, um grimório achado).
 - **Recursos de alto nível do D&D** (Desejo, Ressurreição Verdadeira, Parar o Tempo) não cabem em ficha de NP 5 a 8. Trate-os como **rituais** (seção 7.6) ou como ganchos de aventura.
 
+### 5.5 Quebra de juramento sagrado [Básico + Casa]
+
+O juramento do paladino e o dogma do deus do clérigo funcionam pela complicação **Perda de Poder** e pela **Realocação de Pontos de Poder** do livro básico (pp. 26 e 28):
+
+1. **Quebra temporária (*Perda de Poder*):** se o paladino violar o voto de propósito ou o clérigo trair o dogma da divindade, o canal se fecha até a redenção:
+   - **O que some:** todos os **poderes divinos** (arranjo de Magia divina, *Cura pelas mãos*, *Destruição divina*, *Aura de coragem* e bênçãos sobrenaturais) param de funcionar.
+   - **O que fica:** habilidades, perícias, defesas, armadura, armas e vantagens marciais (Destemido, Interpor-se, Ataque Poderoso) continuam valendo normalmente — ele vira um guerreiro sem magia.
+   - **Ponto heroico:** como em qualquer complicação ativada pelo mestre em M&M, o jogador ganha **1 ponto heroico** na cena em que a perda entra em jogo.
+2. **Redenção (penitência):**
+   - *Falta menor ou impensada:* confissão, vigília de um dia e ritual de expiação num templo devolvem os poderes no próximo descanso longo.
+   - *Falta grave:* exige uma **missão de penitência** proporcional ao erro (reparar o dano, resgatar um inocente, cumprir um voto difícil). Cumprida a missão, a graça retorna.
+3. **Queda definitiva (*Realocação de PP* e *Quebrador de Juramento*):** no M&M, nenhum herói fica preso abaixo dos pontos do seu NP. Se o personagem recusar o arrependimento e assumir a queda, o jogador **realoca os PP** dos poderes perdidos:
+   - **Paladino:** troca os poderes do antigo juramento pelos da subclasse **Quebrador de juramento** (*Presença aterradora*, *Toque do ceifador*, *Assustar*) ou por vantagens e treinos marciais equivalentes, trocando a complicação de voto por *Inimigo* (a antiga ordem) ou *Reputação negativa*.
+   - **Clérigo:** converte-se a uma nova divindade compatível (trocando o dogma e, se preciso, o domínio) ou realoca os PP das magias divinas para outra tradição ou perícias.
+
 ---
 
 ## 6. Raças [Casa + D&D]
@@ -714,7 +736,7 @@ O foco usa `substitui` e troca quase tudo da classe:
 | **Sentidos de bruxo** | Sentidos 6: visão no escuro 3 (breu até 18 m), faro aguçado, rastrear pelo faro e percepção da magia. Mutação. | 6 | 6 PP |
 | **Metabolismo mutante** | Imunidade 2 (doenças e venenos), limitada a metade do efeito. Mutação. Também soma +2 ao limite de elixires e reduz em 1 grau a falha de toxicidade (seção 8.5.1). | 2 | 1 PP |
 
-Com o Yrden, o caçador de NP 7 gasta 24 PP em "Magias e dons": 14 do Igni, 4 dos alternativos e 6 das mutações.
+Com o Yrden, o caçador de NP 7 gasta 25 PP em "Magias e dons": 14 do Igni, 4 dos alternativos e 7 das mutações.
 
 **Atenção ao Quen [Básico].** O Quen está **dentro** do arranjo dos Sinais, como na ficha de referência. Pela regra do Efeito Alternativo, enquanto o caçador usa Igni, Aard, Axii ou Yrden, **o Quen está desligado**. A ficha do gerador mostra a Resistência de sempre, **sem** o Quen (com o couro batido do kit), e confere à parte, nos limites, a Resistência "com Quen ativo" (Proteção do Quen e do couro não se somam: vale a maior). Na mesa:
 
@@ -743,7 +765,7 @@ Cada elixir, óleo e reagente tem preço, peso, efeito, duração e toxicidade n
 Elixir de bruxo é veneno controlado. O corpo aguenta um número de elixires ativos ao mesmo tempo; passou disso, cobra o preço.
 
 1. **Dose segura:** o número de elixires **ainda em efeito** não pode passar do **Vigor** do personagem (mínimo 1). Poção de cura, Antitoxina e itens de toxicidade **Nenhuma** não contam e não pedem teste.
-2. **Dose excedente:** ao beber um elixir acima do limite, Fortitude na hora contra a CD do elixir: **Baixa 12, Média 14, Alta 16, Muito Alta 18**, mais **2 por dose acima do limite** (a 1ª dose excedente soma 2, a 2ª soma 4, a 3ª soma 6).
+2. **Dose excedente:** ao beber um elixir acima do limite, Fortitude na hora contra a CD do elixir: **Baixa 12, Média 14, Alta 16, Muito Alta 18**, mais **2 por dose acima do limite** (a 1ª dose excedente soma 2, a 2ª soma 4; na 3ª, desmaia sem teste).
 3. **Falha:** cada 5 pontos abaixo da CD é um grau. **1º grau:** fatigado. **2º grau:** exausto. **3º grau:** incapacitado. A fadiga some com descanso, como de costume.
 4. **Teto:** com **3 doses acima do limite**, o personagem **desmaia na hora**, sem teste (e o elixir não faz efeito). Beber além é pedir para morrer.
 5. **Mel Branco:** zera a toxicidade e encerra todos os elixires ativos.
@@ -953,6 +975,8 @@ O M&M não tem posição tática no livro básico. Para a fantasia, onde bandos 
 
 Um goblin que arremessa a lança de longe, num herói cercado por outros goblins, sofre o –2 e pode acertar um dos próprios. O Guia aplica o "1 natural atinge um aliado" só a granadas, morteiros e artilharia; aqui ele vale também para armas de disparo e de arremesso. **Magias de ataque** e **efeitos de área** não entram: a área já atinge quem estiver nela, e o mestre decide quem está nela.
 
+**Capangas como cobertura [Guia do Mestre].** Capangas posicionados entre o atacante e o vilão/chefe dão **cobertura** ao chefe (parcial **–2**, ou maior **–5** se formarem parede compacta). Se o ataque errar o chefe por causa do modificador de cobertura, acerta o capanga da frente (o ataque contra o capanga não precisa de nova rolagem: ele faz direto o salvamento).
+
 ### 9.12 Estilos de combate [Guia do Mestre + Casa]
 
 O **Guia do Mestre** (cap. 7) monta estilos de luta como **listas de vantagens**: não há regra nova, nem custo novo. O personagem treinado num estilo compra as vantagens dele aos poucos, com os PP de sempre, e o estilo vira o nome do jeito dele lutar. Um estilo completo tem **cerca de seis vantagens**; quem domina todas é mestre da escola. O gerador não sorteia estilos: eles servem para o jogador e o mestre escolherem as vantagens com um tema.
@@ -1053,6 +1077,81 @@ Modificadores: o **rugido de um dragão**, uma Intimidação impressionante ou u
 
 > **Exemplo:** o guerreiro (Ataque +8, Dano 6, Aparar 7, Resistência 8) segura a ponte contra **32 goblins**, um bando novato de **Força 5**: Ataque 6, Dano 9, Defesa 1, Resistência 5, Iniciativa 0, Moral –3. Os goblins rolam 12 + 6 = 18 contra 17 e acertam: o guerreiro tira 13 + 8 = 21 contra CD 24 e fica ferido (1 grau). Ele acerta de volta (CD 11, quase automático), e o bando tira 10 + 5 = 15 contra CD 21: dois graus, **bagunçado e tonto**. Moral: 9 – 3 – 1 = 5 contra 10, mais uma bagunça. Na rodada seguinte, a maga lança a bola de fogo (Dano 6 em área, +2 contra a força = Dano 8): o bando, com –2, tira 8 + 3 = 11 contra CD 23 e falha por 12, **desmoralizado**. Os goblins largam as lanças e fogem pela ravina.
 
+### 9.14 Perseguições [Guia do Mestre + Casa]
+
+Em M&M 3e, uma perseguição é uma **cena de desafio por rodadas** baseada em controle e manobra, não só velocidade em linha reta:
+
+- **Testes opostos por rodada:** a cada rodada, fugitivo e perseguidor fazem um **teste oposto**:
+  - **A pé:** **Atletismo** (corrida e fôlego) ou **Acrobacia** (telhados, becos, saltos, curvas fechadas). Quem voa usa Acrobacia; quem corre em linha aberta usa Atletismo.
+  - **Montado ou em veículo:** **Especialidade: Cavalgar** (ou **Veículos** para carroça/barco). Em perseguição de cavalo, quem rola é o cavaleiro usando a velocidade da montaria para o bônus abaixo.
+- **Diferença de velocidade:** quem tiver **2 a 4 graduações de Velocidade** acima do rival ganha **+2 de bônus de circunstância** no teste oposto; com **5 ou mais graduações** de diferença, ganha **+5**.
+- **Quem vence (6 graus de sucesso):** cada vitória na rodada soma **1 grau de sucesso** (ou mais, se a margem no teste oposto for 5+, +1 grau extra a cada 5 pontos). O lado que acumular **6 graus de sucesso** primeiro vence:
+  - Se o **perseguidor** chegar a 6 graus, alcança a presa: role Iniciativa e comece uma cena de combate.
+  - Se a **presa** chegar a 6 graus, despista os perseguidores e escapa (o mestre pode conceder **1 ponto heroico** ao jogador cujo alvo escapou, como recompensa de cena).
+- **Fôlego / Montaria:** em perseguições longas, o mestre pode exigir espiral de Fortitude após `3 + Vigor` rodadas (seção 14.1) ou **Forçar a montaria** (seção 14.8). Se os fugitivos se dividirem, resolva cada perseguição em paralelo.
+- **Fuga por Furtividade (opcional):** se a presa abrir vantagem e sair da linha de visão do perseguidor líder, pode gastar o turno para se esconder com **Furtividade** oposta à **Percepção** do líder (`10 + Percepção` se não estiver procurando ativamente), com **+2/+5** em becos/multidão ou **–2/–5** em campo aberto/líder com *Rastrear*.
+
+**Complicações por rodada (1d20, opcional).** Para deixar a corrida mais dramática, a cada rodada o mestre (ou quem vai atrás) rola **1d20** para colocar um obstáculo no caminho (de **11 a 20**, caminho livre). Falhar no obstáculo faz **perder 1 grau de sucesso acumulado** além do efeito indicado:
+
+**Perseguição urbana (1d20):**
+
+| d20 | Complicação |
+|----|----|
+| **1** | Cavalo ou carroça atravessa a rua: **Acrobacia CD 15** ou perde 1 grau. |
+| **2** | Multidão fecha a passagem: **Atletismo ou Acrobacia CD 10** ou perde 1 grau. |
+| **3** | Vitral, cerca ou porta frágil: **Força CD 10** para atravessar quebrando ou termina **caído** (perde 1 grau). |
+| **4** | Labirinto de barris e caixotes: **Acrobacia ou Intelecto CD 10** ou perde 1 grau. |
+| **5** | Calçamento molhado ou com óleo: **Esquiva CD 10** ou termina **caído** (perde 1 grau). |
+| **6** | Cães brigando por restos: **Acrobacia CD 10** ou sofre mordida (**Dano 1**) e perde 1 grau. |
+| **7** | Briga de rua no caminho: **Atletismo, Acrobacia ou Intimidação CD 10** ou sofre **Dano 2** e perde 1 grau. |
+| **8** | Pedinte ou ambulante na frente: **Atletismo, Acrobacia ou Intimidação CD 10** (ou jogue uma moeda) ou perde 1 grau. |
+| **9** | Guarda desconfiado: provoca ataque com lança (**Ataque +3, Dano 3**). |
+| **10** | Curva fechada em viela: **Esquiva CD 10** ou bate no muro (**Dano 1**) e perde 1 grau. |
+| **11–20** | Caminho livre (sem complicação). |
+
+**Perseguição na natureza (1d20):**
+
+| d20 | Complicação |
+|----|----|
+| **1** | Espinheiro fechado: **Atletismo ou Acrobacia CD 10** ou perde 1 grau. |
+| **2** | Chão irregular de pedras ou raízes: **Acrobacia CD 10** ou perde 1 grau. |
+| **3** | Enxame de insetos: provoca ataque imediato (**Ataque +3, Dano 2**). |
+| **4** | Córrego, vala ou barranco: **Atletismo ou Acrobacia CD 10** ou perde 1 grau. |
+| **5** | Nuvem de poeira, cinzas ou pólen: **Fortitude CD 10** ou fica com visão prejudicada (–2 na rodada e perde 1 grau). |
+| **6** | Desnível súbito: **Esquiva CD 10** ou cai 1d4 × 1,5 m (dano de queda, seção 14.4) e termina **caído**. |
+| **7** | Armadilha de rede ou laço: **Esquiva CD 15** ou fica **impedido** (Força ou Acrobacia CD 13 para soltar). |
+| **8** | Estouro de animais assustados: **Esquiva CD 10** ou é pisoteado (**Dano 2**) e perde 1 grau. |
+| **9** | Cipós cortantes: **Esquiva CD 15** ou sofre **Dano 3** cortante e perde 1 grau. |
+| **10** | Fera territorial da região entra na perseguição (a critério do mestre). |
+| **11–20** | Caminho livre (sem complicação). |
+
+### 9.15 Armas de cerco [D&D + Casa]
+
+Máquinas pesadas usadas contra portões, muralhas e formações fechadas. Precisam de tripulação para mover, carregar, mirar e disparar (todas são imunes a veneno e efeitos mentais).
+
+| Arma | Tamanho | Res. | Operação (ações) | Alcance | Ataque / Efeito |
+|----|----|----|----|----|----|
+| **Aríete** | Grande | 7 | 4 operadores (cobertura total contra ataques de cima) | Corpo a corpo (1,5 m) | Atq +6, **Dano 6** esmagamento contra objetos; ignora 2 de Resistência de portas e portões. |
+| **Balestra** | Grande | 6 | 1 carregar, 1 mirar, 1 disparar | 36 / 144 m | Atq +6, **Dano 6** perfuração. |
+| **Caldeirão suspenso** | Grande | 9 | 3 encher/aquecer, 1 virar | Área 3 m abaixo | **Dano 5** fogo (óleo fervente; Esquiva CD 15 metade, Resistência CD 20). Pode usar ácido ou limo. |
+| **Manganela** | Grande | 7 | 2 carregar, 2 mirar, 1 disparar | 60 / 240 m (mín. 18 m; arco alto ignora cobertura) | **Dano 8** esmagamento, Área Explosão 3 m (Esquiva CD 18 metade, Resistência CD 23). |
+| **Trabuco** | Enorme | 9 | 2 carregar, 2 mirar, 1 disparar | 90 / 360 m (mín. 18 m; arco alto ignora cobertura) | **Dano 10** esmagamento, Área Explosão 4,5 m (Esquiva CD 20 metade, Resistência CD 25). |
+| **Torre de cerco** | Imensa | 10 | Empurrada por tropa ou bestas de carga | — | Alcança muralhas de até 12 m; dá cobertura total aos ocupantes contra ataques de fora. |
+
+*(Armas de pólvora ficam fora do padrão medieval; se a campanha usar artilharia arcana ou canhão, trate como Grande, Res 9, 3 ações, alcance 180/720 m e Dano 10.)*
+
+**No combate em massa (seção 9.13).** Na rodada de batalha (1 minuto), cada arma de cerco dispara **uma vez**. Manganela e trabuco somam **+2 de Dano** contra uma força inteira (por terem Área) e, se acertarem fortificações ou muralhas em dois turnos seguidos, abrem brecha e **anulam a penalidade de muralha (–5)** para as tropas atacantes.
+
+### 9.16 Recuo e recuo letal [Guia do Mestre — opcional]
+
+Golpes de gigantes, caudas de dragão, martelos pesados e ondas mágicas podem arremessar alvos pelo ar:
+
+- **Quando acontece:** sempre que um alvo falha no salvamento de Dano por **2 ou mais graus**. O atacante pode escolher infligir menos recuo que o máximo (ou nenhum).
+- **Cálculo:** `Recuo = Dano – Resistência do alvo – modificadores`. Subtraia graduações de **Crescimento** ou peso/densidade do alvo; some o modificador de tamanho de **Encolhimento** (+2 com Encolhimento 8, etc.).
+- **Distância:** o resultado é a **graduação de distância** empurrada na Tabela de Medidas (seção 2.4: `–5` ou menos = sem recuo; `–4` ou `–3` = cai de bruços quase no lugar, o que já importa na beira de um penhasco; `–2` = 2 m; `–1` = 4 m; `0` = 8 m; `1` = 15 m; `2` = 30 m). O alvo termina **caído**.
+- **Colisão:** se bater numa parede, pilar ou árvore, o alvo sofre Dano adicional igual ao maior entre o valor do Recuo e a Resistência do obstáculo, e o obstáculo sofre o Dano do golpe original (se quebrar, o alvo continua pelo resto da distância). Se bater em outro personagem, trate como Encontrão: ambos sofrem o Dano original e terminam caídos.
+- **Recuo letal (realismo):** ataques **letais** (espadas, flechas, garras) usam **metade do Dano** (arredondado para baixo) na conta do recuo — lâminas cortam e perfuram em vez de empurrar como pancadas e explosões.
+
 ---
 
 ## 10. Dano, aflições, morte e recuperação
@@ -1137,7 +1236,7 @@ Tratamento é baseada em Intelecto, só pode ser usada treinada e **exige ferram
 - **Magias de cura** usam o efeito Cura (seção 7.9): d20 + graduação contra CD 10, uma condição por grau de sucesso.
 - **Retomar o fôlego** do guerreiro é uma Cura 2 só em si mesmo, que dispara sozinha quando ele sofre dois graus de dano.
 - **Integridade corporal** do monge é Cura 2 por ki.
-- **Poção de cura:** custa 50 po e recupera um grau de dano por meio de um teste de recuperação imediato, conforme a descrição do item no catálogo. O gerador não implementa uma ação de beber ou um teste de Cura.
+- **Poção de cura:** custa 50 po e recupera um grau de dano imediatamente (remove a penalidade de dano acumulado mais grave), conforme a descrição do item no catálogo. O gerador não implementa uma ação de beber ou um teste de Cura.
 
 ### 10.8 Morte e ressurreição [Casa]
 
@@ -1478,7 +1577,7 @@ Quando os jogadores entram em uma taverna, chegam a um vilarejo ou contratam ser
 | **Remoção de maldição espiritual** | 50 a 100 po por ritual | Por pessoa/item | Quebra maldições de bruxas, licantropia inicial ou pragas espirituais. |
 | **Ritual de Ressurreição sagrada** | 500 a 1.250 po | Por ressurreição | Clérigo de alto nível; corpo preservado; cobre diamantes de 500 po. |
 
-### 12.6 Propriedades [Básico]
+### 12.6 Propriedades [Básico + Guia do Mestre]
 
 Torres de mago, templos, casas de guilda e castelos usam as regras de **quartel-general** do livro básico: **Tamanho**, **Resistência** e **Características**, pagas com pontos de equipamento (a vantagem Equipamento, 5 pontos por graduação). Mesmo com o equipamento gratuito, propriedades custam pontos: o ouro explica na história como o personagem conseguiu o lugar; os pontos garantem que ele seja dele em jogo.
 
@@ -1493,9 +1592,14 @@ Torres de mago, templos, casas de guilda e castelos usam as regras de **quartel-
 | Imenso | 4 | Uma fortaleza com muralhas |
 
 - **Resistência:** começa em 6 (madeira); 1 ponto a cada +2 (pedra, 10; muralha reforçada, 12).
-- **Características úteis (1 ponto cada):** Biblioteca (pesquisa de Especialidade: Magia), Laboratório (alquimia), Enfermaria, Oficina (forja), Funcionários (criados, guardas), Prisão (masmorra), Secreto ou Camuflagem (a passagem atrás da cachoeira), Sistema de segurança (trancas e armadilhas), Sistema de defesa (balistas na muralha).
+- **Características úteis (1 ponto cada):** **Alojamentos** (camas e cozinha para o grupo), **Biblioteca** (pesquisa de Especialidade: Magia/História), **Campo de treinamento** (treino com armas e combate), **Celas de contenção** (masmorra), **Enfermaria** (Tratamento e recuperação), **Estábulo / Pátio** (abrigo para montarias e carroças), **Funcionários** (criados, escudeiros, guardas), **Isolado** (longe de cidades e olhares), **Laboratório** (alquimia e poções), **Oficina** (forja e artesanato), **Oculto** (camuflagem ou passagem secreta atrás da cachoeira), **Santuário / Selado** (proteção contra espionagem mágica), **Sistema de defesa** (balistas na muralha), **Sistema de segurança** (trancas e armadilhas), **Círculo de teleporte / Portal** (efeito de Teleporte/Portal integrado, custa o poder em pontos de equipamento).
 
-**Exemplo: A torre do mago (5 pontos = Equipamento 1).** Médio (1), Resistência 8 (1), Biblioteca (1), Laboratório (1), Sistema de segurança (1: runas de alarme e uma porta que só abre com a senha).
+**Bases prontas [Guia do Mestre — Apêndice I]:**
+
+- **Torre do mago (5 pontos = Equipamento 1):** Médio (1), Resistência 8 (1), Biblioteca (1), Laboratório (1), Sistema de segurança (1: runas de alarme e porta com senha).
+- **Templo oculto / Mosteiro (8 pontos):** Grande (2), Resistência 10 (2), Oculto/Isolado (1), Biblioteca (1), Enfermaria ou Santuário (1), Sistema de segurança (1).
+- **Castelo (10 pontos = Equipamento 2):** Enorme (3), Resistência 10 (2), Alojamentos (1), Biblioteca (1), Celas de contenção / Masmorra (1), Laboratório (1), Sistema de segurança (1).
+- **Fortaleza em ilha / Torre de vigia (12 pontos):** Imensa (4), Resistência 12 (3), Isolada (1), Estábulo / Cais (1), Alojamentos (1), Sistema de defesa com balistas (1), Masmorra (1).
 
 ### 12.7 Reputação [Guia do Mestre]
 
@@ -1731,6 +1835,8 @@ Para um grupo de **quatro PJs de NP N**:
 
 **Quando o grupo perde [Guia do Mestre].** Decida antes o que a derrota significa em cada cena. A derrota deve ser um **desvio, não um beco sem saída**: o grupo derrotado acorda numa cela (e foge), o vilão escapa com o tesouro (e é preciso persegui-lo), a pista perdida dá mais tempo ao inimigo (e a próxima cena é mais difícil). Um ponto heroico pela derrota ajuda o grupo a voltar com tudo. No nível de letalidade Mortal (seção 10.9), deixe claro aos jogadores quando uma luta pode matar.
 
+**Vilões: planos de fuga e façanhas [Guia do Mestre].** Todo vilão recorrente tem um plano de fuga preparado — passagem secreta atrás do trono, teleporte ou montaria esperando, bomba de fumaça/distração, refém ou barreira mágica que desaba o teto. Quando o vilão usa uma **Façanha de Poder** ou escapa por conveniência dramática (complicação no momento exato), **conceda 1 ponto heroico** aos jogadores afetados.
+
 ### 13.10 Exemplo de encontro: Emboscada no Desfiladeiro do Corvo
 
 **O grupo:** quatro PJs de NP 5 feitos no gerador: um guerreiro humano, um clérigo anão, um mago elfo de Evocação e um ladino halfling. Fichas típicas do gerador no NP 5 têm ataques de +4 ou +5 com Dano 5 ou 6, Esquiva de 2 a 7 e Resistência de 2 a 6.
@@ -1808,7 +1914,7 @@ No breu, dentro do alcance, o personagem enxerga sem penalidade (em tons de cinz
 - **Criaturas:** o mestre diz o grau de cada uma, e a criatura paga **no máximo 2 PP**. Goblinoides, ogros e trolls têm o grau 3; mortos-vivos, aberrações, dragões e demônios, o grau 4; animais de caça, o grau 1.
 - **Dons:** Olhos de gato e Olhos da noite dão o grau 3 (3 PP); a Visão do diabo, o grau 4 (4 PP), e atravessa a escuridão mágica. A poção de visão no escuro dá o grau 3 por uma hora.
 
-### 14.4 Quedas, saltos, afogamento, venenos e doenças [Básico + Casa]
+### 14.4 Quedas, saltos e afogamento [Básico + Casa]
 
 - **Queda:** Dano 4 + o dobro da graduação de distância da queda (máximo Dano 16). O personagem termina **caído**. Uma queda de dano 0 ou menos não causa dano; superfície perigosa (estacas, lava, ácido) soma dano a critério do mestre.
 
@@ -1827,10 +1933,46 @@ No breu, dentro do alcance, o personagem enxerga sem penalidade (em tons de cinz
 - **Pegar quem cai:** Destreza CD 5. Quem pega desconta a própria Força do dano da queda, e os dois resistem ao que sobrar.
 - **Saltar:** Atletismo, sem ação própria (o salto é parte do movimento). A distância em metros é o resultado do teste dividido por: **3** no salto em distância com corrida, **6** sem corrida, **15** no salto para cima com corrida e **30** para cima sem corrida. Um teste de 18 dá 6 m (4 hexes) com corrida e 3 m (2 hexes) parado. A corrida [Casa] pede ao menos 3 m (2 hexes) em linha reta antes do salto.
 - **Afogamento:** prenda a respiração por 10 rodadas + 2 × Vigor. Depois, Fortitude CD 10 (+1 por teste) a cada rodada; com uma falha, incapacitado; na rodada seguinte, moribundo.
-- **Venenos:** o veneno de cobra do livro é Enfraquecer Vigor; se o Vigor cair abaixo de –5, a vítima morre. Venenos de aranha gigante, de wyvern, de lâmina: Aflição ou Enfraquecer resistidos por Fortitude, com graduação de 2 a NP + 2. Tratamento e Cura ajudam no salvamento; a Resiliência anã e o Metabolismo mutante reduzem o efeito à metade.
-- **Doenças:** Fortitude CD 10 + graduação da doença para não pegar (gripe 3 a 5, febre do pântano 4, peste 6 a 11).
 
-### 14.5 Armadilhas [Casa]
+### 14.4.1 Venenos [D&D + Casa]
+
+Venenos costumam ser ilegais fora de guildas de assassinos e boticários clandestinos. Eles entram no corpo por quatro vias:
+
+- **Contato:** passado num objeto; age em quem tocar com a pele exposta.
+- **Ferimento:** passado em lâminas, flechas ou armadilhas; age quando a vítima sofre dano cortante ou perfurante (uma dose dura 1 acerto).
+- **Inalação:** pós ou gases lançados num cubo de 1,5 m (1 hex); prender a respiração não evita, pois ataca mucosas e olhos.
+- **Ingestão:** misturado em comida ou bebida (dose completa).
+
+*Resiliência anã* e *Metabolismo mutante* reduzem efeitos de veneno à metade; *Antitoxina* e *Elixir Papa-figo* dão +5 na Fortitude contra venenos, e **Tratamento CD 15** soma +2 (+5 com três graus de sucesso). Todos os venenos de Aflição aplicam os graus completos da **seção 10.1 (Tabela de Aflição)** — incluindo o 4º grau crítico na letalidade Mortal. O veneno básico do catálogo (100 po) é Aflição 2 de ferimento (Fortitude CD 12; tonto até o fim da cena).
+
+| Veneno | Tipo | Preço | Efeito e salvamento (M&M 3e) |
+|----|----|----|----|
+| **Essência de éter** | Inalação | 300 po | Aflição 5 (Fortitude CD 15): 1º+ grau **adormecido** (inconsciente por 8 h; acorda com dano ou alguém usando ação padrão para sacudir). |
+| **Lágrimas da meia-noite** | Ingestão | 1.500 po | Sem efeito até a meia-noite; se não for neutralizado antes, **Dano 7** por veneno (Fortitude CD 22; sucesso não sofre). |
+| **Malícia** | Inalação | 250 po | Aflição 5 (Fortitude CD 15): visão prejudicada / visão incapacitada (**cego** por 1 hora). |
+| **Muco de verme da carniça** | Contato | 200 po | Aflição 3 (Fortitude CD 13): paralisado (**impedido / imóvel / indefeso** por 1 min; novo teste no fim de cada turno encerra). |
+| **Óleo de taggit** | Contato | 400 po | Aflição 3 (Fortitude CD 13): **adormecido** (inconsciente por 24 h; acorda com dano). |
+| **Sangue de assassino** | Ingestão | 150 po | **Dano 3** (Fortitude CD 18) e Aflição 3 (Fortitude CD 13: **prejudicado** por 24 h). |
+| **Sérum da verdade** | Ingestão | 150 po | Aflição 2 (Fortitude CD 12): não consegue mentir intencionalmente por 1 hora. |
+| **Tintura pálida** | Ingestão | 250 po | **Dano 2** progressivo (Fortitude CD 17) a cada 24 h; o dano não cura até acumular 7 sucessos no salvamento. |
+| **Torpor** | Ingestão | 600 po | Aflição 5 (Fortitude CD 15): **incapacitado** por 4d6 horas. |
+| **Vapores causticantes de othur** | Inalação | 500 po | **Dano 4** (Fortitude CD 19); repete **Dano 2** (Fortitude CD 17) no início de cada turno até somar 3 sucessos. |
+| **Veneno de serpente** | Ferimento | 200 po | **Dano 3** (Fortitude CD 18) ou **Enfraquecer Vigor 3** (Fortitude CD 13; se Vigor cair abaixo de –5, morre). |
+| **Veneno de verme púrpura** | Ferimento | 2.000 po | **Dano 8** por veneno (Fortitude CD 23). |
+| **Veneno de wyvern** | Ferimento | 1.200 po | **Dano 6** por veneno (Fortitude CD 21). |
+| **Veneno drow** | Ferimento | 200 po | Aflição 3 (Fortitude CD 13): 1º grau **prejudicado** por 1 hora; 2º grau ou mais fica **adormecido** (acorda com dano ou sacudido). |
+
+**Comprar, criar e extrair.** Venenos de venda restrita pedem contatos no mercado clandestino (ou testes de Investigação/Persuasão). Criar veneno em descanso exige **Kit de envenenador** e **Especialidade: Alquimia** (ou **Especialidade: Bruxo**). Para **extrair veneno** de uma criatura peçonhenta morta ou incapacitada: 1d6 minutos e **Especialidade: Natureza** (ou **Especialidade: Bruxo**; quem tem Kit de envenenador pode usá-lo no lugar) contra **CD 20**. Sucesso rende 1 dose; falha por **2 graus ou mais** (10+ abaixo da CD) expõe o extrator ao próprio veneno da criatura.
+
+### 14.4.2 Doenças [Básico + D&D + Casa]
+
+No livro básico, **Fortitude contra CD 10 + graduação** evita o contágio (gripe comum 3 a 5, febre do pântano 4, peste grave 6 a 11). Em aventuras de masmorra ou horror, use doenças com sintomas e cura específicos:
+
+- **Febre tagarelante:** incubação 1d4 horas (gnomos são imunes). Impõe **fatigado** até a cura. Sempre que sofrer grande estresse (entrar em combate, sofrer dano, medo ou pesadelo), **Fortitude CD 13** ou sofre **Dano psíquico 2** (CD 17) e fica **incapacitado** por ataques de risada insana por 1 minuto (novo teste no fim do turno encerra). Qualquer humanoide a até 3 m durante o acesso testa **Fortitude CD 10** ou contrai a doença. Após cada descanso longo: **Fortitude CD 13**; sucesso reduz a CD em 1d6 (chegando a 0, cura); **3 falhas acumuladas** impõem uma loucura permanente (seção 14.12).
+- **Praga do esgoto:** transmitida por mordida de ratos ou contato com esgoto/dejetos (**Fortitude CD 11**); incubação 1d4 dias. Impõe **fatigado** e impede recuperação em descanso longo. No fim de cada descanso longo, **Fortitude CD 11**: falha avança um passo na espiral de fadiga (exausto → incapacitado → moribundo); sucesso melhora um passo (abaixo de fatigado, cura).
+- **Decomposição ocular:** água contaminada (**Fortitude CD 15**); sintomas surgem em 1 dia. Impõe **–1 cumulativo** por dia (após descanso longo) em ataques e testes visuais; ao chegar a **–5**, a vítima fica **cega** até cura mágica. Pode ser tratada com pomada de flor *Eufrásia* (1 hora com **Kit de herbalismo**): 1 dose antes do descanso longo impede a piora; **3 doses** curam a doença.
+
+### 14.5 Armadilhas [Guia do Mestre + Casa]
 
 Trate uma armadilha como um **efeito com gatilho**:
 
@@ -1846,6 +1988,25 @@ Trate uma armadilha como um **efeito com gatilho**:
 | Runa de fogo | Dano 5 em área (Esquiva CD 15 para metade) | Investigação CD 20 para notar; Especialidade: Magia CD 20 para apagar |
 | Rede que cai do teto | Aflição em área (Esquiva; impedido e vulnerável, depois indefeso e imóvel) | Graduação 5 |
 | Gás do sono | Aflição em nuvem (Fortitude; tonto, atordoado, adormecido) | Graduação 4 |
+
+**Armadilhas de captura e mortais em fases [Guia do Mestre].** Em covis de vilões ou masmorras antigas, armadilhas complexas viram uma cena inteira de desafio em 3 etapas (*detectar*, *evitar/suportar* e *escapar*):
+
+- **Captura:** **Contêiner** (jaula ou cela de ferro, Resistência 8–10, fechadura Tecnologia CD 20), **Anulação** (círculo rúnico de antimagia que suprime magias enquanto o alvo estiver dentro) e **Aprisionamento** (correntes pesadas ou gás paralisante).
+- **Mortais (contagem regressiva em rodadas):**
+  - *Paredes esmagadoras:* fecham 1,5 m por rodada; **Força** para segurar um turno ou **Tecnologia / Especialidade: Magia** para travar as engrenagens antes do esmagamento (Dano 10+).
+  - *Poço de criaturas:* queda + feras ou monstros na arena embaixo.
+  - *Corredor polonês:* sequência de placas de pressão disparando lâminas, chamas ou dardos; pede testes de **Esquiva** ou **Acrobacia** a cada trecho.
+  - *Câmara inundada:* portas travam e a água sobe em `N` rodadas (afogamento, seção 14.4).
+- **Fugindo:** se os PJs acordarem presos ou caírem na armadilha, deixe pistas visíveis do mecanismo (Percepção/Investigação) para escaparem usando perícias, força, magia, esforço extra ou ponto heroico (*"Editar a cena"*).
+
+### 14.5.1 Quebrar objetos e portas [Básico]
+
+Objetos inanimados (sem Vigor) seguem regras próprias para arrombar portas, partir baús ou cortar cordas:
+
+- **Indefesos:** quem ataca um objeto parado pode fazer um **teste de rotina** (sem rolar o d20) ou rolar normalmente e ganhar um **acerto crítico automático (+5 no Dano)** como Ataque Final. Objetos ignoram *tonto* e *abatido*.
+- **Salvamento do material:** o objeto resiste com a Resistência do material (**papel/terra 0, vidro/corda 1, madeira 3, pedra 5, ferro 7, aço 9**; +1 a cada vez que a espessura dobra — uma porta de carvalho grossa tem 5; muralha de castelo, 10+).
+- **Graus de falha:** **1 grau** = danificado (–1 em Resistência); **2 graus** = **quebrado** (abre buraco na porta, estoura fechadura ou parte o baú); **3 graus ou mais** = destruído.
+- **Objeto segurado:** atacar uma arma, escudo ou varinha na mão de alguém usa a manobra **Quebrar** (ataque com –5 contra a defesa do portador; depois, o objeto resiste normalmente).
 
 ### 14.6 Locomoção [Básico + D&D]
 
@@ -1863,6 +2024,22 @@ Trate uma armadilha como um **efeito com gatilho**:
 | Dragão (Voo 6) | 6 | 250 km/h |
 
 **Exemplo:** 60 km (distância 13) a cavalo forçando o galope (velocidade 4): tempo 9, **1 hora**. Nenhum cavalo aguenta isso numa viagem longa (seção 14.7).
+
+### 14.6.1 Veículos, navegação e combate subaquático [Básico + Guia do Mestre + Casa]
+
+No livro básico, veículos têm **Tamanho**, **Força** (capacidade de carga), **Velocidade**, **Defesa** (reduzida pelo tamanho) e **Resistência**, pagos com pontos de equipamento (quando comprados em definitivo por um PJ; para viagem comum, podem ser alugados ou comprados em ouro). Veículos também podem ser **compartilhados** pelo grupo e receber características de 1 ponto (*Compartimentos escondidos*, *Armado*, *Navegação*).
+
+| Veículo | Tamanho | Força | Vel. | Defesa | Resistência | Custo (Equip.) |
+|----|----|----|----|----|----|----|
+| **Carroça** | Grande | 4 | 1 (8 km/h) | 8 | 7 | 2 |
+| **Carruagem** | Grande | 4 | 2 (15 km/h) | 8 | 7 | 3 |
+| **Barco a remo / Bote** | Grande | 4 | 2 (Natação 15 km/h) | 8 | 7 | 3 |
+| **Barcaça fluvial** | Enorme | 8 | 2 (Natação 15 km/h) | 6 | 9 | 4 |
+| **Caravela / Veleiro** | Descomunal | 12 | 3 (Natação 30 km/h) | 4 | 11 | 6 |
+| **Galé / Navio de guerra** | Colossal | 16 | 3 (Natação 30 km/h) | 2 | 13 | 7 *(+ armas)* |
+
+- **Condução e combate embarcado:** conduzir exige **ação de movimento** por turno; manobras em tempestade, recifes ou perseguição pedem **Veículos**, **Especialidade: Navegação** ou **Especialidade: Cavalgar** (CD 10 a 20). Navios de guerra costumam montar **balestra** ou **aríete naval** (seção 9.15). Em **abalroamento**, o impacto causa Dano igual à Velocidade + bônus de Tamanho (e quem está no convés testa Acrobacia/Esquiva CD 12 ou cai).
+- **Combate subaquático [Guia do Mestre]:** embaixo d'água, ataques corpo a corpo (corte e esmagamento) e à distância sofrem **–2** (armas de perfuração como lança, tridente e adaga agem sem penalidade perto do alvo; arcos e bestas perdem metade do alcance e não funcionam bem no fundo); chamas mundanas se apagam; nadar pede **Atletismo** e segurar a respiração segue a seção 14.4. Criaturas com *Movimento (Ambiente Aquático)* ignoram as penalidades.
 
 ### 14.7 Ritmo de viagem [D&D + Casa]
 
@@ -1991,6 +2168,46 @@ Perto de um tornado, Força CD 20 para não ser puxado. Quem é pego gira por d2
 **Areia movediça.** Percepção CD 15 para notar antes de pisar (quem corre não tem teste). Dentro dela: Atletismo CD 10 por rodada para não afundar, CD 15 para andar 1,5 m (1 hex). Dois graus de falha: afunda e começa a se afogar; para voltar à tona, Atletismo CD 15 (+1 por rodada submerso, até +10). Para puxar alguém, precisa de um galho, uma vara ou uma corda: o socorrista faz Força CD 15 e a vítima Força CD 10 para segurar; cada sucesso duplo puxa 1,5 m.
 
 **Debaixo d'água.** Ataques corpo a corpo e à distância com –2 (além do alcance). Quem tem Movimento (ambiente aquático), como criaturas do mar, ignora a penalidade.
+
+### 14.12 Medo, pavor, loucura e corrupção [D&D + Guia do Mestre + Casa]
+
+Regras para campanhas sombrias, maldições, masmorras profanas e magia proibida.
+
+**Medo.** Trate efeitos de medo como **Aflição resistida e superada por Vontade** (CD 10 + graduação, normalmente CD 12 a 18):
+
+- **1º grau:** **prejudicado** (–2 em testes enquanto vir ou estiver perto da fonte).
+- **2º grau:** **compelido** a fugir da fonte do terror (ou paralisado se não puder fugir).
+- **3º grau:** **incapacitado** pelo pânico.
+
+Personagens com a vantagem **Destemido** são imunes a efeitos de medo.
+
+**Pavor e loucura.** Diante de horrores sobrenaturais ou falhas graves em Vontade (3º grau ou exposição prolongada a planos/arte-fatos profanos), o mestre pode impor **loucura**:
+
+- **Curta duração (1d10 minutos):** efeito agudo em cena (use condições do sistema):
+
+| d10 | Efeito de loucura de curta duração (1d10 min) |
+|----|----|
+| **1–2** | **Atordoado** ou paralisado em estado catatônico (se sofrer dano, repete Vontade para sair). |
+| **3–4** | **Compelido** a fugir ou se esconder em pânico da fonte do pavor. |
+| **5–6** | **Prejudicado** (–2 em todos os testes) por tremores e náusea, incapaz de falar claro. |
+| **7–8** | **Desatento** por alucinações vividas (–5 em Percepção e vulnerável a ataques). |
+| **9** | Ataca ou destrói o alvo ou objeto mais próximo às cegas (**compelido**). |
+| **10** | **Incapacitado** (desmaia de terror pelo tempo inteiro). |
+
+- **Longa duração (1d10 × 10 horas):** vira uma **complicação temporária** que rende ponto heroico quando atrapalha: paranoia obsessiva, tremor intenso (–2 em testes físicos e de mira), mudez, fobia específica, amnesia recente ou compulsão (lavar as mãos, contar moedas, repetir preces).
+- **Permanente:** quando a mesma fonte quebra a mente de vez (como na 3ª falha da *Febre tagarelante* ou numa maldição grave), vira uma **complicação permanente** na ficha (*"Só fico calmo bebendo"*, *"Guardo tudo que encontro"*, *"Não confio em nenhum conjurador"*).
+- **Cura:** magias de remoção de aflição/maldição ou descanso prolongado encerram a curta duração; **Cura** com ritual ou bênção sagrada remove a longa duração; loucura permanente exige **ritual de restauração maior** ou missão de redenção.
+
+**Corrupção [Guia do Mestre — opcional para anti-heróis].** Em campanhas onde o poder cobra a alma, substitua os pontos heroicos por **Corrupção**:
+
+- O personagem começa sem pontos heroicos; toda vez que usar um benefício de ponto heroico (rerrolar, esforço extra sem fadiga, recuperar condição, façanha), anota **+1 ponto de Corrupção**. A vantagem **Sorte** é proibida.
+- **Tentado:** com Corrupção igual ou maior que **metade do NP** (arredondado para cima), não pode mais escolher dano não-letal e precisa passar num teste puro (**d20 sem bônus**) contra CD 5 (ofensa/ameaça leve), CD 10 (ameaça real ou insulto grave) ou CD 15 (inimigo à vista ou ataque) para não resolver o conflito com violência imediata.
+- **Perdido:** se a Corrupção atingir o **NP do personagem**, ele cai de vez para o mal e vira **NPC** sob controle do mestre (só volta com um sacrifício real do grupo que corte a Corrupção pela metade, dividindo o peso entre quem se sacrificou).
+- **Perdendo Corrupção:** –1 no início de cada sessão, –1 sempre que o mestre faria algo que daria um ponto heroico e –1 ao enfrentar uma complicação (se ganhou ao menos 1 ponto na cena). Diferente de pontos heroicos, a Corrupção acumulada **não zera** entre sessões.
+
+**Mácula [Guia do Mestre — opcional para magia proibida e maldições].** Pontos permanentes ganhos por rituais profanos, itens amaldiçoados ou regiões corrompidas. Cada ponto de Mácula pode impor **complicações crescentes** (peculiaridade → fobia → transformação física) ou perda de 1 ponto de habilidade (como Prontidão ou Presença). O mestre pode exigir um mínimo de Mácula como pré-requisito para magias proibidas (necromancia pesada, pactos abissais). Só sai com **abstinência** (1 semana por ponto longe da fonte), **penitência** difícil ou **tratamento/ritual caro**.
+
+*(Honra e Sanidade: para campanhas focadas em código de honra use **Reputação** na seção 12.7 + complicação Honra; para controle detalhado de **Sanidade d100**, o gênero **Chamado de Cthulhu** do projeto já traz a regra pronta.)*
 
 ---
 

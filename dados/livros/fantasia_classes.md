@@ -806,7 +806,7 @@ Um gênio nobre dos planos elementais, guardado num recipiente que o bruxo carre
 
 O sacerdote guerreiro que canaliza o poder do seu deus. A Prontidão (sabedoria e percepção) é a principal, e o Vigor vem junto. Ele veste cota de malha, carrega escudo e maça e ataca de longe com a **Chama sagrada**. **Curar ferimentos** é a cura principal do grupo.
 
-Inspirar dá bônus aos aliados e Ritualista faz rituais com Especialidade: Religião. O domínio muda o tipo de clérigo: curandeiro, guerreiro, investigador.
+Inspirar dá bônus aos aliados e Ritualista faz rituais com Especialidade: Religião. O domínio muda o tipo de clérigo: curandeiro, guerreiro, investigador. Trair o dogma do deus ativa a complicação **Perda de Poder** até a penitência (seção 5.5 do Livro do Mestre).
 
 {{classe:clerigo}}
 
@@ -930,7 +930,7 @@ O vigia da noite. **Olhos da noite** dá visão no escuro (fora do arranjo), e I
 
 O cavaleiro sagrado, ligado a um juramento. Luta e Força são as principais, e a **Presença** é a primeira secundária: a convicção dele inspira os aliados e assusta os inimigos. Veste armadura pesada, carrega escudo e traz **Cura pelas mãos** e a **Aura de coragem**, que protege a mente contra o medo.
 
-Destemido e Interpor-se fazem do paladino o protetor do grupo. O juramento define a personalidade e dá a complicação mais óbvia: quebrar o juramento tem consequências.
+Destemido e Interpor-se fazem do paladino o protetor do grupo. O juramento define a personalidade e dá a complicação mais óbvia (**Perda de Poder**): violá-lo de propósito suspende os poderes divinos (rendendo 1 ponto heroico na cena) até uma penitência, ou abre caminho para realocar os PP na queda definitiva (seção 5.5 do Livro do Mestre).
 
 {{classe:paladino}}
 
@@ -1002,7 +1002,7 @@ Sentinela contra criaturas de outros planos. Iniciativa Aprimorada faz ele agir 
 
 ### Quebrador de juramento
 
-O paladino que quebrou o juramento por ambição ou por um poder maligno. Assustar e a **Presença aterradora** espalham o medo, e o **Toque do ceifador** suga a vida. Intimidação e Enganação vêm primeiro. Pensado para vilões, mas serve para um herói caído que busca redenção.
+O paladino que quebrou o juramento por ambição ou por um poder maligno. Assustar e a **Presença aterradora** espalham o medo, e o **Toque do ceifador** suga a vida. Intimidação e Enganação vêm primeiro. Pensado para vilões, mas serve para um herói caído que recusou a penitência e realocou os PP dos poderes perdidos (seção 5.5 do Livro do Mestre), ou para quem busca redenção.
 
 **Escolha se** o mestre precisa de um cavaleiro negro, ou se você quer jogar um paladino em queda.
 

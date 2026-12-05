@@ -28,6 +28,7 @@ TIPOS = {
     "mestre": "Livro do Mestre",
     "classes": "Livro das Classes e Subclasses",
     "magias": "Livro das Magias e Dons",
+    "alquimia": "Guia de Poções e Alquimia",
 }
 
 AZUL = RGBColor(0x00, 0x6F, 0xAE)
@@ -887,7 +888,117 @@ def _bloco_do_poder(dados, pid):
     return "**Na ficha:**\n\n" + "\n".join(linhas) + "\n"
 
 
-_MARCADOR = re.compile(r"^\{\{(classe|subclasse|escola|poder):([^}]+)\}\}$", re.M)
+_MARCADOR = re.compile(r"^\{\{(classe|subclasse|escola|poder|alquimia):([^}]+)\}\}$", re.M)
+
+
+def _dados_alquimia(genero_id):
+    caminho = Path(__file__).parent.parent / "dados" / "generos" / genero_id / "alquimia.json"
+    if not caminho.is_file():
+        return {}
+    return json.loads(caminho.read_text(encoding="utf-8"))
+
+
+def _secao_alquimia(genero_id, secao):
+    """Monta seções do Guia de Poções e Alquimia direto de alquimia.json."""
+    alq = _dados_alquimia(genero_id)
+    if not alq:
+        return ""
+    if secao == "regras":
+        blocos = []
+        for regra in alq.get("regras", []):
+            blocos.append(f"### {regra['titulo']}\n")
+            for linha in regra["descricao"].splitlines():
+                linha = linha.strip()
+                if not linha:
+                    continue
+                if linha.startswith("•"):
+                    blocos.append("- " + linha[1:].strip())
+                else:
+                    blocos.append(linha)
+            blocos.append("")
+        return "\n".join(blocos)
+
+    if secao == "pocoes":
+        linhas = [[
+            p["nome"], p["tipo"], f"CD {p['cd']}", p["tempo"], p["duracao"],
+            p["preco"], formatter.peso(p["peso"]),
+        ] for p in alq.get("pocoes", [])]
+        md = [_tabela_md(["Poção / Elixir", "Tipo", "Preparo", "Tempo", "Duração", "Preço", "Peso"], linhas)]
+        for p in alq.get("pocoes", []):
+            md.append(f"### {p['nome']}\n")
+            md.append(f"- **Tipo:** {p['tipo']} · **Preparo:** CD {p['cd']} ({p['tempo']}) · "
+                      f"**Duração:** {p['duracao']} · **Preço:** {p['preco']} · **Peso:** {formatter.peso(p['peso'])}.")
+            md.append(f"- **Receita:** {p['ingrediente']} + {p['base_ervas']}.")
+            md.append(f"- **Efeito:** {p['efeito']}")
+            md.append(f"- **Toxicidade:** {p['toxicidade']}\n")
+        return "\n".join(md)
+
+    if secao == "oleos":
+        linhas = [[
+            o["nome"], o["alvo"], f"CD {o['cd']}", o["duracao"], o["preco"], formatter.peso(o["peso"]),
+        ] for o in alq.get("oleos", [])]
+        md = [_tabela_md(["Óleo", "Alvo", "Preparo", "Duração", "Preço", "Peso"], linhas)]
+        for o in alq.get("oleos", []):
+            md.append(f"### {o['nome']}\n")
+            md.append(f"- **Alvo:** {o['alvo']} (ex.: {o['exemplos']}).")
+            md.append(f"- **Preparo:** CD {o['cd']} ({o['tempo']}) · **Duração:** {o['duracao']} · "
+                      f"**Preço:** {o['preco']} · **Peso:** {formatter.peso(o['peso'])}.")
+            md.append(f"- **Receita:** {o['ingrediente']} + {o['base']}.")
+            md.append(f"- **Efeito:** {o['efeito']}\n")
+        return "\n".join(md)
+
+    if secao == "bombas":
+        linhas = [[
+            b["nome"], b["area"], f"CD {b['cd']}", b["tempo"], b["preco"], formatter.peso(b["peso"]),
+        ] for b in alq.get("bombas", [])]
+        md = [_tabela_md(["Bomba", "Área", "Preparo", "Tempo", "Preço", "Peso"], linhas)]
+        for b in alq.get("bombas", []):
+            md.append(f"### {b['nome']}\n")
+            md.append(f"- **Área:** {b['area']} · **Preparo:** CD {b['cd']} ({b['tempo']}) · "
+                      f"**Preço:** {b['preco']} · **Peso:** {formatter.peso(b['peso'])}.")
+            md.append(f"- **Receita:** {b['ingrediente']} + {b['base']}.")
+            md.append(f"- **Efeito:** {b['efeito']}\n")
+        return "\n".join(md)
+
+    if secao == "ingredientes":
+        linhas = [[
+            i["criatura"], i["reagente"], i["usos"], i["preco"], formatter.peso(i["peso"]),
+        ] for i in alq.get("ingredientes", [])]
+        return _tabela_md(["Criatura", "Reagente", "Receitas em que entra", "Preço", "Peso"], linhas)
+
+    if secao == "taverna":
+        linhas = [[
+            t["categoria"], t["item"], t["preco"], t["estilo"], t["detalhes"],
+        ] for t in alq.get("taverna", [])]
+        return _tabela_md(["Categoria", "Item", "Preço", "Estilo", "Detalhes"], linhas)
+
+    if secao == "servicos":
+        linhas = [[
+            s["categoria"], s["servico"], s["preco_base"], s["unidade"], s["regras"],
+        ] for s in alq.get("servicos_contratos", [])]
+        return _tabela_md(["Categoria", "Serviço / Contrato", "Preço", "Unidade", "Regras"], linhas)
+
+    return ""
+
+
+def _secao_alquimista_catalogo(dados):
+    """Itens de comércio Alquimista, ferramentas de alquimia e kits de bruxo no catálogo."""
+    catalogo = player.catalogo_do_jogador(dados)
+    itens = [
+        item for item in catalogo
+        if item.get("comercio") == "Alquimista"
+        or item["id"] in ("suprimentos_alquimista", "kit_herbalismo", "kit_envenenador",
+                          "kit_bruxo", "kit_bruxo_vibora", "kit_bruxo_urso")
+    ]
+    linhas = [[
+        item["nome"],
+        item.get("categoria", "—"),
+        _preco_fantasia(item.get("preco")),
+        _peso_e_velocidade(dados, item),
+        _resumo_do_item(dados, item),
+    ] for item in itens]
+    return ("## Itens do Alquimista e Kits no Catálogo\n\n"
+            + _tabela_md(["Item", "Categoria", "Preço", "Peso", "Resumo no gerador"], linhas))
 
 
 def marcadores_esperados(dados):
@@ -913,6 +1024,8 @@ def expandir_marcadores(texto, dados):
 
     def trocar(m):
         tipo, ids = m.group(1), m.group(2).split(":")
+        if tipo == "alquimia":
+            return _secao_alquimia(dados["genero"]["id"], ids[0])
         if tipo == "poder":
             return _bloco_do_poder(dados, ids[0])
         arq = arquetipos[ids[0]]
@@ -931,6 +1044,10 @@ def expandir_marcadores(texto, dados):
 
 def apendice(dados, tipo):
     """Markdown do apêndice gerado dos dados do gênero."""
+    if tipo == "alquimia":
+        abertura = ("# Apêndice: catálogo do gênero\n\n*Montado automaticamente a partir dos dados do gerador, no "
+                    "momento do download: preços e pesos são os mesmos que o site usa.*\n")
+        return abertura + _secao_alquimista_catalogo(dados) + "\n" + _secao_medidas()
     if tipo in ("classes", "magias"):
         abertura = ("# Apêndice: catálogo do gênero\n\n*Montado automaticamente a partir dos dados do gerador, no "
                     "momento do download: os custos são os mesmos que o site usa.*\n")

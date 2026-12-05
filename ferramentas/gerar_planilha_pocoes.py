@@ -142,7 +142,7 @@ POCOES = [
         "tempo": "20 min",
         "duracao": "1 hora",
         "efeito": "Concede Sentidos: Visão no Escuro 3 (enxerga o breu até 18 m, e o luar como luz normal) e +2 em Percepção visual.",
-        "toxicidade": "Média (Pupilas dilatadas: se exposto a luz solar intensa repentina, fica Deslumbrado 1 rodada).",
+        "toxicidade": "Média (CD base 14; pupilas dilatadas: se exposto a luz solar intensa repentina, fica Deslumbrado 1 rodada).",
         "preco": "60 po",
         "peso": 0.25
     },
@@ -169,7 +169,7 @@ POCOES = [
         "cd": 16,
         "tempo": "30 min",
         "duracao": "5 rodadas após o 1º golpe",
-        "efeito": "+2 em Esquiva, +2 em Iniciativa e permite realizar 1 ação de Movimento adicional por turno (aceleração temporal reflexa).",
+        "efeito": "+2 de bônus de circunstância em Esquiva, +2 em Iniciativa e permite realizar 1 ação de Movimento adicional por turno (aceleração temporal reflexa).",
         "toxicidade": "Alta (CD base 16; foco de túnel: -2 em Intuição e testes sociais).",
         "preco": "80 po",
         "peso": 0.25
@@ -183,7 +183,7 @@ POCOES = [
         "cd": 18,
         "tempo": "30 min",
         "duracao": "1 combate",
-        "efeito": "O sangue do alquimista se torna ácido e cáustico: qualquer criatura que morder ou beber seu sangue sofre Dano 5 (Fortitude CD 15 reduz) por rodada.",
+        "efeito": "O sangue do alquimista se torna ácido e cáustico: qualquer criatura que morder ou beber seu sangue sofre Dano 5 (Resistência Alternativa: Fortitude, CD 20) por rodada.",
         "toxicidade": "Muito Alta (CD base 18; causa palidez cadavérica durante o efeito).",
         "preco": "100 po",
         "peso": 0.25
@@ -198,7 +198,7 @@ POCOES = [
         "tempo": "15 min",
         "duracao": "1 hora",
         "efeito": "Imunidade a venenos mundanos e +5 em Fortitude contra venenos sobrenaturais. Neutraliza toxinas e venenos já ativos no corpo.",
-        "toxicidade": "Baixa (leve gosto metálico na boca).",
+        "toxicidade": "Baixa (CD base 12; leve gosto metálico na boca).",
         "preco": "60 po",
         "peso": 0.25
     },
@@ -225,7 +225,7 @@ POCOES = [
         "cd": 18,
         "tempo": "45 min",
         "duracao": "1 combate (10 rodadas)",
-        "efeito": "+2 na graduação de efeito de Magias e Dons (respeitando o limite de NP) ou +2 de bônus em testes de Ataque Mágico.",
+        "efeito": "+2 de bônus de circunstância na graduação de efeito ou no teste de ataque de Magias e Dons.",
         "toxicidade": "Alta (CD base 16; leve enxaqueca arcana após o término).",
         "preco": "120 po",
         "peso": 0.25
@@ -349,7 +349,7 @@ OLEOS = [
 
 # Bombas: frascos arremessados (Combate à Distância: Arremesso, distância de arremesso) que estouram numa
 # Explosão de 3 m. Graduação 5 em todas: cabe nos limites do NP a partir do NP 5, como o frasco de ácido (Dano 4).
-# Preço pela CD de preparo, como os óleos: CD 14 = 45 a 50 po, CD 16 = 70 po, CD 18 = 85 a 90 po.
+# Preço pela CD de preparo, como os óleos: CD 14 = 45 a 65 po, CD 16 = 70 po, CD 18 = 85 a 90 po.
 BOMBAS = [
     {
         "id": "bomba_samum",
@@ -360,7 +360,7 @@ BOMBAS = [
         "tempo": "20 min",
         "area": "Explosão 3 m",
         "efeito": "Aflição 5 (resistida por Fortitude; Visão Prejudicada, Visão Incapacitada [cego]), Área Explosão 3 m. CD 15. Um clarão branco que cega quem olha.",
-        "preco": "50 po",
+        "preco": "65 po",
         "peso": 0.5
     },
     {
@@ -466,7 +466,7 @@ INGREDIENTES = [
         "categoria": "Fera",
         "reagente": "Gordura e Presas de Lobo",
         "regra": "Declarar colheita após o abate (rende 1d3 doses)",
-        "usos": "Óleo de Fera, Poção de Cura, Elixir Trovoada",
+        "usos": "Óleo de Fera, Poção de Cura, Poção Andorinha",
         "preco": "10 po",
         "peso": 0.5
     },
@@ -496,7 +496,7 @@ INGREDIENTES = [
         "categoria": "Monstruosidade / Ogroide",
         "reagente": "Gordura Regenerativa de Troll / Glândula de Ogro",
         "regra": "Declarar colheita após o abate (rende 1d3 doses)",
-        "usos": "Óleo de Ogroide, Elixir Trovoada, Lua Cheia",
+        "usos": "Óleo de Ogroide, Elixir Trovoada",
         "preco": "25 po",
         "peso": 0.5
     },
@@ -546,7 +546,7 @@ INGREDIENTES = [
         "categoria": "Dragão",
         "reagente": "Sangue & Escamas Dracônicas",
         "regra": "Declarar extração de escamas ou sangue do coração (rende 1d3 doses)",
-        "usos": "Óleo de Draconídeo, Elixir Trovoada, Estrela Dançante",
+        "usos": "Óleo de Draconídeo, Estrela Dançante",
         "preco": "45 po",
         "peso": 1
     },

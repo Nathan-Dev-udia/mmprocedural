@@ -232,8 +232,25 @@ def test_livro_das_magias_explica_todos_os_poderes():
     assert "Livro das Magias e Dons" in documento and "Bola de fogo" in documento
 
 
+def test_guia_de_pocoes_e_alquimia_docx():
+    dados = data_loader.carregar_genero("fantasia")
+    texto = livros.caminho_do_texto("fantasia", "alquimia").read_text(encoding="utf-8")
+    expandido = livros.expandir_marcadores(texto, dados)
+    assert "{{" not in expandido
+    for trecho in ("Poção Andorinha", "Elixir Sangue Negro", "Óleo de Necrófago",
+                   "Samum (Bomba de Clarão)", "Restos de Carniçal", "Regra de Toxicidade"):
+        assert trecho in expandido
+
+    resposta = app.app.test_client().get("/livros/fantasia/alquimia.docx")
+    assert resposta.status_code == 200
+    assert resposta.headers["Content-Disposition"].endswith("guia_de_pocoes_e_alquimia_fantasia.docx")
+    documento = _texto(resposta.data)
+    assert "Guia de Poções e Alquimia" in documento and "Poção Andorinha" in documento
+    assert "Apêndice: catálogo do gênero" in documento and "Kit de bruxo" in documento
+
+
 def test_faroeste_e_fantasia_tem_os_dois_livros():
-    assert livros.livros_disponiveis("fantasia") == ["jogador", "mestre", "classes", "magias"]
+    assert livros.livros_disponiveis("fantasia") == ["jogador", "mestre", "classes", "magias", "alquimia"]
     assert livros.livros_disponiveis("faroeste") == ["jogador", "mestre"]
     assert livros.livros_disponiveis("cyberpunk") == ["jogador", "mestre"]
     assert livros.livros_disponiveis("escola_de_magia") == ["jogador", "mestre"]

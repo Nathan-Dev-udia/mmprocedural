@@ -510,7 +510,12 @@ def baixar_livro(genero_id, tipo):
     caminho = livros.caminho_do_texto(genero_id, tipo)
     if tipo not in livros.TIPOS or not caminho.is_file():
         return jsonify({"erro": "Livro não encontrado."}), 404
-    chave = (genero_id, tipo, caminho.stat().st_mtime)
+    extra = ()
+    if tipo == "alquimia":
+        arq_alq = Path(__file__).parent / "dados" / "generos" / genero_id / "alquimia.json"
+        if arq_alq.is_file():
+            extra = (arq_alq.stat().st_mtime,)
+    chave = (genero_id, tipo, caminho.stat().st_mtime) + extra
     if chave not in _LIVROS_PRONTOS:
         _LIVROS_PRONTOS[chave] = livros.gerar_livro(DADOS, tipo, VERSAO)
     return send_file(io.BytesIO(_LIVROS_PRONTOS[chave]), mimetype=MIME_DOCX, as_attachment=True,
