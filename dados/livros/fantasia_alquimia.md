@@ -4,19 +4,6 @@
 
 ---
 
-## Sumário
-
-- **Regras de Alquimia, Colheita, Preparo e Toxicidade**
-- **Poções e Elixires** (10 receitas com CDs, efeitos e toxicidade)
-- **Óleos para Lâminas** (8 receitas por família de monstros)
-- **Bombas Alquímicas** (8 bombas de arremesso em área)
-- **Ingredientes e Reagentes de Monstros** (13 reagentes com colheita `1d3`)
-- **Venenos e Doenças** (ligação com as seções `10.1`, `14.4.1` e `14.4.2` do Livro do Mestre)
-- **Taverna, Hospedagem e Estábulo**
-- **Serviços, Templo e Contratos de Aventureiros**
-
----
-
 ## 1. Regras Gerais e Toxicidade
 
 Este guia reúne todas as receitas e tabelas geradas a partir de `alquimia.json` e sincronizadas com a planilha `pocoes.xlsx` e o catálogo de equipamentos do gerador.

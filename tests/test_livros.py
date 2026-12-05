@@ -249,6 +249,44 @@ def test_guia_de_pocoes_e_alquimia_docx():
     assert "Apêndice: catálogo do gênero" in documento and "Kit de bruxo" in documento
 
 
+def test_todos_os_livros_tem_sumario_com_links():
+    from docx.oxml.ns import qn
+
+    for genero in data_loader.generos_disponiveis():
+        dados = data_loader.carregar_genero(genero)
+        for tipo in livros.livros_disponiveis(genero):
+            doc = docx.Document(io.BytesIO(livros.gerar_livro(dados, tipo)))
+            parags = [p.text for p in doc.paragraphs]
+            assert "Sumário" in parags, (genero, tipo)
+
+            update = doc.settings.element.find(qn("w:updateFields"))
+            assert update is not None and update.get(qn("w:val")) == "true", (genero, tipo)
+
+            anchors = [
+                h.get(qn("w:anchor"))
+                for h in doc.element.body.iter(qn("w:hyperlink"))
+                if (h.get(qn("w:anchor")) or "").startswith("_toc_")
+            ]
+            bookmarks = {
+                b.get(qn("w:name"))
+                for b in doc.element.body.iter(qn("w:bookmarkStart"))
+                if (b.get(qn("w:name")) or "").startswith("_toc_")
+            }
+            assert anchors and set(anchors) <= bookmarks, (genero, tipo)
+            assert len(anchors) == len(set(anchors)), (genero, tipo)
+
+            textos_links = [
+                "".join(t.text or "" for t in h.iter(qn("w:t")))
+                for h in doc.element.body.iter(qn("w:hyperlink"))
+                if (h.get(qn("w:anchor")) or "").startswith("_toc_")
+            ]
+            assert any("Apêndice: catálogo do gênero" in t for t in textos_links), (genero, tipo)
+            assert not any(t.startswith("Sumário") for t in textos_links), (genero, tipo)
+
+            instrs = [i.text or "" for i in doc.element.body.iter(qn("w:instrText"))]
+            assert any("PAGEREF _toc_" in s for s in instrs), (genero, tipo)
+
+
 def test_faroeste_e_fantasia_tem_os_dois_livros():
     assert livros.livros_disponiveis("fantasia") == ["jogador", "mestre", "classes", "magias", "alquimia"]
     assert livros.livros_disponiveis("faroeste") == ["jogador", "mestre"]

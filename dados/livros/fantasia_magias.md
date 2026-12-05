@@ -4,25 +4,6 @@
 
 ---
 
-## Sumário
-
-- **Como funciona a magia**
-  - Como ler este livro
-  - Arranjos, poderes fixos e o teto de 35%
-  - Conjuração e testes em combate [Básico + Casa]
-- **Magia Arcana** (27 poderes: 23 no arranjo, 4 fora)
-- **Magia de Pacto** (8 poderes: 7 no arranjo, 1 fora)
-- **Magia Bárdica** (6 poderes no arranjo)
-- **Magia Divina** (16 poderes: 12 no arranjo, 4 fora)
-- **Magia da Natureza** (13 poderes: 8 no arranjo, 5 fora)
-- **Infusões de Artífice** (5 poderes: 3 no arranjo, 2 fora)
-- **Sinais de Bruxo** (5 poderes no arranjo)
-- **Dons Marciais e de Ki** (12 poderes fora de arranjo)
-- **Mutações de Bruxo** (3 poderes fora de arranjo)
-- **Traços Raciais** (7 poderes)
-
----
-
 ## Como ler este livro
 
 O Livro do Jogador apresenta as regras de combate e conjuração; o Livro das Classes mostra o que cada classe e subclasse recebe. Este livro reúne **todas as 102 magias, dons, sinais, mutações e traços raciais** da fantasia medieval em Mutantes & Malfeitores 3ª edição: o que cada um faz na ficção, como funciona na mesa e quem o usa no gerador.

@@ -4,41 +4,6 @@
 
 ---
 
-## Sumário
-
-- **Regras e Ambientação**
-  - Como ler este livro
-  - Tamanho e Categorias de Criaturas
-- **Raças de Fantasia Medieval**
-  - O Papel das Raças em Mutantes & Malfeitores
-  - Humano
-  - Anão
-  - Elfo
-  - Halfling
-  - Draconato
-  - Gnomo
-  - Meio-elfo
-  - Meio-orc
-  - Tiefling
-  - Golias
-  - Minotauro
-- **Classes e Subclasses**
-  - **Guerreiro**: Campeão, Mestre de batalha, Cavaleiro arcano, Cavaleiro, Arqueiro de elite, Gladiador, Arqueiro arcano, Samurai, Porta-estandarte, Cavaleiro do eco, Cavaleiro psiônico, Cavaleiro rúnico
-  - **Bárbaro**: Caminho do furioso, Guerreiro totêmico, Selvagem das montanhas, Guardião ancestral, Coração de fera, Fúria de batalha, Arauto da tempestade, Fanático, Caminho da magia selvagem
-  - **Ladino**: Ladrão, Assassino, Trapaceiro arcano, Espadachim, Mestre da intriga, Inquiridor, Batedor, Fantasma, Lâmina da alma
-  - **Mago**: Escola de Evocação, Escola de Ilusão, Escola de Abjuração, Escola de Necromancia, Escola de Adivinhação, Escola de Encantamento, Escola de Transmutação, Mago rúnico, Lâmina cantante, Escola de Invocação, Mago da guerra, Cronurgia, Graviturgia, Ordem dos Escribas
-  - **Feiticeiro**: Linhagem dracônica, Magia selvagem, Alma da tempestade, Linhagem sombria, Mente aberrante, Alma favorecida, Alma mecânica
-  - **Bruxo**: Pacto com o Corruptor, Pacto com a Arquifada, Pacto com o Grande Antigo, Caçador de monstros (Escolas: Lobo, Gato, Grifo, Víbora, Urso, Manticora, Lince, Garça), Pacto da lâmina, Pacto com o Celestial, Pacto com o Eterno, Pacto com o Abissal, Pacto com o Gênio
-  - **Clérigo**: Domínio da Vida, Domínio da Guerra, Domínio da Luz, Domínio da Tempestade, Domínio da Trapaça, Domínio da Morte, Domínio do Conhecimento, Domínio da Natureza, Domínio da Forja, Domínio da Sepultura, Domínio do Arcanismo, Domínio da Ordem, Domínio da Paz, Domínio do Crepúsculo
-  - **Paladino**: Juramento de Devoção, Juramento dos Anciões, Juramento de Vingança, Juramento da Coroa, Juramento de Conquista, Juramento da Redenção, Juramento da Glória, Juramento dos Vigilantes, Quebrador de juramento
-  - **Patrulheiro**: Caçador, Mestre das feras, Batedor da fronteira, Perseguidor sombrio, Andarilho feérico, Andarilho do horizonte, Exterminador de monstros, Protetor do enxame
-  - **Druida**: Círculo da Terra, Círculo da Lua, Círculo do Pastor, Círculo do Fogo selvagem, Círculo dos Esporos, Círculo das Estrelas, Círculo dos Sonhos
-  - **Monge**: Caminho da Mão Aberta, Caminho da Sombra, Caminho dos Quatro Elementos, Caminho do Mestre Bêbado, Caminho da Alma Solar, Caminho do Kensei, Caminho da Morte Extensa, Caminho da Misericórdia, Caminho do Eu Astral
-  - **Bardo**: Colégio do Conhecimento, Colégio da Bravura, Colégio do Glamour, Colégio das Espadas, Colégio dos Sussurros, Colégio da Eloquência, Colégio da Criação
-  - **Artífice**: Alquimista, Armeiro, Artilheiro, Ferreiro de batalha
-
----
-
 ## Como ler este livro
 
 O Livro do Jogador explica as regras e mostra as classes numa tabela. Este livro mostra **como cada classe e cada subclasse joga**: o que ela faz bem, o que ela deixa de lado e quando vale escolher uma em vez de outra.
