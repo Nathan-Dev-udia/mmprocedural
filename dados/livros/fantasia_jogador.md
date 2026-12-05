@@ -411,7 +411,7 @@ Você começa **cada sessão com 1 ponto heroico**. Pontos não gastos se perdem
 - **Editar a cena:** sugira um detalhe útil ("tem um lustre preso por uma corda bem acima do troll"), se o mestre aprovar.
 - **Inspiração:** peça uma pista ou dica ao mestre.
 
-**Como ganhar pontos heroicos:** quando suas **complicações** atrapalham sua vida (seção 13), quando você age como herói mesmo sendo a escolha mais difícil e quando interpreta bem o personagem. Em D&D a inspiração aparece de vez em quando; aqui, os pontos heroicos são o combustível do jogo e circulam muito.
+**Como ganhar pontos heroicos:** quando suas **complicações** atrapalham sua vida (seção 13), quando você age como herói mesmo sendo a escolha mais difícil e quando interpreta bem o personagem. Em D&D a inspiração aparece de vez em quando; aqui, os pontos heroicos são o combustível do jogo e circulam muito. *(Opções do mestre: **rolagens alto-baixa** usando 3d20 e ficando com o valor do meio, **sucesso a todo custo** trocando falhas por 1–2 pontos por uma complicação imediata e **iniciativa de grupo** em combates grandes.)*
 
 ---
 
@@ -1176,6 +1176,8 @@ Numa dungeon, num covil ou no bolso de um inimigo, você acha quatro tipos de co
 6. **O Mestre escolhe os itens pelo NP do grupo.** Você não precisa fazer conta de balanceamento.
 
 > **Exemplo em NP 6** (teto de perícia 16; ataque + efeito até 12): sua Persuasão total é 14 e você acha um anel de +3. A Persuasão vai a 16, e o ponto a mais é perdido; sem o anel, volta a 14. Sua espada tem ataque +7 e Dano 4 (total 11) e você acha uma espada +2 de Dano: o ataque + efeito chega a 12, e o segundo ponto é perdido.
+
+Além de ouro e equipamento, o mestre pode dar **outras recompensas** (títulos, terras, bênçãos temporárias, itens inteligentes e artefatos) e rodar **atividades em tempo livre** entre as aventuras (manter negócios, erguer base, preparar poções, treinar perícias ou espalhar renome).
 
 ---
 

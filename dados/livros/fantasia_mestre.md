@@ -158,6 +158,9 @@ Os jogadores **ganham** pontos heroicos quando suas complicações atrapalham a 
 
 - **Trocando pontos heroicos:** sem pontos na reserva, o jogador pode pedir **1 ponto heroico** ao mestre em troca de sofrer uma **complicação imediata** logo após usá-lo (a arma emperra, a magia chama atenção indesejada). Também é possível usar uma **Reserva compartilhada** (pote comum do grupo, começando com 1 por jogador, para decidirem juntos quando gastar).
 - **Os jogadores fazem todas as rolagens:** o mestre não rola dados em combate. Quando um NPC ataca, o jogador rola **1d20 + Defesa ativa** (Esquiva ou Aparar) contra **CD 12 + bônus de ataque do NPC** (mantém a probabilidade exata; ou **10 + ataque** se quiser favorecer os heróis). Quando o PJ ataca ou aplica um efeito, rola **1d20 + graduação** contra **CD 10 + defesa do NPC** (ou **15 + Resistência** para causar Dano).
+- **Rolagens alto-baixa [Guia do Mestre]:** em vez de 1d20, role **3d20** e use o **dado do meio** (descartando o maior e o menor; média 10; 20 ou 1 natural exige dois dados iguais). Gastar 1 ponto heroico permite ficar com o **maior** dos três dados (se todos forem menores que 11, some +10 ao maior).
+- **Sucesso a todo custo [Casa]:** quando um teste falha por **1 ou 2 pontos**, o mestre pode oferecer sucesso mediante um custo narrativo imediato (uma complicação, arma presa, barulho ou tempo perdido) — ou o jogador gasta 1 ponto heroico.
+- **Iniciativa de grupo [Casa]:** em combates grandes, cada lado rola uma iniciativa única (ou usa a do líder) e todos do lado agem na ordem que combinarem.
 
 ### 2.8 Condições
 
@@ -1193,9 +1196,20 @@ Socos, pancadas com o cabo da espada e ataques de quem quer capturar continuam u
 
 **Morte instantânea (opcional) [Guia do Mestre]:** cinco ou mais graus de falha contra dano letal matam na hora. Reserve para dragões e gigantes.
 
-### 10.3 Ferimentos duradouros [Básico]
+### 10.3 Ferimentos duradouros [Básico + Casa]
 
 Quando um personagem falha feio num salvamento de Resistência (3º grau ou pior), o mestre pode definir uma lesão narrativa: "a garra do urso rasgou seu ombro". A condição de jogo se recupera no tempo normal, mas a lesão vira uma complicação, e cada vez que atrapalhar rende **1 ponto heroico**.
+
+**Ferimentos persistentes (opcional, 1d10):** em campanhas sombrias ou letalidade Mortal, use a tabela abaixo em acertos críticos graves ou 3º/4º grau de dano letal:
+
+| d10 | Ferimento persistente | Efeito e cura |
+|----|----|----|
+| **1–2** | Cicatriz visível | Complicação de aparência/reputação (rende 1 ponto heroico quando atrapalha). |
+| **3–4** | Costela trincada | –2 em Atletismo e Força até descanso longo + **Tratamento CD 15**. |
+| **5–6** | Perna machucada | **Impedido** (metade do movimento) até **Tratamento CD 15** ou magia de **Cura**. |
+| **7–8** | Braço ou mão ferida | –2 em ataques e testes com aquela mão até **Tratamento CD 15** ou magia de **Cura**. |
+| **9** | Concussão | –2 em Percepção e Intelecto até completar um descanso longo. |
+| **10** | Lesão grave | Perda funcional (olho, dedo, mancar crônico) até magia de **Cura / Restauração**; vira complicação na ficha. |
 
 ### 10.4 Moribundo [Básico]
 
@@ -1438,6 +1452,12 @@ A fantasia gira em torno de tesouros, mas o M&M separa duas moedas que o D&D mis
 
 **Recompensas de contrato** (caçador de monstros, mercenários, aventureiros contratados): um bando de goblins vale de 50 a 100 po para o grupo; um monstro que aterroriza uma aldeia, de 100 a 500 po; uma ameaça a uma cidade, 1.000 po ou mais, quase sempre com regateio. E o **ponto de poder** do fim da aventura continua sendo a recompensa principal.
 
+### 11.8.1 Outras recompensas, itens inteligentes e artefatos [Básico + Casa]
+
+- **Recompensas sem ouro:** além de moedas e itens mágicos, o mestre pode premiar o grupo com **bênçãos divinas e dons sobrenaturais** (um poder ou vantagem temporária de 1 a 3 usos, ou efeito permanente se pago no avanço), **títulos de nobreza, terras, cartas de recomendação, favores e treinamento especial** (que justificam comprar **Benefício**, vantagens ou perícias com os PP de avanço).
+- **Itens mágicos inteligentes:** espadas ancestrais, tomos ou anéis conscientes funcionam como um **Dispositivo / Parceiro** com Intelecto, Prontidão e Presença próprios, comunicação telepática ou emocional e um propósito definido. Se o portador agir contra o propósito do item, há um **teste oposto de Vontade** (ou o mestre ativa o conflito como complicação, rendendo **1 ponto heroico** ao jogador).
+- **Artefatos:** relíquias únicas de trama podem ignorar o teto de NP (como a exceção lendária da seção `11.7`), mas sempre carregam complicações à altura — facções inimigas caçando o item, acúmulo de **Mácula ou Corrupção** (seção `14.12`) ou uma única condição ritualística capaz de destruí-lo.
+
 ### 11.9 Contratos de Aventureiros: Caça a Monstros e Escolta [Casa]
 
 Aventureiros e caçadores de monstros vivem de contratos: cartazes pregados na taverna, apelos de alcaides aflitos ou acordos com barões e mercadores.
@@ -1614,6 +1634,29 @@ Torres de mago, templos, casas de guilda e castelos usam as regras de **quartel-
 | **Indiferente** | Age como o esperado socialmente. |
 | **Favorável** | Conversa, aconselha e oferece ajuda. |
 | **Prestativo** | Corre riscos para ajudar ou proteger o personagem. |
+
+**Interação social em três passos [Casa]:**
+
+1. **Atitude inicial:** defina na tabela acima (já ajustada pela Reputação da cena).
+2. **Conversa e leitura:** observando ou testando **Intuição (CD 12 a 15)**, descubra o que move o NPC (ideal, laço, medo ou interesse). Apelar para isso dá **+2 a +5 de circunstância** no teste; ofender ou ameaçar o que ele preza impõe **–2 a –5**.
+3. **Teste final:** **Persuasão**, **Enganação** ou **Intimidação** contra a CD da atitude (**Prestativo 10, Favorável 12, Indiferente 15, Desfavorável 20, Hostil 25**). Cada grau de sucesso melhora a atitude em um passo ou arranca uma concessão maior.
+
+### 12.8 Tempo livre e despesas recorrentes [Guia do Mestre + Casa]
+
+Entre uma aventura e outra, os personagens cuidam de negócios, constroem fortalezas, pesquisam magias ou treinam:
+
+| Atividade | Perícia / Recurso | Efeito na mesa |
+|----|----|----|
+| **Construir ou reformar base** | Ouro + Pontos de Equipamento (seção `12.6`) | Ergue torre, templo ou castelo com tempo e obra proporcionais ao tamanho. |
+| **Conduzir negócio / trabalhar** | Teste de Riqueza (`12.3`) ou Especialidade | Cobre o custo de vida (`12.4`) e evita queda de Riqueza entre missões. |
+| **Criar item mágico ou poções** | Artífice, Ritualista ou Alquimia (`8.5`) | Prepara elixires, óleos, bombas ou dispositivos para a próxima expedição. |
+| **Vender item mágico / raro** | Persuasão ou Contatos (CD 15–20) | Encontra comprador sério e define o preço em ouro sem cair em golpe. |
+| **Treinar perícia ou vantagem** | Mentor ou Campo de treinamento | Justifica na história o gasto dos próximos **PP de avanço**. |
+| **Ganhar renome / espalhar boatos** | Persuasão, Enganação e Reputação (`12.7`) | Sobe a fama local ou muda a opinião de uma cidade/facção. |
+| **Farrear e fazer contatos** | Custo de vida + Persuasão | Rende pistas, boatos de contrato (`11.9`) ou um novo contato útil. |
+| **Ritual sagrado ou penitência** | Especialidade: Religião / Templo (`5.5`) | Remove Mácula, loucura ou recupera votos quebrados. |
+
+**Despesas recorrentes.** Se usar o **Teste de Riqueza (`12.3`)**, as contas pequenas já estão embutidas na condição financeira. Se contar moedas por dia, adote como referência de manutenção: **estalagem ou loja 2 po/dia**, **torre de mago ou templo 5 a 10 po/dia**, **castelo pequeno 25 po/dia** e **fortaleza 100 po/dia**. Para **tropas e mercenários**, pague **2 po/dia** por soldado comum e **5 po/dia** por veterano — grupos a partir de 8 a 10 soldados passam a atuar como uma **Força** no combate em massa (seção `9.13`).
 
 ---
 
@@ -2093,6 +2136,24 @@ A montaria aguenta o ritmo do grupo o dia inteiro. Galopar na velocidade máxima
 - **Arco, funda ou armadilha de caça:** +2. Uma armadilha deixada à noite dá um teste extra pela manhã, sem gastar tempo.
 - **Ajuda:** quem não tem a perícia pode ajudar com um teste de equipe.
 - **Dois graus de falha:** nada de comida, e o mestre pode rolar um evento de viagem (o caçador encontrou outra coisa).
+
+### 14.9.1 Exploração, rastreamento e masmorras aleatórias [Básico + Casa]
+
+- **Rastreamento** (**Percepção** ou **Especialidade: Sobrevivência**; a vantagem **Rastrear** permite seguir rastros na velocidade normal e ajuda a acompanhar trilhas difíceis):
+  - **CD base:** neve ou lama **CD 10**, terra ou grama **CD 15**, pedra ou estrada calçada **CD 20**.
+  - **Modificadores:** **+5** por dia passado desde a passagem (chuva forte acrescenta +5); **–5** se houver rastro de sangue ou um grupo numeroso.
+  - **Refazer o rastro perdido:** leva **10 minutos** em masmorras e cidades ou **1 hora** ao ar livre.
+- **Visibilidade e emboscada:** em campo aberto enxerga-se até **3 km** (chuva/neve **1,5 km**, névoa densa **30 a 90 m**, do alto de torre ou montanha até **64 km**). Para ver quem nota quem primeiro, compare **Furtividade** contra **Percepção** (`10 + Percepção` passiva; quem viaja em ritmo rápido sofre **–5**).
+- **Encontros aleatórios e masmorra rápida:** nos ermos, use a aba **Rolagem de Eventos** do site. Para improvisar uma **masmorra na hora**, role **1d6** por câmara ou corredor:
+
+| 1d6 | O que há na sala |
+|----|----|
+| **1** | Sala vazia com vestígios, inscrições ou pistas da masmorra. |
+| **2** | Guardada por monstros ou patrulha (use os encontros da seção `13.9`). |
+| **3** | Armadilha mecânica ou mágica (seção `14.5`). |
+| **4** | Obstáculo físico, enigma ou porta trancada (`14.5.1`). |
+| **5** | Tesouro escondido, suprimentos ou item mágico (`11.7` e `11.8`). |
+| **6** | Encontro entre facções rivais, NPC preso ou complicação de aventura. |
 
 ### 14.10 Carga [Casa]
 
