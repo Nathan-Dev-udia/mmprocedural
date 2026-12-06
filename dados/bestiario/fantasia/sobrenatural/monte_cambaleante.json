@@ -1,0 +1,74 @@
+{
+  "id": "fantasia/sobrenatural/monte_cambaleante",
+  "genero": "fantasia",
+  "nome": "Monte Cambaleante",
+  "familia": "Monte Cambaleante",
+  "variante": "Comum",
+  "padrao": true,
+  "tipo": "Planta",
+  "subtipo": "Carnívora",
+  "papel": "Bruto / Emboscador",
+  "tamanho": "Grande",
+  "nivel_poder": 6,
+  "ambientes": [
+    "Pântanos",
+    "Florestas",
+    "Selvas"
+  ],
+  "descricao": "Massa ambulante de cipós podres, musgo e raízes retorcidas que se disfarça de monte de folhagem até engolir a presa.",
+  "tatica": "Fica imóvel até cercar o alvo com cipós, agarra e absorve raios elétricos para regenerar.",
+  "fonte": "Manual dos Monstros (D&D 5e), p. 233, adaptado para M&M 3e",
+  "ficha": {
+    "habilidades": {
+      "For": 6,
+      "Vig": 6,
+      "Agi": -1,
+      "Des": -1,
+      "Lut": 5,
+      "Int": -3,
+      "Pro": 1,
+      "Pre": -2
+    },
+    "defesas": {
+      "Esquiva": 3,
+      "Aparar": 4,
+      "Fortitude": 7,
+      "Resistencia": 8,
+      "Vontade": 4
+    },
+    "pericias": {
+      "Furtividade": 6,
+      "Atletismo": 4,
+      "Percepção": 3
+    },
+    "vantagens": [
+      "Agarrar Aprimorado",
+      "Ataque Poderoso",
+      "Imobilizar Aprimorado"
+    ],
+    "poderes": [
+      {
+        "nome": "Porte Grande",
+        "construcao": "Crescimento 2 (já somado em tamanho e defesas; Permanente, Inato)."
+      },
+      {
+        "nome": "Massa Vegetal",
+        "construcao": "Proteção 2; Imunidade 5 (Veneno, Sono, Paralisia, Eletricidade); Regeneração 1 (com eletricidade)."
+      },
+      {
+        "nome": "Sentido às Cegas",
+        "construcao": "Sentidos 4 (Sentido às Cegas 18 m, Visão no Escuro 3)."
+      }
+    ],
+    "ataques": [
+      {
+        "nome": "Esmagamento de Cipós",
+        "bonus": 5,
+        "dano": 6,
+        "critico": 20,
+        "descricao": "Agarra e imobiliza (Agarrar Aprimorado)"
+      }
+    ],
+    "equipamento": []
+  }
+}

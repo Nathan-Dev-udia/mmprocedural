@@ -1,0 +1,79 @@
+{
+  "id": "fantasia/monstruosidades/ciclope",
+  "genero": "fantasia",
+  "nome": "Ciclope",
+  "familia": "Gigante",
+  "variante": "Ciclope",
+  "padrao": false,
+  "tipo": "Monstruosidade",
+  "subtipo": "Gigante",
+  "papel": "Bruto",
+  "tamanho": "Enorme",
+  "nivel_poder": 7,
+  "ambientes": [
+    "Montanhas",
+    "Colinas",
+    "Ruínas",
+    "Ilhas"
+  ],
+  "descricao": "Gigante rústico de um único olho central com falta de percepção de profundidade, mas força bruta devastadora.",
+  "tatica": "Erra tiros longos pela falta de profundidade, por isso corre para fechar distância e golpear duas vezes com a clava.",
+  "fonte": "Manual dos Monstros (D&D 5e), p. 41, adaptado para M&M 3e",
+  "ficha": {
+    "habilidades": {
+      "For": 8,
+      "Vig": 7,
+      "Agi": 0,
+      "Des": -1,
+      "Lut": 6,
+      "Int": -1,
+      "Pro": 0,
+      "Pre": -1
+    },
+    "defesas": {
+      "Esquiva": 4,
+      "Aparar": 5,
+      "Fortitude": 8,
+      "Resistencia": 9,
+      "Vontade": 4
+    },
+    "pericias": {
+      "Atletismo": 5,
+      "Intimidação": 6
+    },
+    "vantagens": [
+      "Ataque Poderoso",
+      "Duro de Matar"
+    ],
+    "poderes": [
+      {
+        "nome": "Porte Enorme",
+        "construcao": "Crescimento 6 (já somado em tamanho e defesas; Permanente, Inato)."
+      },
+      {
+        "nome": "Pele Dura",
+        "construcao": "Proteção 2."
+      },
+      {
+        "nome": "Olho Único",
+        "construcao": "–2 em ataques à distância além de alcance curto."
+      }
+    ],
+    "ataques": [
+      {
+        "nome": "Clava Grande",
+        "bonus": 6,
+        "dano": 8,
+        "critico": 20
+      },
+      {
+        "nome": "Pedra Arremessada",
+        "bonus": 5,
+        "dano": 8,
+        "critico": 20,
+        "descricao": "–2 além de alcance curto"
+      }
+    ],
+    "equipamento": []
+  }
+}

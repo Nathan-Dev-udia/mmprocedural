@@ -1,0 +1,88 @@
+{
+  "id": "fantasia/feras/aranha_gigante",
+  "genero": "fantasia",
+  "nome": "Aranha Gigante",
+  "familia": "Aranha",
+  "variante": "Gigante",
+  "padrao": true,
+  "tipo": "Besta",
+  "subtipo": "Aracnídeo",
+  "papel": "Emboscador",
+  "tamanho": "Grande",
+  "nivel_poder": 3,
+  "ambientes": [
+    "Florestas",
+    "Ruínas",
+    "Cavernas",
+    "Masmorras"
+  ],
+  "descricao": "Aracnídeo predador do tamanho de um cavalo, com teias espessas entre copas de árvores e salões abandonados.",
+  "tatica": "Imobiliza um alvo à distância com teia e desce pelo teto para morder quem ficou preso.",
+  "fonte": "Manual dos Monstros (D&D 5e), p. 319, adaptado para M&M 3e",
+  "ficha": {
+    "habilidades": {
+      "For": 2,
+      "Vig": 2,
+      "Agi": 3,
+      "Des": 2,
+      "Lut": 3,
+      "Int": -4,
+      "Pro": 2,
+      "Pre": -3
+    },
+    "defesas": {
+      "Esquiva": 3,
+      "Aparar": 3,
+      "Fortitude": 4,
+      "Resistencia": 3,
+      "Vontade": 2
+    },
+    "pericias": {
+      "Furtividade": 6,
+      "Percepção": 4,
+      "Atletismo": 4
+    },
+    "vantagens": [
+      "Iniciativa Aprimorada"
+    ],
+    "poderes": [
+      {
+        "nome": "Porte Grande",
+        "construcao": "Crescimento 2 (já somado em tamanho e defesas; Permanente, Inato)."
+      },
+      {
+        "nome": "Patas Aderentes",
+        "construcao": "Movimento 1 (Escalar Paredes 1)."
+      },
+      {
+        "nome": "Visão no Escuro",
+        "construcao": "Sentidos 4 (Visão no Escuro 3, Sentido de Vibração em teia)."
+      },
+      {
+        "nome": "Teia Pegajosa",
+        "construcao": "Aflição 3 à Distância (Esquiva ou Força CD 13; Impedido, Imobilizado; Extra: Alcance à Distância)."
+      },
+      {
+        "nome": "Veneno das Quelíceras",
+        "construcao": "Aflição 3 (Fortitude CD 13; Tonto, Exausto, Incapacitado; Ligado à Mordida)."
+      }
+    ],
+    "ataques": [
+      {
+        "nome": "Mordida Venenosa",
+        "bonus": 3,
+        "dano": 3,
+        "critico": 20,
+        "descricao": "Veneno (Fortitude CD 13)"
+      },
+      {
+        "nome": "Jato de Teia",
+        "bonus": 3,
+        "dano": 3,
+        "critico": 20,
+        "descricao": "Prende o alvo à distância (Aflição 3)"
+      }
+    ],
+    "equipamento": []
+  }
+}

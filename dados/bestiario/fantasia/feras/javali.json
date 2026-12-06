@@ -1,0 +1,68 @@
+{
+  "id": "fantasia/feras/javali",
+  "genero": "fantasia",
+  "nome": "Javali",
+  "familia": "Javali",
+  "variante": "Comum",
+  "padrao": true,
+  "tipo": "Besta",
+  "subtipo": "Suíno",
+  "papel": "Bruto / Lacaio",
+  "tamanho": "Médio",
+  "nivel_poder": 2,
+  "ambientes": [
+    "Florestas",
+    "Estradas",
+    "Colinas"
+  ],
+  "descricao": "Fera atarracada de presas curvas e temperamento explosivo. Investe contra qualquer um que entre em seu território ou ameace a vara.",
+  "tatica": "Faz investida direta na primeira rodada para derrubar com as presas e não recua enquanto estiver ferido.",
+  "fonte": "Manual dos Monstros (D&D 5e), p. 327, adaptado para M&M 3e",
+  "ficha": {
+    "habilidades": {
+      "For": 2,
+      "Vig": 2,
+      "Agi": 0,
+      "Des": 0,
+      "Lut": 2,
+      "Int": -4,
+      "Pro": 0,
+      "Pre": -2
+    },
+    "defesas": {
+      "Esquiva": 1,
+      "Aparar": 2,
+      "Fortitude": 3,
+      "Resistencia": 2,
+      "Vontade": 1
+    },
+    "pericias": {
+      "Atletismo": 3,
+      "Percepção": 2
+    },
+    "vantagens": [
+      "Duro de Matar",
+      "Ataque Poderoso"
+    ],
+    "poderes": [
+      {
+        "nome": "Couro Grosso",
+        "construcao": "Resistência natural já incluída em Vigor."
+      },
+      {
+        "nome": "Fúria da Carga",
+        "construcao": "Velocidade 1; +1 de Dano quando faz Encontrão em linha reta (máximo do NP)."
+      }
+    ],
+    "ataques": [
+      {
+        "nome": "Presas",
+        "bonus": 2,
+        "dano": 2,
+        "critico": 20,
+        "descricao": "Em carga, Dano +1 se usar Ataque Poderoso"
+      }
+    ],
+    "equipamento": []
+  }
+}

@@ -120,7 +120,7 @@ Convertido do *Star Wars Roleplaying Game: Edição Saga* (d20). O livro foi ext
 - **Naves** (`naves.json`, gerado por `ferramentas/criar_star_wars_naves.py`): os 18 veículos e naves do Saga convertidos para fichas de veículo do livro básico, mais as regras de combate de naves do *Mecha & Mangá* com os nomes da 3e.
 - **NPCs:** stormtrooper, oficial imperial, soldado rebelde, capanga do submundo, caçador de recompensas e agente do lado sombrio, mais 6 módulos.
 - **Escudo do Mestre** (`dados/escudo/star_wars.json`, gerado por `ferramentas/criar_star_wars_escudo.py`): 8 abas, letalidade padrão Equilibrada. Inclui as tabelas de armas e de naves, lidas do `equipment.json` e do `naves.json`, e a aba **A Força e o Lado Sombrio**, com os poderes, a Pontuação do Lado Sombrio do Saga (limite 10 + 2 × Prontidão), as transgressões e a penitência. A aba Galáxia traz os objetos restritos e os serviços do Saga.
-- **Ainda não tem:** bestiário (dróides como Construto) e livros (veja `PENDENCIAS.md`).
+- **Ainda não tem:** bestiário (dróides como Construto). Viagem espacial, comércio, planilhas e Livros do Jogador e do Mestre já estão implementados (veja `doc/PENDENCIAS.md`).
 
 ### Cyberpunk
 
@@ -357,7 +357,7 @@ Itens com `custo` em pontos de equipamento (e `preco` em dólares, nos gêneros 
 
 ## O que falta (próximos passos)
 
-Atualizado em 10/11/2026. Pendências mais antigas estão em `PENDENCIAS.md`.
+Atualizado em 06/12/2026. Resumo do projeto em `doc/README.md` e pendências detalhadas em `doc/PENDENCIAS.md`.
 
 - **Tamanho nas fichas:** halfling e gnomo já são Pequenos por 3 PP [Casa], o saldo dos traços em vez dos 9 PP do Encolhimento (`rules.TAMANHOS`, aplicado pelo validador). Falta revisar como isso aparece na ficha:
   - hoje o +4 de Furtividade e o –2 de Intimidação somam no total e vão para "Outros" no PDF, sem dizer que vêm do tamanho;

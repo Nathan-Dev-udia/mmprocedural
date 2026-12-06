@@ -29,6 +29,7 @@ TIPOS = {
     "classes": "Livro das Classes e Subclasses",
     "magias": "Livro das Magias e Dons",
     "alquimia": "Guia de Poções e Alquimia",
+    "bestiario": "Livro do Bestiário",
 }
 
 AZUL = RGBColor(0x00, 0x6F, 0xAE)
@@ -361,11 +362,27 @@ def _habilidades(arquetipo, foco=None):
     return texto
 
 
+def _plural(palavra):
+    return palavra[:-2] + "ões" if palavra.endswith("ão") else palavra + "s"
+
+
+def _secao_arquetipos_resumo(dados):
+    config = dados["configuracoes"]
+    rotulo, rotulo_foco = config.get("rotulo_arquetipo", "Arquétipo"), config.get("rotulo_foco", "Foco")
+    linhas = []
+    for arq in dados["jogador"]["arquetipos"].values():
+        focos = ", ".join(f["nome"] for f in arq["focos"])
+        linhas.append([arq["nome"], arq["conceito"], _habilidades(arq), focos])
+    return (f"## {_plural(rotulo)} e {_plural(rotulo_foco.lower())}\n\n"
+            "*O detalhamento completo de cada classe, subclasse e variante está no **Livro das Classes e Subclasses**.*\n\n"
+            + _tabela_md([rotulo, "Conceito", "Habilidades", _plural(rotulo_foco)], linhas))
+
+
 def _secao_arquetipos(dados):
     config = dados["configuracoes"]
     rotulo, rotulo_foco = config.get("rotulo_arquetipo", "Arquétipo"), config.get("rotulo_foco", "Foco")
     rotulo_poderes = config.get("rotulo_poderes", "Poderes")
-    md = [f"## {rotulo}s e {rotulo_foco.lower()}s\n"]
+    md = [f"## {_plural(rotulo)} e {_plural(rotulo_foco.lower())}\n"]
     for arq in dados["jogador"]["arquetipos"].values():
         md.append(f"### {arq['nome']}\n")
         md.append(f"*{arq['conceito']}*\n")
@@ -648,6 +665,22 @@ def _ficha_do_bestiario(criatura_id):
         linhas.append(f"*Fonte: {dados['fonte'].rstrip('.')}.*")
     return f"### {dados.get('nome', resumo['nome'])} · NP {dados.get('nivel_poder', resumo['np'])}\n\n" + \
         "\n\n".join(linhas) + "\n"
+
+
+def _secao_bestiario_indice(genero_id):
+    from . import bestiario
+    criaturas = bestiario.lista(genero_id)
+    if not criaturas:
+        return ""
+    linhas = []
+    for resumo in criaturas:
+        dados, _ = bestiario.carregar(resumo["id"])
+        ambs = ", ".join(dados.get("ambientes", [])) or "—"
+        linhas.append([resumo["nome"], resumo["tipo"], str(resumo["np"]), resumo.get("papel") or "—", ambs])
+    return ("## Índice do Bestiário\n\n"
+            f"Resumo das {len(criaturas)} criaturas do gênero. As fichas completas (com habilidades, poderes, ataques "
+            "e táticas) estão no **Livro do Bestiário** e na aba Bestiário do site.\n\n"
+            + _tabela_md(["Criatura", "Tipo", "NP", "Papel", "Ambientes"], linhas))
 
 
 def _secao_bestiario(genero_id):
@@ -1160,20 +1193,35 @@ def expandir_marcadores(texto, dados):
 
 def apendice(dados, tipo):
     """Markdown do apêndice gerado dos dados do gênero."""
+    genero_id = dados["genero"]["id"]
     if tipo == "alquimia":
         abertura = ("# Apêndice: catálogo do gênero\n\n*Montado automaticamente a partir dos dados do gerador, no "
                     "momento do download: preços e pesos são os mesmos que o site usa.*\n")
         return abertura + _secao_alquimista_catalogo(dados) + "\n" + _secao_medidas()
+    if tipo == "bestiario":
+        abertura = ("# Apêndice: catálogo do gênero\n\n*Fichas completas do Bestiário montadas automaticamente a "
+                    "partir dos arquivos de dados/bestiario/ no momento do download.*\n")
+        return abertura + _secao_bestiario(genero_id)
     if tipo in ("classes", "magias"):
         abertura = ("# Apêndice: catálogo do gênero\n\n*Montado automaticamente a partir dos dados do gerador, no "
                     "momento do download: os custos são os mesmos que o site usa.*\n")
         return abertura + _secao_poderes(dados)
-    secoes = [_secao_arquetipos(dados), _secao_racas(dados), _secao_poderes(dados), _secao_equipamento(dados),
-              _secao_dinheiro(dados), _secao_complicacoes(dados)]
     if tipo == "mestre":
-        secoes += [_secao_naves(dados["genero"]["id"]), _secao_comercio(dados["genero"]["id"]),
-                   _secao_vantagens(dados), _secao_efeitos(), _secao_modificadores(), _secao_npcs(dados),
-                   _secao_bestiario(dados["genero"]["id"])]
+        secoes = [
+            _secao_naves(genero_id),
+            _secao_comercio(genero_id),
+            _secao_npcs(dados),
+            _secao_bestiario_indice(genero_id),
+            _secao_vantagens(dados),
+            _secao_efeitos(),
+            _secao_modificadores(),
+        ]
+    else:
+        arquetipos = (_secao_arquetipos_resumo(dados)
+                      if caminho_do_texto(genero_id, "classes").is_file()
+                      else _secao_arquetipos(dados))
+        secoes = [arquetipos, _secao_racas(dados), _secao_poderes(dados), _secao_equipamento(dados),
+                  _secao_dinheiro(dados), _secao_complicacoes(dados)]
     abertura = ("# Apêndice: catálogo do gênero\n\n*Montado automaticamente a partir dos dados do gerador, no momento "
                 "do download: os números são os mesmos que o site usa.*\n")
     return abertura + "\n".join(s for s in secoes if s)

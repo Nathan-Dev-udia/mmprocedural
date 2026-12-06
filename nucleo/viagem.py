@@ -35,6 +35,23 @@ ROTULOS_PADRAO = {
 PISTA = "Pista / presságio"
 INTENSIDADE_DE_COMBATE = 3  # de "Encontro menor" para cima a criatura chega a lutar
 
+CATEGORIAS_BESTIARIO = {
+    "Fera": {"Besta"},
+    "Monstro": {"Goblinoide", "Humanoide", "Monstruosidade", "Dragão", "Planta"},
+    "Sobrenatural": {"Morto-Vivo", "Aberração", "Construto", "Demônio", "Extraplanar", "Fada", "Elemental"},
+}
+
+TERRENO_AMBIENTES = {
+    "Estrada": ("estrada", "estradas", "campo", "campos", "planície", "planícies", "colina", "colinas",
+                "acampamento", "bosque"),
+    "Floresta": ("floresta", "florestas", "bosque", "bosques", "selva", "selvas", "mata", "mato"),
+    "Pântano": ("pântano", "pântanos", "brejo", "rio", "rios", "lago", "lagos", "costa", "costas", "mar"),
+    "Montanha": ("montanha", "montanhas", "penhasco", "penhascos", "caverna", "cavernas", "canyon", "tundra",
+                 "geleira", "colina"),
+    "Ruínas": ("ruína", "ruínas", "masmorra", "masmorras", "cripta", "criptas", "tumba", "tumbas", "catacumba",
+               "esgoto", "subterrâneo"),
+}
+
 
 @lru_cache(maxsize=1)
 def _arquivos():
@@ -109,6 +126,99 @@ def peso_da_criatura(t, criatura, area, periodo, terreno):
     return criatura["pesos"][area] * t["atividade"][criatura["atividade"]][periodo] * fator_terreno
 
 
+def _normalizar_np_campanha(np_campanha):
+    if np_campanha in (None, ""):
+        return None
+    if isinstance(np_campanha, bool):
+        raise ValueError("NP da campanha precisa ser um número entre 1 e 20.")
+    try:
+        valor = int(np_campanha)
+    except (TypeError, ValueError):
+        raise ValueError("NP da campanha precisa ser um número entre 1 e 20.") from None
+    if not 1 <= valor <= 20:
+        raise ValueError(f"NP da campanha vai de 1 a 20 (veio {valor}).")
+    return valor
+
+
+def _normalizar_tamanho_grupo(tamanho_grupo):
+    valor = (tamanho_grupo or "grupo").strip().lower()
+    if valor not in ("grupo", "solo"):
+        raise ValueError(f"Tamanho do grupo desconhecido: {tamanho_grupo!r}.")
+    return valor
+
+
+def _resumo_ficha_bestiario(criatura_id, np_alvo):
+    from . import bestiario
+    f = bestiario.ficha(criatura_id, np_alvo)
+    if not f:
+        return ""
+    d = f["defesas"]
+    defesas = (f"Esq {d.get('Esquiva', '—')}, Apa {d.get('Aparar', '—')}, "
+               f"Fort {d.get('Fortitude', '—')}, Res {d.get('Resistencia', '—')}, Von {d.get('Vontade', '—')}")
+    ataques = next((s["itens"] for s in f["secoes"] if s["titulo"] == "Ataques"), [])
+    return f"NP {f['np']} · {defesas}" + (f" · {'; '.join(ataques[:2])}" if ataques else "")
+
+
+def _candidatas_do_bestiario(t, categoria, categoria_tipo, area_id, terreno, np_campanha, tamanho_grupo, e_pista=False):
+    """Monta candidatas diretamente do Bestiário, filtradas por tipo, terreno e NP da campanha."""
+    from . import bestiario
+    tipos_validos = CATEGORIAS_BESTIARIO.get(categoria_tipo)
+    if not tipos_validos:
+        return None
+    genero = t.get("genero", categoria)
+    elegiveis = [c for c in bestiario.lista(genero) if c.get("tipo") in tipos_validos]
+    if not elegiveis:
+        return None
+
+    ajuste_grupo = -2 if tamanho_grupo == "solo" else 0
+    ajuste_area = {"Tranquila": -1, "Média": 0, "Perigosa": 1, "Mortal": 2}.get(area_id, 0)
+    chaves_terreno = TERRENO_AMBIENTES.get(terreno, ())
+
+    preparadas = []
+    for c in elegiveis:
+        papeis = set(c.get("papeis", []))
+        e_chefe = bool(c.get("chefe"))
+        e_lacaio = "Lacaio" in papeis and not e_chefe
+        if e_lacaio:
+            alvo = max(1, min(20, np_campanha - 2 + ajuste_grupo + (1 if area_id == "Mortal" else 0)))
+            grupo_txt = "2–3 (capangas)" if tamanho_grupo == "solo" else "4–8 (capangas)"
+        elif e_chefe:
+            alvo = max(1, min(20, np_campanha + 2 + ajuste_grupo + (1 if area_id == "Mortal" or e_pista else 0)))
+            grupo_txt = "1 (chefe solo)"
+        else:
+            alvo = max(1, min(20, np_campanha + ajuste_grupo + max(-1, min(1, ajuste_area))))
+            grupo_txt = "1" if tamanho_grupo == "solo" else ("2–3" if c["np"] < np_campanha else "1–2")
+
+        dados_c, _ = bestiario.carregar(c["id"])
+        ambs = [a.lower() for a in dados_c.get("ambientes", [])]
+        casa_terreno = not ambs or any(ch in amb for amb in ambs for ch in chaves_terreno)
+        fator_terreno = 1.0 if casa_terreno else t["fator_fora_do_terreno"]
+        diff = abs(c["np"] - alvo)
+        preparadas.append((c, dados_c, alvo, grupo_txt, fator_terreno, diff))
+
+    na_faixa = [item for item in preparadas if item[5] <= 2]
+    escolhidas = na_faixa if na_faixa else preparadas
+
+    candidatas, pesos = [], []
+    for c, dados_c, alvo, grupo_txt, fator_terreno, diff in escolhidas:
+        np_sugerido = c["np"] if na_faixa else alvo
+        nota = " ".join(p for p in (dados_c.get("descricao", ""), dados_c.get("tatica", "")) if p)
+        candidatas.append({
+            "categoria": categoria_tipo,
+            "nome": c["nome"],
+            "ficha_base": f"{c['nome']} ({c['tipo']})",
+            "bestiario_id": c["id"],
+            "np": str(c["np"]),
+            "np_sugerido": np_sugerido,
+            "grupo": grupo_txt,
+            "nota": nota,
+            "resumo_ficha": _resumo_ficha_bestiario(c["id"], np_sugerido),
+        })
+        peso_base = (4.0 if na_faixa else 1.0) / (1.0 + diff)
+        pesos.append(peso_base * fator_terreno)
+    return candidatas, pesos
+
+
 class _FaltaDado(Exception):
     """Na prévia, o próximo dado necessário ainda não foi informado."""
 
@@ -118,7 +228,8 @@ class _FaltaDado(Exception):
         self.etapas = etapas
 
 
-def rolar(categoria, situacao, dados=None, clima_atual=None, combate_hoje=False, rng=None, _previa=False):
+def rolar(categoria, situacao, dados=None, clima_atual=None, combate_hoje=False, rng=None, _previa=False,
+          np_campanha=None, tamanho_grupo="grupo"):
     """Rola um período de viagem nas tabelas da categoria (gênero).
 
     situacao: {"area", "periodo", "estacao", "terreno", "situacao"} com os ids das tabelas.
@@ -126,8 +237,12 @@ def rolar(categoria, situacao, dados=None, clima_atual=None, combate_hoje=False,
     clima_atual: nome do clima do período anterior. Sem ele, rola o clima do dia (d100);
         com ele, rola 1d6 e só troca o clima no 6.
     combate_hoje: já houve combate neste dia de viagem (regra de ritmo: no máximo 1 por dia).
+    np_campanha: opcional (1–20); quando informado, filtra e escala encontros do Bestiário para a campanha.
+    tamanho_grupo: "grupo" (3–5 PJs) ou "solo" (1–2 PJs).
     """
     t = tabelas(categoria)
+    np_campanha = _normalizar_np_campanha(np_campanha)
+    tamanho_grupo = _normalizar_tamanho_grupo(tamanho_grupo)
     rng = rng or random.Random()
     dados = dados or {}
     area = _por_id(t["areas"], situacao.get("area"), "Área")
@@ -212,15 +327,29 @@ def rolar(categoria, situacao, dados=None, clima_atual=None, combate_hoje=False,
         etapa("qual", valor, informado, evento["nome"], evento["descricao"])
         resultado["evento"] = evento
 
-        # 5. Criatura: só da categoria do tipo, pesada por área, período e terreno.
+        # 5. Criatura: quando np_campanha está ativo e o gênero tem bestiário compatível, puxa direto do Bestiário;
+        # senão usa a tabela estática do gênero.
         if tipo["categoria"]:
             valor, informado = dado("criatura")
-            candidatas = [c for c in t["criaturas"] if c["categoria"] == tipo["categoria"]]
-            pesos = [peso_da_criatura(t, c, area["id"], periodo["id"], terreno) for c in candidatas]
+            dinamico = (
+                _candidatas_do_bestiario(t, categoria, tipo["categoria"], area["id"], terreno,
+                                         np_campanha, tamanho_grupo, e_pista=(tipo["nome"] == PISTA))
+                if np_campanha is not None else None
+            )
+            if dinamico is not None:
+                candidatas, pesos = dinamico
+                fonte_txt = "do Bestiário para NP " + str(np_campanha)
+            else:
+                candidatas = [c for c in t["criaturas"] if c["categoria"] == tipo["categoria"]]
+                pesos = [peso_da_criatura(t, c, area["id"], periodo["id"], terreno) for c in candidatas]
+                fonte_txt = f"na categoria {tipo['categoria']} nesta situação"
             criatura = _escolher(candidatas, pesos, valor)
+            if np_campanha is not None and "np_sugerido" not in criatura:
+                criatura = {**criatura, "np_sugerido": max(1, np_campanha - (1 if tamanho_grupo == "solo" else 0))}
             chance = round(100 * pesos[candidatas.index(criatura)] / sum(pesos))
+            np_rotulo = criatura.get("np_sugerido") or criatura["np"]
             etapa("criatura", valor, informado, criatura["nome"],
-                  f'NP {criatura["np"]} · {criatura["grupo"]} · {chance}% de chance na categoria {tipo["categoria"]} nesta situação.')
+                  f'NP {np_rotulo} · {criatura["grupo"]} · {chance}% de chance {fonte_txt}.')
             resultado["criatura"] = criatura
 
             # 6. Intensidade: d6 + mod. da área (só quando a criatura aparece).
@@ -245,13 +374,14 @@ def _juntar(nomes):
     return nomes[0] if len(nomes) == 1 else ", ".join(nomes[:-1]) + " nem " + nomes[-1]
 
 
-def previa(categoria, situacao, dados=None, clima_atual=None):
+def previa(categoria, situacao, dados=None, clima_atual=None, np_campanha=None, tamanho_grupo="grupo"):
     """Até onde os dados digitados levam, sem sortear nada: as etapas já resolvidas, o próximo dado a rolar
     e os dados que não vão ser necessários (ex.: deu "nada acontece", então tipo, evento e criatura sobram)."""
     t = tabelas(categoria)
     tem_clima = any(c["nome"] == clima_atual for c in t["climas"])
     try:
-        r = rolar(categoria, situacao, dados, clima_atual, _previa=True)
+        r = rolar(categoria, situacao, dados, clima_atual, _previa=True,
+                  np_campanha=np_campanha, tamanho_grupo=tamanho_grupo)
         etapas, proxima = r["etapas"], None
     except _FaltaDado as falta:
         r, etapas, proxima = None, falta.etapas, falta.chave
@@ -303,8 +433,17 @@ def _para_narrar(r, rotulos=None):
     criatura = r["criatura"]
     if criatura:
         prefixo = "Quem deixou o sinal: " if r["tipo"] == PISTA else ""
-        linhas.append({"rotulo": rotulos["criatura"], "texto": f'{prefixo}{criatura["nome"]}. {criatura["nota"]}',
-                       "ficha": criatura["ficha_base"], "bestiario_id": criatura["bestiario_id"]})
+        linha_criatura = {
+            "rotulo": rotulos["criatura"],
+            "texto": f'{prefixo}{criatura["nome"]}. {criatura["nota"]}',
+            "ficha": criatura["ficha_base"],
+            "bestiario_id": criatura["bestiario_id"],
+        }
+        if criatura.get("np_sugerido"):
+            linha_criatura["np_sugerido"] = criatura["np_sugerido"]
+        if criatura.get("resumo_ficha"):
+            linha_criatura["resumo_ficha"] = criatura["resumo_ficha"]
+        linhas.append(linha_criatura)
     if r["tipo"] == PISTA and criatura:
         linhas.append({"rotulo": "Intensidade", "texto": "É só uma pista: a criatura não aparece agora. "
                                                           "Se o grupo seguir o rastro, role a intensidade."})

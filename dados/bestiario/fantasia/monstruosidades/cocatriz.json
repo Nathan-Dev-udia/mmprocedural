@@ -1,0 +1,77 @@
+{
+  "id": "fantasia/monstruosidades/cocatriz",
+  "genero": "fantasia",
+  "nome": "Cocatriz",
+  "familia": "Cocatriz",
+  "variante": "Comum",
+  "padrao": true,
+  "tipo": "Monstruosidade",
+  "subtipo": "Cocatriz",
+  "papel": "Emboscador",
+  "tamanho": "Pequeno",
+  "nivel_poder": 3,
+  "ambientes": [
+    "Estradas",
+    "Colinas",
+    "Ruínas",
+    "Florestas"
+  ],
+  "descricao": "Criatura grotesca com corpo de galo raivoso, asas de morcego e cauda de lagarto cujo bico petrifica carne viva.",
+  "tatica": "Bica furiosamente qualquer intruso perto do ninho e voa em círculos curtos quando acuada.",
+  "fonte": "Manual dos Monstros (D&D 5e), p. 43, adaptado para M&M 3e",
+  "ficha": {
+    "habilidades": {
+      "For": -1,
+      "Vig": 1,
+      "Agi": 3,
+      "Des": 0,
+      "Lut": 3,
+      "Int": -4,
+      "Pro": 1,
+      "Pre": -2
+    },
+    "defesas": {
+      "Esquiva": 4,
+      "Aparar": 4,
+      "Fortitude": 3,
+      "Resistencia": 2,
+      "Vontade": 2
+    },
+    "pericias": {
+      "Percepção": 3,
+      "Furtividade": 4
+    },
+    "vantagens": [
+      "Iniciativa Aprimorada",
+      "Ação em Movimento"
+    ],
+    "poderes": [
+      {
+        "nome": "Porte Pequeno",
+        "construcao": "Encolhimento 2 (já somado em tamanho e defesas; Permanente, Inato)."
+      },
+      {
+        "nome": "Voo Curto",
+        "construcao": "Voo 2 (Asas)."
+      },
+      {
+        "nome": "Bicada Petrificante",
+        "construcao": "Aflição 3 (Resistido por Fortitude; Impedido, Imobilizado, Transformado em pedra; Ligado à Bicada)."
+      },
+      {
+        "nome": "Visão no Escuro",
+        "construcao": "Sentidos 3 (Visão no Escuro 3)."
+      }
+    ],
+    "ataques": [
+      {
+        "nome": "Bicada Petrificante",
+        "bonus": 4,
+        "dano": 2,
+        "critico": 20,
+        "descricao": "Aflição 3 petrificante (Fortitude CD 13)"
+      }
+    ],
+    "equipamento": []
+  }
+}

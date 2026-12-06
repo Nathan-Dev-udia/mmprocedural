@@ -359,7 +359,9 @@
 
       const hash = criaturaDoHash();
       const inicial = hash || (todas[0] ? todas[0].id : null);
-      if (inicial) abrirFicha(inicial);
+      const npUrl = Number(new URLSearchParams(location.search).get("np"));
+      const npInicial = hash && Number.isInteger(npUrl) && npUrl >= 1 && npUrl <= 20 ? npUrl : null;
+      if (inicial) abrirFicha(inicial, npInicial);
     } catch (erro) {
       console.error("Erro ao carregar bestiário:", erro);
     }

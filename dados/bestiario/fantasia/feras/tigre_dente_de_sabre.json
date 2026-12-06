@@ -1,0 +1,75 @@
+{
+  "id": "fantasia/feras/tigre_dente_de_sabre",
+  "genero": "fantasia",
+  "nome": "Tigre Dente-de-Sabre",
+  "familia": "Pantera",
+  "variante": "Dente-de-Sabre",
+  "padrao": false,
+  "tipo": "Besta",
+  "subtipo": "Felino",
+  "papel": "Predador",
+  "tamanho": "Grande",
+  "nivel_poder": 4,
+  "ambientes": [
+    "Montanhas",
+    "Florestas",
+    "Colinas",
+    "Tundras"
+  ],
+  "descricao": "Felino pré-histórico musculoso com presas curvas de trinta centímetros feitas para rasgar couro grosso.",
+  "tatica": "Corre, derruba a presa com o peso do bote e crava os sabres no pescoço.",
+  "fonte": "Manual dos Monstros (D&D 5e), p. 342, adaptado para M&M 3e",
+  "ficha": {
+    "habilidades": {
+      "For": 4,
+      "Vig": 4,
+      "Agi": 3,
+      "Des": 0,
+      "Lut": 4,
+      "Int": -4,
+      "Pro": 2,
+      "Pre": -1
+    },
+    "defesas": {
+      "Esquiva": 4,
+      "Aparar": 4,
+      "Fortitude": 5,
+      "Resistencia": 4,
+      "Vontade": 3
+    },
+    "pericias": {
+      "Furtividade": 5,
+      "Percepção": 5,
+      "Atletismo": 4
+    },
+    "vantagens": [
+      "Derrubar Aprimorado",
+      "Crítico Aprimorado",
+      "Iniciativa Aprimorada"
+    ],
+    "poderes": [
+      {
+        "nome": "Porte Grande",
+        "construcao": "Crescimento 2 (já somado em tamanho e defesas; Permanente, Inato)."
+      },
+      {
+        "nome": "Corrida Felina",
+        "construcao": "Velocidade 2."
+      },
+      {
+        "nome": "Sentidos Felinos",
+        "construcao": "Sentidos 2 (Visão na Penumbra, Olfato Aguçado)."
+      }
+    ],
+    "ataques": [
+      {
+        "nome": "Presas de Sabre",
+        "bonus": 4,
+        "dano": 4,
+        "critico": 19,
+        "descricao": "Pode derrubar em seguida"
+      }
+    ],
+    "equipamento": []
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "fantasia/mortos_vivos/fogo_fatuo",
+  "genero": "fantasia",
+  "nome": "Fogo-Fátuo",
+  "familia": "Fogo-Fátuo",
+  "variante": "Comum",
+  "padrao": true,
+  "tipo": "Morto-Vivo",
+  "subtipo": "Incorpóreo",
+  "papel": "Emboscador / Controlador",
+  "tamanho": "Pequeno",
+  "nivel_poder": 4,
+  "ambientes": [
+    "Pântanos",
+    "Ruínas",
+    "Criptas",
+    "Florestas"
+  ],
+  "descricao": "Esfera de luz pálida flutuante nascida do desespero de viajantes perdidos; imita lanternas para atrair vítimas para atoleiros.",
+  "tatica": "Fica invisível até levar alguém para o atoleiro ou armadilha, aplica choque elétrico e apaga-se de novo.",
+  "fonte": "Manual dos Monstros (D&D 5e), p. 142, adaptado para M&M 3e",
+  "ficha": {
+    "habilidades": {
+      "For": -4,
+      "Vig": -5,
+      "Agi": 5,
+      "Des": 2,
+      "Lut": 3,
+      "Int": 1,
+      "Pro": 2,
+      "Pre": 0
+    },
+    "defesas": {
+      "Esquiva": 7,
+      "Aparar": 7,
+      "Fortitude": 0,
+      "Resistencia": 1,
+      "Vontade": 6
+    },
+    "pericias": {
+      "Furtividade": 8,
+      "Enganação": 6,
+      "Percepção": 5
+    },
+    "vantagens": [
+      "Esconder-se à Plena Vista",
+      "Evasão"
+    ],
+    "poderes": [
+      {
+        "nome": "Esfera Etérea",
+        "construcao": "Insubstancial 4 (Incorpóreo, Afeta Corpóreo); Voo 3."
+      },
+      {
+        "nome": "Fisiologia de Morto-Vivo",
+        "construcao": "Imunidade 30 (efeitos de Fortitude)."
+      },
+      {
+        "nome": "Luz Ilusória e Invisibilidade",
+        "construcao": "Camuflagem 4 (Visão; Limitado quando apaga a luz); Ambiente 1 (Luz)."
+      },
+      {
+        "nome": "Visão no Escuro",
+        "construcao": "Sentidos 4 (Visão no Escuro 4)."
+      }
+    ],
+    "ataques": [
+      {
+        "nome": "Choque Espectral",
+        "bonus": 5,
+        "dano": 3,
+        "critico": 20,
+        "descricao": "Dano elétrico incorpóreo"
+      }
+    ],
+    "equipamento": []
+  }
+}

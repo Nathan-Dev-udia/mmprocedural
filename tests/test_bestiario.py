@@ -146,7 +146,7 @@ def test_grifo_e_chefes_dos_livros_novos():
     bestiario.limpar_cache()
     ids = {c["id"]: c for c in bestiario.lista()}
     assert ids["fantasia/monstruosidades/grifo"]["familia"] == "Grifo"
-    assert ids["fantasia/monstruosidades/grifo"]["total_variantes"] == 3
+    assert ids["fantasia/monstruosidades/grifo"]["total_variantes"] == 4
     for chefe in ("mortos_vivos/lich", "mortos_vivos/vampiro", "mortos_vivos/strahd", "aberracoes/observador",
                   "aberracoes/devorador_de_mentes", "monstruosidades/hidra", "monstruosidades/medusa",
                   "dragoes/dragao_vermelho_adulto", "dragoes/dragao_vermelho", "goblins/goblin_chefe"):
@@ -496,3 +496,67 @@ def test_pdf_usa_o_nome_do_genero_da_criatura():
     assert notas.startswith("Bestiário Chamado de Cthulhu")
     assert bestiario_pdf.campos_da_criatura("fantasia/goblins/goblin_eletrico")["Notas & Condições"].startswith(
         "Bestiário Fantasia")
+
+
+def test_criaturas_novas_de_viagem_e_lacunas_do_bestiario():
+    bestiario.limpar_cache()
+    lista_fantasia = bestiario.lista("fantasia")
+    assert len(lista_fantasia) >= 95
+    ids = {c["id"] for c in lista_fantasia}
+    esperadas = {
+        "fantasia/feras/rato_gigante",
+        "fantasia/feras/javali",
+        "fantasia/feras/serpente_venenosa",
+        "fantasia/feras/aranha_gigante",
+        "fantasia/feras/pantera",
+        "fantasia/feras/crocodilo",
+        "fantasia/feras/aguia_gigante",
+        "fantasia/humanoides/kobold",
+        "fantasia/humanoides/orc_batedor",
+        "fantasia/humanoides/orc_guerreiro",
+        "fantasia/humanoides/gnoll",
+        "fantasia/humanoides/povo_lagarto",
+        "fantasia/monstruosidades/cocatriz",
+        "fantasia/monstruosidades/harpia",
+        "fantasia/monstruosidades/urso_coruja",
+        "fantasia/monstruosidades/besta_deslocadora",
+        "fantasia/mortos_vivos/fogo_fatuo",
+        "fantasia/sobrenatural/monte_cambaleante",
+    }
+    assert esperadas <= ids
+    for cid in esperadas:
+        dados, _ = bestiario.carregar(cid)
+        assert _excesso(dados) <= 0, cid
+
+
+def test_criaturas_lote2_elementais_gigantes_e_classicas():
+    bestiario.limpar_cache()
+    lista_fantasia = bestiario.lista("fantasia")
+    assert len(lista_fantasia) >= 115
+    ids = {c["id"] for c in lista_fantasia}
+    lote2 = {
+        "fantasia/sobrenatural/elemental_ar",
+        "fantasia/sobrenatural/elemental_agua",
+        "fantasia/sobrenatural/elemental_fogo",
+        "fantasia/sobrenatural/elemental_terra",
+        "fantasia/monstruosidades/gigante_colinas",
+        "fantasia/monstruosidades/gigante_pedra",
+        "fantasia/monstruosidades/gigante_fogo",
+        "fantasia/feras/sapo_gigante",
+        "fantasia/feras/enxame_ratos",
+        "fantasia/feras/escorpiao_gigante",
+        "fantasia/feras/tigre_dente_de_sabre",
+        "fantasia/monstruosidades/hipogrifo",
+        "fantasia/monstruosidades/lobo_invernal",
+        "fantasia/construtos/armadura_animada",
+        "fantasia/monstruosidades/ankheg",
+        "fantasia/mortos_vivos/inumano",
+        "fantasia/mortos_vivos/banshee",
+        "fantasia/mortos_vivos/fantasma",
+        "fantasia/monstruosidades/bulete",
+        "fantasia/monstruosidades/ciclope",
+    }
+    assert lote2 <= ids
+    for cid in lote2:
+        dados, _ = bestiario.carregar(cid)
+        assert _excesso(dados) <= 0, cid

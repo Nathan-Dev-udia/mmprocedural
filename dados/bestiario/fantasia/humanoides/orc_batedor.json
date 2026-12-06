@@ -1,0 +1,83 @@
+{
+  "id": "fantasia/humanoides/orc_batedor",
+  "genero": "fantasia",
+  "nome": "Orc Batedor",
+  "familia": "Orc",
+  "variante": "Batedor",
+  "padrao": false,
+  "tipo": "Humanoide",
+  "subtipo": "Orc",
+  "papel": "Emboscador / Soldado",
+  "tamanho": "Médio",
+  "nivel_poder": 3,
+  "ambientes": [
+    "Florestas",
+    "Estradas",
+    "Montanhas",
+    "Colinas"
+  ],
+  "descricao": "Rastreador feroz que corre à frente do bando de guerra para vigiar estradas, marcar caravanas e emboscar viajantes.",
+  "tatica": "Dispara azagaias da mata antes de fechar distância com o machado e avisar o bando com o berrante.",
+  "fonte": "Manual dos Monstros (D&D 5e), p. 246, adaptado para M&M 3e",
+  "ficha": {
+    "habilidades": {
+      "For": 3,
+      "Vig": 3,
+      "Agi": 2,
+      "Des": 2,
+      "Lut": 3,
+      "Int": -1,
+      "Pro": 1,
+      "Pre": 0
+    },
+    "defesas": {
+      "Esquiva": 3,
+      "Aparar": 3,
+      "Fortitude": 4,
+      "Resistencia": 3,
+      "Vontade": 2
+    },
+    "pericias": {
+      "Furtividade": 4,
+      "Percepção": 4,
+      "Atletismo": 3,
+      "Intimidação": 3
+    },
+    "vantagens": [
+      "Iniciativa Aprimorada",
+      "Rastrear",
+      "Ação em Movimento"
+    ],
+    "poderes": [
+      {
+        "nome": "Visão no Escuro",
+        "construcao": "Sentidos 3 (Visão no Escuro 3)."
+      },
+      {
+        "nome": "Ímpeto Agressivo",
+        "construcao": "Velocidade 1 ao avançar em direção a um inimigo visível."
+      }
+    ],
+    "ataques": [
+      {
+        "nome": "Machadinha",
+        "bonus": 3,
+        "dano": 3,
+        "critico": 20
+      },
+      {
+        "nome": "Azagaia",
+        "bonus": 3,
+        "dano": 3,
+        "critico": 20,
+        "descricao": "Arremesso curto/médio"
+      }
+    ],
+    "equipamento": [
+      "Couro batido",
+      "Machadinha",
+      "3× Azagaia",
+      "Berrante de osso"
+    ]
+  }
+}

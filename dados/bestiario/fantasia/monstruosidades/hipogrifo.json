@@ -1,0 +1,67 @@
+{
+  "id": "fantasia/monstruosidades/hipogrifo",
+  "genero": "fantasia",
+  "nome": "Hipogrifo",
+  "familia": "Grifo",
+  "variante": "Hipogrifo",
+  "padrao": false,
+  "tipo": "Monstruosidade",
+  "subtipo": "Híbrido",
+  "papel": "Predador / Aéreo / Montaria",
+  "tamanho": "Grande",
+  "nivel_poder": 3,
+  "ambientes": [
+    "Montanhas",
+    "Colinas",
+    "Estradas",
+    "Planícies"
+  ],
+  "descricao": "Fera alada mais dócil que o grifo, com quartos traseiros de cavalo e asas e dianteira de águia gigante.",
+  "tatica": "Prefere fugir se ferida, a menos que proteja o ninho ou o cavaleiro; ataca em rasante.",
+  "fonte": "Manual dos Monstros (D&D 5e), p. 189, adaptado para M&M 3e",
+  "ficha": {
+    "habilidades": {
+      "For": 3,
+      "Vig": 3,
+      "Agi": 3,
+      "Des": 0,
+      "Lut": 3,
+      "Int": -4,
+      "Pro": 2,
+      "Pre": -1
+    },
+    "defesas": {
+      "Esquiva": 3,
+      "Aparar": 3,
+      "Fortitude": 4,
+      "Resistencia": 3,
+      "Vontade": 2
+    },
+    "pericias": {
+      "Percepção": 6,
+      "Atletismo": 3
+    },
+    "vantagens": [
+      "Ação em Movimento"
+    ],
+    "poderes": [
+      {
+        "nome": "Porte Grande",
+        "construcao": "Crescimento 2 (já somado em tamanho e defesas; Permanente, Inato)."
+      },
+      {
+        "nome": "Asas Velozes",
+        "construcao": "Voo 4 (Asas)."
+      }
+    ],
+    "ataques": [
+      {
+        "nome": "Bico e Cascos",
+        "bonus": 3,
+        "dano": 3,
+        "critico": 20
+      }
+    ],
+    "equipamento": []
+  }
+}

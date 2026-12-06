@@ -435,11 +435,30 @@ details summary { cursor: pointer; font-weight: 600; color: var(--destaque); }
 
 .rodape { text-align: center; padding: 8px 16px 24px; font-size: 0.8rem; color: var(--tinta-suave); }
 .rodape a { color: var(--destaque); }
-.rodape-livros { margin: 0 0 6px; }
+.rodape-detalhes { display: inline-block; max-width: 920px; text-align: left; }
+.rodape-detalhes summary { cursor: pointer; font-weight: 600; color: var(--tinta-suave); text-align: center; padding: 4px 10px; border-radius: 999px; }
+.rodape-detalhes summary:hover { color: var(--destaque); }
+.rodape-lista { margin-top: 8px; padding: 10px 14px; background: var(--papel); border: 1px solid var(--borda); border-radius: var(--raio); display: flex; flex-direction: column; gap: 4px; }
+.rodape-genero { line-height: 1.5; }
 .versao-canto { position: fixed; right: 10px; bottom: 8px; z-index: 50; padding: 2px 8px; border-radius: 10px; font-size: 0.72rem; color: var(--tinta-suave); background: var(--papel); border: 1px solid var(--borda); opacity: 0.9; pointer-events: none; }
-@media print { .versao-canto { display: none; } }
-.livros-do-genero { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
-.livros-do-genero span { font-weight: 600; }
+@media print { .versao-canto, .materiais-genero, .rodape { display: none; } }
+.materiais-genero { margin-top: 14px; padding: 12px 14px; background: var(--campo); border: 1px solid var(--borda); border-radius: var(--raio); }
+.materiais-cabecalho { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+.materiais-titulo { font-weight: 700; font-size: 0.92rem; color: var(--titulo); }
+.materiais-principais { display: flex; flex-wrap: wrap; gap: 8px; }
+.material-principal { display: inline-flex !important; align-items: center; gap: 8px; padding: 7px 12px; }
+.materiais-extras { margin-top: 10px; border-top: 1px solid var(--borda); padding-top: 8px; }
+.materiais-extras summary { cursor: pointer; font-size: 0.86rem; font-weight: 600; color: var(--destaque); user-select: none; padding: 2px 0; }
+.materiais-extras summary:hover { text-decoration: underline; }
+.materiais-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 10px; }
+.materiais-grupo h4 { margin: 0 0 6px; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--tinta-suave); }
+.materiais-lista { display: flex; flex-direction: column; gap: 6px; }
+.material-link { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 6px 10px; background: var(--papel); border: 1px solid var(--borda); border-radius: calc(var(--raio) - 2px); color: var(--tinta); text-decoration: none; font-size: 0.86rem; font-weight: 500; transition: border-color 0.15s, background 0.15s; }
+.material-link:hover { border-color: var(--destaque); background: var(--campo-forte); }
+.badge-formato { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.04em; padding: 2px 6px; border-radius: 4px; flex-shrink: 0; }
+.badge-docx { background: var(--info-fundo); color: var(--info); border: 1px solid var(--borda); }
+.badge-xlsx { background: var(--ok-fundo); color: var(--ok); border: 1px solid var(--borda); }
+.material-principal .badge-docx { background: rgba(255, 255, 255, 0.2); color: var(--destaque-tinta); border-color: rgba(255, 255, 255, 0.35); }
 a.botao { text-decoration: none; display: inline-block; }
 .mensagem.erro { color: var(--erro); }
 

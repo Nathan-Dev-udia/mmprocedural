@@ -1032,7 +1032,7 @@
       "categoria": "Monstro",
       "nome": "Lobisomem",
       "ficha_base": "Bugbear Caçador (+ Regeneração; dano reduzido exceto prata)",
-      "bestiario_id": "fantasia/goblins/bugbear",
+      "bestiario_id": "fantasia/monstruosidades/lobisomem",
       "np": "4–5",
       "atividade": "Noturna",
       "terrenos": [
@@ -1092,7 +1092,7 @@
       "categoria": "Monstro",
       "nome": "Cocatriz",
       "ficha_base": "Basilisco (troque a petrificação por veneno)",
-      "bestiario_id": "fantasia/monstruosidades/basilisco",
+      "bestiario_id": "fantasia/monstruosidades/cocatriz",
       "np": "5",
       "atividade": "Diurna",
       "terrenos": [
@@ -1112,7 +1112,7 @@
       "categoria": "Monstro",
       "nome": "Grifo",
       "ficha_base": "Manticora (troque a cauda de espinhos por mergulho com garras)",
-      "bestiario_id": "fantasia/monstruosidades/manticora",
+      "bestiario_id": "fantasia/monstruosidades/grifo",
       "np": "6",
       "atividade": "Diurna",
       "terrenos": [
@@ -1170,7 +1170,7 @@
       "categoria": "Sobrenatural",
       "nome": "Aparição (espectro)",
       "ficha_base": "Sombra Voraz",
-      "bestiario_id": "fantasia/mortos_vivos/sombra",
+      "bestiario_id": "fantasia/mortos_vivos/aparicao",
       "np": "5",
       "atividade": "Noturna",
       "terrenos": [
@@ -1191,7 +1191,7 @@
       "categoria": "Sobrenatural",
       "nome": "Aparição do meio-dia",
       "ficha_base": "Sombra Voraz (ativa sob sol forte)",
-      "bestiario_id": "fantasia/mortos_vivos/sombra",
+      "bestiario_id": "fantasia/mortos_vivos/espectro_meio_dia",
       "np": "5",
       "atividade": "Diurna",
       "terrenos": [
@@ -1270,7 +1270,7 @@
       "categoria": "Sobrenatural",
       "nome": "Leshen",
       "ficha_base": "Árvore Animada (+ controle de lobos e corvos)",
-      "bestiario_id": "fantasia/sobrenatural/arvore_animada",
+      "bestiario_id": "fantasia/monstruosidades/leshy_anciao",
       "np": "8",
       "atividade": "Qualquer",
       "terrenos": [

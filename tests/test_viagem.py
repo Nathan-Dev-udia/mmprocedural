@@ -215,3 +215,47 @@ def test_star_wars_viagem_espacial_e_rotulos():
     opcoes_fantasia = cliente.get("/api/viagem/fantasia").get_json()
     assert opcoes_fantasia["rotulos"]["clima"] == "Clima"
     assert opcoes_fantasia["rotulos"]["criatura"] == "Criatura"
+
+
+def test_fantasia_com_np_da_campanha_puxa_direto_do_bestiario():
+    # Com np_campanha=3 em Floresta (tipo Fera -> d100=58 ou Monstro -> d100=80), sorteia diretamente do bestiário.
+    sorteados = set()
+    for dado_c in (5, 25, 45, 65, 85, 99):
+        r = viagem.rolar("fantasia", {**SITUACAO, "area": "Média", "terreno": "Floresta"},
+                         {"clima": 10, "evento": 20, "tipo": 80, "qual": 1, "criatura": dado_c, "intensidade": 3},
+                         np_campanha=3, tamanho_grupo="grupo")
+        assert r["criatura"]["bestiario_id"].startswith("fantasia/")
+        assert r["criatura"]["np_sugerido"] <= 6
+        assert r["criatura"]["resumo_ficha"].startswith("NP ")
+        sorteados.add(r["criatura"]["bestiario_id"])
+    # Deve variar com criatura do bestiario e nunca trazer Lich (NP 14) ou Dragão Vermelho Adulto (NP 13) para NP 3.
+    assert "fantasia/mortos_vivos/lich" not in sorteados
+    assert "fantasia/dragoes/dragao_vermelho_adulto" not in sorteados
+    assert len(sorteados) >= 3
+
+    # Modo solo reduz a faixa de NP esperada (em Tranquila, Fera vai de 96 a 99; período Manhã -10, então tipo=98 + 0 ou Tarde).
+    solo = viagem.rolar("fantasia", {**SITUACAO, "area": "Tranquila", "periodo": "Tarde", "terreno": "Estrada"},
+                        {"clima": 10, "evento": 20, "tipo": 97, "qual": 1, "criatura": 50, "intensidade": 3},
+                        np_campanha=4, tamanho_grupo="solo")
+    assert solo["tipo"] == "Fera"
+    assert solo["criatura"]["bestiario_id"].startswith("fantasia/feras/")
+    assert solo["criatura"]["np_sugerido"] <= 4
+
+    # Rota HTTP aceita np_campanha/tamanho_grupo e rejeita NP fora de 1..20.
+    cliente = app.app.test_client()
+    ok = cliente.post("/api/viagem/rolar", json={
+        "categoria": "fantasia",
+        "situacao": SITUACAO,
+        "dados": {"clima": 10, "evento": 20, "tipo": 80, "qual": 1, "criatura": 40, "intensidade": 3},
+        "np_campanha": 5,
+        "tamanho_grupo": "grupo",
+    })
+    assert ok.status_code == 200
+    assert ok.get_json()["criatura"]["resumo_ficha"].startswith("NP ")
+
+    ruim = cliente.post("/api/viagem/rolar", json={
+        "categoria": "fantasia",
+        "situacao": SITUACAO,
+        "np_campanha": 25,
+    })
+    assert ruim.status_code == 400

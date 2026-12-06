@@ -1,0 +1,80 @@
+{
+  "id": "fantasia/sobrenatural/elemental_fogo",
+  "genero": "fantasia",
+  "nome": "Elemental do Fogo",
+  "familia": "Elemental",
+  "variante": "Fogo",
+  "padrao": false,
+  "tipo": "Elemental",
+  "subtipo": "Fogo",
+  "papel": "Predador / Artilharia",
+  "tamanho": "Grande",
+  "nivel_poder": 6,
+  "ambientes": [
+    "Montanhas",
+    "Ruínas",
+    "Desertos",
+    "Planos Elementais"
+  ],
+  "descricao": "Silhueta flamejante de brasas brancas que incendeia madeira, palha e armaduras ao simples toque.",
+  "tatica": "Avança rapidamente incendiando múltiplos inimigos enquanto dispara jatos de fogo em quem foge.",
+  "fonte": "Manual dos Monstros (D&D 5e), p. 125, adaptado para M&M 3e",
+  "ficha": {
+    "habilidades": {
+      "For": 2,
+      "Vig": 3,
+      "Agi": 5,
+      "Des": 3,
+      "Lut": 5,
+      "Int": -2,
+      "Pro": 1,
+      "Pre": -1
+    },
+    "defesas": {
+      "Esquiva": 7,
+      "Aparar": 6,
+      "Fortitude": 5,
+      "Resistencia": 5,
+      "Vontade": 4
+    },
+    "pericias": {
+      "Acrobacia": 4,
+      "Percepção": 4
+    },
+    "vantagens": [
+      "Ação em Movimento",
+      "Iniciativa Aprimorada"
+    ],
+    "poderes": [
+      {
+        "nome": "Porte Grande",
+        "construcao": "Crescimento 2 (já somado em tamanho e defesas; Permanente, Inato)."
+      },
+      {
+        "nome": "Corpo Flamejante",
+        "construcao": "Velocidade 2; Insubstancial 3 (Energia/Fogo); Imunidade 15 (Fogo, Venenos, Doenças, Sufocamento)."
+      },
+      {
+        "nome": "Chamas Persistentes",
+        "construcao": "Dano 4 Secundário (Fogo; quem sofre dano continua queimando por uma rodada)."
+      }
+    ],
+    "ataques": [
+      {
+        "nome": "Toque Incandescente",
+        "bonus": 6,
+        "dano": 6,
+        "critico": 20,
+        "descricao": "Dano de fogo"
+      },
+      {
+        "nome": "Lança de Fogo",
+        "bonus": 6,
+        "dano": 6,
+        "critico": 20,
+        "descricao": "Ataque à distância (Fogo)"
+      }
+    ],
+    "equipamento": []
+  }
+}

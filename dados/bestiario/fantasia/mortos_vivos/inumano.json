@@ -1,0 +1,89 @@
+{
+  "id": "fantasia/mortos_vivos/inumano",
+  "genero": "fantasia",
+  "nome": "Inumano (Wight)",
+  "familia": "Inumano",
+  "variante": "Comum",
+  "padrao": true,
+  "tipo": "Morto-Vivo",
+  "subtipo": "Corpóreo",
+  "papel": "Soldado / Líder",
+  "tamanho": "Médio",
+  "nivel_poder": 5,
+  "ambientes": [
+    "Ruínas",
+    "Criptas",
+    "Pântanos",
+    "Campos de Batalha"
+  ],
+  "descricao": "Guerreiro morto-vivo inteligente com olhos acesos por ódio frio que comanda esqueletos e zumbis e drena a vitalidade de vivos.",
+  "tatica": "Dispara flechas de cobertura enquanto seus capangas mortos seguram a linha, reservando o toque drenante para quem chega perto.",
+  "fonte": "Manual dos Monstros (D&D 5e), p. 197, adaptado para M&M 3e",
+  "ficha": {
+    "habilidades": {
+      "For": 3,
+      "Vig": -5,
+      "Agi": 2,
+      "Des": 2,
+      "Lut": 5,
+      "Int": 0,
+      "Pro": 2,
+      "Pre": 2
+    },
+    "defesas": {
+      "Esquiva": 4,
+      "Aparar": 5,
+      "Fortitude": 0,
+      "Resistencia": 5,
+      "Vontade": 5
+    },
+    "pericias": {
+      "Percepção": 5,
+      "Furtividade": 4,
+      "Intimidação": 5
+    },
+    "vantagens": [
+      "Liderança",
+      "Ataque à Distância"
+    ],
+    "poderes": [
+      {
+        "nome": "Cota de Malha Antiga",
+        "construcao": "Proteção 5."
+      },
+      {
+        "nome": "Fisiologia de Morto-Vivo",
+        "construcao": "Imunidade 30 (efeitos de Fortitude)."
+      },
+      {
+        "nome": "Dreno de Vida",
+        "construcao": "Enfraquecer Vigor 5 (Fortitude CD 15; Ligado ao Toque)."
+      },
+      {
+        "nome": "Visão no Escuro",
+        "construcao": "Sentidos 4 (Visão no Escuro 4)."
+      }
+    ],
+    "ataques": [
+      {
+        "nome": "Espada Longa e Dreno",
+        "bonus": 5,
+        "dano": 5,
+        "critico": 19,
+        "descricao": "Pode usar Dreno de Vida"
+      },
+      {
+        "nome": "Arco Longo",
+        "bonus": 5,
+        "dano": 4,
+        "critico": 20,
+        "descricao": "Ataque à distância"
+      }
+    ],
+    "equipamento": [
+      "Cota de malha gasta",
+      "Espada longa",
+      "Arco longo"
+    ]
+  }
+}

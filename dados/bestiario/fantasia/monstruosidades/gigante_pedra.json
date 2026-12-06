@@ -1,0 +1,84 @@
+{
+  "id": "fantasia/monstruosidades/gigante_pedra",
+  "genero": "fantasia",
+  "nome": "Gigante de Pedra",
+  "familia": "Gigante",
+  "variante": "De Pedra",
+  "padrao": false,
+  "tipo": "Monstruosidade",
+  "subtipo": "Gigante",
+  "papel": "Bruto / Artilharia / Chefe",
+  "tamanho": "Enorme",
+  "nivel_poder": 9,
+  "ambientes": [
+    "Montanhas",
+    "Cavernas",
+    "Subterrâneo"
+  ],
+  "descricao": "Escultor alto e esguio de pele cinza-granito que se camufla perfeitamente contra penhascos e arremessa rochas como catapulta.",
+  "tatica": "Lança pedregulhos com precisão letal do alto de escarpas e agarra projéteis lançados contra si.",
+  "fonte": "Manual dos Monstros (D&D 5e), p. 160, adaptado para M&M 3e",
+  "ficha": {
+    "habilidades": {
+      "For": 9,
+      "Vig": 8,
+      "Agi": 2,
+      "Des": 3,
+      "Lut": 8,
+      "Int": 0,
+      "Pro": 2,
+      "Pre": 0
+    },
+    "defesas": {
+      "Esquiva": 6,
+      "Aparar": 7,
+      "Fortitude": 10,
+      "Resistencia": 11,
+      "Vontade": 7
+    },
+    "pericias": {
+      "Furtividade": 8,
+      "Atletismo": 6,
+      "Percepção": 6
+    },
+    "vantagens": [
+      "Ataque Poderoso",
+      "Defesa Aprimorada",
+      "Desarmar Aprimorado"
+    ],
+    "poderes": [
+      {
+        "nome": "Porte Enorme",
+        "construcao": "Crescimento 6 (já somado em tamanho e defesas; Permanente, Inato)."
+      },
+      {
+        "nome": "Pele de Granito",
+        "construcao": "Proteção 3."
+      },
+      {
+        "nome": "Visão no Escuro",
+        "construcao": "Sentidos 3 (Visão no Escuro 3)."
+      },
+      {
+        "nome": "Aparar Pedregulhos",
+        "construcao": "Deflexão 8 (Limitada a projéteis pesados e rochas)."
+      }
+    ],
+    "ataques": [
+      {
+        "nome": "Clava de Pedra",
+        "bonus": 8,
+        "dano": 10,
+        "critico": 20
+      },
+      {
+        "nome": "Rocha Arremessada",
+        "bonus": 8,
+        "dano": 10,
+        "critico": 20,
+        "descricao": "À distância; pode derrubar o alvo"
+      }
+    ],
+    "equipamento": []
+  }
+}

@@ -33,11 +33,12 @@ def test_markdown_vira_titulos_listas_e_tabelas():
 @pytest.mark.parametrize("genero", data_loader.generos_disponiveis())
 def test_apendice_traz_os_catalogos_do_genero(genero):
     dados = data_loader.carregar_genero(genero)
-    texto = livros.apendice(dados, "mestre")
+    jogador = livros.apendice(dados, "jogador")
+    mestre = livros.apendice(dados, "mestre")
     for arquetipo in dados["jogador"]["arquetipos"].values():
-        assert arquetipo["nome"] in texto
-    assert next(iter(dados["arquetipos"].values()))["nome"] in texto    # NPCs, só no livro do mestre
-    assert "NPCs e criaturas" not in livros.apendice(dados, "jogador")
+        assert arquetipo["nome"] in jogador
+    assert next(iter(dados["arquetipos"].values()))["nome"] in mestre    # NPCs, só no livro do mestre
+    assert "NPCs e criaturas" not in jogador
 
 
 def test_apendice_do_mestre_traz_as_fichas_e_as_regras():
@@ -48,9 +49,12 @@ def test_apendice_do_mestre_traz_as_fichas_e_as_regras():
     faixas = [f for arq in dados["arquetipos"].values() for f in arq["faixas"]]
     assert texto.count("\n#### NP ") == len(faixas)
     assert "#### NP 9 · Dragão" in texto and "Sopro de fogo 12 +6 (Dano 12 à distância)" in texto
-    # Todas as criaturas do bestiário do gênero.
+    # Índice compacto do bestiário no Livro do Mestre; fichas completas no Livro do Bestiário.
+    assert "## Índice do Bestiário" in texto
+    livro_bestiario = livros.apendice(dados, "bestiario")
     for criatura in bestiario.lista("fantasia"):
-        assert f"### {criatura['nome']} · NP {criatura['np']}" in texto
+        assert f"| {criatura['nome']} |" in texto
+        assert f"### {criatura['nome']} · NP {criatura['np']}" in livro_bestiario
     # As regras de consulta: vantagens, efeitos e modificadores do livro básico.
     for vantagem in dados["vantagens_detalhes"]:
         assert f"### {vantagem['nome']}\n" in texto
@@ -59,6 +63,7 @@ def test_apendice_do_mestre_traz_as_fichas_e_as_regras():
         assert titulo in texto
     jogador = livros.apendice(dados, "jogador")
     assert "## Bestiário" not in jogador and "## Regras de poder" not in jogador
+    assert "Livro das Classes e Subclasses" in jogador
 
 
 def test_livro_do_mestre_da_fantasia_explica_os_tres_niveis_de_letalidade():
@@ -288,16 +293,16 @@ def test_todos_os_livros_tem_sumario_com_links():
 
 
 def test_faroeste_e_fantasia_tem_os_dois_livros():
-    assert livros.livros_disponiveis("fantasia") == ["jogador", "mestre", "classes", "magias", "alquimia"]
+    assert livros.livros_disponiveis("fantasia") == ["jogador", "mestre", "classes", "magias", "alquimia", "bestiario"]
     assert livros.livros_disponiveis("faroeste") == ["jogador", "mestre"]
     assert livros.livros_disponiveis("cyberpunk") == ["jogador", "mestre"]
     assert livros.livros_disponiveis("escola_de_magia") == ["jogador", "mestre"]
-    assert livros.livros_disponiveis("cthulhu") == ["jogador", "mestre"]
+    assert livros.livros_disponiveis("cthulhu") == ["jogador", "mestre", "bestiario"]
 
 
 def test_tabelas_de_equipamento_fantasia_incluem_precos_e_equivalentes():
     dados = data_loader.carregar_genero("fantasia")
-    apendice = livros.apendice(dados, "mestre")
+    apendice = livros.apendice(dados, "jogador")
 
     assert "### Armas" in apendice and "### Itens" in apendice
     assert "| Arma | Efeito | Tipo de dano | Preço | Peso |" in apendice
@@ -313,7 +318,7 @@ def test_tabelas_de_equipamento_fantasia_incluem_precos_e_equivalentes():
     for item in livros.player.catalogo_do_jogador(dados):
         assert f"| {item['nome']} |" in apendice
 
-    documento = _texto(livros.gerar_livro(dados, "mestre"))
+    documento = _texto(livros.gerar_livro(dados, "jogador"))
     assert "Equivalente no Manual dos Mecanismos" in documento
     assert "Gadget Guide: Archaic Weapons" in documento
 

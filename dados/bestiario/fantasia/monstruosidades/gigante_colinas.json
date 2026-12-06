@@ -1,0 +1,75 @@
+{
+  "id": "fantasia/monstruosidades/gigante_colinas",
+  "genero": "fantasia",
+  "nome": "Gigante das Colinas",
+  "familia": "Gigante",
+  "variante": "Das Colinas",
+  "padrao": false,
+  "tipo": "Monstruosidade",
+  "subtipo": "Gigante",
+  "papel": "Bruto / Chefe",
+  "tamanho": "Enorme",
+  "nivel_poder": 7,
+  "ambientes": [
+    "Colinas",
+    "Estradas",
+    "Montanhas"
+  ],
+  "descricao": "Brutamontes corcunda de 5 metros movido por gula eterna, saqueando fazendas e comboios com troncos inteiros.",
+  "tatica": "Arremessa pedregulhos de longe enquanto caminha até o grupo e varre com a clava gigante.",
+  "fonte": "Manual dos Monstros (D&D 5e), p. 158, adaptado para M&M 3e",
+  "ficha": {
+    "habilidades": {
+      "For": 8,
+      "Vig": 7,
+      "Agi": -1,
+      "Des": 0,
+      "Lut": 6,
+      "Int": -3,
+      "Pro": 0,
+      "Pre": -2
+    },
+    "defesas": {
+      "Esquiva": 4,
+      "Aparar": 5,
+      "Fortitude": 8,
+      "Resistencia": 9,
+      "Vontade": 4
+    },
+    "pericias": {
+      "Atletismo": 4,
+      "Intimidação": 6,
+      "Percepção": 2
+    },
+    "vantagens": [
+      "Ataque Poderoso",
+      "Duro de Matar"
+    ],
+    "poderes": [
+      {
+        "nome": "Porte Enorme",
+        "construcao": "Crescimento 6 (já somado em tamanho e defesas; Permanente, Inato)."
+      },
+      {
+        "nome": "Pele Grossa",
+        "construcao": "Proteção 2."
+      }
+    ],
+    "ataques": [
+      {
+        "nome": "Clava de Tronco",
+        "bonus": 6,
+        "dano": 8,
+        "critico": 20
+      },
+      {
+        "nome": "Pedregulho",
+        "bonus": 6,
+        "dano": 8,
+        "critico": 20,
+        "descricao": "Arremesso à distância"
+      }
+    ],
+    "equipamento": []
+  }
+}

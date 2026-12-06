@@ -1,0 +1,79 @@
+{
+  "id": "fantasia/sobrenatural/elemental_terra",
+  "genero": "fantasia",
+  "nome": "Elemental da Terra",
+  "familia": "Elemental",
+  "variante": "Terra",
+  "padrao": true,
+  "tipo": "Elemental",
+  "subtipo": "Terra",
+  "papel": "Bruto / Guardião",
+  "tamanho": "Grande",
+  "nivel_poder": 7,
+  "ambientes": [
+    "Montanhas",
+    "Cavernas",
+    "Ruínas",
+    "Planos Elementais"
+  ],
+  "descricao": "Colosso de rocha viva e minério bruto que atravessa pedra sólida como se fosse água calma.",
+  "tatica": "Emerge do chão atrás dos combatentes de armadura e esmaga construções e escudos com punhos de granito.",
+  "fonte": "Manual dos Monstros (D&D 5e), p. 125, adaptado para M&M 3e",
+  "ficha": {
+    "habilidades": {
+      "For": 7,
+      "Vig": 7,
+      "Agi": -1,
+      "Des": -1,
+      "Lut": 6,
+      "Int": -2,
+      "Pro": 1,
+      "Pre": -2
+    },
+    "defesas": {
+      "Esquiva": 3,
+      "Aparar": 4,
+      "Fortitude": 8,
+      "Resistencia": 10,
+      "Vontade": 5
+    },
+    "pericias": {
+      "Atletismo": 4,
+      "Intimidação": 6,
+      "Percepção": 3
+    },
+    "vantagens": [
+      "Ataque Poderoso",
+      "Quebrar Aprimorado",
+      "Duro de Matar"
+    ],
+    "poderes": [
+      {
+        "nome": "Porte Grande",
+        "construcao": "Crescimento 2 (já somado em tamanho e defesas; Permanente, Inato)."
+      },
+      {
+        "nome": "Deslizar na Rocha",
+        "construcao": "Escavação 3 (apenas terra e pedra natural)."
+      },
+      {
+        "nome": "Corpo de Rocha",
+        "construcao": "Proteção 3 (Impenetrável 6); Imunidade 10 (Venenos, Doenças, Sufocamento, Sono)."
+      },
+      {
+        "nome": "Sentido Sísmico",
+        "construcao": "Sentidos 2 (Sentido Sísmico)."
+      }
+    ],
+    "ataques": [
+      {
+        "nome": "Punho de Rocha",
+        "bonus": 6,
+        "dano": 8,
+        "critico": 20,
+        "descricao": "Dano dobrado contra pedra e estruturas"
+      }
+    ],
+    "equipamento": []
+  }
+}

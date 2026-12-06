@@ -1,0 +1,79 @@
+{
+  "id": "fantasia/humanoides/povo_lagarto",
+  "genero": "fantasia",
+  "nome": "Guerreiro Povo-Lagarto",
+  "familia": "Povo-Lagarto",
+  "variante": "Guerreiro",
+  "padrao": true,
+  "tipo": "Humanoide",
+  "subtipo": "Reptiliano",
+  "papel": "Soldado / Emboscador",
+  "tamanho": "Médio",
+  "nivel_poder": 3,
+  "ambientes": [
+    "Pântanos",
+    "Rios",
+    "Lagos"
+  ],
+  "descricao": "Guardião tribal escamoso de pântanos e alagadiços, territorial e frio diante de invasores de sangue quente.",
+  "tatica": "Emboscada partindo de água rasa com dardos, fechando com clava e escudo de ossos.",
+  "fonte": "Manual dos Monstros (D&D 5e), p. 263, adaptado para M&M 3e",
+  "ficha": {
+    "habilidades": {
+      "For": 2,
+      "Vig": 2,
+      "Agi": 2,
+      "Des": 1,
+      "Lut": 3,
+      "Int": -1,
+      "Pro": 2,
+      "Pre": -1
+    },
+    "defesas": {
+      "Esquiva": 3,
+      "Aparar": 3,
+      "Fortitude": 3,
+      "Resistencia": 3,
+      "Vontade": 3
+    },
+    "pericias": {
+      "Furtividade": 5,
+      "Percepção": 4,
+      "Atletismo": 4
+    },
+    "vantagens": [
+      "Trabalho em Equipe",
+      "Ataque Defensivo"
+    ],
+    "poderes": [
+      {
+        "nome": "Escamas e Escudo",
+        "construcao": "Proteção 1."
+      },
+      {
+        "nome": "Anfíbio do Brejo",
+        "construcao": "Natação 2; prende a respiração por até 15 minutos."
+      }
+    ],
+    "ataques": [
+      {
+        "nome": "Clava Pesada e Mordida",
+        "bonus": 3,
+        "dano": 3,
+        "critico": 20
+      },
+      {
+        "nome": "Dardo de Osso",
+        "bonus": 3,
+        "dano": 2,
+        "critico": 20,
+        "descricao": "Arremesso"
+      }
+    ],
+    "equipamento": [
+      "Clava pesada",
+      "Escudo de escamas",
+      "4× Dardo"
+    ]
+  }
+}

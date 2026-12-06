@@ -1,0 +1,70 @@
+{
+  "id": "fantasia/feras/serpente_venenosa",
+  "genero": "fantasia",
+  "nome": "Serpente Venenosa Gigante",
+  "familia": "Serpente",
+  "variante": "Venenosa Gigante",
+  "padrao": true,
+  "tipo": "Besta",
+  "subtipo": "Réptil",
+  "papel": "Emboscador",
+  "tamanho": "Médio",
+  "nivel_poder": 3,
+  "ambientes": [
+    "Pântanos",
+    "Florestas",
+    "Ruínas",
+    "Desertos"
+  ],
+  "descricao": "Víbora longa e silenciosa que se camufla entre raízes, juncos e pedras quentes antes de dar o bote letal.",
+  "tatica": "Espera camuflada até o alvo passar a 3 m, morde para injetar veneno e desliza de volta para a cobertura.",
+  "fonte": "Manual dos Monstros (D&D 5e), p. 341, adaptado para M&M 3e",
+  "ficha": {
+    "habilidades": {
+      "For": 0,
+      "Vig": 2,
+      "Agi": 4,
+      "Des": 0,
+      "Lut": 3,
+      "Int": -4,
+      "Pro": 2,
+      "Pre": -3
+    },
+    "defesas": {
+      "Esquiva": 4,
+      "Aparar": 4,
+      "Fortitude": 3,
+      "Resistencia": 2,
+      "Vontade": 2
+    },
+    "pericias": {
+      "Furtividade": 6,
+      "Percepção": 4,
+      "Atletismo": 4
+    },
+    "vantagens": [
+      "Iniciativa Aprimorada",
+      "Ação em Movimento"
+    ],
+    "poderes": [
+      {
+        "nome": "Sentido Térmico",
+        "construcao": "Sentidos 2 (Visão Infravermelha, Olfato Aguçado)."
+      },
+      {
+        "nome": "Peçonha Paralítica",
+        "construcao": "Aflição 3 (Resistido por Fortitude; Tonto, Atordoado, Incapacitado; Ligado à Mordida)."
+      }
+    ],
+    "ataques": [
+      {
+        "nome": "Mordida Peçonhenta",
+        "bonus": 3,
+        "dano": 2,
+        "critico": 20,
+        "descricao": "Aflição 3 de veneno (Fortitude CD 13)"
+      }
+    ],
+    "equipamento": []
+  }
+}

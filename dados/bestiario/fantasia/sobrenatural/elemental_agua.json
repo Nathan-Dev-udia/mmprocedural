@@ -1,0 +1,73 @@
+{
+  "id": "fantasia/sobrenatural/elemental_agua",
+  "genero": "fantasia",
+  "nome": "Elemental da Água",
+  "familia": "Elemental",
+  "variante": "Água",
+  "padrao": false,
+  "tipo": "Elemental",
+  "subtipo": "Água",
+  "papel": "Bruto / Controlador",
+  "tamanho": "Grande",
+  "nivel_poder": 6,
+  "ambientes": [
+    "Pântanos",
+    "Rios",
+    "Costas",
+    "Planos Elementais"
+  ],
+  "descricao": "Onda gigante com braços de espuma e olhos turvos que surge de lagos, pântanos e correntezas.",
+  "tatica": "Envolve dois combatentes em seu corpo líquido para sufocar e arrastar para o fundo.",
+  "fonte": "Manual dos Monstros (D&D 5e), p. 124, adaptado para M&M 3e",
+  "ficha": {
+    "habilidades": {
+      "For": 5,
+      "Vig": 5,
+      "Agi": 2,
+      "Des": 0,
+      "Lut": 5,
+      "Int": -2,
+      "Pro": 1,
+      "Pre": -1
+    },
+    "defesas": {
+      "Esquiva": 4,
+      "Aparar": 5,
+      "Fortitude": 7,
+      "Resistencia": 7,
+      "Vontade": 4
+    },
+    "pericias": {
+      "Atletismo": 5,
+      "Percepção": 4
+    },
+    "vantagens": [
+      "Agarrar Aprimorado",
+      "Imobilizar Aprimorado"
+    ],
+    "poderes": [
+      {
+        "nome": "Porte Grande",
+        "construcao": "Crescimento 2 (já somado em tamanho e defesas; Permanente, Inato)."
+      },
+      {
+        "nome": "Corpo Líquido",
+        "construcao": "Natação 5; Insubstancial 1 (Fluido); Imunidade 10 (Venenos, Doenças, Sufocamento, Sono)."
+      },
+      {
+        "nome": "Envolver e Afogar",
+        "construcao": "Aflição 6 (Resistido por Fortitude; Tonto, Atordoado, Incapacitado; Ligado a Agarrar)."
+      }
+    ],
+    "ataques": [
+      {
+        "nome": "Pancada de Onda",
+        "bonus": 6,
+        "dano": 6,
+        "critico": 20,
+        "descricao": "Agarra e tenta envolver o alvo"
+      }
+    ],
+    "equipamento": []
+  }
+}

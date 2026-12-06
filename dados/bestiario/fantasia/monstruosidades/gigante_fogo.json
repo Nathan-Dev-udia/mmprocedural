@@ -1,0 +1,84 @@
+{
+  "id": "fantasia/monstruosidades/gigante_fogo",
+  "genero": "fantasia",
+  "nome": "Gigante do Fogo",
+  "familia": "Gigante",
+  "variante": "Do Fogo",
+  "padrao": false,
+  "tipo": "Monstruosidade",
+  "subtipo": "Gigante",
+  "papel": "Bruto / Líder / Chefe",
+  "tamanho": "Enorme",
+  "nivel_poder": 10,
+  "ambientes": [
+    "Montanhas",
+    "Ruínas",
+    "Vulcões",
+    "Masmorras"
+  ],
+  "descricao": "Guerreiro-ferreiro disciplinado de barba em brasa, vestindo armadura completa de placas negras e empunhando montante gigante.",
+  "tatica": "Lidera tropas com tática militar, protege a retaguarda com a armadura pesada e golpeia em arcos largos.",
+  "fonte": "Manual dos Monstros (D&D 5e), p. 159, adaptado para M&M 3e",
+  "ficha": {
+    "habilidades": {
+      "For": 10,
+      "Vig": 9,
+      "Agi": 0,
+      "Des": 2,
+      "Lut": 9,
+      "Int": 0,
+      "Pro": 2,
+      "Pre": 1
+    },
+    "defesas": {
+      "Esquiva": 6,
+      "Aparar": 8,
+      "Fortitude": 11,
+      "Resistencia": 12,
+      "Vontade": 8
+    },
+    "pericias": {
+      "Intimidação": 8,
+      "Atletismo": 6,
+      "Percepção": 5
+    },
+    "vantagens": [
+      "Ataque Poderoso",
+      "Crítico Aprimorado",
+      "Liderança"
+    ],
+    "poderes": [
+      {
+        "nome": "Porte Enorme",
+        "construcao": "Crescimento 6 (já somado em tamanho e defesas; Permanente, Inato)."
+      },
+      {
+        "nome": "Armadura de Placas Vulcânicas",
+        "construcao": "Proteção 3 (Impenetrável 6)."
+      },
+      {
+        "nome": "Sangue de Brasa",
+        "construcao": "Imunidade 10 (Dano de Fogo)."
+      }
+    ],
+    "ataques": [
+      {
+        "nome": "Montante Flamejante",
+        "bonus": 9,
+        "dano": 11,
+        "critico": 19
+      },
+      {
+        "nome": "Rocha Incandescente",
+        "bonus": 8,
+        "dano": 10,
+        "critico": 20,
+        "descricao": "À distância (Fogo)"
+      }
+    ],
+    "equipamento": [
+      "Placas completas gigantes",
+      "Montante gigante"
+    ]
+  }
+}

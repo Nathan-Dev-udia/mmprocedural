@@ -1,0 +1,75 @@
+{
+  "id": "fantasia/feras/rato_gigante",
+  "genero": "fantasia",
+  "nome": "Rato Gigante",
+  "familia": "Rato Gigante",
+  "variante": "Comum",
+  "padrao": true,
+  "tipo": "Besta",
+  "subtipo": "Roedor",
+  "papel": "Lacaio / Emboscador",
+  "tamanho": "Pequeno",
+  "nivel_poder": 2,
+  "ambientes": [
+    "Ruínas",
+    "Pântanos",
+    "Estradas",
+    "Florestas",
+    "Esgotos"
+  ],
+  "descricao": "Roedor do tamanho de um cão de caça, magro, nervoso e sempre faminto. Ataca em bandos entre entulhos, porões e pântanos.",
+  "tatica": "Cerca alvos isolados ou caídos em número superior e foge se perder metade do bando.",
+  "fonte": "Manual dos Monstros (D&D 5e), p. 338, adaptado para M&M 3e",
+  "ficha": {
+    "habilidades": {
+      "For": -1,
+      "Vig": 1,
+      "Agi": 2,
+      "Des": 0,
+      "Lut": 2,
+      "Int": -4,
+      "Pro": 1,
+      "Pre": -3
+    },
+    "defesas": {
+      "Esquiva": 3,
+      "Aparar": 3,
+      "Fortitude": 3,
+      "Resistencia": 1,
+      "Vontade": 1
+    },
+    "pericias": {
+      "Furtividade": 4,
+      "Percepção": 3,
+      "Atletismo": 2
+    },
+    "vantagens": [
+      "Trabalho em Equipe",
+      "Iniciativa Aprimorada"
+    ],
+    "poderes": [
+      {
+        "nome": "Porte Pequeno",
+        "construcao": "Encolhimento 2 (já somado em tamanho e defesas; Permanente, Inato)."
+      },
+      {
+        "nome": "Sentidos de Roedor",
+        "construcao": "Sentidos 3 (Visão no Escuro 2, Faro Aguçado)."
+      },
+      {
+        "nome": "Mordida Doentia",
+        "construcao": "Aflição 2 (Resistido por Fortitude; Prejudicado, Desabilitado, Incapacitado; Progressivo em horas)."
+      }
+    ],
+    "ataques": [
+      {
+        "nome": "Mordida",
+        "bonus": 2,
+        "dano": 2,
+        "critico": 20,
+        "descricao": "Pode transmitir febre (Fortitude CD 12)"
+      }
+    ],
+    "equipamento": []
+  }
+}

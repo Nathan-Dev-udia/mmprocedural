@@ -1,0 +1,87 @@
+{
+  "id": "fantasia/monstruosidades/ankheg",
+  "genero": "fantasia",
+  "nome": "Ankheg",
+  "familia": "Ankheg",
+  "variante": "Comum",
+  "padrao": true,
+  "tipo": "Monstruosidade",
+  "subtipo": "Insetoide",
+  "papel": "Emboscador",
+  "tamanho": "Grande",
+  "nivel_poder": 4,
+  "ambientes": [
+    "Estradas",
+    "Campos",
+    "Florestas"
+  ],
+  "descricao": "Inseto escavador blindado do tamanho de um boi que abre túneis sob estradas rurais e cospe jatos de ácido.",
+  "tatica": "Irrompe de baixo da terra agarrando um viajante e usa o ácido em linha se cercado.",
+  "fonte": "Manual dos Monstros (D&D 5e), p. 20, adaptado para M&M 3e",
+  "ficha": {
+    "habilidades": {
+      "For": 4,
+      "Vig": 4,
+      "Agi": 1,
+      "Des": 1,
+      "Lut": 4,
+      "Int": -4,
+      "Pro": 1,
+      "Pre": -2
+    },
+    "defesas": {
+      "Esquiva": 3,
+      "Aparar": 3,
+      "Fortitude": 5,
+      "Resistencia": 5,
+      "Vontade": 3
+    },
+    "pericias": {
+      "Furtividade": 4,
+      "Atletismo": 3,
+      "Percepção": 3
+    },
+    "vantagens": [
+      "Agarrar Aprimorado"
+    ],
+    "poderes": [
+      {
+        "nome": "Porte Grande",
+        "construcao": "Crescimento 2 (já somado em tamanho e defesas; Permanente, Inato)."
+      },
+      {
+        "nome": "Escavador Subterrâneo",
+        "construcao": "Escavação 2."
+      },
+      {
+        "nome": "Quitina Espessa",
+        "construcao": "Proteção 1."
+      },
+      {
+        "nome": "Jato Ácido",
+        "construcao": "Dano 4 em Área Linha (Ácido; Esquiva CD 14)."
+      },
+      {
+        "nome": "Sentido Sísmico",
+        "construcao": "Sentidos 3 (Sentido Sísmico, Visão no Escuro 2)."
+      }
+    ],
+    "ataques": [
+      {
+        "nome": "Mandíbulas Ácidas",
+        "bonus": 4,
+        "dano": 4,
+        "critico": 20,
+        "descricao": "Agarra o alvo"
+      },
+      {
+        "nome": "Jato Ácido",
+        "bonus": 0,
+        "dano": 4,
+        "critico": 20,
+        "descricao": "Área Linha (Esquiva CD 14)"
+      }
+    ],
+    "equipamento": []
+  }
+}

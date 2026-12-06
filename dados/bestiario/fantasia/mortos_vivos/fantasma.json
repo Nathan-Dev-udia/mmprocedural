@@ -1,0 +1,81 @@
+{
+  "id": "fantasia/mortos_vivos/fantasma",
+  "genero": "fantasia",
+  "nome": "Fantasma",
+  "familia": "Espectro",
+  "variante": "Fantasma",
+  "padrao": false,
+  "tipo": "Morto-Vivo",
+  "subtipo": "Incorpóreo",
+  "papel": "Emboscador / Controlador",
+  "tamanho": "Médio",
+  "nivel_poder": 6,
+  "ambientes": [
+    "Ruínas",
+    "Criptas",
+    "Masmorras",
+    "Castelos"
+  ],
+  "descricao": "Alma presa ao mundo dos vivos por uma tarefa inacabada, capaz de envelhecer mortais com o olhar e possuir corpos vivos.",
+  "tatica": "Tenta possuir o guerreiro mais forte do grupo ou aterrorizar com o Olhar Horripilante antes de desaparecer pela parede.",
+  "fonte": "Manual dos Monstros (D&D 5e), p. 140, adaptado para M&M 3e",
+  "ficha": {
+    "habilidades": {
+      "For": -5,
+      "Vig": -5,
+      "Agi": 3,
+      "Des": 1,
+      "Lut": 4,
+      "Int": 0,
+      "Pro": 2,
+      "Pre": 3
+    },
+    "defesas": {
+      "Esquiva": 6,
+      "Aparar": 6,
+      "Fortitude": 0,
+      "Resistencia": 6,
+      "Vontade": 6
+    },
+    "pericias": {
+      "Furtividade": 6,
+      "Percepção": 4,
+      "Intimidação": 6
+    },
+    "vantagens": [
+      "Esconder-se à Plena Vista"
+    ],
+    "poderes": [
+      {
+        "nome": "Corpo Etéreo",
+        "construcao": "Insubstancial 4 (Incorpóreo, Afeta Corpóreo); Voo 3; Proteção 6."
+      },
+      {
+        "nome": "Fisiologia de Morto-Vivo",
+        "construcao": "Imunidade 30 (efeitos de Fortitude)."
+      },
+      {
+        "nome": "Olhar Horripilante",
+        "construcao": "Aflição 6 (Vontade CD 16; Prejudicado, Atordoado, Paralisado; Desc. Medo)."
+      },
+      {
+        "nome": "Possessão",
+        "construcao": "Aflição 6 (Vontade CD 16; Tonto, Compelido, Controlado; Desaparece dentro do alvo)."
+      },
+      {
+        "nome": "Visão no Escuro",
+        "construcao": "Sentidos 4 (Visão no Escuro 4)."
+      }
+    ],
+    "ataques": [
+      {
+        "nome": "Toque Definhador",
+        "bonus": 6,
+        "dano": 6,
+        "critico": 20,
+        "descricao": "Dano incorpóreo"
+      }
+    ],
+    "equipamento": []
+  }
+}

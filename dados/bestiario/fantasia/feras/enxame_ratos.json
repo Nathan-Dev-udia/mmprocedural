@@ -1,0 +1,68 @@
+{
+  "id": "fantasia/feras/enxame_ratos",
+  "genero": "fantasia",
+  "nome": "Enxame de Ratos",
+  "familia": "Rato Gigante",
+  "variante": "Enxame",
+  "padrao": false,
+  "tipo": "Besta",
+  "subtipo": "Enxame",
+  "papel": "Lacaio / Emboscador",
+  "tamanho": "Médio",
+  "nivel_poder": 2,
+  "ambientes": [
+    "Ruínas",
+    "Pântanos",
+    "Estradas",
+    "Esgotos"
+  ],
+  "descricao": "Tapete vivo de dezenas de ratos famintos que avança sobre botas e capas mordendo tudo pelo caminho.",
+  "tatica": "Cerca um alvo só ignorando armas perfurantes únicas; foge rápido diante de fogo ou área.",
+  "fonte": "Manual dos Monstros (D&D 5e), p. 324, adaptado para M&M 3e",
+  "ficha": {
+    "habilidades": {
+      "For": 0,
+      "Vig": 2,
+      "Agi": 3,
+      "Des": 0,
+      "Lut": 2,
+      "Int": -4,
+      "Pro": 1,
+      "Pre": -3
+    },
+    "defesas": {
+      "Esquiva": 3,
+      "Aparar": 3,
+      "Fortitude": 3,
+      "Resistencia": 1,
+      "Vontade": 1
+    },
+    "pericias": {
+      "Furtividade": 5,
+      "Percepção": 3
+    },
+    "vantagens": [
+      "Iniciativa Aprimorada"
+    ],
+    "poderes": [
+      {
+        "nome": "Corpo de Enxame",
+        "construcao": "Metade do dano contra ataques de alvo único; sofre +2 de dano em Área."
+      },
+      {
+        "nome": "Faro de Enxame",
+        "construcao": "Sentidos 2 (Faro Aguçado, Visão no Escuro 1)."
+      }
+    ],
+    "ataques": [
+      {
+        "nome": "Milhares de Mordidas",
+        "bonus": 2,
+        "dano": 2,
+        "critico": 20,
+        "descricao": "Atinge quem está no mesmo espaço"
+      }
+    ],
+    "equipamento": []
+  }
+}

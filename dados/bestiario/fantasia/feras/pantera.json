@@ -1,0 +1,72 @@
+{
+  "id": "fantasia/feras/pantera",
+  "genero": "fantasia",
+  "nome": "Pantera",
+  "familia": "Pantera",
+  "variante": "Comum",
+  "padrao": true,
+  "tipo": "Besta",
+  "subtipo": "Felino",
+  "papel": "Predador / Emboscador",
+  "tamanho": "Médio",
+  "nivel_poder": 4,
+  "ambientes": [
+    "Florestas",
+    "Montanhas",
+    "Colinas",
+    "Selvas"
+  ],
+  "descricao": "Grande felino negro de músculos elásticos e passo silencioso que caça de cima de galhos e escarpas.",
+  "tatica": "Salta da cobertura sobre o alvo mais afastado, derrubando-o antes de rasgar com as garras.",
+  "fonte": "Guia do Mestre de Jogo, p. 227 (Leão), adaptado para M&M 3e",
+  "ficha": {
+    "habilidades": {
+      "For": 3,
+      "Vig": 3,
+      "Agi": 5,
+      "Des": 1,
+      "Lut": 4,
+      "Int": -4,
+      "Pro": 3,
+      "Pre": -1
+    },
+    "defesas": {
+      "Esquiva": 5,
+      "Aparar": 5,
+      "Fortitude": 5,
+      "Resistencia": 3,
+      "Vontade": 3
+    },
+    "pericias": {
+      "Furtividade": 6,
+      "Percepção": 5,
+      "Acrobacia": 4,
+      "Atletismo": 4
+    },
+    "vantagens": [
+      "Ação em Movimento",
+      "Derrubar Aprimorado",
+      "Iniciativa Aprimorada"
+    ],
+    "poderes": [
+      {
+        "nome": "Passada Felina",
+        "construcao": "Velocidade 2; Salto 1."
+      },
+      {
+        "nome": "Sentidos Felinos",
+        "construcao": "Sentidos 3 (Visão na Penumbra, Olfato Aguçado, Rastrear)."
+      }
+    ],
+    "ataques": [
+      {
+        "nome": "Mordida e Garras",
+        "bonus": 4,
+        "dano": 4,
+        "critico": 20,
+        "descricao": "Pode derrubar após o bote (Derrubar Aprimorado)"
+      }
+    ],
+    "equipamento": []
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "fantasia/monstruosidades/lobo_invernal",
+  "genero": "fantasia",
+  "nome": "Lobo Invernal",
+  "familia": "Lobo",
+  "variante": "Invernal",
+  "padrao": false,
+  "tipo": "Monstruosidade",
+  "subtipo": "Canídeo Elemental",
+  "papel": "Predador",
+  "tamanho": "Grande",
+  "nivel_poder": 4,
+  "ambientes": [
+    "Montanhas",
+    "Florestas",
+    "Tundras",
+    "Geleiras"
+  ],
+  "descricao": "Lobo branco gigantesco de inteligência astuta e hálito glacial, capaz de falar com gigantes e caçar em matilhas coordenadas.",
+  "tatica": "Abre com o sopro congelante sobre o grupo junto e depois derruba o alvo mais lento.",
+  "fonte": "Manual dos Monstros (D&D 5e), p. 331, adaptado para M&M 3e",
+  "ficha": {
+    "habilidades": {
+      "For": 4,
+      "Vig": 4,
+      "Agi": 2,
+      "Des": 0,
+      "Lut": 4,
+      "Int": -1,
+      "Pro": 2,
+      "Pre": -1
+    },
+    "defesas": {
+      "Esquiva": 4,
+      "Aparar": 4,
+      "Fortitude": 5,
+      "Resistencia": 4,
+      "Vontade": 3
+    },
+    "pericias": {
+      "Furtividade": 5,
+      "Percepção": 5,
+      "Atletismo": 3
+    },
+    "vantagens": [
+      "Derrubar Aprimorado",
+      "Trabalho em Equipe"
+    ],
+    "poderes": [
+      {
+        "nome": "Porte Grande",
+        "construcao": "Crescimento 2 (já somado em tamanho e defesas; Permanente, Inato)."
+      },
+      {
+        "nome": "Pelo Glacial",
+        "construcao": "Imunidade 5 (Frio)."
+      },
+      {
+        "nome": "Sopro Congelante",
+        "construcao": "Dano 4 em Área Cone (Frio; Esquiva CD 14 para metade)."
+      },
+      {
+        "nome": "Sentidos Caninos",
+        "construcao": "Sentidos 3 (Olfato Aguçado, Rastrear, Visão na Penumbra)."
+      }
+    ],
+    "ataques": [
+      {
+        "nome": "Mordida Glacial",
+        "bonus": 4,
+        "dano": 4,
+        "critico": 20,
+        "descricao": "Dano de frio + derrubar"
+      },
+      {
+        "nome": "Sopro Congelante",
+        "bonus": 0,
+        "dano": 4,
+        "critico": 20,
+        "descricao": "Área Cone (Esquiva CD 14)"
+      }
+    ],
+    "equipamento": []
+  }
+}

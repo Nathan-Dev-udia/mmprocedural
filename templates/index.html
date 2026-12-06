@@ -50,21 +50,67 @@
         </div>
         <p class="dica">Trocar o gênero recarrega a página com os arquétipos, equipamentos e preços dele.</p>
         {% set deste_genero = livros | selectattr("genero", "equalto", opcoes.genero.id) | list %}
-        {% if deste_genero %}
-        <div class="livros-do-genero">
-          <span>Livros deste gênero:</span>
-          {% for tipo in deste_genero[0].tipos %}
-          <a class="botao pequeno destaque" data-livro href="{{ url_for('baixar_livro', genero_id=opcoes.genero.id, tipo=tipo) }}">Baixar {{ nomes_dos_livros[tipo] }} (.docx)</a>
-          {% endfor %}
-        </div>
-        {% endif %}
         {% set planilhas_deste_genero = planilhas | selectattr("genero", "equalto", opcoes.genero.id) | list %}
-        {% if planilhas_deste_genero %}
-        <div class="livros-do-genero">
-          <span>Planilhas deste gênero:</span>
-          {% for tipo in planilhas_deste_genero[0].tipos %}
-          <a class="botao pequeno destaque" href="{{ url_for('baixar_planilha', genero_id=opcoes.genero.id, tipo=tipo) }}">Baixar {{ nomes_das_planilhas[tipo] }} (.xlsx)</a>
-          {% endfor %}
+        {% if deste_genero or planilhas_deste_genero %}
+        {% set tipos_livro = deste_genero[0].tipos if deste_genero else [] %}
+        {% set principais = tipos_livro | select("in", ["jogador", "mestre"]) | list %}
+        {% set suplementos = tipos_livro | reject("in", ["jogador", "mestre"]) | list %}
+        {% set tipos_planilha = planilhas_deste_genero[0].tipos if planilhas_deste_genero else [] %}
+        <div class="materiais-genero">
+          <div class="materiais-cabecalho">
+            <span class="materiais-titulo">Materiais de apoio — {{ opcoes.genero.nome }}</span>
+          </div>
+          {% if principais %}
+          <div class="materiais-principais">
+            {% for tipo in principais %}
+            <a class="botao pequeno destaque material-principal" data-livro href="{{ url_for('baixar_livro', genero_id=opcoes.genero.id, tipo=tipo) }}">
+              <span>{{ nomes_dos_livros[tipo] }}</span>
+              <span class="badge-formato badge-docx">DOCX</span>
+            </a>
+            {% endfor %}
+          </div>
+          {% endif %}
+          {% if suplementos or tipos_planilha %}
+          <details class="materiais-extras">
+            <summary>
+              {% if suplementos and tipos_planilha %}
+              Suplementos e planilhas ({{ suplementos | length }} {{ 'guia' if suplementos | length == 1 else 'guias' }} · {{ tipos_planilha | length }} {{ 'planilha' if tipos_planilha | length == 1 else 'planilhas' }})
+              {% elif suplementos %}
+              Guias e suplementos ({{ suplementos | length }})
+              {% else %}
+              Planilhas de consulta ({{ tipos_planilha | length }})
+              {% endif %}
+            </summary>
+            <div class="materiais-grid">
+              {% if suplementos %}
+              <div class="materiais-grupo">
+                <h4>Guias e suplementos (.docx)</h4>
+                <div class="materiais-lista">
+                  {% for tipo in suplementos %}
+                  <a class="material-link" data-livro href="{{ url_for('baixar_livro', genero_id=opcoes.genero.id, tipo=tipo) }}">
+                    <span>{{ nomes_dos_livros[tipo] }}</span>
+                    <span class="badge-formato badge-docx">DOCX</span>
+                  </a>
+                  {% endfor %}
+                </div>
+              </div>
+              {% endif %}
+              {% if tipos_planilha %}
+              <div class="materiais-grupo">
+                <h4>Planilhas de consulta (.xlsx)</h4>
+                <div class="materiais-lista">
+                  {% for tipo in tipos_planilha %}
+                  <a class="material-link" href="{{ url_for('baixar_planilha', genero_id=opcoes.genero.id, tipo=tipo) }}">
+                    <span>{{ nomes_das_planilhas[tipo] }}</span>
+                    <span class="badge-formato badge-xlsx">XLSX</span>
+                  </a>
+                  {% endfor %}
+                </div>
+              </div>
+              {% endif %}
+            </div>
+          </details>
+          {% endif %}
         </div>
         {% endif %}
       </section>
@@ -375,6 +421,19 @@
           <span>Categoria</span>
           <select id="viagem-categoria"></select>
           <small id="viagem-categoria-descricao"></small>
+        </label>
+        <label class="campo">
+          <span>NP da campanha <small>(opcional)</small></span>
+          <input type="number" id="viagem-np" min="1" max="20" placeholder="Livre">
+          <small>Filtra criaturas do Bestiário pelo NP e papel (Lacaio, Soldado ou Chefe).</small>
+        </label>
+        <label class="campo">
+          <span>Tamanho do grupo</span>
+          <select id="viagem-grupo">
+            <option value="grupo">Grupo (3–5 PJs)</option>
+            <option value="solo">Solo / dupla (1–2 PJs)</option>
+          </select>
+          <small>Ajusta o NP dos encontros quando o NP da campanha está preenchido.</small>
         </label>
       </div>
       <div class="campos">

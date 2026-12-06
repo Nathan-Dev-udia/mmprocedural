@@ -23,11 +23,19 @@
   </main>
   <footer class="rodape">
     {% if livros %}
-    <p class="rodape-livros">Livros:
-      {% for livro in livros %}{% for tipo in livro.tipos %}
-      <a data-livro href="{{ url_for('baixar_livro', genero_id=livro.genero, tipo=tipo) }}">{{ nomes_dos_livros[tipo] | replace("Livro do ", "") }} ({{ livro.nome }})</a>{% if not loop.last %} · {% endif %}
-      {% endfor %}{% if not loop.last %} · {% endif %}{% endfor %}
-    </p>
+    <details class="rodape-detalhes">
+      <summary>Biblioteca completa de livros (.docx)</summary>
+      <div class="rodape-lista">
+        {% for livro in livros %}
+        <div class="rodape-genero">
+          <strong>{{ livro.nome }}:</strong>
+          {% for tipo in livro.tipos %}
+          <a data-livro href="{{ url_for('baixar_livro', genero_id=livro.genero, tipo=tipo) }}">{{ nomes_dos_livros[tipo] | replace("Livro do ", "") | replace("Livro das ", "") }}</a>{% if not loop.last %} · {% endif %}
+          {% endfor %}
+        </div>
+        {% endfor %}
+      </div>
+    </details>
     {% endif %}
   </footer>
   <div class="versao-canto" title="{% if commit %}Commit em execução: {{ commit }}{% else %}Versão do site{% endif %}">v{{ versao }}</div>

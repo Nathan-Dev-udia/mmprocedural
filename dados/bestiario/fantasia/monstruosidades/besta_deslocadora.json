@@ -1,0 +1,78 @@
+{
+  "id": "fantasia/monstruosidades/besta_deslocadora",
+  "genero": "fantasia",
+  "nome": "Besta Deslocadora",
+  "familia": "Besta Deslocadora",
+  "variante": "Comum",
+  "padrao": true,
+  "tipo": "Monstruosidade",
+  "subtipo": "Pantera Planar",
+  "papel": "Predador / Emboscador",
+  "tamanho": "Grande",
+  "nivel_poder": 6,
+  "ambientes": [
+    "Florestas",
+    "Ruínas",
+    "Subterrâneo"
+  ],
+  "descricao": "Pantera sombria de seis patas com dois tentáculos farpados nos ombros e ilusão constante que projeta seu corpo fora do lugar real.",
+  "tatica": "Mantém o deslocamento ativo para dificultar flechas e magias, golpeando com os dois tentáculos a 3 m.",
+  "fonte": "Manual dos Monstros (D&D 5e), p. 25, adaptado para M&M 3e",
+  "ficha": {
+    "habilidades": {
+      "For": 4,
+      "Vig": 4,
+      "Agi": 4,
+      "Des": 1,
+      "Lut": 6,
+      "Int": -2,
+      "Pro": 3,
+      "Pre": -1
+    },
+    "defesas": {
+      "Esquiva": 7,
+      "Aparar": 7,
+      "Fortitude": 6,
+      "Resistencia": 5,
+      "Vontade": 5
+    },
+    "pericias": {
+      "Furtividade": 8,
+      "Percepção": 6,
+      "Acrobacia": 4
+    },
+    "vantagens": [
+      "Ação em Movimento",
+      "Esquiva Fabulosa",
+      "Iniciativa Aprimorada"
+    ],
+    "poderes": [
+      {
+        "nome": "Porte Grande",
+        "construcao": "Crescimento 2 (já somado em tamanho e defesas; Permanente, Inato)."
+      },
+      {
+        "nome": "Deslocamento Ilusório",
+        "construcao": "Camuflagem 2 (Visão; Parcial — ataques sofrem –2 até acertarem a criatura no turno)."
+      },
+      {
+        "nome": "Tentáculos Alongados",
+        "construcao": "Alcance 1 (3 m nos tentáculos)."
+      },
+      {
+        "nome": "Visão no Escuro",
+        "construcao": "Sentidos 3 (Visão no Escuro 3)."
+      }
+    ],
+    "ataques": [
+      {
+        "nome": "Tentáculos Farpados",
+        "bonus": 6,
+        "dano": 5,
+        "critico": 20,
+        "descricao": "Alcance 3 m"
+      }
+    ],
+    "equipamento": []
+  }
+}

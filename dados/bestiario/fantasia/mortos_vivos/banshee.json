@@ -1,0 +1,85 @@
+{
+  "id": "fantasia/mortos_vivos/banshee",
+  "genero": "fantasia",
+  "nome": "Banshee",
+  "familia": "Espectro",
+  "variante": "Banshee",
+  "padrao": false,
+  "tipo": "Morto-Vivo",
+  "subtipo": "Incorpóreo",
+  "papel": "Controlador / Chefe",
+  "tamanho": "Médio",
+  "nivel_poder": 6,
+  "ambientes": [
+    "Ruínas",
+    "Florestas",
+    "Criptas",
+    "Pântanos"
+  ],
+  "descricao": "Espírito élfico feminino translúcido consumido pela vaidade e amargura cujo lamento gela o sangue e pode derrubar um grupo inteiro.",
+  "tatica": "Surge de paredes ou névoa soltando o Lamento Mortal assim que o grupo se reúne, depois persegue sobreviventes.",
+  "fonte": "Manual dos Monstros (D&D 5e), p. 23, adaptado para M&M 3e",
+  "ficha": {
+    "habilidades": {
+      "For": -5,
+      "Vig": -5,
+      "Agi": 3,
+      "Des": 1,
+      "Lut": 4,
+      "Int": 1,
+      "Pro": 2,
+      "Pre": 3
+    },
+    "defesas": {
+      "Esquiva": 6,
+      "Aparar": 6,
+      "Fortitude": 0,
+      "Resistencia": 6,
+      "Vontade": 6
+    },
+    "pericias": {
+      "Furtividade": 6,
+      "Percepção": 5,
+      "Intimidação": 8
+    },
+    "vantagens": [
+      "Iniciativa Aprimorada",
+      "Assustar"
+    ],
+    "poderes": [
+      {
+        "nome": "Forma Espectral",
+        "construcao": "Insubstancial 4 (Incorpóreo, Afeta Corpóreo); Voo 3; Proteção 6."
+      },
+      {
+        "nome": "Fisiologia de Morto-Vivo",
+        "construcao": "Imunidade 30 (efeitos de Fortitude)."
+      },
+      {
+        "nome": "Lamento Mortal",
+        "construcao": "Aflição 6 em Área Auditiva (Resistido por Fortitude ou Vontade; Tonto, Atordoado, Incapacitado)."
+      },
+      {
+        "nome": "Visão no Escuro",
+        "construcao": "Sentidos 4 (Visão no Escuro 4)."
+      }
+    ],
+    "ataques": [
+      {
+        "nome": "Toque Corruptor",
+        "bonus": 6,
+        "dano": 6,
+        "critico": 20,
+        "descricao": "Dano incorpóreo"
+      },
+      {
+        "nome": "Lamento Mortal",
+        "bonus": 0,
+        "dano": 6,
+        "critico": 20,
+        "descricao": "Área Auditiva (CD 16)"
+      }
+    ],
+    "equipamento": []
+  }
+}

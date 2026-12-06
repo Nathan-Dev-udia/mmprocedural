@@ -1,0 +1,81 @@
+{
+  "id": "fantasia/sobrenatural/elemental_ar",
+  "genero": "fantasia",
+  "nome": "Elemental do Ar",
+  "familia": "Elemental",
+  "variante": "Ar",
+  "padrao": false,
+  "tipo": "Elemental",
+  "subtipo": "Ar",
+  "papel": "Aéreo / Controlador",
+  "tamanho": "Grande",
+  "nivel_poder": 6,
+  "ambientes": [
+    "Montanhas",
+    "Penhascos",
+    "Estradas",
+    "Planos Elementais"
+  ],
+  "descricao": "Redemoinho vivo de nuvens escuras e ventos cortantes que varre picos e desfiladeiros.",
+  "tatica": "Sobrepõe o grupo pelo alto, levanta um tufão em área e derruba arqueiros e conjuradores.",
+  "fonte": "Manual dos Monstros (D&D 5e), p. 124, adaptado para M&M 3e",
+  "ficha": {
+    "habilidades": {
+      "For": 2,
+      "Vig": 3,
+      "Agi": 6,
+      "Des": 2,
+      "Lut": 5,
+      "Int": -2,
+      "Pro": 1,
+      "Pre": -2
+    },
+    "defesas": {
+      "Esquiva": 7,
+      "Aparar": 7,
+      "Fortitude": 5,
+      "Resistencia": 5,
+      "Vontade": 4
+    },
+    "pericias": {
+      "Acrobacia": 6,
+      "Percepção": 4,
+      "Furtividade": 4
+    },
+    "vantagens": [
+      "Ação em Movimento",
+      "Evasão",
+      "Iniciativa Aprimorada"
+    ],
+    "poderes": [
+      {
+        "nome": "Porte Grande",
+        "construcao": "Crescimento 2 (já somado em tamanho e defesas; Permanente, Inato)."
+      },
+      {
+        "nome": "Corpo de Vento",
+        "construcao": "Voo 6 (200 km/h); Insubstancial 2 (Gasoso); Imunidade 10 (Venenos, Doenças, Sufocamento, Sono)."
+      },
+      {
+        "nome": "Redemoinho",
+        "construcao": "Dano 6 em Área Explosão (Fortitude ou Esquiva CD 16; empurra e derruba quem falhar)."
+      }
+    ],
+    "ataques": [
+      {
+        "nome": "Rajada Cortante",
+        "bonus": 6,
+        "dano": 6,
+        "critico": 20
+      },
+      {
+        "nome": "Redemoinho",
+        "bonus": 0,
+        "dano": 6,
+        "critico": 20,
+        "descricao": "Área Explosão (Esquiva CD 16)"
+      }
+    ],
+    "equipamento": []
+  }
+}

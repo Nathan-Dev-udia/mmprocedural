@@ -1,0 +1,82 @@
+{
+  "id": "fantasia/humanoides/orc_guerreiro",
+  "genero": "fantasia",
+  "nome": "Orc Guerreiro",
+  "familia": "Orc",
+  "variante": "Guerreiro",
+  "padrao": true,
+  "tipo": "Humanoide",
+  "subtipo": "Orc",
+  "papel": "Bruto / Soldado",
+  "tamanho": "Médio",
+  "nivel_poder": 4,
+  "ambientes": [
+    "Montanhas",
+    "Estradas",
+    "Florestas",
+    "Ruínas",
+    "Acampamentos"
+  ],
+  "descricao": "Invasor musculoso de presas salientes que vive para o saque e respeita apenas a força bruta no campo de batalha.",
+  "tatica": "Avança gritando contra a linha de frente usando Ataque Poderoso com o machado grande.",
+  "fonte": "Manual dos Monstros (D&D 5e), p. 246, adaptado para M&M 3e",
+  "ficha": {
+    "habilidades": {
+      "For": 4,
+      "Vig": 4,
+      "Agi": 1,
+      "Des": 1,
+      "Lut": 4,
+      "Int": -1,
+      "Pro": 0,
+      "Pre": 0
+    },
+    "defesas": {
+      "Esquiva": 3,
+      "Aparar": 4,
+      "Fortitude": 5,
+      "Resistencia": 4,
+      "Vontade": 3
+    },
+    "pericias": {
+      "Intimidação": 5,
+      "Atletismo": 4,
+      "Percepção": 2
+    },
+    "vantagens": [
+      "Ataque Poderoso",
+      "Duro de Matar"
+    ],
+    "poderes": [
+      {
+        "nome": "Visão no Escuro",
+        "construcao": "Sentidos 3 (Visão no Escuro 3)."
+      },
+      {
+        "nome": "Ímpeto Agressivo",
+        "construcao": "Velocidade 1 ao avançar em direção a um inimigo visível."
+      }
+    ],
+    "ataques": [
+      {
+        "nome": "Machado Grande",
+        "bonus": 4,
+        "dano": 4,
+        "critico": 20,
+        "descricao": "Pesado, duas mãos"
+      },
+      {
+        "nome": "Azagaia",
+        "bonus": 3,
+        "dano": 4,
+        "critico": 20,
+        "descricao": "Arremesso antes da carga"
+      }
+    ],
+    "equipamento": [
+      "Gibão de peles",
+      "Machado grande",
+      "2× Azagaia"
+    ]
+  }
+}

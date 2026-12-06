@@ -1,0 +1,74 @@
+{
+  "id": "fantasia/feras/aguia_gigante",
+  "genero": "fantasia",
+  "nome": "Águia Gigante",
+  "familia": "Águia",
+  "variante": "Gigante",
+  "padrao": true,
+  "tipo": "Besta",
+  "subtipo": "Ave",
+  "papel": "Predador / Aéreo",
+  "tamanho": "Grande",
+  "nivel_poder": 4,
+  "ambientes": [
+    "Montanhas",
+    "Penhascos",
+    "Estradas",
+    "Colinas"
+  ],
+  "descricao": "Ave de rapina nobre e inteligente do tamanho de um cavalo, capaz de compreender línguas antigas e carregar um cavaleiro.",
+  "tatica": "Mergulha dos picos com o sol às costas, ataca com as garras e sobe fora do alcance corpo a corpo.",
+  "fonte": "Manual dos Monstros (D&D 5e), p. 318, adaptado para M&M 3e",
+  "ficha": {
+    "habilidades": {
+      "For": 3,
+      "Vig": 3,
+      "Agi": 4,
+      "Des": 1,
+      "Lut": 4,
+      "Int": -1,
+      "Pro": 3,
+      "Pre": 0
+    },
+    "defesas": {
+      "Esquiva": 5,
+      "Aparar": 4,
+      "Fortitude": 4,
+      "Resistencia": 3,
+      "Vontade": 4
+    },
+    "pericias": {
+      "Percepção": 7,
+      "Acrobacia": 4,
+      "Atletismo": 2
+    },
+    "vantagens": [
+      "Ação em Movimento",
+      "Agarrar Aprimorado"
+    ],
+    "poderes": [
+      {
+        "nome": "Porte Grande",
+        "construcao": "Crescimento 2 (já somado em tamanho e defesas; Permanente, Inato)."
+      },
+      {
+        "nome": "Asas Majestosas",
+        "construcao": "Voo 4 (Asas)."
+      },
+      {
+        "nome": "Olhos de Rapina",
+        "construcao": "Sentidos 2 (Visão Estendida 2)."
+      }
+    ],
+    "ataques": [
+      {
+        "nome": "Garras e Bico",
+        "bonus": 4,
+        "dano": 4,
+        "critico": 20,
+        "descricao": "Pode agarrar presas Médias em voo"
+      }
+    ],
+    "equipamento": []
+  }
+}

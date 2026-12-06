@@ -9,9 +9,22 @@
   let categoria = null;
   let opcoes = null;
   let inicializado = false;
-  // O que atravessa os períodos: dia, clima do dia, se já houve combate hoje e o diário.
-  const novaViagem = (situacao = { ...PADRAO }) => ({ dia: 1, clima: null, combateHoje: false, diario: [], situacao });
+  // O que atravessa os períodos: dia, clima do dia, se já houve combate hoje, NP da campanha e o diário.
+  const novaViagem = (situacao = { ...PADRAO }, npCampanha = "", tamanhoGrupo = "grupo") => ({
+    dia: 1, clima: null, combateHoje: false, diario: [], situacao, npCampanha, tamanhoGrupo,
+  });
   let viagem = novaViagem();
+
+  function npCampanhaAtual() {
+    const input = el("viagem-np");
+    if (!input || input.value === "") return null;
+    return Number(input.value);
+  }
+
+  function tamanhoGrupoAtual() {
+    const sel = el("viagem-grupo");
+    return sel ? sel.value : "grupo";
+  }
 
   function escapar(texto) {
     return String(texto ?? "")
@@ -80,7 +93,14 @@
     const resposta = await fetch("/api/viagem/previa", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ categoria, situacao: situacaoAtual(), dados: dadosInformados(true), clima_atual: viagem.clima }),
+      body: JSON.stringify({
+        categoria,
+        situacao: situacaoAtual(),
+        dados: dadosInformados(true),
+        clima_atual: viagem.clima,
+        np_campanha: npCampanhaAtual(),
+        tamanho_grupo: tamanhoGrupoAtual(),
+      }),
     });
     const p = await resposta.json();
     if (pedido !== pedidoDaPrevia) return;  // chegou uma resposta mais nova
@@ -118,11 +138,19 @@
     el("viagem-narrar").innerHTML = r.narrar.map((linha) => {
       let extra = "";
       if (linha.regra) extra += `<br><small>Regra: ${escapar(linha.regra)}</small>`;
+      if (linha.resumo_ficha) extra += `<br><small>${escapar(linha.resumo_ficha)}</small>`;
       if (linha.ficha) {
+        const npSugerido = linha.np_sugerido ? Number(linha.np_sugerido) : null;
         extra += `<br><small>Ficha base: ${escapar(linha.ficha)}</small> `;
-        extra += linha.bestiario_id
-          ? `<a class="link" href="/?aba=bestiario#bestiario/${escapar(linha.bestiario_id)}" target="_blank" rel="noopener">ver ficha ↗</a>`
-          : `<small>(gere na aba Fichas de NPC)</small>`;
+        if (linha.bestiario_id) {
+          const queryNp = npSugerido ? `&np=${npSugerido}` : "";
+          const queryPdf = npSugerido ? `?np=${npSugerido}` : "";
+          const caminho = linha.bestiario_id.split("/").map(encodeURIComponent).join("/");
+          extra += `<a class="link" href="/?aba=bestiario${queryNp}#bestiario/${escapar(linha.bestiario_id)}" target="_blank" rel="noopener">ver ficha${npSugerido ? ` (NP ${npSugerido})` : ""} ↗</a> `;
+          extra += `<a class="link" href="/bestiario/${caminho}.pdf${queryPdf}" target="_blank" rel="noopener">PDF ↗</a>`;
+        } else {
+          extra += `<small>(gere na aba Fichas de NPC${npSugerido ? ` · NP ${npSugerido}` : ""})</small>`;
+        }
       }
       return `<div><dt>${escapar(linha.rotulo)}</dt><dd>${escapar(linha.texto)}${extra}</dd></div>`;
     }).join("");
@@ -148,7 +176,15 @@
       const resposta = await fetch("/api/viagem/rolar", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ categoria, situacao, dados: dadosInformados(), clima_atual: viagem.clima, combate_hoje: viagem.combateHoje }),
+        body: JSON.stringify({
+          categoria,
+          situacao,
+          dados: dadosInformados(),
+          clima_atual: viagem.clima,
+          combate_hoje: viagem.combateHoje,
+          np_campanha: npCampanhaAtual(),
+          tamanho_grupo: tamanhoGrupoAtual(),
+        }),
       });
       const r = await resposta.json();
       if (!resposta.ok) throw new Error(r.erro || "Não consegui rolar.");
@@ -212,6 +248,8 @@
       if (rotulos[span.dataset.viagemDadoRotulo]) span.textContent = rotulos[span.dataset.viagemDadoRotulo];
     });
     carregar();
+    if (el("viagem-np")) el("viagem-np").value = viagem.npCampanha ?? "";
+    if (el("viagem-grupo")) el("viagem-grupo").value = viagem.tamanhoGrupo || "grupo";
     for (const [campo, lista] of Object.entries(CAMPOS)) {
       const select = el(`viagem-${campo}`);
       select.innerHTML = opcoes[lista].map((i) => `<option value="${escapar(i.id)}">${escapar(i.id)}</option>`).join("");
@@ -247,13 +285,27 @@
     seletor.value = inicial;
     seletor.addEventListener("change", () => abrirCategoria(seletor.value, categorias));
     for (const campo of Object.keys(CAMPOS)) el(`viagem-${campo}`).addEventListener("change", () => mudouCampo(campo));
+    if (el("viagem-np")) {
+      el("viagem-np").addEventListener("input", () => {
+        viagem.npCampanha = el("viagem-np").value;
+        salvar();
+        agendarPrevia();
+      });
+    }
+    if (el("viagem-grupo")) {
+      el("viagem-grupo").addEventListener("change", () => {
+        viagem.tamanhoGrupo = el("viagem-grupo").value;
+        salvar();
+        agendarPrevia();
+      });
+    }
     document.querySelectorAll("[data-viagem-dado]").forEach((input) => input.addEventListener("input", agendarPrevia));
     document.querySelector("details.viagem-dados").addEventListener("toggle", atualizarPrevia);
     el("viagem-rolar").addEventListener("click", rolarPeriodo);
     el("viagem-proximo").addEventListener("click", proximoPeriodo);
     el("viagem-novo-dia").addEventListener("click", () => { novoDia(); salvar(); });
     el("viagem-limpar-diario").addEventListener("click", () => {
-      viagem = novaViagem(situacaoAtual());
+      viagem = novaViagem(situacaoAtual(), el("viagem-np") ? el("viagem-np").value : "", tamanhoGrupoAtual());
       salvar();
       desenharDia();
       desenharDiario();

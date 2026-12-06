@@ -1,0 +1,81 @@
+{
+  "id": "fantasia/humanoides/kobold",
+  "genero": "fantasia",
+  "nome": "Kobold",
+  "familia": "Kobold",
+  "variante": "Comum",
+  "padrao": true,
+  "tipo": "Humanoide",
+  "subtipo": "Reptiliano",
+  "papel": "Lacaio / Emboscador",
+  "tamanho": "Pequeno",
+  "nivel_poder": 1,
+  "ambientes": [
+    "Montanhas",
+    "Ruínas",
+    "Cavernas",
+    "Estradas",
+    "Masmorras"
+  ],
+  "descricao": "Pequeno humanoide dracônico covarde sozinho, mas mortal em bandos que preparam armadilhas, fundas e túneis estreitos.",
+  "tatica": "Dispara de cobertura ou de buracos no teto, cerca alvos caídos com aliados e foge se o líder cair.",
+  "fonte": "Manual dos Monstros (D&D 5e), p. 201, adaptado para M&M 3e",
+  "ficha": {
+    "habilidades": {
+      "For": -1,
+      "Vig": 0,
+      "Agi": 2,
+      "Des": 2,
+      "Lut": 1,
+      "Int": -1,
+      "Pro": 0,
+      "Pre": -1
+    },
+    "defesas": {
+      "Esquiva": 1,
+      "Aparar": 1,
+      "Fortitude": 1,
+      "Resistencia": 1,
+      "Vontade": 1
+    },
+    "pericias": {
+      "Furtividade": 4,
+      "Percepção": 2,
+      "Tecnologia": 2
+    },
+    "vantagens": [
+      "Trabalho em Equipe",
+      "Ataque à Distância"
+    ],
+    "poderes": [
+      {
+        "nome": "Porte Pequeno",
+        "construcao": "Encolhimento 2 (já somado em tamanho e defesas; Permanente, Inato)."
+      },
+      {
+        "nome": "Visão no Escuro",
+        "construcao": "Sentidos 3 (Visão no Escuro 3; sensível à luz solar direta: –1 em Percepção)."
+      }
+    ],
+    "ataques": [
+      {
+        "nome": "Adaga",
+        "bonus": 1,
+        "dano": 1,
+        "critico": 20
+      },
+      {
+        "nome": "Funda",
+        "bonus": 1,
+        "dano": 1,
+        "critico": 20,
+        "descricao": "Ataque à distância"
+      }
+    ],
+    "equipamento": [
+      "Adaga",
+      "Funda",
+      "Armadilha improvisada"
+    ]
+  }
+}

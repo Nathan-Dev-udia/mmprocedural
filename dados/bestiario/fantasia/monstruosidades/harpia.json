@@ -1,0 +1,76 @@
+{
+  "id": "fantasia/monstruosidades/harpia",
+  "genero": "fantasia",
+  "nome": "Harpia",
+  "familia": "Harpia",
+  "variante": "Comum",
+  "padrao": true,
+  "tipo": "Monstruosidade",
+  "subtipo": "Harpia",
+  "papel": "Aéreo / Controlador",
+  "tamanho": "Médio",
+  "nivel_poder": 4,
+  "ambientes": [
+    "Montanhas",
+    "Penhascos",
+    "Ruínas",
+    "Costas"
+  ],
+  "descricao": "Predadora alada com torso humano e asas e garras de abutre. Seu canto hipnótico atrai viajantes para despenhadeiros.",
+  "tatica": "Canta do alto das rochas para atrair parte do grupo até um precipício e mergulha nos retardatários.",
+  "fonte": "Manual dos Monstros (D&D 5e), p. 187, adaptado para M&M 3e",
+  "ficha": {
+    "habilidades": {
+      "For": 1,
+      "Vig": 2,
+      "Agi": 3,
+      "Des": 1,
+      "Lut": 3,
+      "Int": -1,
+      "Pro": 1,
+      "Pre": 2
+    },
+    "defesas": {
+      "Esquiva": 4,
+      "Aparar": 4,
+      "Fortitude": 3,
+      "Resistencia": 3,
+      "Vontade": 4
+    },
+    "pericias": {
+      "Atuação": 6,
+      "Percepção": 4,
+      "Acrobacia": 4
+    },
+    "vantagens": [
+      "Ação em Movimento",
+      "Fascinar"
+    ],
+    "poderes": [
+      {
+        "nome": "Asas de Rapina",
+        "construcao": "Voo 3 (Asas)."
+      },
+      {
+        "nome": "Canção Sedutora",
+        "construcao": "Aflição 4 em Área Auditiva (Resistido por Vontade; Tonto, Transe, Compelido a caminhar até a harpia)."
+      }
+    ],
+    "ataques": [
+      {
+        "nome": "Garras e Clava",
+        "bonus": 4,
+        "dano": 3,
+        "critico": 20
+      },
+      {
+        "nome": "Canção Sedutora",
+        "bonus": 0,
+        "dano": 4,
+        "critico": 20,
+        "descricao": "Área Auditiva (Vontade CD 14)"
+      }
+    ],
+    "equipamento": []
+  }
+}

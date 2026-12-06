@@ -515,6 +515,12 @@ def baixar_livro(genero_id, tipo):
         arq_alq = Path(__file__).parent / "dados" / "generos" / genero_id / "alquimia.json"
         if arq_alq.is_file():
             extra = (arq_alq.stat().st_mtime,)
+    elif tipo == "bestiario":
+        pasta_b = Path(__file__).parent / "dados" / "bestiario" / genero_id
+        if pasta_b.is_dir():
+            mtimes = [p.stat().st_mtime for p in pasta_b.rglob("*.json")]
+            if mtimes:
+                extra = (max(mtimes), len(mtimes))
     chave = (genero_id, tipo, caminho.stat().st_mtime) + extra
     if chave not in _LIVROS_PRONTOS:
         _LIVROS_PRONTOS[chave] = livros.gerar_livro(DADOS, tipo, VERSAO)
@@ -644,7 +650,8 @@ def previa_da_viagem():
     corpo = request.get_json(silent=True) or {}
     try:
         return jsonify(viagem.previa(corpo.get("categoria"), corpo.get("situacao") or {}, corpo.get("dados"),
-                                     corpo.get("clima_atual")))
+                                     corpo.get("clima_atual"), np_campanha=corpo.get("np_campanha"),
+                                     tamanho_grupo=corpo.get("tamanho_grupo") or "grupo"))
     except ValueError as erro:
         return jsonify({"erro": str(erro)}), 400
 
@@ -654,7 +661,9 @@ def rolar_viagem():
     corpo = request.get_json(silent=True) or {}
     try:
         resultado = viagem.rolar(corpo.get("categoria"), corpo.get("situacao") or {}, corpo.get("dados"),
-                                 corpo.get("clima_atual"), bool(corpo.get("combate_hoje")))
+                                 corpo.get("clima_atual"), bool(corpo.get("combate_hoje")),
+                                 np_campanha=corpo.get("np_campanha"),
+                                 tamanho_grupo=corpo.get("tamanho_grupo") or "grupo")
     except ValueError as erro:
         return jsonify({"erro": str(erro)}), 400
     return jsonify(resultado)
