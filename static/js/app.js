@@ -1192,13 +1192,7 @@ function prepararPassos() {
     const botao = evento.target.closest("button[data-ir]");
     if (botao) irParaPasso(botao.dataset.ir);
   });
-  // Depois de trocar o gênero (a página recarrega), continua no passo seguinte.
-  let inicial = "genero";
-  try {
-    inicial = sessionStorage.getItem("passo") || inicial;
-    sessionStorage.removeItem("passo");
-  } catch { /* armazenamento indisponível */ }
-  irParaPasso(inicial);
+  irParaPasso("genero");
 }
 
 // ---------------------------------------------------------------- início
@@ -1213,9 +1207,6 @@ function prepararGenero() {
       const select = el(id);
       const nomeGenero = select.selectedOptions && select.selectedOptions[0] ? select.selectedOptions[0].textContent : "";
       mostrarCarregando(`Carregando gênero ${nomeGenero}…`);
-      if (id === "genero") {
-        try { sessionStorage.setItem("passo", "identidade"); } catch { /* armazenamento indisponível */ }
-      }
       window.location.search = `?genero=${encodeURIComponent(select.value)}`;
     });
   });
