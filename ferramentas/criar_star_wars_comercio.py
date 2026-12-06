@@ -14,11 +14,13 @@ Veículos (fugir da patrulha). O fiscal é um NPC com um bônus fixo por região
 """
 
 import json
+import math
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 PASTA = RAIZ / "dados" / "generos" / "star_wars"
 SAGA = json.loads((PASTA / "fonte" / "saga" / "equipamento.json").read_text(encoding="utf-8"))
+NAVES = json.loads((PASTA / "naves.json").read_text(encoding="utf-8"))
 DESTINO = PASTA / "comercio.json"
 CASA = "[Casa] regra de comércio do projeto; restrições e mercado negro do Star Wars Edição Saga (Tabela 8-2)"
 
@@ -128,6 +130,18 @@ def distancia(origem, destino):
     return max(1, abs(anel[origem] - anel[destino]))
 
 
+def saltos(origem, destino, hipervia=False):
+    """Número de saltos no hiperespaço entre duas regiões (1 em hipervia principal; 1 a cada 2 regiões fora dela)."""
+    return 1 if hipervia else math.ceil(distancia(origem, destino) / 2)
+
+
+def tempo_hiperespaco(origem, destino, classe=2):
+    """Tempo de viagem da tabela de naves.json para a classe informada (ex.: ×2 do YT-1300)."""
+    d = distancia(origem, destino)
+    linha = next(t for t in NAVES["hiperespaco"]["tempos"] if t["distancia"] == d)
+    return linha["por_classe"][str(classe)]
+
+
 def _restricoes_do_saga():
     linhas = SAGA["itens_restritos"]["tabela_8_2_objetos_restritos"]["linhas"]
     return {l["categoria_da_restricao"]: {"licenca": l["taxa_da_licenca_percentual_do_custo_base"],
@@ -149,7 +163,7 @@ def _cr(valor):
 
 
 def _exemplo():
-    """Uma corrida do YT-1300 da Orla Média para a Orla Exterior, com grãos no porão e especiaria escondida."""
+    """Uma corrida do YT-1300 (×2) da Orla Média para a Orla Exterior, com grãos no porão e especiaria escondida."""
     regioes = {r["id"]: r for r in REGIOES}
     mercadorias = {m["id"]: m for m in MERCADORIAS}
     graos, especiaria = mercadorias["graos"], mercadorias["especiaria"]
@@ -159,14 +173,18 @@ def _exemplo():
     tarifa = round(venda_graos * regioes["orla_exterior"]["tarifa"] / 100)
     compra_especiaria = preco_de_mercado(especiaria, "orla_exterior") * escondidas
     venda_especiaria = venda_no_mercado_negro(especiaria, "orla_interior") * escondidas
+    ida_tempo = tempo_hiperespaco("orla_media", "orla_exterior", classe=2)
+    volta_tempo = tempo_hiperespaco("orla_exterior", "orla_interior", classe=2)
+    volta_saltos = saltos("orla_exterior", "orla_interior")
     return [
         f"**Ida, legal:** {toneladas} t de grãos em Naboo (Orla Média, produz: {_cr(compra_graos)}), vendidas em "
-        f"Tatooine (Orla Exterior, procura: {_cr(venda_graos)}). Tarifa de "
-        f"{regioes['orla_exterior']['tarifa']}%: {_cr(tarifa)}. Lucro de {_cr(venda_graos - compra_graos - tarifa)}, "
-        "menos atracação e combustível.",
+        f"Tatooine (Orla Exterior, procura: {_cr(venda_graos)} — {ida_tempo}, {saltos('orla_media', 'orla_exterior')} "
+        f"salto). Tarifa de {regioes['orla_exterior']['tarifa']}%: {_cr(tarifa)}. Lucro de "
+        f"{_cr(venda_graos - compra_graos - tarifa)}, menos atracação e combustível.",
         f"**Volta, por baixo dos panos:** {escondidas} t de especiaria em Kessel ({_cr(compra_especiaria)}) no "
         "compartimento profissional (CD 25), vendidas a um receptador em Denon (Orla Interior, procura, mercado "
-        f"negro ×{RESTRICOES['Ilegal']['mercado_negro']} ÷ 2: {_cr(venda_especiaria)}). Achar o receptador: "
+        f"negro ×{RESTRICOES['Ilegal']['mercado_negro']} ÷ 2: {_cr(venda_especiaria)} — {volta_tempo}, "
+        f"{volta_saltos} saltos; ou metade do tempo por hipervia principal). Achar o receptador: "
         f"Investigação CD {RESTRICOES['Ilegal']['cd']}.",
         f"**O risco:** na Orla Interior o fiscal tem +{regioes['orla_interior']['fiscalizacao']}. Se a nave for "
         "abordada e ele vencer a CD 25 do compartimento, é carga Ilegal: nave apreendida e tripulação presa.",
@@ -188,7 +206,10 @@ COMERCIO = {
         "carga.",
         "**Tarifa:** paga no destino sobre o valor de venda da carga declarada. Carga escondida não paga tarifa "
         "(é por isso que até grão vira contrabando).",
-        "**Atracação:** a taxa diária da região, por nave. **Combustível:** 1% do preço da nave por salto.",
+        "**Atracação e viagem:** a atracação é a taxa diária da região, por nave. **Combustível:** 1% do preço da nave "
+        "por salto (1 salto em hipervia principal; fora dela, 1 salto a cada 2 regiões de distância). O tempo de "
+        "viagem segue a tabela de Hiperespaço (aba Viagem) pela diferença de anéis; para cada dia no espaço, role "
+        "eventos na aba Viagem (Star Wars).",
         "**Mercado negro:** mercadoria restrita sem licença só é vendida a um receptador, achado com Investigação "
         "contra a CD do Saga. Ele paga o preço de mercado × o multiplicador do Saga ÷ 2. No Espaço Hutt não precisa "
         "de receptador: vende-se pelo preço de mercado, sem licença.",

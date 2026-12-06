@@ -22,6 +22,16 @@ DADOS = {
     "criatura": ("Criatura", 100),
     "intensidade": ("Intensidade", 6),
 }
+ROTULOS_PADRAO = {
+    "area": "Área",
+    "periodo": "Período",
+    "estacao": "Estação",
+    "terreno": "Terreno",
+    "situacao": "Situação do grupo",
+    "clima": "Clima",
+    "mudanca_clima": "Clima muda?",
+    "criatura": "Criatura",
+}
 PISTA = "Pista / presságio"
 INTENSIDADE_DE_COMBATE = 3  # de "Encontro menor" para cima a criatura chega a lutar
 
@@ -51,6 +61,7 @@ def opcoes(categoria):
         "id": categoria,
         "nome": t["nome"],
         "descricao": t["descricao"],
+        "rotulos": {**ROTULOS_PADRAO, **t.get("rotulos", {})},
         "areas": [{"id": a["id"], "descricao": f'{a["quando"]}. Evento com d20 ≥ {a["limiar"]}; {a["np"]}.'}
                   for a in t["areas"]],
         "periodos": [{"id": p["id"], "descricao": f'{p["horario"]}. {p["notas"]}'} for p in t["periodos"]],
@@ -162,8 +173,9 @@ def rolar(categoria, situacao, dados=None, clima_atual=None, combate_hoje=False,
     if clima is None:
         valor, informado = dado("clima")
         clima = _escolher(climas, pesos_clima, valor)
+        prep = t.get("preposicao_estacao", "no")
         etapa("clima", valor, informado, clima["nome"],
-              f'{_faixa(climas, pesos_clima, clima)} no {estacao.lower()}. {clima["viagem"]}')
+              f'{_faixa(climas, pesos_clima, clima)} {prep} {estacao.lower()}. {clima["viagem"]}')
 
     # 2. Acontece algo?
     valor, informado = dado("evento")
@@ -225,7 +237,7 @@ def rolar(categoria, situacao, dados=None, clima_atual=None, combate_hoje=False,
                                                "perseguição ou um sinal da criatura.")
 
     resultado["etapas"] = etapas
-    resultado["narrar"] = _para_narrar(resultado)
+    resultado["narrar"] = _para_narrar(resultado, t.get("rotulos"))
     return resultado
 
 
@@ -275,9 +287,10 @@ def previa(categoria, situacao, dados=None, clima_atual=None):
     return {"etapas": etapas, "proxima": proxima, "dispensadas": dispensadas, "mensagem": mensagem}
 
 
-def _para_narrar(r):
+def _para_narrar(r, rotulos=None):
+    rotulos = {**ROTULOS_PADRAO, **(rotulos or {})}
     clima = r["clima"]
-    linhas = [{"rotulo": "Clima", "texto": f'{clima["nome"]}: {clima["viagem"]}', "regra": clima["regra"]}]
+    linhas = [{"rotulo": rotulos["clima"], "texto": f'{clima["nome"]}: {clima["viagem"]}', "regra": clima["regra"]}]
     evento = r["evento"]
     if evento is None:
         linhas.append({"rotulo": "Cena", "texto": "Nada relevante neste período. Descreva a paisagem e o clima e avance a viagem."})
@@ -290,7 +303,7 @@ def _para_narrar(r):
     criatura = r["criatura"]
     if criatura:
         prefixo = "Quem deixou o sinal: " if r["tipo"] == PISTA else ""
-        linhas.append({"rotulo": "Criatura", "texto": f'{prefixo}{criatura["nome"]}. {criatura["nota"]}',
+        linhas.append({"rotulo": rotulos["criatura"], "texto": f'{prefixo}{criatura["nome"]}. {criatura["nota"]}',
                        "ficha": criatura["ficha_base"], "bestiario_id": criatura["bestiario_id"]})
     if r["tipo"] == PISTA and criatura:
         linhas.append({"rotulo": "Intensidade", "texto": "É só uma pista: a criatura não aparece agora. "

@@ -47,7 +47,7 @@ NOTA_DO_TEMPO_DE_VIAGEM = {
                  "estradas da Zona de Combate, o mestre decide se dá para andar na velocidade máxima.",
     "escola_de_magia": "Tempo = distância – velocidade. Em vassouras, o vento, a chuva e a altitude podem impor "
                        "testes de Veículos (Voo); Aresto Momentum anula dano de queda.",
-    "star_wars": "Tempo = distância – velocidade. Entre planetas, use o hiperpropulsor (aba Naves); speeders não "
+    "star_wars": "Tempo = distância – velocidade. Entre planetas, use a tabela de Hiperespaço nesta aba; speeders não "
                  "sustentam a velocidade máxima em cânions, florestas ou cidades.",
 }
 NOTA_DAS_MONTARIAS = {

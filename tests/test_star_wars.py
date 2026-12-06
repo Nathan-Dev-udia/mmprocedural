@@ -153,14 +153,17 @@ def test_naves_capitais_tem_a_regra_de_escala_e_o_tie_nao_tem_escudos():
     assert naves["tie"]["escudos"] == 0
 
 
-def test_regras_de_combate_de_naves_vem_do_mecha_e_manga_com_nomes_da_3e():
+def test_regras_de_combate_de_naves_seguem_mm_3e_oficial():
     regras = _naves()["regras"]
-    assert "Mecha & Mangá" in regras["_fonte"]
-    assert [c["cd"] for c in regras["testes_de_manobra"]["cds"]] == [5, 10, 15, 20, 25, 30]
-    # O _fonte explica a troca de nomes; o resto das regras só usa os nomes da 3e.
-    texto = json.dumps({k: v for k, v in regras.items() if k != "_fonte"}, ensure_ascii=False)
+    assert "Manual dos Mecanismos" in regras["_fonte"]
+    assert [c["cd"] for c in regras["testes_de_manobra"]["cds"]] == [5, 10, 15, 20, 25]
+    texto = json.dumps(regras, ensure_ascii=False)
     for termo_da_2e in ("Pilotar", "Notar", "Computadores", "Ofício"):
         assert termo_da_2e not in texto
+    for termo_3e in ("Manobra Evasiva", "Aumentar a Aposta", "Capangas", "Durável"):
+        assert termo_3e in texto
+    assert "Veículos CD 15" in regras["controle"]
+    assert "[Opcional]" in regras["criticos"]["texto"] and "[Opcional]" in regras["conserto"]
 
 
 def test_speeders_do_equipamento_usam_a_ficha_da_tabela_de_naves(dados):
@@ -347,3 +350,105 @@ def test_exportacao_pdf_star_wars_inclui_lado_sombrio(dados):
         reader = pypdf.PdfReader(io.BytesIO(pdf_bytes))
         assert len(reader.pages) == 3
         assert "REGISTRO DO LADO SOMBRIO" in reader.pages[2].extract_text()
+
+
+def test_hiperespaco_e_astronavegacao_nas_naves_e_escudo(dados):
+    import importlib.util
+    caminho = FONTE.parent.parent.parent.parent.parent / "ferramentas" / "criar_star_wars_naves.py"
+    spec = importlib.util.spec_from_file_location("criar_star_wars_naves", caminho)
+    modulo = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(modulo)
+
+    hiper = _naves()["hiperespaco"]
+    assert [t["distancia"] for t in hiper["tempos"]] == [0, 1, 2, 3, 4, 5]
+    assert modulo.tempo_hiperespaco(0, classe=1) == "6 h"
+    assert modulo.tempo_hiperespaco(1, classe=2) == "1 dia"
+    assert modulo.tempo_hiperespaco(3, classe=2) == "4 dias"
+    assert modulo.tempo_hiperespaco(3, classe=2, rota="hipervia") == "2 dias"
+    assert modulo.tempo_hiperespaco(5, classe=1) == "4 dias"
+
+    montado = _escudo(dados)
+    tempos = _bloco_do_escudo(montado, "Tempos de viagem no hiperespaço [Casa]")
+    assert len(tempos["linhas"]) == 6
+    assert tempos["linhas"][1][3] == "12 h" and tempos["linhas"][1][4] == "1 dia"
+    astro = _bloco_do_escudo(montado, "Astronavegação (Saga, Tabela 13-1)")
+    assert astro["linhas"][0][1] == "CD 15"
+    assert "2º teste" in astro["nota"]
+
+
+def test_comercio_usa_saltos_e_tempo_de_hiperespaco():
+    import importlib.util
+    caminho = FONTE.parent.parent.parent.parent.parent / "ferramentas" / "criar_star_wars_comercio.py"
+    spec = importlib.util.spec_from_file_location("criar_star_wars_comercio", caminho)
+    modulo = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(modulo)
+
+    assert modulo.saltos("orla_media", "orla_exterior") == 1
+    assert modulo.saltos("orla_exterior", "orla_interior") == 2
+    assert modulo.saltos("nucleo", "orla_exterior") == 3
+    assert modulo.saltos("nucleo", "orla_exterior", hipervia=True) == 1
+    assert modulo.tempo_hiperespaco("orla_media", "orla_exterior", classe=2) == "1 dia"
+    assert modulo.tempo_hiperespaco("orla_exterior", "orla_interior", classe=2) == "4 dias"
+    comercio = _comercio()
+    assert "1 dia" in comercio["exemplo"][0]
+    assert "4 dias" in comercio["exemplo"][1]
+
+
+def test_planilhas_de_star_wars_saem_dos_dados(dados):
+    import io
+    import openpyxl
+
+    cliente = app.app.test_client()
+    pagina = cliente.get("/?genero=star_wars").get_data(as_text=True)
+    for tipo in ("armas", "itens", "poderes"):
+        assert f"/planilhas/star_wars/{tipo}.xlsx" in pagina
+        resp = cliente.get(f"/planilhas/star_wars/{tipo}.xlsx")
+        assert resp.status_code == 200
+        assert resp.headers["Content-Disposition"].endswith(f"{tipo}_star_wars.xlsx")
+        assert resp.data.startswith(b"PK")
+
+    armas_wb = openpyxl.load_workbook(io.BytesIO(cliente.get("/planilhas/star_wars/armas.xlsx").data))
+    assert armas_wb.sheetnames == ["Blasters e à distância", "Corpo a corpo e sabres", "Granadas e explosivos",
+                                   "Como ler"]
+    nomes_armas = {row[0] for folha in armas_wb.sheetnames[:-1]
+                   for row in armas_wb[folha].iter_rows(min_row=2, values_only=True) if row[0]}
+
+    itens_wb = openpyxl.load_workbook(io.BytesIO(cliente.get("/planilhas/star_wars/itens.xlsx").data))
+    nomes_itens = {row[1] for row in itens_wb["Itens"].iter_rows(min_row=2, values_only=True) if row[1]}
+    assert nomes_armas | nomes_itens == {i["nome"] for i in player.catalogo_do_jogador(dados)}
+
+    poderes_wb = openpyxl.load_workbook(io.BytesIO(cliente.get("/planilhas/star_wars/poderes.xlsx").data))
+    tipos_poder = {row[0] for row in poderes_wb["Poderes"].iter_rows(min_row=2, values_only=True) if row[0]}
+    assert "Feitiço de cura" not in tipos_poder
+    assert "A Força · Cura" in tipos_poder and "Lado Sombrio (NPC)" in tipos_poder
+
+
+def test_livros_de_star_wars_disponiveis_e_baixam_com_apendices(dados):
+    import io
+    import docx
+    from nucleo import livros
+
+    assert livros.livros_disponiveis("star_wars") == ["jogador", "mestre"]
+    cliente = app.app.test_client()
+
+    def ler_docx(data):
+        doc = docx.Document(io.BytesIO(data))
+        partes = [p.text for p in doc.paragraphs]
+        partes += [c.text for t in doc.tables for l in t.rows for c in l.cells]
+        return "\n".join(partes)
+
+    resp_j = cliente.get("/livros/star_wars/jogador.docx")
+    assert resp_j.status_code == 200
+    txt_j = ler_docx(resp_j.data)
+    assert "Livro do Jogador — Star Wars" in txt_j
+    assert "Crix Varth" in txt_j
+    assert "Apêndice: catálogo do gênero" in txt_j
+
+    resp_m = cliente.get("/livros/star_wars/mestre.docx")
+    assert resp_m.status_code == 200
+    txt_m = ler_docx(resp_m.data)
+    assert "Livro do Mestre — Star Wars" in txt_m
+    assert "Naves, veículos e hiperespaço" in txt_m
+    assert "Comércio galáctico e contrabando" in txt_m
+    assert "Caça Estelar X-wing T-65B Incom" in txt_m
+    assert "Compartimento profissional" in txt_m

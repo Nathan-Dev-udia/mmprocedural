@@ -1,10 +1,6 @@
 # Star Wars: preparação
 
-**Estado (30/11/2026):** o **gerador está implementado**. A extração do Saga está em `fonte/saga/`, e
-`ferramentas/criar_star_wars_base.py` grava os JSON do gênero (edite o script, não os JSON). Os testes ficam em
-`tests/test_star_wars.py`. A tabela de naves está em `naves.json` (`ferramentas/criar_star_wars_naves.py`). Faltam o
-bestiário e os livros (veja `PENDENCIAS.md`). O Escudo do Mestre está em `dados/escudo/star_wars.json`
-(`ferramentas/criar_star_wars_escudo.py`).
+**Estado (05/12/2026):** o **gerador está implementado**, assim como o **Escudo do Mestre** (`dados/escudo/star_wars.json`, via `ferramentas/criar_star_wars_escudo.py`), **naves e hiperespaço** (`naves.json`, via `ferramentas/criar_star_wars_naves.py`), **comércio e contrabando** (`comercio.json`, via `ferramentas/criar_star_wars_comercio.py`), **rolagem de viagem espacial** (`dados/viagem/star_wars.json`, via `ferramentas/criar_star_wars_viagem.py`), as **planilhas `.xlsx`** (`nucleo/planilhas.py`) e os **Livros do Jogador e do Mestre** (`dados/livros/star_wars_jogador.md` e `star_wars_mestre.md`). A extração do Saga está em `fonte/saga/`, e `ferramentas/criar_star_wars_base.py` grava os JSON base do gênero (edite os scripts, não os JSON). Os testes ficam em `tests/test_star_wars.py` e `tests/test_viagem.py`. Falta o **bestiário** (por último; veja `PENDENCIAS.md`).
 
 ## Premissa
 
@@ -58,8 +54,9 @@ Toda conversão é **[Casa]**: não há livro de M&M para Star Wars. As regras d
 8. **Naves:** só os speeders pessoais entram no equipamento. As 18 naves e veículos do Saga estão em `naves.json`,
    gravado por `ferramentas/criar_star_wars_naves.py`. Âncoras da conversão (livro básico, cap. 7): o X-wing sai com
    Velocidade 14 no espaço, Defesa 6 e canhões de Dano 10, como o caça espacial do livro. As regras de combate
-   (manobras, críticos por local, dano e conserto) vêm do *Mecha & Mangá* (2ª edição) com os nomes da 3e. Os speeders do
-   equipamento usam a mesma conversão.
+   (Teste de Controle, Manobra Evasiva, dano, perseguição, Veículos Capangas e Durável) seguem o M&M 3e oficial
+   (*Livro Básico* + *Manual dos Mecanismos Lite*, pp. 138–141), com reparo de emergência e críticos 1d20 opcionais.
+   Os speeders do equipamento usam a mesma conversão.
 9. **Letalidade padrão:** Equilibrada.
 
 ## Fontes
@@ -101,6 +98,6 @@ poucos processos, com as threads do ONNX limitadas, porque 4 processos com todas
 
 ### Material de M&M
 
-- `referencias/mm/mutantes malfeitores 3e perfis de poder.pdf` (poderes da Força), `guia de gadgets.pdf`,
-  `mutantes e malfeitores mecha e manga.pdf` (veículos e naves).
+- `referencias/mm/mutantes malfeitores 3e perfis de poder.pdf` (poderes da Força), `Manual dos Mecanismos Lite.pdf`
+  (veículos e naves na 3e).
 - Sem livro de M&M para Star Wars: **toda conversão é [Casa]** e precisa dizer isso nos livros.

@@ -280,7 +280,7 @@
     "**Achar o mercado:** Investigação CD 15 no porto (1 hora) revela o que a região produz, procura e o humor do mercado. Com Especialidade: Submundo, a mesma CD também acha um contato do mercado negro.",
     "**Negociar:** Persuasão contra Intuição do comerciante (+4 comum, +8 experiente, +12 Hutt). Cada grau de sucesso melhora o preço em 10% a seu favor (máximo 30%); cada grau de falha piora em 10%. Um teste por carga.",
     "**Tarifa:** paga no destino sobre o valor de venda da carga declarada. Carga escondida não paga tarifa (é por isso que até grão vira contrabando).",
-    "**Atracação:** a taxa diária da região, por nave. **Combustível:** 1% do preço da nave por salto.",
+    "**Atracação e viagem:** a atracação é a taxa diária da região, por nave. **Combustível:** 1% do preço da nave por salto (1 salto em hipervia principal; fora dela, 1 salto a cada 2 regiões de distância). O tempo de viagem segue a tabela de Hiperespaço (aba Viagem) pela diferença de anéis; para cada dia no espaço, role eventos na aba Viagem (Star Wars).",
     "**Mercado negro:** mercadoria restrita sem licença só é vendida a um receptador, achado com Investigação contra a CD do Saga. Ele paga o preço de mercado × o multiplicador do Saga ÷ 2. No Espaço Hutt não precisa de receptador: vende-se pelo preço de mercado, sem licença.",
     "**Licença:** quem quer vender restrita às claras paga a taxa do Saga sobre o valor (Especialidade: Política contra a CD do Saga) e vende pelo preço de mercado, com tarifa."
   ],
@@ -361,8 +361,8 @@
     }
   ],
   "exemplo": [
-    "**Ida, legal:** 50 t de grãos em Naboo (Orla Média, produz: 7.000 cr), vendidas em Tatooine (Orla Exterior, procura: 15.000 cr). Tarifa de 5%: 750 cr. Lucro de 7.250 cr, menos atracação e combustível.",
-    "**Volta, por baixo dos panos:** 5 t de especiaria em Kessel (3.500 cr) no compartimento profissional (CD 25), vendidas a um receptador em Denon (Orla Interior, procura, mercado negro ×5 ÷ 2: 18.750 cr). Achar o receptador: Investigação CD 25.",
+    "**Ida, legal:** 50 t de grãos em Naboo (Orla Média, produz: 7.000 cr), vendidas em Tatooine (Orla Exterior, procura: 15.000 cr — 1 dia, 1 salto). Tarifa de 5%: 750 cr. Lucro de 7.250 cr, menos atracação e combustível.",
+    "**Volta, por baixo dos panos:** 5 t de especiaria em Kessel (3.500 cr) no compartimento profissional (CD 25), vendidas a um receptador em Denon (Orla Interior, procura, mercado negro ×5 ÷ 2: 18.750 cr — 4 dias, 2 saltos; ou metade do tempo por hipervia principal). Achar o receptador: Investigação CD 25.",
     "**O risco:** na Orla Interior o fiscal tem +8. Se a nave for abordada e ele vencer a CD 25 do compartimento, é carga Ilegal: nave apreendida e tripulação presa."
   ]
 }

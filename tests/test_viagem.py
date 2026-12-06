@@ -13,7 +13,11 @@ SITUACAO = {"area": "Média", "periodo": "Noite", "estacao": "Outono", "terreno"
 
 def test_categorias_por_genero():
     categorias = {c["id"]: c["nome"] for c in viagem.categorias()}
-    assert categorias == {"escola_de_magia": "Escola de Magia", "fantasia": "Fantasia medieval"}
+    assert categorias == {
+        "escola_de_magia": "Escola de Magia",
+        "fantasia": "Fantasia medieval",
+        "star_wars": "Star Wars (viagem espacial)",
+    }
     with pytest.raises(ValueError):
         viagem.tabelas("faroeste")
 
@@ -183,3 +187,31 @@ def test_escola_de_magia_abre_na_pagina_do_genero():
     opcoes = cliente.get("/api/viagem/escola_de_magia").get_json()
     assert [a["id"] for a in opcoes["areas"]] == ["Rotina", "Fora de hora", "Proibida", "Mortal"]
     assert 'data-aba="viagem"' in cliente.get("/?genero=escola_de_magia").get_data(as_text=True)
+
+
+STAR_WARS = {"area": "Fronteira", "periodo": "Reentrada", "estacao": "Rota de contrabando",
+             "terreno": "Órbita e porto", "situacao": "Carga quente / procurados"}
+
+
+def test_star_wars_viagem_espacial_e_rotulos():
+    r = viagem.rolar("star_wars", STAR_WARS, {"clima": 50, "evento": 10, "tipo": 50, "qual": 1, "criatura": 40,
+                                              "intensidade": 3})
+    assert r["acontece"]  # 10 + 2 (Reentrada) + 2 (Carga quente) + 0 = 14 >= 11
+    assert r["evento"] is not None
+    assert r["criatura"] is not None
+    assert r["narrar"][0]["rotulo"] == "Condição espacial"
+    assert any(l["rotulo"] == "Encontro / força" for l in r["narrar"])
+    assert "em rota de contrabando" in r["etapas"][0]["detalhe"]
+
+    cliente = app.app.test_client()
+    opcoes = cliente.get("/api/viagem/star_wars").get_json()
+    assert opcoes["rotulos"]["area"] == "Zona galáctica"
+    assert opcoes["rotulos"]["clima"] == "Condição espacial"
+    assert opcoes["rotulos"]["criatura"] == "Encontro / força"
+    assert [a["id"] for a in opcoes["areas"]] == ["Segura", "Movimentada", "Fronteira", "Hostil"]
+    assert 'data-aba="viagem"' in cliente.get("/?genero=star_wars").get_data(as_text=True)
+
+    # Fantasia mantém os rótulos padrão intactos.
+    opcoes_fantasia = cliente.get("/api/viagem/fantasia").get_json()
+    assert opcoes_fantasia["rotulos"]["clima"] == "Clima"
+    assert opcoes_fantasia["rotulos"]["criatura"] == "Criatura"

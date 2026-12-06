@@ -380,7 +380,7 @@
       <div class="campos">
         {% for campo, rotulo in [("area", "Área"), ("periodo", "Período"), ("estacao", "Estação"), ("terreno", "Terreno"), ("situacao", "Situação do grupo")] %}
         <label class="campo">
-          <span>{{ rotulo }}</span>
+          <span data-viagem-rotulo="{{ campo }}">{{ rotulo }}</span>
           <select id="viagem-{{ campo }}" data-viagem-campo="{{ campo }}"></select>
           <small id="viagem-{{ campo }}-descricao"></small>
         </label>
@@ -395,7 +395,7 @@
         <div class="campos viagem-campos-dados">
           {% for chave, rotulo, faces in [("clima", "Clima", 100), ("mudanca_clima", "Clima muda?", 6), ("evento", "Acontece algo?", 20), ("tipo", "Tipo de evento", 100), ("qual", "Qual evento", 6), ("criatura", "Criatura", 100), ("intensidade", "Intensidade", 6)] %}
           <label class="campo">
-            <span>{{ rotulo }} <small>(d{{ faces }})</small></span>
+            <span><span data-viagem-dado-rotulo="{{ chave }}">{{ rotulo }}</span> <small>(d{{ faces }})</small></span>
             <input type="number" min="1" max="{{ faces }}" data-viagem-dado="{{ chave }}" placeholder="1–{{ faces }}">
             <small data-viagem-previa="{{ chave }}"></small>
           </label>

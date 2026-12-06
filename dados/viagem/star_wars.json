@@ -1,0 +1,1170 @@
+{
+  "genero": "star_wars",
+  "nome": "Star Wars (viagem espacial)",
+  "descricao": "Viagens pelo hiperespaço, escalas em portos espaciais, patrulhas imperiais e encontros de contrabando.",
+  "preposicao_estacao": "em",
+  "rotulos": {
+    "area": "Zona galáctica",
+    "periodo": "Fase do voo",
+    "estacao": "Tipo de rota",
+    "terreno": "Setor",
+    "situacao": "Postura da nave",
+    "clima": "Condição espacial",
+    "mudanca_clima": "Condição muda?",
+    "criatura": "Encontro / força"
+  },
+  "areas": [
+    {
+      "id": "Segura",
+      "quando": "Mundos do Núcleo, Colônias leais e hipervias muito patrulhadas",
+      "limiar": 17,
+      "mod_intensidade": -1,
+      "np": "NP 3–5",
+      "exemplos": "Aproximação de Coruscant, rotas Corellianas, estaleiros de Kuat"
+    },
+    {
+      "id": "Movimentada",
+      "quando": "Orla Interior, Expansão e corredores comerciais regulares",
+      "limiar": 14,
+      "mod_intensidade": 0,
+      "np": "NP 4–6",
+      "exemplos": "Denon, Thyferra, entrepostos comerciais da Orla Média"
+    },
+    {
+      "id": "Fronteira",
+      "quando": "Orla Exterior, Espaço Hutt e desvios pouco mapeados",
+      "limiar": 11,
+      "mod_intensidade": 1,
+      "np": "NP 5–8",
+      "exemplos": "Tatooine, Kessel, Nar Shaddaa, rotas de contrabando"
+    },
+    {
+      "id": "Hostil",
+      "quando": "Espaço Selvagem, zona de bloqueio imperial ou campo de batalha ativo",
+      "limiar": 8,
+      "mod_intensidade": 2,
+      "np": "NP 6–10",
+      "exemplos": "Bloqueio de Destróier, base secreta descoberta, cinturão pirata"
+    }
+  ],
+  "periodos": [
+    {
+      "id": "Preparação",
+      "horario": "Saída do porto, carga e cálculo de salto",
+      "mod_evento": -1,
+      "mod_tipo": -10,
+      "notas": "Bom para mercado, boatos na cantina, inspeção aduaneira e problemas de manutenção."
+    },
+    {
+      "id": "Em trânsito",
+      "horario": "Cruzeiro ou trecho entre saltos no hiperespaço",
+      "mod_evento": 0,
+      "mod_tipo": 0,
+      "notas": "Sinais de socorro, falhas no casco, contrabando a bordo e desvios de rota."
+    },
+    {
+      "id": "Reentrada",
+      "horario": "Saída do hiperespaço e aproximação do destino",
+      "mod_evento": 2,
+      "mod_tipo": 10,
+      "notas": "Patrulhas na órbita, emboscadas em sombras de massa e varreduras de sensores."
+    },
+    {
+      "id": "Turno morto",
+      "horario": "Turno da madrugada da tripulação ou setor deserto",
+      "mod_evento": 3,
+      "mod_tipo": 15,
+      "notas": "Sinais estranhos no sensor, sabotagem silenciosa e ameaças que atacam de surpresa."
+    }
+  ],
+  "situacoes": [
+    {
+      "id": "Cruzeiro normal",
+      "descricao": "Transponder em dia, rota declarada e sem carga quente à vista.",
+      "mod_evento": 0
+    },
+    {
+      "id": "Carga quente / procurados",
+      "descricao": "Contrabando no porão, fugitivos a bordo ou recompensa ativa.",
+      "mod_evento": 2
+    },
+    {
+      "id": "Silêncio de sensores",
+      "descricao": "Motores frios, sistemas no mínimo e desvio por fora das rotas.",
+      "mod_evento": -2
+    },
+    {
+      "id": "Porto seguro / base aliada",
+      "descricao": "Doca amiga, esconderijo rebelde ou posto neutro protegido.",
+      "mod_evento": -5
+    }
+  ],
+  "estacoes": [
+    "Hipervia principal",
+    "Rota comercial",
+    "Rota de contrabando",
+    "Espaço Selvagem"
+  ],
+  "terrenos": [
+    {
+      "id": "Espaço aberto",
+      "inclui": "Corredor livre entre sistemas, pontos de salto e vazio interestelar"
+    },
+    {
+      "id": "Órbita e porto",
+      "inclui": "Órbita planetária, fila de atracação, estações e portos espaciais"
+    },
+    {
+      "id": "Campo de asteroides",
+      "inclui": "Cinturões densos, anéis planetários e rochas à deriva"
+    },
+    {
+      "id": "Nebulosa",
+      "inclui": "Nuvens de gás, poeira cósmica e interferência eletromagnética"
+    },
+    {
+      "id": "Zona imperial",
+      "inclui": "Postos de inspeção, bloqueios navais e corredores militares"
+    }
+  ],
+  "atividade": {
+    "Portuária": {
+      "Preparação": 1.5,
+      "Em trânsito": 0.5,
+      "Reentrada": 1.5,
+      "Turno morto": 0.5
+    },
+    "Trânsito": {
+      "Preparação": 0.5,
+      "Em trânsito": 1.5,
+      "Reentrada": 1.25,
+      "Turno morto": 1.0
+    },
+    "Furtiva": {
+      "Preparação": 0.25,
+      "Em trânsito": 1.0,
+      "Reentrada": 1.25,
+      "Turno morto": 2.0
+    },
+    "Qualquer": {
+      "Preparação": 1.0,
+      "Em trânsito": 1.0,
+      "Reentrada": 1.0,
+      "Turno morto": 1.0
+    }
+  },
+  "fator_fora_do_terreno": 0.1,
+  "climas": [
+    {
+      "nome": "Espaço limpo",
+      "pesos": {
+        "Hipervia principal": 40,
+        "Rota comercial": 30,
+        "Rota de contrabando": 18,
+        "Espaço Selvagem": 12
+      },
+      "mod_evento": 0,
+      "mod_tipo": 0,
+      "viagem": "Céu escuro sem interferências; sensores varrem o setor sem ruído.",
+      "regra": "Sem modificadores."
+    },
+    {
+      "nome": "Tráfego intenso",
+      "pesos": {
+        "Hipervia principal": 28,
+        "Rota comercial": 22,
+        "Rota de contrabando": 6,
+        "Espaço Selvagem": 0
+      },
+      "mod_evento": 1,
+      "mod_tipo": -5,
+      "viagem": "Comboios de cargueiros, escoltas e filas no controle de tráfego.",
+      "regra": "+2 em Enganação para se misturar a outros cargueiros; –2 em manobras em órbita."
+    },
+    {
+      "nome": "Interferência solar",
+      "pesos": {
+        "Hipervia principal": 10,
+        "Rota comercial": 12,
+        "Rota de contrabando": 14,
+        "Espaço Selvagem": 15
+      },
+      "mod_evento": 0,
+      "mod_tipo": 0,
+      "viagem": "Erupções estelares sujam as comunicações e embaralham a HoloNet.",
+      "regra": "–2 em Percepção de sensores e Tecnologia (comunicações e astronavegação)."
+    },
+    {
+      "nome": "Chuva de micrometeoritos",
+      "pesos": {
+        "Hipervia principal": 4,
+        "Rota comercial": 8,
+        "Rota de contrabando": 12,
+        "Espaço Selvagem": 16
+      },
+      "mod_evento": 0,
+      "mod_tipo": 5,
+      "viagem": "Estalos no casco e alertas constantes no escudo defletor.",
+      "regra": "Sem escudos ativos ou Veículos CD 12: a nave sofre 1 condição Ferida."
+    },
+    {
+      "nome": "Tempestade iônica",
+      "pesos": {
+        "Hipervia principal": 2,
+        "Rota comercial": 5,
+        "Rota de contrabando": 10,
+        "Espaço Selvagem": 16
+      },
+      "mod_evento": -1,
+      "mod_tipo": 5,
+      "viagem": "Descargas azuladas varrem o setor e fazem os instrumentos piscarem.",
+      "regra": "–5 em Tecnologia e sensores; falha de 5+ em Veículos desliga um sistema por 1 rodada."
+    },
+    {
+      "nome": "Neblina de gás e poeira",
+      "pesos": {
+        "Hipervia principal": 4,
+        "Rota comercial": 8,
+        "Rota de contrabando": 16,
+        "Espaço Selvagem": 15
+      },
+      "mod_evento": 2,
+      "mod_tipo": 10,
+      "viagem": "Visibilidade curta e ecos falsos nos sensores; perfeito para emboscadas.",
+      "regra": "Camuflagem parcial (–2) além de alcance curto; +2 em Furtividade com a nave."
+    },
+    {
+      "nome": "Sombras de massa",
+      "pesos": {
+        "Hipervia principal": 2,
+        "Rota comercial": 5,
+        "Rota de contrabando": 10,
+        "Espaço Selvagem": 14
+      },
+      "mod_evento": 1,
+      "mod_tipo": 10,
+      "viagem": "Asteroides errantes ou poços gravitacionais fora dos mapas obrigam a abortar o salto.",
+      "regra": "Saltar exige Tecnologia ou Astronavegação CD +5; saída brusca do hiperespaço."
+    },
+    {
+      "nome": "Varredura imperial",
+      "pesos": {
+        "Hipervia principal": 8,
+        "Rota comercial": 7,
+        "Rota de contrabando": 8,
+        "Espaço Selvagem": 2
+      },
+      "mod_evento": 2,
+      "mod_tipo": 15,
+      "viagem": "Sondas e navios-patrulha testam transponders em busca de carga ilegal ou rebeldes.",
+      "regra": "Transponder adulterado ou carga escondida pede Enganação ou Tecnologia CD 15."
+    },
+    {
+      "nome": "Detritos de batalha",
+      "pesos": {
+        "Hipervia principal": 2,
+        "Rota comercial": 3,
+        "Rota de contrabando": 6,
+        "Espaço Selvagem": 10
+      },
+      "mod_evento": 1,
+      "mod_tipo": 10,
+      "viagem": "Cascos partidos, cápsulas à deriva e minas antigas flutuando em silêncio.",
+      "regra": "Manobrar em alta velocidade pede Veículos CD 15 para evitar colisão."
+    }
+  ],
+  "tipos": [
+    {
+      "nome": "Contato e HoloNet",
+      "pesos": {
+        "Segura": 35,
+        "Movimentada": 22,
+        "Fronteira": 14,
+        "Hostil": 6
+      },
+      "categoria": null,
+      "descricao": "Mensagens cifradas, boatos de porto espacial, mercadores, informantes e contratos."
+    },
+    {
+      "nome": "Problema técnico / rota",
+      "pesos": {
+        "Segura": 24,
+        "Movimentada": 20,
+        "Fronteira": 16,
+        "Hostil": 14
+      },
+      "categoria": null,
+      "descricao": "Hiperpropulsor engasgado, vazamento no suporte de vida, atualização de mapa ou taxa portuária."
+    },
+    {
+      "nome": "Descoberta espacial",
+      "pesos": {
+        "Segura": 16,
+        "Movimentada": 14,
+        "Fronteira": 12,
+        "Hostil": 14
+      },
+      "categoria": null,
+      "descricao": "Nave à deriva, sinal antigo, asteroide rico em minério, rota secreta de contrabando."
+    },
+    {
+      "nome": "Pista / presságio",
+      "pesos": {
+        "Segura": 10,
+        "Movimentada": 14,
+        "Fronteira": 15,
+        "Hostil": 14
+      },
+      "categoria": "Ameaça espacial",
+      "descricao": "Sinal de perigo antes do choque: destroços quentes, marca de sabre ou bloqueio recente."
+    },
+    {
+      "nome": "Patrulha imperial",
+      "pesos": {
+        "Segura": 10,
+        "Movimentada": 16,
+        "Fronteira": 14,
+        "Hostil": 16
+      },
+      "categoria": "Império",
+      "descricao": "Inspeção de rotina, caças TIE em ronda, bloqueio de setor ou oficial curioso."
+    },
+    {
+      "nome": "Submundo e piratas",
+      "pesos": {
+        "Segura": 3,
+        "Movimentada": 9,
+        "Fronteira": 16,
+        "Hostil": 14
+      },
+      "categoria": "Submundo",
+      "descricao": "Cobrança de cartel Hutt, corsários, interceptação de carga e receptadores nervosos."
+    },
+    {
+      "nome": "Caçadores e mercenários",
+      "pesos": {
+        "Segura": 2,
+        "Movimentada": 4,
+        "Fronteira": 9,
+        "Hostil": 12
+      },
+      "categoria": "Caçadores",
+      "descricao": "Caçadores de recompensas seguindo rastros de transponder ou mercenários contratados."
+    },
+    {
+      "nome": "Perigo maior / Lado Sombrio",
+      "pesos": {
+        "Segura": 0,
+        "Movimentada": 1,
+        "Fronteira": 4,
+        "Hostil": 10
+      },
+      "categoria": "Ameaça espacial",
+      "descricao": "Feras colossais do vácuo, anomalias, inquisidores ou armadilhas antigas."
+    }
+  ],
+  "eventos": {
+    "Contato e HoloNet": [
+      {
+        "nome": "Mensagem cifrada na HoloNet",
+        "descricao": "Um relé local cospe um pacote de dados com o indicativo antigo de um aliado.",
+        "opcoes": "Decifrar (Tecnologia CD 15), responder, apagar o registro.",
+        "reviravolta": "É um pedido de socorro verdadeiro — ou um chamariz rastreado pelo Império.",
+        "periodos": "Preparação / Em trânsito"
+      },
+      {
+        "nome": "Informante na cantina",
+        "descricao": "Um contato oferece a rota limpa de um bloqueio ou um lote barato em troca de créditos.",
+        "opcoes": "Pagar, negociar (Persuasão), testar se é armadilha (Intuição).",
+        "reviravolta": "A informação vale ouro, mas o informante vendeu a mesma pista para um rival.",
+        "periodos": "Preparação"
+      },
+      {
+        "nome": "Carga urgente de passageiro",
+        "descricao": "Dois passageiros encapuzados pagam o dobro para sair do sistema antes do amanhecer.",
+        "opcoes": "Aceitar, exigir saber quem são, recusar.",
+        "reviravolta": "Um deles carrega códigos rebeldes ou uma recompensa Hutt pela própria cabeça.",
+        "periodos": "Preparação"
+      },
+      {
+        "nome": "Comboio buscando escolta",
+        "descricao": "Um cargueiro lento pede que a nave voe junto num trecho perigoso por 500 cr.",
+        "opcoes": "Aceitar a escolta, negociar metade adiantado, seguir viagem.",
+        "reviravolta": "O cargueiro leva suprimentos médicos rebeldes — e já tem caçadores no encalço.",
+        "periodos": "Em trânsito / Reentrada"
+      },
+      {
+        "nome": "Atualização de cartas estelares",
+        "descricao": "Um porto oferece dados frescos de astromecânica que cortam horas do próximo salto.",
+        "opcoes": "Comprar os dados (100 cr), copiar escondido (Tecnologia CD 15), ignorar.",
+        "reviravolta": "Os dados trazem uma rota de contrabando nova marcada em código Hutt.",
+        "periodos": "Preparação / Reentrada"
+      },
+      {
+        "nome": "Leilão de sucata espacial",
+        "descricao": "Mecânicos do cais desmontam um caça abatido e vendem peças raras sem nota.",
+        "opcoes": "Barganhando (Persuasão), avaliar peças (Tecnologia CD 12), denunciar.",
+        "reviravolta": "No núcleo de memória do caça há coordenadas de uma base esquecida.",
+        "periodos": "Preparação"
+      }
+    ],
+    "Problema técnico / rota": [
+      {
+        "nome": "Oscilação no hiperpropulsor",
+        "descricao": "Um alarme amarelo acende no painel: os motivadores estão superaquecendo.",
+        "opcoes": "Descer do hiperespaço e reparar (Tecnologia CD 15, 1 h), forçar até o destino.",
+        "reviravolta": "Forçar dobra a chance de erro no próximo salto; parar deixa a nave exposta.",
+        "periodos": "Em trânsito"
+      },
+      {
+        "nome": "Desvio por campo de detritos",
+        "descricao": "As cartas estavam velhas: um enxame de rochas bloqueia a saída direta do salto.",
+        "opcoes": "Manobrar pelo meio (Veículos CD 15), dar a volta (+1 dia), abrir caminho a tiros.",
+        "reviravolta": "Entre as rochas há uma sonda imperial dormindo esperando movimento.",
+        "periodos": "Reentrada"
+      },
+      {
+        "nome": "Taxa portuária extra",
+        "descricao": "O oficial de doca inventa uma inspeção sanitária ou multa de emissão para liberar o reabastecimento.",
+        "opcoes": "Subornar, argumentar com burocracia (Especialidade: Política CD 15), decolar sem abastecer.",
+        "reviravolta": "Ele não quer só créditos: quer saber quem é o dono real da nave.",
+        "periodos": "Preparação / Reentrada"
+      },
+      {
+        "nome": "Falha no filtro de ar",
+        "descricao": "O suporte de vida cheira a ozônio e a cabine fica pesada em poucas horas.",
+        "opcoes": "Improvisar conserto (Tecnologia CD 12), racionar ar, pousar no mundo mais próximo.",
+        "reviravolta": "Alguém mexeu nos dutos no último porto — ou há um clandestino escondido.",
+        "periodos": "Em trânsito / Turno morto"
+      },
+      {
+        "nome": "Transponder com sinal errado",
+        "descricao": "Os sensores acusam que o código da nave está piscando como roubado na rede regional.",
+        "opcoes": "Reprogramar na hora (Tecnologia CD 20), comprar código limpo, evitar portos imperiais.",
+        "reviravolta": "Um contrabandista copiou o código de vocês na semana passada.",
+        "periodos": "Reentrada"
+      },
+      {
+        "nome": "Computador de navegação travado",
+        "descricao": "Um vírus de porto ou pico iônico apaga as últimas rotas da memória.",
+        "opcoes": "Restaurar com dróide astromecânico (Tecnologia CD 15), recalcular à mão (1 h).",
+        "reviravolta": "O vírus deixou uma rotina escondida que envia a posição da nave ao sair do salto.",
+        "periodos": "Em trânsito / Turno morto"
+      }
+    ],
+    "Descoberta espacial": [
+      {
+        "nome": "Cargueiro à deriva",
+        "descricao": "Um transporte antigo gira devagar sem energia nem resposta no rádio.",
+        "opcoes": "Acoplar e embarcar, varrer com sensores (Tecnologia CD 12), seguir adiante.",
+        "reviravolta": "O porão ainda tem carga intacta — e algo vivo ou um dróide de segurança lá dentro.",
+        "periodos": "Em trânsito / Turno morto"
+      },
+      {
+        "nome": "Boia de socorro antiga",
+        "descricao": "Um sinalizador repetindo em loop desde as Guerras Clônicas atrai os sensores.",
+        "opcoes": "Puxar a boia e ler os dados, seguir o vetor indicado, desligar e sair.",
+        "reviravolta": "Aponta para um esconderijo de armas antigas — ou para um campo minado intacto.",
+        "periodos": "Em trânsito"
+      },
+      {
+        "nome": "Asteroide oco",
+        "descricao": "Um penhasco espacial mostra sinais de hangar abandonado e marcas de propulsor.",
+        "opcoes": "Pousar no hangar escuro, mandar um dróide olhar, marcar no mapa.",
+        "reviravolta": "Pode virar base segura temporária do grupo se limparem os antigos moradores.",
+        "periodos": "Em trânsito / Reentrada"
+      },
+      {
+        "nome": "Cápsula de fuga",
+        "descricao": "Um ponto metálico pisca fraco no vácuo com um ocupante em estase.",
+        "opcoes": "Recolher a cápsula, abrir fora da nave, entregar no próximo porto.",
+        "reviravolta": "Quem está dentro oferece recompensa — ou está sendo caçado por um sindicato inteiro.",
+        "periodos": "Qualquer"
+      },
+      {
+        "nome": "Rota secreta de salto",
+        "descricao": "O dróide astromecânico encontra um atalho gravitacional não listado nas cartas imperiais.",
+        "opcoes": "Testar o atalho (Astronavegação CD 20), vender a rota, guardar para emergências.",
+        "reviravolta": "Corta o tempo de viagem pela metade nesse trecho, mas só cabe em nave ágil.",
+        "periodos": "Em trânsito"
+      },
+      {
+        "nome": "Contêiner solto",
+        "descricao": "Um módulo de carga inteiro solto no espaço, ainda selado com trava magnética.",
+        "opcoes": "Enganchar e abrir (Tecnologia CD 15), rebocar até um porto, deixar.",
+        "reviravolta": "Tem mercadoria cara — e um rastreador silencioso esperando alguém abri-lo.",
+        "periodos": "Em trânsito / Turno morto"
+      }
+    ],
+    "Pista / presságio": [
+      {
+        "nome": "Destroços ainda quentes",
+        "descricao": "Placas de casco chamuscadas e marcas recentes de turbolaser flutuam na saída do salto.",
+        "opcoes": "Examinar os restos (Investigação CD 12), procurar sobreviventes, saltar rápido.",
+        "reviravolta": "A força sorteada acabou de atacar aqui e pode ainda estar no setor.",
+        "periodos": "Qualquer"
+      },
+      {
+        "nome": "Eco de bloqueio no rádio",
+        "descricao": "As frequências de emergência repetem ordens de parada que terminaram em estática.",
+        "opcoes": "Ouvir as gravações (Tecnologia CD 12), mudar de vetor, desligar escudos para parecer sucata.",
+        "reviravolta": "Indica quem está patrulhando o destino antes do grupo chegar perto.",
+        "periodos": "Em trânsito / Reentrada"
+      },
+      {
+        "nome": "Rastro de íon no vazio",
+        "descricao": "Os sensores captam a assinatura de motor recente indo exatamente para o mesmo planeta.",
+        "opcoes": "Seguir de longe (Percepção CD 15), cruzar o código do motor, acelerar para passar antes.",
+        "reviravolta": "São os mesmos caçadores ou patrulheiros que a ficha sorteada traz.",
+        "periodos": "Em trânsito / Reentrada"
+      },
+      {
+        "nome": "Sonda espiã silenciosa",
+        "descricao": "Uma pequena sonda passa longe, registra a silhueta da nave e salta ou some no escuro.",
+        "opcoes": "Abater antes que transmita, falsificar o sinal (Tecnologia CD 15), sair da rota.",
+        "reviravolta": "Se transmitir, a força sorteada chega na próxima parada.",
+        "periodos": "Reentrada / Turno morto"
+      },
+      {
+        "nome": "Porto estranhamente vazio",
+        "descricao": "As docas têm luzes acesas e carga largada, mas nenhuma nave decola nem responde.",
+        "opcoes": "Sobrevoar baixo, pousar longe do centro, chamar no canal aberto.",
+        "reviravolta": "A ameaça sorteada assumiu o porto ou espantou todo mundo há poucas horas.",
+        "periodos": "Preparação / Reentrada"
+      },
+      {
+        "nome": "Sussurro ou frio na Força",
+        "descricao": "Quem é sensível à Força sente um aviso súbito; os outros só notam o silêncio estranho.",
+        "opcoes": "Mudar o rumo na hora, preparar armas e escudos, investigar a fonte.",
+        "reviravolta": "Alguém ligado ao Lado Sombrio ou uma criatura do vácuo está por perto.",
+        "periodos": "Turno morto"
+      }
+    ],
+    "Patrulha imperial": [
+      {
+        "nome": "Inspeção aduaneira surpresa",
+        "descricao": "Uma corveta ou patrulheiro exige corte de motores para conferência de manifesto.",
+        "opcoes": "Blefar com papéis (Enganação), subornar o oficial, tentar fugir para o hiperespaço.",
+        "reviravolta": "O oficial procura especificamente uma carga ou espécie que bate com alguém do grupo.",
+        "periodos": "Preparação / Reentrada"
+      },
+      {
+        "nome": "Dupla de caças TIE em ronda",
+        "descricao": "Dois pontos prateados surgem na borda dos sensores pedindo código de autorização.",
+        "opcoes": "Responder com código válido ou falso, sumir numa nebulosa, abrir fogo.",
+        "reviravolta": "Se não responder em duas rodadas, chamam reforços da guarnição próxima.",
+        "periodos": "Reentrada / Em trânsito"
+      },
+      {
+        "nome": "Bloqueio de setor",
+        "descricao": "Navios imperiais fecham a rota normal por 'exercício militar' e desviam todo o tráfego.",
+        "opcoes": "Enfrentar a fila de revista, pegar rota secundária, furar o bloqueio a toda velocidade.",
+        "reviravolta": "Estão procurando uma nave rebelde exatamente do modelo da do grupo.",
+        "periodos": "Reentrada"
+      },
+      {
+        "nome": "Inspeção de dróides no cais",
+        "descricao": "Um esquadrão de stormtroopers entra no porto conferindo identificações de porto em porto.",
+        "opcoes": "Fugir pelos dutos, fingir ser tripulação de manutenção, pagar taxa ao chefe de doca.",
+        "reviravolta": "Só querem achar um fugitivo — a menos que vejam um sabre de luz ou carga militar.",
+        "periodos": "Preparação"
+      },
+      {
+        "nome": "Interrogatório no controle de voo",
+        "descricao": "A torre segura a autorização de decolagem e faz perguntas demais sobre a última escala.",
+        "opcoes": "Manter a história firme (Enganação), cortar a torre e decolar sob fogo.",
+        "reviravolta": "Um informante do porto denunciou a nave por alguns créditos.",
+        "periodos": "Preparação"
+      },
+      {
+        "nome": "Destróier no horizonte",
+        "descricao": "Uma silhueta em cunha gigantesca sai do hiperespaço longe, lançando caças em patrulha.",
+        "opcoes": "Apagar tudo e derivar como sucata, saltar para outro sistema na hora.",
+        "reviravolta": "Não veio atrás do grupo ainda — mas qualquer sinal de motor chama atenção.",
+        "periodos": "Reentrada / Turno morto"
+      }
+    ],
+    "Submundo e piratas": [
+      {
+        "nome": "Emboscada de corsários",
+        "descricao": "Cargueiros armados saem de trás de uma lua ou asteroide exigindo metade da carga.",
+        "opcoes": "Negociar pedágio (Persuasão), blefar que leva escolta, acelerar e lutar.",
+        "reviravolta": "Aceitam fugir se perderem um motor ou metade da resistência.",
+        "periodos": "Em trânsito / Reentrada"
+      },
+      {
+        "nome": "Cobrador do cartel Hutt",
+        "descricao": "Capangas bloqueiam a rampa da nave cobrando uma dívida antiga (verdadeira ou inventada).",
+        "opcoes": "Pagar, prometer uma corrida grátis, intimidar (Intimidação), resolver no blaster.",
+        "reviravolta": "Um patrão Hutt quer testar se a tripulação serve para um serviço pesado.",
+        "periodos": "Preparação"
+      },
+      {
+        "nome": "Receptador desconfiado",
+        "descricao": "O comprador muda o ponto de encontro para uma estação velha e traz guarda-costas.",
+        "opcoes": "Ir preparado, checar armadilhas (Percepção CD 15), trocar de comprador.",
+        "reviravolta": "Tem outro cartel tentando roubar a carga durante a entrega.",
+        "periodos": "Preparação / Reentrada"
+      },
+      {
+        "nome": "Sabotagem na doca",
+        "descricao": "Um técnico suspeito é flagrado mexendo perto do trem de pouso ou do compartimento secreto.",
+        "opcoes": "Prender e interrogar, checar o casco (Tecnologia CD 12), perseguir pela cantina.",
+        "reviravolta": "Plantou um rastreador ou uma carga de íon com temporizador.",
+        "periodos": "Preparação / Turno morto"
+      },
+      {
+        "nome": "Falso pedido de socorro",
+        "descricao": "Uma nave pede socorro por falha no motor; ao se aproximar, três caças piratas acendem os reatores.",
+        "opcoes": "Fugir de volta ao hiperespaço, desabilitar o líder, intimidar no rádio.",
+        "reviravolta": "Se virar o jogo, a nave-isca guarda suprimentos roubados no porão.",
+        "periodos": "Em trânsito"
+      },
+      {
+        "nome": "Guerra de gangues no porto",
+        "descricao": "Tiroteio entre contrabandistas fecha a saída da doca bem na hora em que o grupo precisa partir.",
+        "opcoes": "Atravessar sob cobertura, ajudar um dos lados em troca de passagem, esperar.",
+        "reviravolta": "O vencedor passa a controlar o mercado negro local por um mês.",
+        "periodos": "Preparação"
+      }
+    ],
+    "Caçadores e mercenários": [
+      {
+        "nome": "Rastro de transponder",
+        "descricao": "Um caçador solitário aparece na cantina sabendo o nome de alguém do grupo.",
+        "opcoes": "Despistar, pagar mais que o contratante, emboscar antes.",
+        "reviravolta": "Ele não trabalha sozinho: um parceiro vigia a nave no cais.",
+        "periodos": "Preparação"
+      },
+      {
+        "nome": "Interceptação na saída do salto",
+        "descricao": "Uma nave armada espera exatamente no ponto de chegada com feixe trator pronto.",
+        "opcoes": "Manobra evasiva (Veículos CD 15), disparar nos projetores, negociar rendição falsa.",
+        "reviravolta": "Quer o alvo vivo — o que dá margem para barganha ou fuga de perto.",
+        "periodos": "Reentrada"
+      },
+      {
+        "nome": "Sniper no cais",
+        "descricao": "Um disparo de rifle longo estala perto da escotilha quando a tripulação desembarca.",
+        "opcoes": "Buscar cobertura, localizar o atirador (Percepção CD 15), recuar para a nave.",
+        "reviravolta": "É um aviso de rival para largarem um contrato específico.",
+        "periodos": "Preparação"
+      },
+      {
+        "nome": "Armadilha com dróides assassinos",
+        "descricao": "Dróides compactos caem do teto do corredor de embarque bloqueando a nave.",
+        "opcoes": "Destruir os dróides, usar arma de íon, fugir pelas plataformas.",
+        "reviravolta": "Têm ordem gravada no núcleo com o nome de quem pagou o contrato.",
+        "periodos": "Preparação / Turno morto"
+      },
+      {
+        "nome": "Duelo de sensores na nebulosa",
+        "descricao": "Uma nave rápida mantém distância constante dentro da poeira, esperando um erro.",
+        "opcoes": "Usar a nebulosa para despistar (Veículos contra Percepção), preparar emboscada.",
+        "reviravolta": "Se o grupo fugir bem, o caçador desiste e procura presa mais fácil.",
+        "periodos": "Em trânsito / Turno morto"
+      },
+      {
+        "nome": "Proposta de aliança forçada",
+        "descricao": "Um mercenário rival propõe dividir um alvo maior — com a mira apontada.",
+        "opcoes": "Aceitar de fachada, recusar e lutar, jogar o Império em cima dele.",
+        "reviravolta": "Ele realmente precisa de outra nave para vencer a escolta do alvo.",
+        "periodos": "Em trânsito / Reentrada"
+      }
+    ],
+    "Perigo maior / Lado Sombrio": [
+      {
+        "nome": "Fera espacial no campo de asteroides",
+        "descricao": "Um vulto imenso se move entre as rochas, engolindo sondas e pequenos cargueiros.",
+        "opcoes": "Desligar motores e derivar em silêncio, acelerar ao máximo (Veículos CD 15).",
+        "reviravolta": "A carcaça dela guarda restos de naves antigas — e talvez peças raras.",
+        "periodos": "Em trânsito / Turno morto"
+      },
+      {
+        "nome": "Mina ou satélite de defesa antigo",
+        "descricao": "Um artefato militar automatizado acorda ao detectar assinatura de motor moderna.",
+        "opcoes": "Desativar à distância (Tecnologia CD 20), destruir antes do disparo, sair do alcance.",
+        "reviravolta": "Protege a entrada de um posto antigo ou nave abandonada intacta.",
+        "periodos": "Em trânsito / Reentrada"
+      },
+      {
+        "nome": "Inquisidor ou agente sombrio no porto",
+        "descricao": "Stormtroopers abrem caminho para uma figura de armadura negra que parece olhar direto para a nave.",
+        "opcoes": "Fugir em silêncio sem usar a Força, criar distração longe da doca.",
+        "reviravolta": "Se houver um Jedi ou sensível à Força no grupo, o perigo dobra.",
+        "periodos": "Preparação / Reentrada"
+      },
+      {
+        "nome": "Tempestade no hiperespaço / anomalia",
+        "descricao": "O túnel azul do hiperespaço distorce e os instrumentos giram sem referência.",
+        "opcoes": "Segurar o manche (Veículos CD 20), recalcular no meio da turbulência (Astronavegação CD 20).",
+        "reviravolta": "A nave sai fora do curso perto de um sistema esquecido nos mapas.",
+        "periodos": "Em trânsito / Turno morto"
+      },
+      {
+        "nome": "Relíquia do Lado Sombrio a bordo",
+        "descricao": "Um objeto achado ou comprado começa a dar pesadelos e sussurros no turno morto.",
+        "opcoes": "Isolar em caixa blindada, jogar numa estrela, entregar a um estudioso Jedi.",
+        "reviravolta": "Sobe a tentação do Lado Sombrio se alguém tentar usá-lo para ganhar bônus.",
+        "periodos": "Turno morto"
+      },
+      {
+        "nome": "Emboscada de esquadrão pesado",
+        "descricao": "Uma força de ataque completa fecha todas as saídas de salto do setor.",
+        "opcoes": "Abrir brecha num flanco, sacrificar carga ou chamar reforços aliados.",
+        "reviravolta": "Não foi acaso: alguém traiu a rota do grupo antes da partida.",
+        "periodos": "Reentrada"
+      }
+    ]
+  },
+  "criaturas": [
+    {
+      "categoria": "Império",
+      "nome": "Esquadrão de stormtroopers no cais",
+      "ficha_base": "Arquétipo: Stormtrooper",
+      "bestiario_id": null,
+      "np": "4–6",
+      "atividade": "Portuária",
+      "terrenos": [
+        "Órbita e porto",
+        "Zona imperial"
+      ],
+      "grupo": "4–6 stormtroopers (capangas)",
+      "pesos": {
+        "Segura": 6,
+        "Movimentada": 5,
+        "Fronteira": 3,
+        "Hostil": 2
+      },
+      "nota": "Checam documentos e cargas; chamam reforços se houver tiro."
+    },
+    {
+      "categoria": "Império",
+      "nome": "Oficial aduaneiro e escolta",
+      "ficha_base": "Arquétipo: Oficial Imperial + 2 Stormtroopers",
+      "bestiario_id": null,
+      "np": "5–7",
+      "atividade": "Portuária",
+      "terrenos": [
+        "Órbita e porto",
+        "Zona imperial"
+      ],
+      "grupo": "1 oficial + 2–4 escoltas",
+      "pesos": {
+        "Segura": 6,
+        "Movimentada": 5,
+        "Fronteira": 3,
+        "Hostil": 2
+      },
+      "nota": "Testa Enganação, suborno e busca nos esconderijos. Prefere apreender a destruir."
+    },
+    {
+      "categoria": "Império",
+      "nome": "Dupla de caças TIE em patrulha",
+      "ficha_base": "Nave: Caça TIE (piloto NP 5)",
+      "bestiario_id": null,
+      "np": "5–6",
+      "atividade": "Trânsito",
+      "terrenos": [
+        "Espaço aberto",
+        "Órbita e porto",
+        "Zona imperial",
+        "Campo de asteroides",
+        "Nebulosa"
+      ],
+      "grupo": "2 caças TIE",
+      "pesos": {
+        "Segura": 4,
+        "Movimentada": 6,
+        "Fronteira": 4,
+        "Hostil": 4
+      },
+      "nota": "Sem escudos nem hiperpropulsor: vêm de uma estação ou nave-mãe próxima."
+    },
+    {
+      "categoria": "Império",
+      "nome": "Esquadrilha de interceptadores TIE",
+      "ficha_base": "Nave: Interceptador TIE (piloto NP 6)",
+      "bestiario_id": null,
+      "np": "6–8",
+      "atividade": "Trânsito",
+      "terrenos": [
+        "Espaço aberto",
+        "Zona imperial",
+        "Campo de asteroides"
+      ],
+      "grupo": "2–4 interceptadores TIE",
+      "pesos": {
+        "Segura": 2,
+        "Movimentada": 4,
+        "Fronteira": 5,
+        "Hostil": 6
+      },
+      "nota": "Muito rápidos no espaço (Vel 15): difíceis de despistar antes do salto."
+    },
+    {
+      "categoria": "Império",
+      "nome": "Corveta de patrulha imperial",
+      "ficha_base": "Nave: Corveta Corelliana (tripulação NP 6)",
+      "bestiario_id": null,
+      "np": "7–9",
+      "atividade": "Qualquer",
+      "terrenos": [
+        "Espaço aberto",
+        "Órbita e porto",
+        "Zona imperial"
+      ],
+      "grupo": "1 corveta (+ 2 caças TIE)",
+      "pesos": {
+        "Segura": 1,
+        "Movimentada": 3,
+        "Fronteira": 4,
+        "Hostil": 6
+      },
+      "nota": "Nave capital pequena com feixe trator e sensores pesados."
+    },
+    {
+      "categoria": "Império",
+      "nome": "Bloqueio de Destróier Estelar",
+      "ficha_base": "Nave: Destróier Estelar classe-Imperial I",
+      "bestiario_id": null,
+      "np": "9–10",
+      "atividade": "Qualquer",
+      "terrenos": [
+        "Zona imperial",
+        "Órbita e porto",
+        "Espaço aberto"
+      ],
+      "grupo": "1 Destróier + escolta de caças",
+      "pesos": {
+        "Segura": 0,
+        "Movimentada": 1,
+        "Fronteira": 2,
+        "Hostil": 5
+      },
+      "nota": "Não enfrente de frente: o jogo aqui é blefar, fugir para o hiperespaço ou se esconder."
+    },
+    {
+      "categoria": "Submundo",
+      "nome": "Cobradores do cartel Hutt",
+      "ficha_base": "Arquétipo: Capanga do Submundo",
+      "bestiario_id": null,
+      "np": "3–5",
+      "atividade": "Portuária",
+      "terrenos": [
+        "Órbita e porto",
+        "Espaço aberto"
+      ],
+      "grupo": "3–5 capangas",
+      "pesos": {
+        "Segura": 4,
+        "Movimentada": 6,
+        "Fronteira": 5,
+        "Hostil": 2
+      },
+      "nota": "Querem créditos, informação ou um favor no próximo porto; evitam lutar até a morte."
+    },
+    {
+      "categoria": "Submundo",
+      "nome": "Corsários em cargueiro armado",
+      "ficha_base": "Nave: Transportador YT-1300 Corelliano (pirata)",
+      "bestiario_id": null,
+      "np": "5–7",
+      "atividade": "Trânsito",
+      "terrenos": [
+        "Espaço aberto",
+        "Campo de asteroides",
+        "Nebulosa",
+        "Órbita e porto"
+      ],
+      "grupo": "1 cargueiro armado (+ 1–2 caças leves)",
+      "pesos": {
+        "Segura": 1,
+        "Movimentada": 4,
+        "Fronteira": 7,
+        "Hostil": 5
+      },
+      "nota": "Miram os motores e ameaçam pelo rádio para roubar a carga intacta."
+    },
+    {
+      "categoria": "Submundo",
+      "nome": "Receptador e guarda-costas",
+      "ficha_base": "Arquétipo: Capanga do Submundo (líder + 3 capangas)",
+      "bestiario_id": null,
+      "np": "4–6",
+      "atividade": "Portuária",
+      "terrenos": [
+        "Órbita e porto",
+        "Zona imperial"
+      ],
+      "grupo": "1 chefe + 3 guardas",
+      "pesos": {
+        "Segura": 3,
+        "Movimentada": 5,
+        "Fronteira": 6,
+        "Hostil": 3
+      },
+      "nota": "Bom negociador no mercado negro, mas desconfia de armadilha imperial."
+    },
+    {
+      "categoria": "Submundo",
+      "nome": "Sabotadores ou ladrões de doca",
+      "ficha_base": "Arquétipo: Capanga do Submundo (Furtividade +6)",
+      "bestiario_id": null,
+      "np": "4–5",
+      "atividade": "Furtiva",
+      "terrenos": [
+        "Órbita e porto",
+        "Campo de asteroides",
+        "Nebulosa"
+      ],
+      "grupo": "2–3 infiltradores",
+      "pesos": {
+        "Segura": 2,
+        "Movimentada": 4,
+        "Fronteira": 5,
+        "Hostil": 3
+      },
+      "nota": "Tentam entrar sem combate, roubar peças ou plantar rastreador."
+    },
+    {
+      "categoria": "Submundo",
+      "nome": "Bando pirata de fronteira",
+      "ficha_base": "Nave: Caça Estelar Y-wing / cargueiros modificados",
+      "bestiario_id": null,
+      "np": "6–8",
+      "atividade": "Qualquer",
+      "terrenos": [
+        "Campo de asteroides",
+        "Nebulosa",
+        "Espaço aberto",
+        "Zona imperial"
+      ],
+      "grupo": "3–4 naves leves piratas",
+      "pesos": {
+        "Segura": 0,
+        "Movimentada": 2,
+        "Fronteira": 6,
+        "Hostil": 6
+      },
+      "nota": "Usam bombas de prótons ou íon para parar a presa antes de abordar."
+    },
+    {
+      "categoria": "Caçadores",
+      "nome": "Caçador de recompensas solitário",
+      "ficha_base": "Arquétipo: Caçador de Recompensas (NP 6)",
+      "bestiario_id": null,
+      "np": "6–7",
+      "atividade": "Qualquer",
+      "terrenos": [
+        "Órbita e porto",
+        "Espaço aberto",
+        "Zona imperial",
+        "Campo de asteroides",
+        "Nebulosa"
+      ],
+      "grupo": "1 caçador veterano",
+      "pesos": {
+        "Segura": 3,
+        "Movimentada": 5,
+        "Fronteira": 7,
+        "Hostil": 5
+      },
+      "nota": "Estuda o alvo antes; usa modo atordoar, redes e rastreadores para capturar."
+    },
+    {
+      "categoria": "Caçadores",
+      "nome": "Dupla de caçadores com nave armada",
+      "ficha_base": "Arquétipo: Caçador de Recompensas + cargueiro armado",
+      "bestiario_id": null,
+      "np": "7–8",
+      "atividade": "Furtiva",
+      "terrenos": [
+        "Espaço aberto",
+        "Nebulosa",
+        "Campo de asteroides",
+        "Órbita e porto"
+      ],
+      "grupo": "2 caçadores em nave rápida",
+      "pesos": {
+        "Segura": 1,
+        "Movimentada": 3,
+        "Fronteira": 6,
+        "Hostil": 7
+      },
+      "nota": "Espera na saída do salto ou em campos de poeira; tenta desabilitar os motores."
+    },
+    {
+      "categoria": "Caçadores",
+      "nome": "Mercenários contratados",
+      "ficha_base": "Arquétipo: Soldado Rebelde / Caçador (mercenários)",
+      "bestiario_id": null,
+      "np": "5–7",
+      "atividade": "Trânsito",
+      "terrenos": [
+        "Órbita e porto",
+        "Zona imperial",
+        "Espaço aberto"
+      ],
+      "grupo": "3–4 mercenários",
+      "pesos": {
+        "Segura": 2,
+        "Movimentada": 4,
+        "Fronteira": 5,
+        "Hostil": 5
+      },
+      "nota": "Lutam por dinheiro: uma oferta maior ou perda pesada os faz recuar."
+    },
+    {
+      "categoria": "Caçadores",
+      "nome": "Dróides assassinos",
+      "ficha_base": "Arquétipo: Caçador de Recompensas (Construto sem Vigor)",
+      "bestiario_id": null,
+      "np": "5–7",
+      "atividade": "Furtiva",
+      "terrenos": [
+        "Órbita e porto",
+        "Espaço aberto",
+        "Campo de asteroides",
+        "Nebulosa",
+        "Zona imperial"
+      ],
+      "grupo": "2–3 dróides",
+      "pesos": {
+        "Segura": 2,
+        "Movimentada": 3,
+        "Fronteira": 5,
+        "Hostil": 5
+      },
+      "nota": "Silenciosos, imunes a veneno/vácuo e fracos contra dano de íon."
+    },
+    {
+      "categoria": "Ameaça espacial",
+      "nome": "Mynocks no casco",
+      "ficha_base": "Enxame de parasitas de energia (Tecnologia / Combate)",
+      "bestiario_id": null,
+      "np": "3–4",
+      "atividade": "Furtiva",
+      "terrenos": [
+        "Campo de asteroides",
+        "Nebulosa",
+        "Órbita e porto",
+        "Espaço aberto"
+      ],
+      "grupo": "Enxame preso aos cabos de força",
+      "pesos": {
+        "Segura": 2,
+        "Movimentada": 5,
+        "Fronteira": 6,
+        "Hostil": 4
+      },
+      "nota": "Sugam a energia dos escudos e do hiperpropulsor até serem espantados ou soltos."
+    },
+    {
+      "categoria": "Ameaça espacial",
+      "nome": "Sondas e minas antigas",
+      "ficha_base": "Armadilha armada (Percepção CD 15; Dano 10 no casco)",
+      "bestiario_id": null,
+      "np": "4–6",
+      "atividade": "Qualquer",
+      "terrenos": [
+        "Campo de asteroides",
+        "Espaço aberto",
+        "Zona imperial",
+        "Nebulosa"
+      ],
+      "grupo": "Campo de 2–4 minas ou sondas",
+      "pesos": {
+        "Segura": 1,
+        "Movimentada": 3,
+        "Fronteira": 5,
+        "Hostil": 6
+      },
+      "nota": "Sistemas de segurança automáticos que reagem à assinatura de energia."
+    },
+    {
+      "categoria": "Ameaça espacial",
+      "nome": "Fera colossal do vácuo",
+      "ficha_base": "Exogorth / Purrgil (Tamanho Incrível, Resistência 16)",
+      "bestiario_id": null,
+      "np": "7–9",
+      "atividade": "Qualquer",
+      "terrenos": [
+        "Campo de asteroides",
+        "Nebulosa",
+        "Espaço aberto"
+      ],
+      "grupo": "1 criatura colossal",
+      "pesos": {
+        "Segura": 0,
+        "Movimentada": 1,
+        "Fronteira": 4,
+        "Hostil": 7
+      },
+      "nota": "Mora em cavernas de asteroides ou viaja em bandos perto de rotas antigas; ignore se não provocar."
+    },
+    {
+      "categoria": "Ameaça espacial",
+      "nome": "Inquisidor ou aprendiz Sith",
+      "ficha_base": "Arquétipo: Sith (sabre de luz e Lado Sombrio)",
+      "bestiario_id": null,
+      "np": "8–10",
+      "atividade": "Furtiva",
+      "terrenos": [
+        "Órbita e porto",
+        "Zona imperial",
+        "Espaço aberto"
+      ],
+      "grupo": "1 Sith (+ 2 stormtroopers)",
+      "pesos": {
+        "Segura": 1,
+        "Movimentada": 2,
+        "Fronteira": 4,
+        "Hostil": 7
+      },
+      "nota": "Sente usuários da Força a distância; só entra em cena quando a tensão já está alta."
+    }
+  ],
+  "intensidade": [
+    {
+      "nome": "Só eco nos sensores",
+      "descricao": "Assinatura distante, transmissão cortada ou boato no porto.",
+      "solo": "Ótimo para tensão; o grupo decide se investiga ou foge."
+    },
+    {
+      "nome": "Avistamento à distância",
+      "descricao": "A força aparece nos sensores ou do outro lado do cais, sem mirar ainda.",
+      "solo": "Enganação, silêncio de sensores ou desvio de rota evitam o encontro."
+    },
+    {
+      "nome": "Encontro menor",
+      "descricao": "Patrulha reduzida, oficial distraído ou batedor solitário.",
+      "solo": "Confronto rápido ou teste social direto."
+    },
+    {
+      "nome": "Encontro padrão",
+      "descricao": "Força típica da tabela, em condições normais.",
+      "solo": "Use o grupo típico sem reforços."
+    },
+    {
+      "nome": "Com vantagem tática",
+      "descricao": "O outro lado já está em posição: bloqueio, cobertura, nebulosa ou vantagem de altitude.",
+      "solo": "Fuga para o hiperespaço ou saída alternativa deve continuar aberta."
+    },
+    {
+      "nome": "Força reforçada",
+      "descricao": "Grupo no máximo ou reforços chegam em 2–3 rodadas se o alarme soar.",
+      "solo": "Em grupo solo, troque inimigos extras por cronômetro (salto carregando, porta fechando)."
+    },
+    {
+      "nome": "Emboscada / abordagem surpresa",
+      "descricao": "Surpreende a tripulação (rodada de surpresa) salvo Percepção CD 15.",
+      "solo": "Surpresa sim; dano extra não."
+    },
+    {
+      "nome": "Emboscada + complicação",
+      "descricao": "Como 7, e algo piora: um sistema cai, um civil está na linha de tiro ou outro bando aparece.",
+      "solo": "A complicação é o problema; mantenha o número de inimigos no padrão."
+    }
+  ]
+}

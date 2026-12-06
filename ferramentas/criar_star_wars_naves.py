@@ -5,11 +5,9 @@ Uso: python ferramentas/criar_star_wars_naves.py
 
 Fontes:
 - dados/generos/star_wars/fonte/saga/veiculos.json (Saga, cap. 10: 18 veículos e naves, extraídos sem conversão);
-- livro básico de M&M 3e, cap. 7, Veículos: características (Tamanho, Força, Velocidade, Defesa, Resistência),
-  custos e a tabela de exemplos (o caça espacial tem Velocidade 14, Resistência 11 e canhões de Dano 10);
-- Mecha & Mangá (2ª edição), cap. 3, Combate de Mecha: testes de manobra, alta velocidade, Manobra Superior,
-  espaço, críticos por local, dano e conserto. Os nomes de 2e viram os da 3e (Pilotar → Veículos, Notar → Percepção,
-  Computadores e Ofício → Tecnologia, feito → vantagem), como no conversor de 2e para 3e.
+- livro básico de M&M 3e, cap. 4 (perícia Veículos) e cap. 7 (Veículos: características, custos e exemplos);
+- Manual dos Mecanismos Lite (pp. 138–141, Veículos): regras oficiais de combate, Teste de Controle, Manobra
+  Evasiva, dano, perseguição, Veículos Capangas e Durável; conserto improvisado e críticos 1d20 ficam opcionais.
 
 Toda a conversão é [Casa]:
 - Tamanho: Grande e Enorme iguais; Imenso → Descomunal; Colossal igual; Colossal (fragata) e (cruzador) → Incrível,
@@ -172,48 +170,59 @@ def nave(original):
 
 
 REGRAS = {
-    "_fonte": ("Mecha & Mangá (2ª edição), cap. 3, Combate de Mecha, adaptado ao M&M 3e e a naves [Casa]. "
-               "Pilotar vira Veículos; Notar vira Percepção; Computadores e Ofício viram Tecnologia; feito vira vantagem."),
-    "pilotagem": ("O piloto usa a perícia Veículos para manobrar e Combate à Distância: Armas de Nave para atirar com "
-                  "as armas da nave. A Defesa da nave substitui a Esquiva do piloto contra ataques à nave."),
+    "_fonte": ("M&M 3ª edição: Livro Básico (caps. 4 e 7) e Manual dos Mecanismos Lite (pp. 138–141, Veículos). "
+               "Conserto improvisado e críticos por sistema (1d20) são opcionais."),
+    "pilotagem": ("O piloto gasta uma ação de movimento por rodada para controlar a nave com Veículos (operação de "
+                  "rotina não exige teste; sem ninguém pilotando, a nave pede Teste de Controle). Os ataques usam "
+                  "Combate à Distância: Armas de Nave. A Defesa da nave já inclui o modificador de tamanho."),
     "testes_de_manobra": {
-        "texto": ("O piloto só faz teste de Veículos quando tenta algo arriscado. Falhar por menos de 5 perde a ação; "
-                  "falhar por 5 ou mais deixa a nave descontrolada."),
-        "cds": [{"manobra": "Trivial", "cd": 5}, {"manobra": "Fácil", "cd": 10}, {"manobra": "Moderada", "cd": 15},
-                {"manobra": "Difícil", "cd": 20}, {"manobra": "Desafiadora", "cd": 25}, {"manobra": "Extrema", "cd": 30}],
-        "alta_velocidade": ("Em velocidade máxima, some à CD a graduação de Velocidade usada (+2 em ritmo acelerado, "
-                            "+3 em ritmo total). O piloto pode voar mais devagar para pagar menos."),
+        "texto": ("Operação de rotina não exige teste. Em manobra arriscada, role Veículos contra a CD; falhar pede "
+                  "um Teste de Controle."),
+        "cds": [{"manobra": "Fácil (curva aberta em baixa velocidade)", "cd": 5},
+                {"manobra": "Média (desviar de obstáculo, ré brusca)", "cd": 10},
+                {"manobra": "Difícil (curva fechada)", "cd": 15},
+                {"manobra": "Desafiadora (derrapagem, looping, parafuso)", "cd": 20},
+                {"manobra": "Formidável (manobras em alta velocidade / obstáculos)", "cd": 25}],
     },
+    "controle": ("Veículos CD 15 (+5 por teste extra na mesma rodada; –5 em espaço aberto, +5 em campo de asteroides "
+                 "ou terreno acidentado). Em falha, a nave colide (Dano = Velocidade mais alta, +1 nave vs nave, +1 "
+                 "por categoria de tamanho menor, +2 com 2 graus de falha, +5 com 3+; ocupantes fazem Esquiva CD 10 "
+                 "+ Dano para metade) ou perde propulsão no espaço aberto até reiniciar com Veículos na mesma CD."),
     "manobras": [
-        {"nome": "Manobra Superior", "texto": ("Ação de movimento: teste de Veículos resistido pelo do piloto inimigo. "
-                                               "Quem vence escolhe +2 no próximo ataque, +1 no Dano do próximo ataque "
-                                               "ou +2 na Defesa até o seu próximo turno, só contra aquele inimigo.")},
-        {"nome": "Evitar colisão", "texto": ("Reação: teste de Veículos resistido por quem tenta abalroar; contra um "
-                                             "obstáculo, CD 5 (menor que a nave) a 20 (duas categorias maior), mais o "
-                                             "modificador de alta velocidade.")},
-        {"nome": "Escapar da mira", "texto": ("Ação livre: teste de Veículos resistido pela Percepção ou Tecnologia de "
-                                              "quem travou a mira na nave.")},
-        {"nome": "Espaço", "texto": ("No espaço não há em cima nem embaixo. Com teste de Veículos CD 15 a nave ganha a "
-                                     "vantagem Ação em Movimento naquele turno (sem teste, se o piloto já a tem).")},
-        {"nome": "Esforço extra da nave", "texto": ("Teste de Veículos CD 15 para usar esforço extra numa arma ou sistema. "
-                                                    "Depois disso a nave fica fatigada (superaquecida).")},
+        {"nome": "Manobra Evasiva (Teste Defensivo)", "texto": ("Ação padrão: o piloto substitui a Defesa da nave "
+                                                               "naquela rodada pelo resultado de Veículos + o "
+                                                               "modificador de tamanho da nave.")},
+        {"nome": "Manobras de combate", "texto": ("Valem Ataque Acurado, Ataque Imprudente, Ataque Defensivo, Ataque "
+                                                  "Poderoso, Fintar (usando Veículos no lugar de Enganação) e "
+                                                  "Encontrão (colisão).")},
+        {"nome": "Perseguição e Aumentar a Aposta", "texto": ("Desafio de 3 graus de sucesso antes de 3 falhas "
+                                                              "(Veículos, Furtividade ou Enganação); +2 com 2 "
+                                                              "graduações de Velocidade acima do rival, +5 com 3+. "
+                                                              "O piloto pode Aumentar a Aposta subindo a CD da rodada "
+                                                              "(ex.: mergulhar em asteroides) para forçar erro do "
+                                                              "perseguidor.")},
+        {"nome": "Veículos Capangas e Durável", "texto": ("Caças inimigos em massa (ex.: esquadrões TIE) podem ser "
+                                                          "tratados como Capangas (caem na 1ª falha de Resistência). "
+                                                          "A nave dos heróis (ex.: YT-1300) pode usar o modificador "
+                                                          "Durável (sofre dano como personagem: cambaleando –1 "
+                                                          "Velocidade, para de funcionar Incapacitada e só explode se "
+                                                          "ficar Moribunda).")},
     ],
-    "descontrolada": ("A nave segue na mesma direção, na metade da velocidade, fica vulnerável e não evita colisões. O "
-                      "piloto recupera o controle com uma reação: Veículos CD 15."),
     "dano": [
-        {"condicao": "Ferida", "texto": "Arranhões e amassados; –1 em testes de Resistência como num personagem."},
-        {"condicao": "Desabilitada", "texto": ("A nave desliga os sistemas. Ações simples pedem Veículos CD 10; "
-                                               "ações de esforço, CD 20. Falhar deixa a nave fatigada ou exausta.")},
-        {"condicao": "Destruída (moribunda)", "texto": ("A nave quebra e não funciona até ser consertada. Se sofrer "
-                                                         "qualquer dano nessa condição, é destruída de vez.")},
+        {"condicao": "Penalidade de –1", "texto": ("Cumulativa nos testes de Resistência da nave (o Mestre pode "
+                                                   "trocar por –1 em testes do veículo ou desligar 1 sistema).")},
+        {"condicao": "Atordoada", "texto": ("A nave perde os controles, cai 1 graduação de Velocidade por rodada até "
+                                            "parar e só consegue curvas de 45°.")},
+        {"condicao": "Incapacitada (destruída)", "texto": ("A nave é destruída (ou para de funcionar e só explode em "
+                                                          "Moribunda, se for Durável).")},
     ],
     "criticos": {
-        "texto": ("Num acerto crítico contra uma nave, o atacante escolhe +5 no Dano ou dano normal e desabilitar uma "
-                  "parte (role 1d20). Tiro mirado numa parte: Defesa da nave +5 (+10 na cabine)."),
+        "texto": ("[Opcional] No M&M 3e, um crítico dá +5 no Dano; se quiser dano localizado no lugar do bônus, role "
+                  "1d20 na tabela abaixo. Tiro mirado numa parte: Defesa da nave +5 (+10 na cabine)."),
         "tabela": [
             {"resultado": "1–3", "parte": "Motores", "efeito": "–4 nos testes de Veículos até o conserto."},
             {"resultado": "4–6", "parte": "Armas", "efeito": "Uma arma (escolha aleatória) para de funcionar."},
-            {"resultado": "7–10", "parte": "Casco", "efeito": "Nave atordoada por uma rodada, depois tonta."},
+            {"resultado": "7–10", "parte": "Casco", "efeito": "Nave atordoada por uma rodada, depois –1 em Resistência."},
             {"resultado": "11–12", "parte": "Sensores", "efeito": "–4 em Percepção e Tecnologia com os sensores."},
             {"resultado": "13–15", "parte": "Sistema (o Mestre escolhe)", "efeito": "Escudos, hiperpropulsor ou "
                                                                                      "suporte de vida desligam."},
@@ -222,22 +231,111 @@ REGRAS = {
             {"resultado": "19–20", "parte": "Cabine", "efeito": "O piloto sofre a mesma condição de dano que a nave."},
         ],
     },
-    "conserto": ("Tecnologia CD 20. Ferida: 1 hora por condição; desabilitada: 1 dia; destruída: 1 semana. Conserto "
-                 "improvisado durante o combate: ação completa, Tecnologia CD 10 + condições de ferida, e as condições "
-                 "voltam no fim do encontro."),
+    "conserto": ("Tecnologia com ferramentas e hangar (sem ferramentas: –5). Dano menor (penalidades de –1): CD 15, "
+                 "1 hora. Atordoada: CD 25, 1 dia. Incapacitada: destruída (precisa reconstruir). [Opcional] Reparo de "
+                 "emergência em combate: ação completa, Tecnologia CD 15 + penalidades de dano; o conserto é "
+                 "temporário e as penalidades voltam no fim da cena."),
     "escudos": ("Os escudos são Proteção Sustentada: o piloto ou um tripulante pode redirecionar energia (ação de "
                 "movimento) e um ataque de íon ou um crítico em Sistema pode desligá-los."),
     "escala": ("Armas pessoais quase nunca ferem uma nave de verdade: a Resistência alta já cuida disso. Naves capitais "
                "(Incrível) usam a regra de escala de nave capital descrita na própria ficha."),
     "hiperespaco": ("Saltar para o hiperespaço pede um curso: Tecnologia ou Especialidade: Astronavegação CD 15 com o "
-                    "computador de navegação ou um dróide astromecânico (CD 25 sem). O tempo de viagem depende da classe "
-                    "do hiperpropulsor (×1 é o dobro da velocidade de ×2) e fica a critério do Mestre."),
+                    "computador de navegação ou um dróide astromecânico (CD 25 sem; CD 30 em rota desconhecida; +10 em "
+                    "salto de emergência; +5 sem HoloNet). Em falha, um 2º teste igual evita o erro; falhando de novo, "
+                    "a nave sofre 1 penalidade de dano (+1 a cada 2 graus extras) e chega no dobro do tempo (ou sai num "
+                    "ponto aleatório se ficar Atordoada). Os tempos entre regiões estão na tabela de Hiperespaço "
+                    "(aba Viagem)."),
+}
+
+
+# ---------------------------------------------------------------- Hiperespaço e astronavegação
+
+HORAS_POR_DISTANCIA = {0: 6, 1: 12, 2: 24, 3: 48, 4: 72, 5: 96}
+FATOR_DE_ROTA = {"hipervia": 0.5, "comum": 1.0, "secundaria": 2.0}
+CLASSES_HIPERPROPULSOR = [0.5, 1, 2, 3, 4]
+TRECHOS_HIPERESPACO = [
+    (0, "Mesmo setor / sistemas vizinhos", "Coruscant → Corellia, Tatooine → Geonosis"),
+    (1, "1 região (anel vizinho)", "Naboo → Tatooine, Tatooine → Nar Shaddaa"),
+    (2, "2 regiões", "Coruscant → Denon, Denon → Naboo"),
+    (3, "3 regiões", "Kessel → Denon, Corellia → Naboo"),
+    (4, "4 regiões", "Commenor → Tatooine, Coruscant → Naboo"),
+    (5, "5 regiões (travessia da galáxia)", "Coruscant → Tatooine, Kuat → Nar Shaddaa"),
+]
+
+
+def formatar_tempo_hiperespaco(horas):
+    """Formata horas/dias em português: horas abaixo de 24 h; dias com meia-unidade a partir de 24 h."""
+    if horas < 24:
+        valor = round(horas, 1)
+        if valor == int(valor):
+            return f"{int(valor)} h"
+        return f"{valor:g}".replace(".", ",") + " h"
+    dias = round((horas / 24) * 2) / 2
+    texto_dias = f"{dias:g}".replace(".", ",")
+    return f"{texto_dias} dia" + ("s" if dias >= 2 else "")
+
+
+def tempo_hiperespaco(distancia_aneis, classe=1.0, rota="comum"):
+    """Tempo de viagem no hiperespaço (formatado) pela distância em anéis, classe do hiperpropulsor e rota."""
+    base = HORAS_POR_DISTANCIA[distancia_aneis]
+    horas = base * float(classe) * FATOR_DE_ROTA[rota]
+    return formatar_tempo_hiperespaco(horas)
+
+
+def _tabela_hiperespaco():
+    linhas = []
+    for dist, trecho, exemplos in TRECHOS_HIPERESPACO:
+        por_classe = {str(c): tempo_hiperespaco(dist, c) for c in CLASSES_HIPERPROPULSOR}
+        linhas.append({
+            "distancia": dist,
+            "trecho": trecho,
+            "exemplos": exemplos,
+            "base_horas": HORAS_POR_DISTANCIA[dist],
+            "por_classe": por_classe,
+        })
+    return linhas
+
+
+HIPERESPACO = {
+    "_fonte": "[Casa] tempos entre regiões da galáxia (anéis de comercio.json) e astronavegação do Star Wars Edição Saga (p. 237, Tabela 13-1)",
+    "classes": CLASSES_HIPERPROPULSOR,
+    "tempos": _tabela_hiperespaco(),
+    "rotas": [
+        {"id": "hipervia", "nome": "Hipervia principal", "fator": 0.5,
+         "texto": "Metade do tempo (÷ 2): grandes rotas mapeadas (Perlemiana, Espinha Corelliana, Rota Hydiana)."},
+        {"id": "comum", "nome": "Rota comercial comum", "fator": 1.0,
+         "texto": "Tempo normal da tabela (×1)."},
+        {"id": "secundaria", "nome": "Rota secundária / desvio / Espaço Selvagem", "fator": 2.0,
+         "texto": "Dobro do tempo (×2) e +5 na CD de astronavegação; usada para evitar bloqueios ou áreas sem mapa."},
+        {"id": "apoio", "nome": "Hiperpropulsor de apoio", "fator": None,
+         "texto": "Multiplica normalmente o tempo base ×1 pela classe do apoio (ex.: ×8 ou ×12)."},
+    ],
+    "astronavegacao": {
+        "pericia": "Tecnologia ou Especialidade: Astronavegação",
+        "cds": [
+            {"situacao": "Rota conhecida (com computador de navegação ou dróide astromecânico)",
+             "cd": "CD 15", "observacao": "1 minuto de cálculo com dados atuais (≤ 1 dia)."},
+            {"situacao": "Sem computador de navegação nem dróide astromecânico",
+             "cd": "+10 na CD", "observacao": "CD 25 em rota conhecida; exige cálculo manual."},
+            {"situacao": "Sem acesso à HoloNet (dados desatualizados)",
+             "cd": "+5 na CD", "observacao": "Ignorado se um astromecânico ou outra nave fornecer os dados."},
+            {"situacao": "Rota desconhecida / Espaço Selvagem",
+             "cd": "CD 30", "observacao": "1 hora de cálculo antes do teste."},
+            {"situacao": "Salto de emergência (1 rodada / ação completa)",
+             "cd": "+10 na CD", "observacao": "Traçar e saltar sob fogo sem esperar 1 minuto."},
+        ],
+        "falha": ("Em caso de falha, faça um 2º teste (mesma CD): com sucesso, o erro é detectado antes do salto e o "
+                  "curso precisa ser recalculado. Falhando de novo, ocorre erro de salto: a nave sofre 1 penalidade de "
+                  "dano (–1 em Resistência, +1 penalidade extra a cada 2 graus de falha) e chega no dobro do tempo; se "
+                  "ficar Atordoada, sai do hiperespaço num ponto aleatório entre a origem e o destino."),
+    },
 }
 
 
 def main():
     naves = [nave(x) for x in SAGA["veiculos"]]
-    (PASTA / "naves.json").write_text(json.dumps({"_fonte": CASA, "regras": REGRAS, "naves": naves},
+    (PASTA / "naves.json").write_text(json.dumps({"_fonte": CASA, "regras": REGRAS, "hiperespaco": HIPERESPACO,
+                                                  "naves": naves},
                                                  ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     for n in naves:
         armas = "; ".join(a["texto"] for a in n["armas"]) or "sem armas"

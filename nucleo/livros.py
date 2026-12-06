@@ -669,6 +669,98 @@ def _secao_bestiario(genero_id):
     return "\n".join(md)
 
 
+def _creditos(valor):
+    return "—" if valor is None else f"{valor:,.0f} cr".replace(",", ".")
+
+
+def _secao_naves(genero_id):
+    caminho = Path(__file__).parent.parent / "dados" / "generos" / genero_id / "naves.json"
+    if not caminho.is_file():
+        return ""
+    dados = json.loads(caminho.read_text(encoding="utf-8"))
+    naves = dados.get("naves", [])
+    hiper = dados.get("hiperespaco", {})
+
+    def vel(n):
+        v = n.get("velocidade", {})
+        return ", ".join(f"{rot} {v[ch]}" for ch, rot in (("chao", "chão"), ("atmosfera", "ar"), ("espaco", "espaço"))
+                         if ch in v)
+
+    def arma(a):
+        extras = [m for m in a.get("modificadores", []) if m != "À Distância"] + (["íon"] if a.get("ion") else [])
+        return f"{a['nome']}: Dano {a['dano']}" + (f", {', '.join(extras)}" if extras else "")
+
+    def linhas(filtro):
+        out = []
+        for n in naves:
+            if not filtro(n):
+                continue
+            res = str(n["resistencia"]) + (f" ({n['escudos']} de escudos)" if n.get("escudos") else "") \
+                + (", Impenetrável" if n.get("impenetravel") else "")
+            armas = "; ".join(arma(a) for a in n.get("armas", [])) or "—"
+            out.append([n["nome"], n["tamanho"], vel(n), str(n["defesa"]), res, armas, _creditos(n.get("preco"))])
+        return out
+
+    col = ["Nave", "Tamanho", "Velocidade", "Defesa", "Resistência", "Armas", "Preço"]
+    md = ["## Naves, veículos e hiperespaço\n",
+          f"*{dados.get('_fonte', '')}.*\n",
+          "### Catálogo de naves e veículos\n",
+          "#### Caças e transportes\n",
+          _tabela_md(col, linhas(lambda n: "espaco" in n.get("velocidade", {}) and n["tamanho"] != "Incrível")),
+          "\n#### Naves capitais\n",
+          _tabela_md(col, linhas(lambda n: n["tamanho"] == "Incrível")),
+          "\n#### Veículos terrestres e speeders\n",
+          _tabela_md(col, linhas(lambda n: "espaco" not in n.get("velocidade", {})))]
+
+    if hiper:
+        md += ["\n### Tempos de viagem no hiperespaço [Casa]\n",
+               _tabela_md(["Distância", "Exemplos", "×0,5", "×1", "×2", "×3", "×4"],
+                          [[t["trecho"], t["exemplos"], t["por_classe"]["0.5"], t["por_classe"]["1"],
+                            t["por_classe"]["2"], t["por_classe"]["3"], t["por_classe"]["4"]]
+                           for t in hiper.get("tempos", [])])]
+        md += ["\n" + f"- **{r['nome']}:** {r['texto']}" for r in hiper.get("rotas", [])]
+        astro = hiper.get("astronavegacao", {})
+        if astro:
+            md += ["\n### Astronavegação (Saga, Tabela 13-1)\n",
+                   f"*Perícia: {astro.get('pericia', '')}.*\n",
+                   _tabela_md(["Situação", "CD / Mod.", "Observação"],
+                              [[c["situacao"], c["cd"], c["observacao"]] for c in astro.get("cds", [])]),
+                   f"\n**Erro de salto:** {astro.get('falha', '')}\n"]
+    return "\n".join(md)
+
+
+def _secao_comercio(genero_id):
+    caminho = Path(__file__).parent.parent / "dados" / "generos" / genero_id / "comercio.json"
+    if not caminho.is_file():
+        return ""
+    c = json.loads(caminho.read_text(encoding="utf-8"))
+    nomes_reg = {r["id"]: r["nome"] for r in c.get("regioes", [])}
+    md = ["## Comércio galáctico e contrabando\n",
+          f"*{c.get('_fonte', '')}.*\n",
+          "### Regiões da galáxia\n",
+          _tabela_md(["Região", "Mundos", "Tarifa", "Fiscalização", "Atracação"],
+                     [[r["nome"], r["mundos"], f"{r['tarifa']}%", f"+{r['fiscalizacao']}",
+                       f"{_creditos(r['atracacao'])}/dia"] for r in c.get("regioes", [])]),
+          "\n### Mercadorias\n",
+          _tabela_md(["Mercadoria", "Preço base (t)", "Restrição", "Barata em", "Procurada em"],
+                     [[m["nome"], _creditos(m["preco"]), m["restricao"] or "—",
+                       ", ".join(nomes_reg[i] for i in m["produz"]),
+                       ", ".join(nomes_reg[i] for i in m["procura"])] for m in c.get("mercadorias", [])]),
+          "\n### Humor do mercado (d20)\n",
+          _tabela_md(["d20", "Estado", "Fator", "Por quê"],
+                     [[h["d20"], h["estado"], f"×{h['fator']:g}".replace(".", ","), h["texto"]]
+                      for h in c.get("humor_do_mercado", [])]),
+          "\n### Esconderijos na nave\n",
+          _tabela_md(["Esconderijo", "CD da busca", "Guarda", "Preço", "Instalar"],
+                     [[e["nome"], str(e["cd"]),
+                       "toda a carga" if e["capacidade"] >= 1 else f"{e['capacidade'] * 100:g}% da carga",
+                       _creditos(e["preco"]), e["instalar"]] for e in c.get("esconderijos", [])]),
+          "\n### Pego com a carga\n",
+          _tabela_md(["Carga", "Consequência"],
+                     [[x["restricao"], x["efeito"]] for x in c.get("consequencias", [])])]
+    return "\n".join(md)
+
+
 PASTA_REGRAS = Path(__file__).parent.parent / "dados" / "comum" / "regras"
 
 
@@ -1079,7 +1171,8 @@ def apendice(dados, tipo):
     secoes = [_secao_arquetipos(dados), _secao_racas(dados), _secao_poderes(dados), _secao_equipamento(dados),
               _secao_dinheiro(dados), _secao_complicacoes(dados)]
     if tipo == "mestre":
-        secoes += [_secao_vantagens(dados), _secao_efeitos(), _secao_modificadores(), _secao_npcs(dados),
+        secoes += [_secao_naves(dados["genero"]["id"]), _secao_comercio(dados["genero"]["id"]),
+                   _secao_vantagens(dados), _secao_efeitos(), _secao_modificadores(), _secao_npcs(dados),
                    _secao_bestiario(dados["genero"]["id"])]
     abertura = ("# Apêndice: catálogo do gênero\n\n*Montado automaticamente a partir dos dados do gerador, no momento "
                 "do download: os números são os mesmos que o site usa.*\n")

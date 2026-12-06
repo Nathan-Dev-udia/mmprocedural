@@ -17,14 +17,20 @@ GERADAS = {
     "fantasia": ("armas", "itens", "poderes"),
     "faroeste": ("armas", "itens"),
     "escola_de_magia": ("armas", "itens", "poderes"),
+    "star_wars": ("armas", "itens", "poderes"),
 }
 
-# Folhas da planilha de armas: (título, categoria do equipment.json). Só entram os itens com ataque.
+# Folhas da planilha de armas: (título, categoria(s) do equipment.json). Só entram os itens com ataque.
 FOLHAS_DE_ARMAS = {
     "fantasia": (("Armas brancas", "Arma branca"), ("Armas à distância", "Arma à distância")),
     "faroeste": (("Armas de fogo", "Arma de fogo"), ("Armas brancas", "Arma branca"),
                  ("Armas de arremesso", "Arma de arremesso"), ("Explosivos", "Explosivos")),
     "escola_de_magia": (("Varinhas e armas", "Varinhas"),),
+    "star_wars": (
+        ("Blasters e à distância", ("Pistola blaster", "Rifle blaster", "Arma de projéteis", "Arma pesada", "Arma primitiva")),
+        ("Corpo a corpo e sabres", ("Arma branca", "Vibroarma", "Sabre de luz")),
+        ("Granadas e explosivos", ("Granada", "Explosivo")),
+    ),
 }
 
 # Faroeste: as classes de arma de fogo do Manual dos Mecanismos (Lite), tabela de armas, p. 29; descrições nas p. 31-32.
@@ -65,6 +71,18 @@ ROTULO_DA_CATEGORIA = {"arcana": "Magia arcana", "divina": "Magia divina", "natu
                        "defesa": "Defesa contra as Artes das Trevas", "transfiguracao": "Transfiguração",
                        "cura": "Feitiço de cura", "movimento": "Movimento / Aparatação",
                        "artes_das_trevas": "Artes das Trevas (Proibido)"}
+ROTULO_DA_CATEGORIA_POR_GENERO = {
+    "star_wars": {
+        "alteracao": "A Força · Alteração",
+        "controle": "A Força · Controle",
+        "cura": "A Força · Cura",
+        "defesa": "A Força · Defesa",
+        "movimento": "A Força · Movimento",
+        "sentidos": "A Força · Sentidos",
+        "lado_sombrio": "Lado Sombrio (NPC)",
+        "racial": "Traço de espécie",
+    },
+}
 
 
 def preco_em_moedas(valor):
@@ -143,8 +161,11 @@ def _efeito_da_arma(ataque):
 def _folhas_de_armas(dados):
     """[(título, [armas])] da planilha de armas; os itens que ficam nela não se repetem na planilha de itens."""
     catalogo = player.catalogo_do_jogador(dados)
-    return [(titulo, [i for i in catalogo if i["categoria"] == categoria and i.get("ataque")])
-            for titulo, categoria in FOLHAS_DE_ARMAS.get(dados["genero"]["id"], ())]
+    resultado = []
+    for titulo, categoria in FOLHAS_DE_ARMAS.get(dados["genero"]["id"], ()):
+        categorias = (categoria,) if isinstance(categoria, str) else categoria
+        resultado.append((titulo, [i for i in catalogo if i["categoria"] in categorias and i.get("ataque")]))
+    return resultado
 
 
 def _critico(ataque):
@@ -162,6 +183,34 @@ def planilha_de_armas(dados):
     livro = Workbook()
     catalogo = player.catalogo_do_jogador(dados)
     genero_id = dados["genero"]["id"]
+    if genero_id == "star_wars":
+        cabecalho = ["Arma", "Categoria", "Comércio", "Perícia", "Efeito", "Crítico", "Restrição", "Custo (PP)",
+                     "Preço", "Peso", "Massa (graduação)", "Distância (curta / média / longa)", "Notas", "Fonte"]
+        larguras = [30, 18, 18, 34, 34, 9, 14, 10, 12, 11, 11, 20, 45, 55]
+        for titulo, armas_da_folha in _folhas_de_armas(dados):
+            linhas = []
+            for i in armas_da_folha:
+                ataque = i["ataque"]
+                linhas.append([i["nome"], i["categoria"], i.get("comercio", ""), ataque.get("pericia", ""),
+                               _efeito_da_arma(ataque), _critico(ataque), ", ".join(i.get("restricao") or []) or "—",
+                               i.get("custo"), _preco(dados, i.get("preco"))] + _colunas_de_peso(dados, i)
+                              + [_distancias(ataque), i.get("notas", "") or i.get("descricao", ""), i.get("fonte", "")])
+            if linhas:
+                _folha(livro, titulo, cabecalho, linhas, larguras)
+        _folha(livro, "Como ler", ["Item / Regra", "O que faz"], [
+            ["Dano [Casa]", "Convertido pela média dos dados do Star Wars Edição Saga: 3d6 → 4, 3d8 → 5, 3d10 → 6, "
+                            "3d12 → 7. Armas corpo a corpo e arremessadas somam a Força."],
+            ["Modo atordoar", "Blasters e armas com modo atordoar trocam o Dano por Aflição (Fortitude: tonto, "
+                              "atordoado, incapacitado) com alcance curto, usando uma ação livre."],
+            ["Íon", "Armas de íon só afetam máquinas, dróides, veículos e eletrônicos; seres vivos ignoram."],
+            ["Sabre de luz", "Item raro (3.000 cr); o Jedi recebe de origem pagando parte do preço. Corta portas e "
+                             "blindagem comum a critério do Mestre."],
+            ["Restrições (Tabela 8-2)", "Licenciada (+5% / CD 10 / ×2 mercado negro), Restrita (+10% / CD 15 / ×3), "
+                                        "Militar (+20% / CD 20 / ×4), Ilegal (+50% / CD 25 / ×5)."],
+            ["Distância", "Graduação do Dano × 7,5 m (curta), × 15 m (média, –2) e × 30 m (longa, –5)."],
+            ["Créditos (cr)", "As armas são pagas em créditos iniciais; o custo em PP não sai do orçamento."],
+        ], [24, 100])
+        return _salvar(livro)
     sem_fogo = genero_id in ("fantasia", "escola_de_magia")
     if sem_fogo:
         cabecalho = ["Arma", "Comércio", "Perícia", "Efeito", "Tipo de dano", "Qualidades", "Crítico", "Custo (PP)",
@@ -307,6 +356,7 @@ def planilha_de_poderes(dados):
     livro = Workbook()
     nps = dados["configuracoes"]["nps_jogador"]
     usos = _quem_usa(dados)
+    rotulos = {**ROTULO_DA_CATEGORIA, **ROTULO_DA_CATEGORIA_POR_GENERO.get(dados["genero"]["id"], {})}
     linhas = []
     for item in dados["poderes_do_genero"].values():
         if "graduacao_np" in item:
@@ -315,7 +365,7 @@ def planilha_de_poderes(dados):
         else:
             graduacao = str(item["poder"].get("graduacao", "")) or "fixa"
         exemplo = player.poder_do_genero(dados, item["id"], nps[0])
-        linhas.append([ROTULO_DA_CATEGORIA.get(item["categoria"], item["categoria"]), item["nome"],
+        linhas.append([rotulos.get(item["categoria"], item["categoria"]), item["nome"],
                        item.get("descricao", ""), item.get("estatistica") or exemplo["nome"], graduacao,
                        item.get("arranjo", "—"), item.get("pericia", "—"), "\n".join(usos.get(item["id"], [])) or "—"]
                       + [player.poder_do_genero(dados, item["id"], np)["custo_informado"] for np in nps])

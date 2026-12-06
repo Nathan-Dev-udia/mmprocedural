@@ -42,10 +42,11 @@
   }
 
   function desenharDia() {
+    const rotuloClima = (opcoes && opcoes.rotulos && opcoes.rotulos.clima) || "Clima";
     el("viagem-dia").textContent = `Dia ${viagem.dia}`;
     el("viagem-clima-atual").textContent = viagem.clima
-      ? `Clima: ${viagem.clima}${viagem.combateHoje ? " · já houve combate hoje" : ""}`
-      : "Clima: ainda não rolado (sai no primeiro período do dia)";
+      ? `${rotuloClima}: ${viagem.clima}${viagem.combateHoje ? " · já houve combate hoje" : ""}`
+      : `${rotuloClima}: ainda não rolado (sai no primeiro período do dia)`;
   }
 
   function desenharDiario() {
@@ -203,6 +204,13 @@
 
     const resposta = await fetch(`/api/viagem/${encodeURIComponent(id)}`);
     opcoes = await resposta.json();
+    const rotulos = opcoes.rotulos || {};
+    document.querySelectorAll("[data-viagem-rotulo]").forEach((span) => {
+      if (rotulos[span.dataset.viagemRotulo]) span.textContent = rotulos[span.dataset.viagemRotulo];
+    });
+    document.querySelectorAll("[data-viagem-dado-rotulo]").forEach((span) => {
+      if (rotulos[span.dataset.viagemDadoRotulo]) span.textContent = rotulos[span.dataset.viagemDadoRotulo];
+    });
     carregar();
     for (const [campo, lista] of Object.entries(CAMPOS)) {
       const select = el(`viagem-${campo}`);

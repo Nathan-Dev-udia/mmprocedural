@@ -8,7 +8,7 @@ diferente do gerador.
 - Regras gerais de M&M (ações, manobras, condições, tratamento): ferramentas/escudo_mm.py.
 - A Força, o Lado Sombrio, itens restritos e serviços: Star Wars Edição Saga (dados/generos/star_wars/fonte/saga/),
   com a conversão [Casa] descrita em cada bloco.
-- Naves e combate de naves: naves.json (Saga, cap. 10, com o livro básico e o Mecha & Mangá).
+- Naves e combate de naves: naves.json (Saga, cap. 10, com o livro básico e o Manual dos Mecanismos Lite).
 """
 
 import json
@@ -223,11 +223,12 @@ NAVES_ABA = {"id": "naves", "nome": "Naves", "blocos": [
            _linhas_das_naves(lambda n: "espaco" not in n["velocidade"])),
     tabela("Testes de manobra (Veículos)", ["Manobra", "CD"],
            [[c["manobra"], str(c["cd"])] for c in R["testes_de_manobra"]["cds"]],
-           nota=f"{R['testes_de_manobra']['texto']} {R['testes_de_manobra']['alta_velocidade']}"),
-    lista("Combate de naves (Mecha & Mangá, adaptado)",
-          [f"**Pilotagem:** {R['pilotagem']}"] + [f"**{m['nome']}:** {m['texto']}" for m in R["manobras"]]
-          + [f"**Descontrolada:** {R['descontrolada']}", f"**Escudos:** {R['escudos']}"]),
-    tabela("Acerto crítico numa nave (1d20)", ["d20", "Parte", "Efeito"],
+           nota=R["testes_de_manobra"]["texto"]),
+    lista("Combate de naves (M&M 3e, Manual dos Mecanismos)",
+          [f"**Pilotagem:** {R['pilotagem']}", f"**Teste de Controle:** {R['controle']}"]
+          + [f"**{m['nome']}:** {m['texto']}" for m in R["manobras"]]
+          + [f"**Escudos:** {R['escudos']}"]),
+    tabela("Acerto crítico numa nave (1d20, opcional)", ["d20", "Parte", "Efeito"],
            [[c["resultado"], c["parte"], c["efeito"]] for c in R["criticos"]["tabela"]], nota=R["criticos"]["texto"]),
     lista("Dano, conserto e hiperespaço", [f"**{d['condicao']}:** {d['texto']}" for d in R["dano"]]
           + [f"**Conserto:** {R['conserto']}", f"**Hiperespaço:** {R['hiperespaco']}"]),
@@ -235,8 +236,18 @@ NAVES_ABA = {"id": "naves", "nome": "Naves", "blocos": [
 
 # ---------------------------------------------------------------- Viagem
 
+HIPER = NAVES["hiperespaco"]
+ROTAS_NOTA = " ".join(f"**{r['nome']}:** {r['texto']}" for r in HIPER["rotas"])
 VIAGEM = {"id": "viagem", "nome": "Viagem", "blocos": [
     {"tipo": "gerado", "fonte": "tempo_de_viagem"},
+    tabela("Tempos de viagem no hiperespaço [Casa]",
+           ["Distância", "Exemplos", "×0,5", "×1", "×2", "×3", "×4"],
+           [[t["trecho"], t["exemplos"], t["por_classe"]["0.5"], t["por_classe"]["1"],
+             t["por_classe"]["2"], t["por_classe"]["3"], t["por_classe"]["4"]] for t in HIPER["tempos"]],
+           nota=f"Distância em anéis entre as regiões (aba Comércio). {ROTAS_NOTA}"),
+    tabela("Astronavegação (Saga, Tabela 13-1)", ["Situação", "CD / Mod.", "Observação"],
+           [[c["situacao"], c["cd"], c["observacao"]] for c in HIPER["astronavegacao"]["cds"]],
+           nota=f"Perícia: {HIPER['astronavegacao']['pericia']}. {HIPER['astronavegacao']['falha']}"),
     {"tipo": "gerado", "fonte": "montarias"},
     {"tipo": "gerado", "fonte": "carga"},
     {"tipo": "gerado", "fonte": "queda"},
@@ -294,8 +305,8 @@ COMERCIO = {"id": "comercio", "nome": "Comércio e contrabando", "blocos": [
            [[r["nome"], r["mundos"], f"{r['tarifa']}%", f"+{r['fiscalizacao']}", f"{creditos(r['atracacao'])}/dia"]
             for r in COMERCIO_DADOS["regioes"]],
            nota="Fiscalização: bônus do fiscal em Percepção e Intuição e dos sensores da patrulha. Distância para o "
-                "frete: Núcleo, Colônias, Orla Interior, Expansão, Orla Média e Orla Exterior/Espaço Hutt são anéis "
-                "seguidos, uma região por anel."),
+                "frete e para o hiperespaço (aba Viagem): Núcleo, Colônias, Orla Interior, Expansão, Orla Média e "
+                "Orla Exterior/Espaço Hutt são anéis seguidos, uma região por anel."),
     tabela("Mercadorias", ["Mercadoria", "Preço base (t)", "Restrição", "Barata em", "Procurada em"],
            [[m["nome"], creditos(m["preco"]), m["restricao"] or "—", _nomes_das_regioes(m["produz"]),
              _nomes_das_regioes(m["procura"])] for m in COMERCIO_DADOS["mercadorias"]],
