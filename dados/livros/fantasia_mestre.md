@@ -77,6 +77,31 @@ Cada 5 pontos acima ou abaixo da CD somam um grau.
 - **Modificadores de circunstância:** +2 ou –2 para uma pequena vantagem ou desvantagem; +5 ou –5 para uma grande. É o equivalente direto da vantagem e da desvantagem do D&D (veja a seção 3.1).
 - **Ferramentas:** sem a ferramenta certa, –5. Com ferramenta improvisada, –2. As ferramentas de ladrão, o kit de herbalismo e o kit de primeiros-socorros do equipamento são exatamente isso.
 
+### 2.3.1 Cenas de desafio [Guia do Mestre]
+
+Muitos obstáculos da fantasia não se resolvem com um teste só: escalar o paredão até o ninho da serpe, atravessar o pântano antes do anoitecer, conduzir o ritual que fecha o portal enquanto os mortos-vivos batem na porta, convencer o conselho dos anões a abrir os portões. O Guia do Mestre resolve isso com a **cena de desafio**: o grupo acumula **graus de sucesso** até a meta antes de acumular **falhas** demais.
+
+**Montando a cena.** Antes de começar, decida o objetivo, o que está no caminho e o que acontece em caso de fracasso. Depois escolha a escala. A regra do Guia é **o dobro de graus de sucesso em relação às falhas permitidas**:
+
+| Tarefa | Meta | Falhas permitidas | Exemplos |
+|----|----|----|----|
+| Simples | 4 graus de sucesso | 2 falhas | Atravessar o rio na cheia, achar a trilha certa no bosque, acalmar a montaria assustada |
+| Complexa | 6 graus de sucesso | 3 falhas | Escalar o paredão até o ninho, pesquisar o ponto fraco do lich na biblioteca, invadir a torre do mago sem alarme |
+| Muito complexa | 10 graus de sucesso | 5 falhas | Ritual longo de banimento, travessia do deserto, negociar a paz entre dois clãs |
+
+**Como se joga.**
+
+- Cada rodada (ou cada intervalo: um minuto na escalada, uma hora na pesquisa, um dia na travessia) cada personagem faz **um teste** que ajude, contra a CD do obstáculo. Cada grau de sucesso soma na meta; **cada teste falho conta uma falha** (dois ou mais graus de falha podem contar duas, a critério do mestre).
+- Os testes **não precisam ser da mesma perícia**: na escalada, um faz Atletismo, o outro prende a corda com Especialidade: Sobrevivência, o mago usa Voo ou Movimento (Escalar paredes). Respeite a criatividade e dê a CD justa para a solução inesperada.
+- **Teste de equipe** (seção 2.3) e **esforço extra** valem. Um **ponto heroico** pode virar uma falha em sucesso ou **editar a cena** ("tem uma fenda larga onde a gente pode descansar").
+- Decida também se **todos precisam passar** (todos atravessam o rio) ou se **basta um** (só há uma alavanca para desarmar).
+
+**Sucesso e fracasso.** O sucesso traz a recompensa óbvia (o grupo chega ao ninho antes da serpe voltar) e pode render um bônus de circunstância na cena seguinte. O fracasso **nunca encerra a aventura**: o grupo chega, mas atrasado, ferido (um salvamento de Resistência por falha, como na escalada que escorrega), sem um recurso (a corda, as rações, um ponto heroico) ou numa cena pior (a serpe já está no ninho). No lugar de um limite de falhas, você também pode cobrar **uma consequência crescente a cada falha**, sem fim da cena.
+
+**Pontos heroicos.** Dê um ponto heroico a quem propõe uma solução boa e divertida, quando uma falha deixa a situação muito pior ou quando você complica a cena de propósito.
+
+As perseguições (9.14), as armadilhas em fases (14.5), forçar a montaria (14.8) e os desastres (14.11) são cenas de desafio com regras prontas.
+
 ### 2.4 Tabela de medidas (resumida)
 
 Graduações viram medidas reais. A tabela dobra a cada graduação.
@@ -895,7 +920,7 @@ Manobras modificam um ataque. Os ajustes valem até o início do próximo turno.
 | **Ataque Poderoso** | Até –2 no ataque para +2 no efeito. |
 | **Ataque Defensivo** | Até –2 no ataque para +2 em Esquiva e Aparar. |
 | **Ataque Imprudente** | Até –2 em Esquiva e Aparar para +2 no ataque. |
-| **Ataque de Equipe** | Vários atacantes atrasam para o mesmo ponto da iniciativa; cada acerto extra soma +2 (ou +5 com três graus) ao efeito principal. É a melhor forma de derrubar um monstro de Resistência alta. |
+| **Ataque de Equipe** | Vários atacantes atrasam para o mesmo ponto da iniciativa; cada acerto extra soma +2 (ou +5 com três graus) ao efeito principal. É a melhor forma de derrubar um monstro de Resistência alta (seção 9.17). |
 | **Ataque Surpresa** | Alvo pego de surpresa fica vulnerável. |
 | **Ataque Final** | Contra alvo indefeso ao alcance perto, o ataque pode ser de rotina. Se rolado, todo acerto é crítico; com intenção de matar e três graus de falha no salvamento, o alvo morre. |
 | **Desmoralizar** | Intimidação contra Intuição ou Vontade: alvo prejudicado (desabilitado com quatro graus) até o fim do próximo turno dele. |
@@ -1154,6 +1179,24 @@ Golpes de gigantes, caudas de dragão, martelos pesados e ondas mágicas podem a
 - **Distância:** o resultado é a **graduação de distância** empurrada na Tabela de Medidas (seção 2.4: `–5` ou menos = sem recuo; `–4` ou `–3` = cai de bruços quase no lugar, o que já importa na beira de um penhasco; `–2` = 2 m; `–1` = 4 m; `0` = 8 m; `1` = 15 m; `2` = 30 m). O alvo termina **caído**.
 - **Colisão:** se bater numa parede, pilar ou árvore, o alvo sofre Dano adicional igual ao maior entre o valor do Recuo e a Resistência do obstáculo, e o obstáculo sofre o Dano do golpe original (se quebrar, o alvo continua pelo resto da distância). Se bater em outro personagem, trate como Encontrão: ambos sofrem o Dano original e terminam caídos.
 - **Recuo letal (realismo):** ataques **letais** (espadas, flechas, garras) usam **metade do Dano** (arredondado para baixo) na conta do recuo — lâminas cortam e perfuram em vez de empurrar como pancadas e explosões.
+
+### 9.17 Ataque de equipe [Básico]
+
+No M&M, o monstro faz **um salvamento por golpe**, e o pior resultado vale; a Resistência não "desce" como os PV do D&D. Por isso quatro heróis batendo separados num dragão de Resistência 14 quase nunca o derrubam: cada espada de Dano 6 pede CD 21, e o dragão passa em 7 de cada 10 golpes, sem nunca acumular mais que um –1. O **ataque de equipe** do livro básico junta os golpes num salvamento só, mais difícil.
+
+**Quem pode combinar.** Os ataques precisam ter o **mesmo efeito e o mesmo salvamento** e estar a até **5 graduações** um do outro. Espada, flecha, Bola de fogo e Raio ardente são todos Dano contra Resistência: combinam. Rajada psíquica (Dano contra Vontade) e Sono (Aflição) não combinam com a espada; combinam entre si só se forem iguais (dois Sonos, duas Rajadas psíquicas).
+
+**Como se faz.**
+
+1. Todos **atrasam até o mesmo ponto** da iniciativa: o do atacante mais lento.
+2. Cada um faz o **seu teste de ataque** contra a defesa do alvo. Um efeito que não pede ataque (a área da Bola de fogo, por exemplo) conta como **um grau de sucesso** quando não é o ataque principal.
+3. O **ataque principal** é o de maior graduação entre os que acertaram. Os outros acertos somam os graus de sucesso: **um grau dá +2** na graduação do ataque principal, **três ou mais dão +5**.
+4. O alvo faz **um salvamento só**, contra a CD do ataque principal com o bônus.
+5. Diferente do teste de equipe, **errar não atrapalha**: quem erra simplesmente não soma nada.
+
+> **Exemplo:** o guerreiro (Dano 7), o paladino (Dano 6) e a patrulheira (arco, Dano 5) atrasam para o turno da patrulheira e atacam o ogro (Resistência 10). Os três acertam; paladino e patrulheira somam 3 graus de sucesso. O ataque principal é o do guerreiro, Dano 7 + 5 = **Dano 12**: o ogro resiste contra **CD 27** em vez de três salvamentos contra 22, 21 e 20.
+
+**Quando vale a pena.** Contra **um** chefe de Resistência alta (o dragão, o golem, o troll), o ataque de equipe é a tática certa; contra muitos capangas, cada um atacando o seu rende mais. O preço é a iniciativa: quem atrasa age depois e pode ser atingido antes. Combine com a ação **Ajudar** (seção 9.4: +2 no ataque ou na defesa de um aliado) e com o flanco (9.11). Ataques de equipe também valem para os monstros: uma alcateia de lobos derruba o cavaleiro assim. Como medir o chefe contra o grupo está na seção 13.9.
 
 ---
 
@@ -1871,7 +1914,7 @@ Para um grupo de **quatro PJs de NP N**:
 
 | Cena | O que os heróis fazem | Na fantasia |
 |----|----|----|
-| **Desafio** | Vencem um obstáculo com perícias e magia | Atravessar o rio na cheia, salvar a aldeia do incêndio, escapar da avalanche (seção 14.11) |
+| **Desafio** | Vencem um obstáculo com perícias e magia | Atravessar o rio na cheia, salvar a aldeia do incêndio, escapar da avalanche (seções 2.3.1 e 14.11) |
 | **Conflito** | Lutam | A emboscada, o chefe no covil, a batalha na muralha |
 | **Investigação** | Juntam pistas | Quem envenenou o barão? Que monstro deixa essas marcas? |
 | **Interpretação** | Conversam, negociam, convencem | O conselho do rei, a taverna dos contrabandistas, o contrato do bruxo |

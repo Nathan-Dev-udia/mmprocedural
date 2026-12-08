@@ -1,6 +1,7 @@
 """Livros do Jogador e do Mestre: texto de dados/livros + apêndice gerado dos dados."""
 
 import io
+import json
 import re
 
 import docx
@@ -83,6 +84,20 @@ def test_livro_do_mestre_da_fantasia_explica_os_tres_niveis_de_letalidade():
             assert linha[coluna].rstrip(".") in secao, (modo, linha[coluna])
     titulos = re.findall(r"^### (\d+\.\d+) ", texto, re.M)
     assert len(titulos) == len(set(titulos))
+
+
+def test_fantasia_explica_ataque_de_equipe_e_cenas_de_desafio():
+    """Regras do Livro Básico (Ataque de Equipe) e do Guia do Mestre (cenas de desafio) nos livros e no Escudo."""
+    from nucleo import escudo
+    mestre = livros.caminho_do_texto("fantasia", "mestre").read_text(encoding="utf-8")
+    jogador = livros.caminho_do_texto("fantasia", "jogador").read_text(encoding="utf-8")
+    assert "### 9.17 Ataque de equipe [Básico]" in mestre and "### 2.3.1 Cenas de desafio [Guia do Mestre]" in mestre
+    for texto in (mestre, jogador):
+        assert "5 graduações" in texto and "4 graus" in texto
+        for escala in ("6 graus de sucesso", "10 graus de sucesso") if texto is mestre else ("6 antes de 3", "10 antes de 5"):
+            assert escala in texto
+    montado = json.dumps(escudo.montar("fantasia", data_loader.carregar_genero("fantasia")), ensure_ascii=False)
+    assert "Cena de desafio" in montado and "até 5 graduações" in montado
 
 
 @pytest.mark.parametrize("genero, inicio, fim, padrao", [

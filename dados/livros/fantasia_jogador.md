@@ -97,6 +97,7 @@ Se o total igualar ou superar a CD, a ação dá certo. É a mesma lógica de D&
 - **Teste de rotina:** quando não há pressão, conte o d20 como 10. Se o 10 não bastar, você pode rolar.
 - **Teste oposto:** você e o adversário rolam; vence o maior. No empate, vence quem tem o maior bônus. Exemplo: sua Furtividade contra a Percepção do guarda do castelo.
 - **Teste de equipe:** os ajudantes fazem o mesmo teste contra CD 10. Um grau de sucesso dá +2 ao líder; três graus somados dão +5; dois graus de falha dão –2.
+- **Cena de desafio:** para um obstáculo grande (escalar o paredão, atravessar o pântano, conduzir um ritual longo), o grupo acumula graus de sucesso até a meta antes de errar demais: **4 graus antes de 2 falhas** numa tarefa simples, **6 antes de 3** numa complexa, **10 antes de 5** numa muito complexa. Cada um faz um teste por rodada com a perícia ou a magia que fizer sentido, e uma boa ideia pode baixar a CD. Errar não encerra a aventura, mas cobra um preço: atraso, ferimento ou um recurso perdido.
 - **Modificadores de circunstância:** o mestre dá +2 ou –2 por uma pequena vantagem ou desvantagem, e +5 ou –5 por uma grande. É o equivalente da vantagem e da desvantagem de D&D.
 - **Ferramentas:** sem a ferramenta certa, –5. Com uma improvisada, –2. Abrir fechaduras sem ferramentas de ladrão é possível, mas difícil.
 
@@ -221,12 +222,21 @@ Manobras ajustam um ataque. Os efeitos duram até o início do seu próximo turn
 | **Ataque Poderoso** | Até –2 no ataque para +2 no dano. |
 | **Ataque Defensivo** | Até –2 no ataque para +2 em Esquiva e Aparar. |
 | **Ataque Imprudente** | Até –2 em Esquiva e Aparar para +2 no ataque. |
-| **Ataque de Equipe** | Vários atacantes agem juntos; cada acerto extra soma +2 (ou +5 com três graus) ao dano do melhor golpe. |
+| **Ataque de Equipe** | Vários atacantes agem juntos; cada acerto extra soma +2 (ou +5 com três graus) ao dano do melhor golpe. Veja o quadro abaixo. |
 | **Ataque Surpresa** | Alvo pego de surpresa fica vulnerável. |
 | **Desmoralizar** | Intimidação contra a Intuição ou a Vontade do alvo: ele fica prejudicado (–2) até o fim do próximo turno dele (desabilitado, –5, com quatro graus). |
 | **Fintar** | Enganação contra a Enganação ou a Intuição do alvo: ele fica vulnerável contra o seu próximo ataque. |
 
 As vantagens com o mesmo nome (Ataque Poderoso etc.) deixam você trocar até 5 pontos, em vez de 2. O guerreiro e o bárbaro começam com Ataque Poderoso por isso.
+
+**Ataque de equipe: como derrubar o dragão.** No M&M, o monstro faz um salvamento por golpe, e a Resistência alta dele aguenta a maioria das espadas uma de cada vez. Juntos, vocês fazem um salvamento só, mais difícil:
+
+1. Todos **atrasam até o turno do mais lento** do grupo.
+2. Cada um ataca normalmente. Os ataques precisam ser do **mesmo efeito e do mesmo salvamento** (espada, flecha e Bola de fogo são todos Dano contra Resistência) e estar a até **5 graduações** um do outro.
+3. O golpe de **maior Dano** que acertou é o principal. Os outros acertos somam: **um grau de sucesso dá +2** no Dano do principal, **três ou mais dão +5**. Errar não atrapalha.
+4. O monstro faz **um salvamento só**.
+
+Exemplo: guerreiro (Dano 7), paladino (Dano 6) e patrulheira (Dano 5) acertam o ogro, com 3 graus somados dos dois ajudantes: o ogro resiste a **Dano 12 (CD 27)**, em vez de três salvamentos fáceis. Contra muitos capangas, cada um atacando o seu rende mais.
 
 ### 3.8 Capangas
 
