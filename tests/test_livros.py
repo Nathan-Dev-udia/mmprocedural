@@ -100,6 +100,22 @@ def test_fantasia_explica_ataque_de_equipe_e_cenas_de_desafio():
     assert "Cena de desafio" in montado and "até 5 graduações" in montado
 
 
+@pytest.mark.parametrize("genero, secao", [
+    ("fantasia", "### 9.2 Alcance de magias e armas [Básico]"),
+    ("escola_de_magia", "### 8.8 Alcance dos feitiços [Básico]"),
+])
+def test_livros_do_mestre_explicam_o_alcance_das_magias(genero, secao):
+    """Os livros do mestre dão o cálculo do alcance, a tabela por graduação e as regras de percepção e área."""
+    mestre = livros.caminho_do_texto(genero, "mestre").read_text(encoding="utf-8")
+    assert secao in mestre
+    trecho = mestre.split(secao, 1)[1].split("\n### ", 1)[0]
+    for faixa in ("graduação × 7,5 m | nenhuma", "graduação × 15 m | –2", "graduação × 30 m | –5"):
+        assert faixa in trecho
+    for grad in (1, 4, 10):
+        assert f"| {grad} | até {grad * 7.5:g} m | até {grad * 15} m | até {grad * 30} m |".replace(".", ",") in trecho
+    assert "Percepção não tem faixa" in trecho and "Áreas à distância" in trecho and "raio de 9 m" in trecho
+
+
 @pytest.mark.parametrize("genero, inicio, fim, padrao", [
     ("faroeste", "### 6.5 Níveis de letalidade", "## 7. Cura e recuperação", "**Mortal** (padrão)"),
     ("cyberpunk", "### 6.5 Níveis de letalidade", "## 7. Cura e recuperação", "**Equilibrada** (padrão)"),

@@ -173,7 +173,7 @@ Armas e magias de ataque à distância têm alcance baseado na graduação do Da
 | **Médio** | graduação × 15 m | –2 no ataque |
 | **Longo** | graduação × 30 m | –5 no ataque |
 
-Um arco longo (Dano 4) acerta sem penalidade até 30 m, com –2 até 60 m e com –5 até 120 m. Um Raio de fogo de Dano 5 vai até 37,5 m sem penalidade.
+Um arco longo (Dano 3) acerta sem penalidade até 22,5 m, com –2 até 45 m e com –5 até 90 m. Magias de **Percepção** não têm faixa: acertam qualquer alvo que o conjurador veja, a qualquer distância. Um Raio de fogo de Dano 5 vai até 37,5 m sem penalidade.
 
 ### 3.5 Camuflagem e cobertura
 
@@ -195,7 +195,7 @@ A cobertura também dá o mesmo valor como **bônus na Esquiva contra efeitos de
 |----|----|----|
 | **Atacar** | Padrão | Um teste de ataque contra um alvo ao alcance, com arma ou magia. |
 | **Mirar** | Padrão | +5 no próximo ataque corpo a corpo; +2 à distância. Você fica vulnerável enquanto mira, e a próxima ação tem de ser o ataque. A vantagem Mira Aprimorada dobra o bônus. |
-| **Agarrar** | Padrão | Ataque; o alvo resiste com Força ou Esquiva. 1 grau: restrito; 2 ou mais: amarrado. |
+| **Agarrar** | Padrão | Ataque; o alvo resiste com Força ou Esquiva contra 10 + Força. 1 grau: restrito; 2 ou mais: amarrado. Veja o quadro abaixo. |
 | **Ajudar** | Padrão | Ataque contra CD 10; um aliado ganha +2 no ataque ou na defesa (+5 com três graus). |
 | **Carga** | Padrão | Corre a toda velocidade em linha reta e ataca corpo a corpo com –2. |
 | **Defender-se** | Padrão | Até o seu próximo turno, rolagens de 10 ou menos nas defesas valem +10. |
@@ -208,9 +208,18 @@ A cobertura também dá o mesmo valor como **bônus na Esquiva contra efeitos de
 | **Sacar ou guardar a arma** | Movimento | Livre com a vantagem Saque Rápido. |
 | **Recarregar a besta** | Movimento | Arcos não precisam; bestas sim. |
 | **Levantar-se** | Movimento | Livre com Acrobacia CD 20 ou com a vantagem De Pé. |
-| **Escapar** | Movimento | Acrobacia ou Atletismo contra a Força de quem agarra você (ou contra a CD da Teia). |
+| **Escapar** | Movimento | Acrobacia ou Atletismo contra **10 + Força** de quem agarra você (ou contra a CD da Teia). |
 | **Jogar-se no chão** | Livre | Fica caído. |
 | **Atrasar** | Nenhuma | Age mais tarde na ordem de iniciativa. |
+
+**Agarrar, passo a passo.**
+
+- **O agarrão:** ataque corpo a corpo (Luta + Briga) contra o Aparar do alvo. Se acertar, o alvo rola Força ou Esquiva contra **10 + Força** de quem agarra. Com 1 grau de falha, fica **restrito** (preso no lugar e vulnerável); com 2 ou mais, **amarrado** (indefeso, imóvel e –2 em tudo).
+- **O preço:** quem agarra fica **impedido e vulnerável** (Agarrar Aprimorado ou Preciso tira o vulnerável) e tem um braço ocupado. Manter o agarrão é ação livre; soltar também.
+- **Depois:** no turno seguinte, quem agarra pode apertar (os graus somam), causar o Dano de Força num alvo amarrado ou arrastá-lo.
+- **Escapar:** ação de movimento, Atletismo ou Acrobacia contra 10 + Força de quem agarra; –2 se estiver amarrado e –5 se o inimigo tiver Imobilizar Aprimorado.
+- **Estrangular** (vantagem): só contra alvo **amarrado**. O alvo sufoca: aguenta 10 rodadas + 2 × Vigor e depois rola Fortitude a cada rodada, até desmaiar. Serve para silenciar uma sentinela, não para vencer uma luta.
+- **Arma improvisada:** cadeira, garrafa ou perna de mesa dão Dano 1 ou 2 + Força. Sem a vantagem Arma Improvisada, você ataca com a especialização mais próxima ou com Briga a –2.
 
 ### 3.7 Manobras
 

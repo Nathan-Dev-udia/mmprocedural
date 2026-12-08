@@ -846,17 +846,56 @@ Um alvo incapacitado que falha num salvamento contra dano fica **moribundo**; um
 
 **Salvamentos contra aflições:** quem é atingido por uma Aflição (Sono, Teia, Enfeitiçar pessoa, Golpe atordoante) faz o salvamento indicado (Vontade, Esquiva ou Fortitude) contra **CD 10 + graduação**. Um grau de falha aplica a primeira condição; dois, a segunda; três, a terceira. No fim de cada turno, o alvo faz um novo salvamento para se livrar das condições do primeiro e do segundo grau; as do terceiro grau exigem um minuto ou ajuda (Tratamento ou Cura contra CD 10 + graduação).
 
-### 9.2 Alcance [Básico]
+### 9.2 Alcance de magias e armas [Básico]
 
-Os alcances vêm da graduação do efeito da arma ou da magia:
+Toda magia, arma ou poder tem um de quatro alcances. O bloco **Na ficha** de cada magia diz qual é:
 
-| Alcance | Distância | Penalidade |
+| Alcance | Até onde vai | Teste de ataque |
+|----|----|----|
+| **Pessoal** | Só o próprio conjurador (Armadura arcana, Pele de pedra). | Nenhum. |
+| **Perto** | O que você toca: a 1,5 m, em corpo a corpo (Toque da morte, Curar ferimentos, espada). | Luta contra **Aparar**, se o alvo não quiser ser tocado. Aliado que aceita o toque não exige teste. |
+| **À Distância** | Até o alcance longo da graduação, com linha de visada (Raio de fogo, Teia, arco). | Combate à Distância contra **Esquiva**, com a penalidade da faixa. |
+| **Percepção** | Qualquer alvo que o conjurador perceba com um sentido acurado, normalmente a visão, a qualquer distância (Enfeitiçar pessoa, Zombaria cruel). | Nenhum. O alvo só faz o salvamento. |
+
+**O cálculo.** O alcance à distância sai da **graduação do efeito** (o número depois do nome: *Raio de fogo 5*, *Teia 4*, a graduação de Dano do arco). Não use o NP nem o bônus de ataque. Multiplique a graduação:
+
+| Faixa | Distância | Penalidade |
 |----|----|----|
 | **Curto** | graduação × 7,5 m | nenhuma |
 | **Médio** | graduação × 15 m | –2 no ataque |
 | **Longo** | graduação × 30 m | –5 no ataque |
 
-Um arco longo (Dano 4) atira sem penalidade até 30 m e alcança no máximo 120 m. Um raio de fogo de NP 5 (Dano 5) vai até 37,5 m sem penalidade.
+Mais longe que o alcance longo, o ataque não chega. Numa grade de 1,5 m, o alcance curto é **graduação × 5 quadrados**; o médio, × 10; o longo, × 20.
+
+| Graduação | Curto (sem penalidade) | Médio (–2) | Longo (–5) |
+|----|----|----|----|
+| 1 | até 7,5 m | até 15 m | até 30 m |
+| 2 | até 15 m | até 30 m | até 60 m |
+| 3 | até 22,5 m | até 45 m | até 90 m |
+| 4 | até 30 m | até 60 m | até 120 m |
+| 5 | até 37,5 m | até 75 m | até 150 m |
+| 6 | até 45 m | até 90 m | até 180 m |
+| 7 | até 52,5 m | até 105 m | até 210 m |
+| 8 | até 60 m | até 120 m | até 240 m |
+| 9 | até 67,5 m | até 135 m | até 270 m |
+| 10 | até 75 m | até 150 m | até 300 m |
+| 12 | até 90 m | até 180 m | até 360 m |
+
+Um arco longo (Dano 3) atira sem penalidade até 22,5 m e alcança no máximo 90 m; uma besta pesada (Dano 4), até 30 m e 120 m. Um raio de fogo de NP 5 (Dano 5) vai até 37,5 m sem penalidade, até 75 m com –2 e até 150 m com –5. Uma *Teia 3* fica sem penalidade só até 22,5 m: o conjurador quer chegar mais perto.
+
+**Armas brancas arremessadas.** A graduação de alcance é a do **Dano total**, com a Força somada. Uma adaga (Dano 1) lançada por alguém com Força 2 tem Dano 3: 22,5 m / 45 m / 90 m. Se isso parecer longe demais para uma adaga, o mestre pode aplicar a falha **Alcance Diminuído** (curto graduação × 3 m, médio × 7,5 m, longo × 15 m).
+
+**Penalidades somam.** A penalidade da faixa se soma à camuflagem e à cobertura (seção 9.3) e às condições. Um orc a 60 m de uma *Rajada mística 4*, atrás de uma carroça (cobertura parcial, –2), sofre –2 + –2 = **–4** no ataque.
+
+**Áreas à distância.** Uma magia de área com alcance à distância (Bola de fogo) é posta com o centro em qualquer ponto até o seu **alcance longo** que o conjurador veja. Não há teste de ataque, então a faixa **não dá penalidade**: quem está na área faz Esquiva normalmente (seção 9.10). Uma *Bola de fogo 4* explode em qualquer ponto a até 120 m. Uma área **perto** (sopro do draconato, cone) sai do próprio conjurador. Os tamanhos que o gerador usa: Explosão com **raio de 9 m**, Nuvem com raio de 4,5 m e Cone com 18 m de comprimento.
+
+**Percepção não tem faixa.** Uma magia de percepção não tem curto, médio nem longo e nunca sofre penalidade de distância. Ela pede só que o conjurador **perceba o alvo com precisão**:
+
+- Alvo à vista: acerta automaticamente, a 3 m ou a 300 m.
+- Alvo escondido ou difícil de notar: antes, o conjurador precisa achá-lo com um teste de **Percepção**, com –1 a cada 3 m de distância [Básico].
+- Camuflagem total (escuridão sem visão no escuro, névoa densa, invisibilidade): o conjurador não percebe o alvo com precisão, e a magia **não funciona** contra ele. Cobertura total também a bloqueia.
+
+**Aumentando o alcance.** Uma magia com o extra **Alcance Estendido** dobra as três faixas por graduação do extra: com 1 graduação, curto = graduação × 15 m, médio × 30 m, longo × 60 m. O extra **Alcance** dá a um efeito perto 1,5 m a mais por graduação (lança, chicote, braço de fogo). Como regra geral, nada à distância passa do horizonte, cerca de 6 km.
 
 ### 9.3 Camuflagem e cobertura [Básico]
 
@@ -890,7 +929,7 @@ Uma porta de carvalho grossa fica em torno de Resistência 5; uma muralha de cas
 | **Atacar** | Padrão | Um teste de ataque contra um alvo ao alcance (arma ou magia). |
 | **Usar um efeito sem ataque** | Padrão | Bola de fogo, Sono, Palavra sagrada, Cura. |
 | **Mirar** | Padrão | +5 no próximo ataque corpo a corpo ou à queima-roupa; +2 à distância. Você fica vulnerável enquanto mira. Mira Aprimorada dobra o bônus. |
-| **Agarrar** | Padrão | Ataque; o alvo resiste com Força ou Esquiva. 1 grau: restrito; 2 ou mais: amarrado. |
+| **Agarrar** | Padrão | Ataque; o alvo resiste com Força ou Esquiva contra 10 + Força. 1 grau: restrito; 2 ou mais: amarrado. Quem agarra fica impedido e vulnerável (seção 9.18). |
 | **Ajudar** | Padrão | Ataque contra CD 10; o aliado ganha +2 no ataque ou na defesa (+5 com três graus). |
 | **Carga** | Padrão | Move-se a toda velocidade em linha reta e ataca corpo a corpo com –2. |
 | **Defender-se** | Padrão | Até o próximo turno, a defesa ativa vira teste oposto, e rolagens de 10 ou menos valem +10. |
@@ -903,7 +942,7 @@ Uma porta de carvalho grossa fica em torno de Resistência 5; uma muralha de cas
 | **Recuar** [Casa] | Movimento | Afasta-se 1,5 m (1 hex) de um inimigo sem provocar e sem teste; sobra a ação padrão. Mais longe, é Mover-se e provoca (9.11). |
 | **Sacar ou guardar uma arma** | Movimento | Livre com a vantagem Saque Rápido. |
 | **Levantar-se** | Movimento | Livre com Acrobacia CD 20 ou com a vantagem De Pé. |
-| **Escapar** | Movimento | Acrobacia ou Atletismo contra a Força de quem agarra. |
+| **Escapar** | Movimento | Acrobacia ou Atletismo contra **10 + Força** de quem agarra (seção 9.18). |
 | **Comandar** | Movimento | Dá uma ordem a um capanga, a um companheiro animal ou à montaria. |
 | **Trocar de efeito no arranjo** | Livre | Uma vez por turno (seção 7.2). |
 | **Manter um efeito sustentado** | Livre | A cada turno (Armadura arcana, Quen, Fúria). |
@@ -1197,6 +1236,83 @@ No M&M, o monstro faz **um salvamento por golpe**, e o pior resultado vale; a Re
 > **Exemplo:** o guerreiro (Dano 7), o paladino (Dano 6) e a patrulheira (arco, Dano 5) atrasam para o turno da patrulheira e atacam o ogro (Resistência 10). Os três acertam; paladino e patrulheira somam 3 graus de sucesso. O ataque principal é o do guerreiro, Dano 7 + 5 = **Dano 12**: o ogro resiste contra **CD 27** em vez de três salvamentos contra 22, 21 e 20.
 
 **Quando vale a pena.** Contra **um** chefe de Resistência alta (o dragão, o golem, o troll), o ataque de equipe é a tática certa; contra muitos capangas, cada um atacando o seu rende mais. O preço é a iniciativa: quem atrasa age depois e pode ser atingido antes. Combine com a ação **Ajudar** (seção 9.4: +2 no ataque ou na defesa de um aliado) e com o flanco (9.11). Ataques de equipe também valem para os monstros: uma alcateia de lobos derruba o cavaleiro assim. Como medir o chefe contra o grupo está na seção 13.9.
+
+### 9.18 Agarrar e estrangular [Básico]
+
+A tabela 9.4 resume o Agarrar numa linha. Esta seção conta a regra inteira, passo a passo, com uma cena: **um assassino se aproxima do PJ por trás, no meio da multidão do mercado, para estrangulá-lo.**
+
+**1. A aproximação (surpresa).** Antes do agarrão, descubra se o PJ viu o assassino chegando.
+
+- O assassino rola **Furtividade** contra a **Percepção** do PJ: `10 + Percepção` se o PJ não está procurando ameaças, ou teste oposto se está alerta. A multidão pode dar **+2 ou +5** de circunstância ao assassino, a critério do mestre.
+- Se o PJ não percebe, há uma **rodada de surpresa**. O PJ fica **surpreso** (atordoado e vulnerável): não age nessa rodada, e a Esquiva e o Aparar dele caem **pela metade**, arredondando para cima. O assassino tem só uma ação padrão nessa rodada.
+
+**2. O agarrão.** Agarrar é uma **ação padrão**.
+
+- **O atacante rola** um ataque corpo a corpo: `d20 + Luta + Combate Corpo-a-Corpo: Briga` (com **Agarrar Preciso**, Destreza no lugar da Luta) contra `Aparar + 10` do alvo. O alvo surpreso usa o Aparar pela metade.
+- **Se acertar, o alvo resiste** com **Força ou Esquiva**, o que for melhor, contra **CD 10 + Força** do atacante (ou 10 + a graduação do efeito, se for uma magia ou poder de agarrar, como a *Constrição* do druida).
+- Com a regra opcional "os jogadores fazem todas as rolagens" (seção 2.7.1), o PJ rola `d20 + Aparar` contra `CD 12 + bônus de ataque` do assassino, e depois o salvamento normalmente.
+
+**3. O resultado.** Conta-se pelos graus de falha do salvamento do alvo:
+
+| Falha do alvo | Condição | Na prática |
+|----|----|----|
+| **1 grau** | **Restrito** | Preso no lugar e **vulnerável** (Esquiva e Aparar pela metade). Ainda age, mas não sai dali. |
+| **2 ou mais graus** | **Amarrado** | **Indefeso** (Esquiva e Aparar 0: ataques de rotina, e todo acerto rolado é crítico), **imóvel** e **prejudicado** (–2 em todos os testes). |
+
+**4. O preço para quem agarra.** Enquanto segura o alvo, quem agarra fica **impedido e vulnerável**. A vantagem **Agarrar Aprimorado** ou **Agarrar Preciso** tira o vulnerável. Manter o agarrão é **ação livre** a cada turno, mas o braço que segura não faz mais nada. Com **Agarrar Aprimorado**, basta uma mão, e a outra fica livre para a adaga. Soltar o alvo também é ação livre. Se o agarrador ficar atordoado ou incapacitado, o alvo se solta.
+
+**5. Os turnos seguintes do agarrador.** Com a ação padrão, ele escolhe uma destas:
+
+- **Apertar:** faz outro Agarrar. Os graus de sucesso **somam** aos anteriores, e um alvo restrito pode virar amarrado. Se o novo teste falhar, o alvo escapa.
+- **Ferir:** contra um alvo **amarrado**, causa o **Dano de Força** sem teste de ataque.
+- **Golpe com a mão livre** (Agarrar Aprimorado): o alvo amarrado está indefeso, então serve o **Ataque Final** (seção 9.5): ataque de rotina ou crítico automático.
+- **Arrastar:** ao se mover, leva o alvo junto. O alvo resiste com **Força contra a Força** do agarrador; se resistir, o agarrador fica imóvel nesse turno, a menos que solte.
+
+**6. Como escapar.** No turno dele, o alvo gasta uma **ação de movimento** em **Escapar**: rola **Atletismo ou Acrobacia** contra **10 + Força** do agarrador. A Força de quem agarra não é rolada: é um teste de rotina.
+
+- **–5** se o agarrador tiver **Imobilizar Aprimorado**.
+- **–2** se o alvo estiver **amarrado** (prejudicado).
+- Com sucesso, o alvo se solta e pode se afastar com a velocidade –1. Com falha, continua preso.
+- Os aliados também ajudam: atacar o agarrador (que está vulnerável), a ação **Ajudar** e magias como *Passo nebuloso*, que tira o alvo do agarrão.
+
+**7. Estrangular.** É uma **vantagem**, comum em bugbears, assassinos e no estilo *Luta agarrada* (seção 9.12).
+
+- **Pré-requisito:** o alvo precisa estar **amarrado** (2 graus). Restrito não basta: o assassino ainda não o imobilizou, e precisa apertar no turno seguinte.
+- **O que faz:** enquanto o agarrador mantiver o alvo amarrado, o alvo **sufoca**, com a regra de afogamento da seção 14.4. Ele aguenta **10 rodadas + 2 × Vigor**; depois, rola **Fortitude CD 10** a cada rodada, com +1 na CD por teste. Na primeira falha, fica **incapacitado**; na rodada seguinte, **moribundo**. Um moribundo não estabiliza enquanto não respirar.
+- **Tolerância Maior** dá +5 nesses testes de Fortitude.
+- **Estrangulado não grita [Casa].** Sem ar, o alvo não chama a guarda nem fala.
+
+**Por que o Estrangular parece lento.** Pela letra do Básico, um guarda com Vigor 2 aguenta **14 rodadas** (quase um minuto e meio) antes do primeiro teste. Por isso o Estrangular quase não serve para matar no meio de uma luta: o grupo solta o amigo bem antes. Ele serve para o que o assassino faz: **silenciar uma sentinela** sozinha, sem barulho, ou segurar alguém até que desmaie. Numa luta, o agarrador que quer matar rápido usa a mão livre e o Ataque Final.
+
+**Sem fôlego [Casa, opcional].** Se o alvo foi pego de **surpresa** ou estava **fatigado**, ele não encheu o pulmão: pule as 10 rodadas + 2 × Vigor e comece direto nos testes de Fortitude, na rodada seguinte ao agarrão. Avise os jogadores antes de usar, porque a regra vale para os monstros também.
+
+**A cena inteira, resumida:**
+
+| Rodada | Assassino | PJ |
+|----|----|----|
+| Surpresa | Furtividade +5 da multidão; o PJ falha e fica surpreso. Agarra: ataque contra Aparar pela metade. | Salvamento de Força ou Esquiva contra 10 + Força: falha por 2 graus, **amarrado**. |
+| 1 | Mantém (livre) e começa a estrangular. | Escapar: Atletismo contra 10 + Força, com –2 (prejudicado) e –5 se o assassino tiver Imobilizar Aprimorado. |
+| 2 em diante | Aperta, fere com a Força ou espera o PJ sufocar. | Tenta escapar de novo; os aliados atacam o assassino. |
+
+### 9.19 Armas improvisadas [Básico + Casa]
+
+O Básico não tem tabela de armas improvisadas; tem só a **vantagem Arma Improvisada**. Com ela, o personagem ataca com cadeira, garrafa ou perna de mesa usando **Combate Corpo-a-Corpo: Briga**, e cada graduação além da primeira dá **+1 de Dano** com objetos improvisados (o NP ainda limita o total).
+
+Sem a vantagem, use a especialização que combina com o objeto: perna de mesa ou galho grosso usa **Porretes**; caco de garrafa usa **Adagas**; forcado usa **Lanças**. Se nada combinar, ataque com **Briga a –2**.
+
+Tabela da mesa [Casa], na escala das armas do Livro do Jogador:
+
+| Objeto | Dano | Nota |
+|----|----|----|
+| Caneca, garrafa, prato | 1 + For | Quebra no primeiro acerto. A garrafa vira um caco (Dano 1 + For, Adagas). |
+| Perna de mesa, galho, cabo de vassoura | 1 + For | Porretes. |
+| Tocha acesa | 1 + For | Descritor fogo: incendeia palha, óleo e roupas, e afasta feras. |
+| Pedra arremessada | 1 + For | À distância; o alcance segue a graduação de Dano (seção 9.2). |
+| Banco, cadeira | 2 + For | –2 no ataque. A cadeira se desfaz depois do golpe. |
+| Pá, forcado, martelo de ferreiro, picareta | 2 + For | A arma do camponês na revolta. |
+| Barril, viga, carroça | 3 + For ou mais | Só para criaturas grandes ou Força 5+. O ogro e o gigante pegam isso. |
+
+Um objeto improvisado também quebra se atacado ou se acertar algo duro: use a Resistência do material da seção 14.5.1 (madeira 3, ferro 7).
 
 ---
 
@@ -2405,7 +2521,7 @@ Classificação das vantagens do livro básico para o gênero. As **recomendadas
 
 | Vantagem | Tipo | O que faz | Na fantasia |
 |----|----|----|----|
-| **Agarrar Aprimorado** / **Imobilizar Aprimorado** / **Estrangular** | Combate | **Agarrar Aprimorado:** Faça ataques de agarrar com apenas uma mão. **Imobilizar Aprimorado:** Penalidade de circunstância de –5 para escapar de você. **Estrangular:** Sufoca um oponente que você tenha agarrado. | Bárbaros coração de fera, bugbears. |
+| **Agarrar Aprimorado** / **Imobilizar Aprimorado** / **Estrangular** | Combate | **Agarrar Aprimorado:** Faça ataques de agarrar com apenas uma mão. **Imobilizar Aprimorado:** Penalidade de circunstância de –5 para escapar de você. **Estrangular:** Sufoca um oponente que você tenha agarrado e **amarrado** (seção 9.18). | Bárbaros coração de fera, bugbears. |
 | **Ataque Dominó** | Combate | Ganhe um ataque extra quando incapacitar um capanga. | Heróis que limpam salões de capangas (seção 13.5). |
 | **Maestria em Arremesso** | Combate | Bônus de dano de +1 com armas arremessadas por graduação. | Machadinhas e azagaias. |
 | **Prender Arma** / **Quebrar Arma** / **Quebrar Aprimorado** | Combate | **Prender Arma:** Tentativa livre de desarme quando você se defende. **Quebrar Arma:** Tentativa livre de quebrar quando você se defende. **Quebrar Aprimorado:** Sem penalidade para usar a ação quebrar. | Duelos de espada; o goblin quebra-gelo. |

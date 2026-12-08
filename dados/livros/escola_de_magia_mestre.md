@@ -566,6 +566,54 @@ O *Guia do Mestre* permite ajustar o tom de perigo conforme a época da campanha
   5. **Inspiração / Editar cena:** Receber uma dica do mestre quando a investigação empacar ou declarar uma coincidência favorável plausível (ex.: *"Por sorte, eu tinha guardado um bezoar no bolso durante a aula de Poções!"*).
   6. **Ativar um Vetor de Relação (+1 a +5):** Conforme a regra da seção 4.2.
 
+### 8.8 Alcance dos feitiços [Básico]
+
+Todo feitiço tem um de quatro alcances, e o bloco **Na ficha** de cada um diz qual:
+
+| Alcance | Até onde vai | Teste de ataque |
+|---|---|---|
+| **Pessoal** | Só o próprio bruxo (*Aparatação*, *Impervius* em si mesmo). | Nenhum. |
+| **Perto** | O que a varinha ou a mão toca, a 1,5 m (*Episkey* num colega, um soco). | Luta contra **Aparar**, se o alvo não quiser ser tocado. Quem aceita o toque não exige teste. |
+| **À Distância** | Até o alcance longo da graduação, com linha de visada (*Estupefaça*, *Expelliarmus*, *Incendio*, *Petrificus Totalus*). | Combate à Distância: Varinha contra **Esquiva**, com a penalidade da faixa. |
+| **Percepção** | Qualquer alvo que o bruxo veja com clareza, a qualquer distância (*Accio*, *Imperio*, *Crucio*, *Avada Kedavra*, *Travalíngua*). | Nenhum. O alvo só faz o salvamento. |
+
+**O cálculo.** O alcance à distância sai da **graduação do feitiço** (o número do efeito no bloco Na ficha, que cresce com o NP do aluno). Não use o NP nem o bônus de ataque. Multiplique a graduação:
+
+| Faixa | Distância | Penalidade |
+|---|---|---|
+| **Curto** | graduação × 7,5 m | nenhuma |
+| **Médio** | graduação × 15 m | –2 no ataque |
+| **Longo** | graduação × 30 m | –5 no ataque |
+
+Mais longe que o alcance longo, o feitiço se dissipa antes de chegar. Numa grade de 1,5 m, o alcance curto é **graduação × 5 quadrados**; o médio, × 10; o longo, × 20.
+
+| Graduação | Curto (sem penalidade) | Médio (–2) | Longo (–5) | Onde aparece |
+|---|---|---|---|---|
+| 1 | até 7,5 m | até 15 m | até 30 m | Feitiço fraco, 1º ano |
+| 2 | até 15 m | até 30 m | até 60 m | 1º e 2º ano (NP 2) |
+| 3 | até 22,5 m | até 45 m | até 90 m | 3º ano (NP 3) |
+| 4 | até 30 m | até 60 m | até 120 m | 4º e 5º ano (NP 4) |
+| 5 | até 37,5 m | até 75 m | até 150 m | 6º ano (NP 5) |
+| 6 | até 45 m | até 90 m | até 180 m | 7º ano (NP 6) |
+| 8 | até 60 m | até 120 m | até 240 m | Auror (NP 8) |
+| 10 | até 75 m | até 150 m | até 300 m | Lorde das Trevas (NP 10) |
+
+Na prática, um duelo no Salão Principal ou num corredor (até 20 m) fica no alcance curto de quase qualquer aluno a partir do 2º ano. A distância só pesa ao ar livre: no campo de Quadribol, nos jardins ou na beira da Floresta Proibida. Um *Estupefaça 4* de um aluno do 5º ano acerta sem penalidade até 30 m, com –2 até 60 m e com –5 até 120 m; um apanhador a 100 m já está na faixa longa.
+
+**Penalidades somam.** A penalidade da faixa se soma à camuflagem, à cobertura (seção 8.6) e à luz (seção 6.5). Um *Incendio 3* contra um alvo a 40 m (médio, –2), na penumbra (–2), atrás de uma estante (cobertura parcial, –2), sofre **–6** no ataque.
+
+**Áreas à distância.** Um feitiço de área à distância (*Bombarda*, *Confringo*) é posto com o centro em qualquer ponto até o seu **alcance longo** que o bruxo veja. Não há teste de ataque, então a faixa **não dá penalidade**: quem está na área faz Esquiva normalmente (seção 8.1). Uma *Bombarda 4* explode em qualquer ponto a até 120 m. O gerador usa Explosão com **raio de 9 m**, Nuvem com raio de 4,5 m e Cone com 18 m de comprimento.
+
+**Percepção não tem faixa.** Um feitiço de percepção não tem curto, médio nem longo e nunca sofre penalidade de distância. Ele pede só que o bruxo **perceba o alvo com precisão**:
+
+- Alvo à vista: acerta automaticamente, do outro lado da sala ou do outro lado do lago.
+- Alvo escondido ou difícil de notar: antes, o bruxo precisa achá-lo com um teste de **Percepção**, com –1 a cada 3 m de distância [Básico].
+- Camuflagem total (breu, *Pó Escurecedor*, *Capa da Invisibilidade*, *Feitiço da Desilusão*): o bruxo não percebe o alvo com precisão, e o feitiço **não funciona** contra ele. Uma parede (cobertura total) também o bloqueia. É por isso que um *Accio* não puxa a vassoura trancada no armário: o bruxo precisa vê-la.
+
+**Convocar o que não se vê [Casa].** Nos livros, um *Accio* traz uma vassoura do dormitório até o campo sem que o bruxo a veja. Pela regra, isso não funciona. Trate como façanha: uma acrobacia de poder com **esforço extra** ou um **ponto heroico**, e só para um objeto que o bruxo conhece bem.
+
+**Aumentando o alcance.** Um feitiço à distância com o extra **Alcance Estendido** dobra as três faixas por graduação do extra: com 1 graduação, curto = graduação × 15 m, médio × 30 m, longo × 60 m. Como regra geral, nada passa do horizonte, cerca de 6 km.
+
 ---
 
 ## 9. Oponentes, criaturas e módulos de campanha [Básico / Casa]
