@@ -1,0 +1,31 @@
+{
+  "id": "rato",
+  "nome": "Rato",
+  "nivel_poder": 3,
+  "generos": ["fantasia", "escola_de_magia"],
+  "compra": {"escola_de_magia": "rato_escolar"},
+  "descricao": "Pequeno roedor discreto que cabe no bolso do uniforme e passa por frestas estreitas.",
+  "fonte": "Guia do Mestre de Jogo, p. 227 (Rato; corrigido Vig –2 no lugar do 0 impresso para fechar Resistência –2, Defesas 4 e Habilidades –18 — regra da casa)",
+  "ficha": {
+    "habilidades": {"For": -2, "Vig": -2, "Agi": 2, "Des": -1, "Lut": 1, "Int": -4, "Pro": 1, "Pre": -4},
+    "defesas_compradas": {"Fortitude": 4},
+    "pericias": {"Atletismo": 3, "Furtividade": 1},
+    "vantagens": {"Benefício (Atletismo baseado em Agilidade)": 1},
+    "poderes": [
+      {"id": "sentidos", "nome": "Sentidos 2 (Visão na Penumbra, Faro Aguçado)", "custo": 2,
+       "explicacao": "Enxerga na meia-luz sem penalidade e fareja odores e pistas próximas."},
+      {"id": "tamanho", "nome": "Encolhimento 10 (Permanente, Inato)", "custo": 21,
+       "tamanho": {"efeito": "Encolhimento", "graduacao": 10}}
+    ],
+    "ataques_naturais": [{"nome": "Mordida", "tipo": "corpo", "efeito": 0, "soma_forca": true, "critico": 20}]
+  },
+  "esperado": {
+    "habilidades": {"For": -4, "Vig": -2, "Agi": 2, "Des": -1, "Lut": 1, "Int": -4, "Pro": 1, "Pre": -4},
+    "defesas": {"Esquiva": 7, "Aparar": 6, "Fortitude": 2, "Resistência": -2, "Vontade": 1},
+    "pericias": {"Atletismo": 5, "Furtividade": 13},
+    "iniciativa": 2,
+    "ataques": {"Mordida": {"bonus": 1, "dano": -4}},
+    "custos": {"habilidades": -18, "poderes": 23, "vantagens": 1, "pericias": 2, "defesas": 4},
+    "total": 12
+  }
+}

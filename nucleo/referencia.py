@@ -345,6 +345,17 @@ def _secao_equipamento(npc, dados, relatorio):
         linha_varinha = npc["varinha"]["texto_resumo"].rstrip(".") + "."
         itens.append({"nome": "Varinha personalizada", "etiqueta": "Varinha · 0 PP", "linhas": [linha_varinha]})
         textos.append(linha_varinha)
+    if npc.get("quadribol") and npc["quadribol"].get("nome"):
+        q = npc["quadribol"]
+        linhas_q = [
+            f"Papel: {q['papel']}." if q.get("papel") else "",
+            f"Perícias principais: {q['pericias']}." if q.get("pericias") else "",
+            q.get("resumo", ""),
+            f"Manobras típicas: {q['manobras']}." if q.get("manobras") else "",
+        ]
+        linhas_q = [l for l in linhas_q if l]
+        itens.append({"nome": f"Quadribol — {q['nome']}", "etiqueta": "Quadribol · 0 PP", "linhas": linhas_q})
+        textos.extend(linhas_q)
     for item_id in dict.fromkeys(npc["ficha"].get("equipamento", [])):
         item = catalogo.get(item_id)
         if not item or item.get("kit"):

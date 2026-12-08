@@ -178,6 +178,7 @@ def exibicao(npc):
         "sanidade": f"{san['atual']} (máx. {san['maxima']})" if (san := (npc.get("sanidade") or ficha.get("sanidade"))) else "",
         "lado_sombrio": f"{ls['atual']} / {ls['limite']} ({ls['estado']})" if (ls := (npc.get("lado_sombrio") or ficha.get("lado_sombrio"))) else "",
         "varinha": npc["varinha"]["texto_resumo"] if npc.get("varinha") else "",
+        "quadribol": npc["quadribol"]["texto_resumo"] if npc.get("quadribol") else "",
         "totais": totais,
         "complicacoes": [texto_complicacao(c) for c in npc.get("complicacoes", [])],
         "dinheiro": texto_dinheiro(npc["dinheiro"]) if npc.get("dinheiro") else "",
@@ -302,6 +303,8 @@ def texto(npc):
         linhas.append(f"Lado Sombrio: {e['lado_sombrio']}.")
     if e.get("varinha"):
         linhas.append(f"Varinha: {e['varinha']}.")
+    if e.get("quadribol"):
+        linhas.append(f"Quadribol: {e['quadribol']}.")
     linhas += [
         f"Totais: {e['totais']}.",
     ]

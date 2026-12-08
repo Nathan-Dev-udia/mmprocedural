@@ -1059,10 +1059,33 @@ def _resolver_varinha(dados, pedido):
     }
 
 
+def _resolver_quadribol(dados, pedido):
+    """Resolve a posição opcional de Quadribol (0 PP) sem alterar o orçamento nem o sorteio principal."""
+    catalogo = dados["jogador"].get("quadribol")
+    if not catalogo or not pedido:
+        return None
+    pos_id = pedido.get("posicao") if isinstance(pedido, dict) else pedido
+    pos_id = str(pos_id or "").strip()
+    if not pos_id:
+        return None
+    pos = next((p for p in catalogo.get("posicoes", []) if p.get("id") == pos_id), None)
+    if not pos:
+        return None
+    return {
+        "id": pos["id"],
+        "nome": pos["nome"],
+        "papel": pos.get("papel", ""),
+        "pericias": pos.get("pericias", ""),
+        "resumo": pos.get("resumo", ""),
+        "manobras": pos.get("manobras", ""),
+        "texto_resumo": f"{pos['nome']} — {pos['papel']}" if pos.get("papel") else pos["nome"],
+    }
+
+
 def gerar_personagem(dados, arquetipo_id, np, foco_id, riqueza_id, complicacoes,
                      nome=None, jogador="", rng=None, equipamento=None, vantagens=None, implantes=None,
                      raca=None, variante=None, divindade=None, panteao=None, companheiro=None,
-                     parceiro=None, varinha=None):
+                     parceiro=None, varinha=None, quadribol=None):
     """Gera uma ficha de PJ.
 
     equipamento: {"modo": "auto"} (padrão) ou {"modo": "manual", "ids": [...], "excesso": "pontos" | "divida"}.
@@ -1314,6 +1337,9 @@ def gerar_personagem(dados, arquetipo_id, np, foco_id, riqueza_id, complicacoes,
     varinha_resumo = _resolver_varinha(dados, varinha)
     if varinha_resumo:
         observacao += f" Varinha: {varinha_resumo['texto_resumo']}."
+    quadribol_resumo = _resolver_quadribol(dados, quadribol)
+    if quadribol_resumo:
+        observacao += f" Quadribol: {quadribol_resumo['nome']} ({quadribol_resumo['papel']})."
     escolhas = {"equipamento": "manual" if manual_equipamento else "auto",
                 "vantagens": "manual" if manual_vantagens else "auto"}
     if tem_implantes:
@@ -1330,6 +1356,7 @@ def gerar_personagem(dados, arquetipo_id, np, foco_id, riqueza_id, complicacoes,
         "raca": {"id": raca["id"], "nome": raca["nome"]} if raca else None,
         "divindade": divindade_resumo,
         "varinha": varinha_resumo,
+        "quadribol": quadribol_resumo,
         "capanga": False,
         "np_pretendido": np,
         "faixa": {"np": np, "nome": arquetipo["nome"],

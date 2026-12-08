@@ -198,6 +198,7 @@ def opcoes_da_interface(DADOS):
                       for r in player.racas(DADOS)],
             "quiz_raca": DADOS["jogador"].get("quiz_raca"),
             "varinhas": DADOS["jogador"].get("varinhas"),
+            "quadribol": DADOS["jogador"].get("quadribol"),
             "divindades": _divindades_para_a_tela(DADOS),
             # Animais à venda neste gênero (o passo "Companheiro"); vazio em gêneros que pagam com pontos.
             "companheiros": [] if player.equipamento_em_pontos(DADOS) else companheiros.disponiveis(DADOS),
@@ -398,7 +399,7 @@ def gerar_jogador():
         variante=str(corpo.get("variante") or "") or None,
         divindade=str(corpo.get("divindade") or "") or None, panteao=str(corpo.get("panteao") or "") or None,
         companheiro=str(corpo.get("companheiro") or "") or None, parceiro=str(corpo.get("parceiro") or "") or None,
-        varinha=corpo.get("varinha"))
+        varinha=corpo.get("varinha"), quadribol=corpo.get("quadribol"))
     return jsonify({"personagem": _preparar(personagem)})
 
 

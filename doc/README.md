@@ -35,7 +35,7 @@ Este diretório centraliza a documentação de arquitetura funcional, histórico
 | **Faroeste** | Sim | Jogador, Mestre | Armas, Itens, Poderes | Sim | Sim | — |
 | **Cyberpunk** | Sim | Jogador, Mestre | Armas, Itens, Poderes | Sim | Sim | — |
 | **Chamado de Cthulhu** | Sim | Jogador, Mestre, Bestiário | Armas, Itens, Poderes | Sim | Sim | 7 criaturas |
-| **Escola de Magia** | Sim | Jogador, Mestre | Armas, Itens, Poderes, Poções | Sim (8 abas + Quadribol) | Sim | — |
+| **Escola de Magia** | Sim | Jogador, Mestre, Magias | Armas, Itens, Poderes, Poções | Sim (8 abas + Quadribol) | Sim | — |
 | **Star Wars (Era da Rebelião)** | Sim (18 espécies + Força + naves) | Jogador, Mestre | Armas, Itens, Poderes | Sim (9 abas + hiperespaço/comércio) | Viagem espacial e hiperespaço | Pendente (`PENDENCIAS.md`) |
 
 ---

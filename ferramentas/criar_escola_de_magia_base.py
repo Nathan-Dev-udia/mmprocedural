@@ -120,6 +120,27 @@ EQUIPAMENTOS = [
     item("vassoura_corrida", "Vassoura de corrida (Nimbus / Firebolt)", "Vassouras", 120,
          "Modelo esportivo de alta velocidade e giro de 360º para Quadribol competitivo.",
          comercio="Artigos de Qualidade para Quadribol", velocidade=5, carga=120, peso=2.0),
+    item("vassoura_shooting_star", "Shooting Star", "Vassouras", 18,
+         "Modelo econômico popular entre iniciantes; estável em baixa altitude, mas perde altitude com o tempo (–1 em Veículos em mergulhos ou vendavais).",
+         comercio="Artigos de Qualidade para Quadribol", velocidade=3, carga=95, peso=2.6),
+    item("vassoura_cleansweep_5", "Cleansweep 5", "Vassouras", 35,
+         "Vassoura intermediária confiável para times escolares; boa resposta em curvas fechadas.",
+         comercio="Artigos de Qualidade para Quadribol", velocidade=4, carga=105, peso=2.3),
+    item("vassoura_comet_260", "Comet 260", "Vassouras", 55,
+         "Equipada com o Feitiço de Freagem patenteado (+1 em Veículos para frear, desviar ou parar bruscamente no ar).",
+         comercio="Artigos de Qualidade para Quadribol", velocidade=4, carga=110, peso=2.2),
+    item("vassoura_cleansweep_7", "Cleansweep 7", "Vassouras", 75,
+         "Modelo esportivo equilibrado, favorito de Artilheiros e Goleiros escolares (+1 em Veículos em manobras de Quadribol).",
+         comercio="Artigos de Qualidade para Quadribol", velocidade=4, carga=110, peso=2.1),
+    item("vassoura_nimbus_2000", "Nimbus 2000", "Vassouras", 150,
+         "Cabo de mogno polido e aceleração instantânea; referência em campeonatos escolares (+1 em Veículos em curvas fechadas e disputas de velocidade).",
+         comercio="Artigos de Qualidade para Quadribol", velocidade=5, carga=115, peso=1.9),
+    item("vassoura_nimbus_2001", "Nimbus 2001", "Vassouras", 240,
+         "Versão de competição em ébano e prata, superior em linha reta (+2 em Veículos para arrancar ou ultrapassar em perseguições aéreas).",
+         comercio="Artigos de Qualidade para Quadribol", velocidade=5, carga=120, peso=1.9),
+    item("vassoura_firebolt", "Firebolt", "Vassouras", 500,
+         "Obra-prima de freixo com ferro trabalhado por duendes e Feitiço de Freagem inquebrável (+2 em Veículos em manobras aéreas e +2 para resistir a azarações ou empurrões na vassoura).",
+         comercio="Artigos de Qualidade para Quadribol", velocidade=6, carga=125, peso=1.8),
     item("kit_manutencao_vassoura", "Kit de manutenção de vassoura", "Material escolar", 5,
          "Cera de polimento para o cabo, tesoura de aparar galhos e bússola de encaixar. Concede +2 em testes de manutenção.",
          comercio="Artigos de Qualidade para Quadribol", peso=1.0),
@@ -182,7 +203,7 @@ EQUIPAMENTOS = [
          "Sonífero poderosíssimo (Aflição Cumulativa 6 resistida por Fortitude: Tonto / Exausto / Adormecido profundo; 6º ano N.I.E.M., CD 20).",
          comercio="Boticário", peso=0.2),
     item("pocao_polissuco", "Poção Polissuco (dose)", "Poções", 60,
-         "Assume a aparência física exata de outro humano por 1 hora (Morfo 3; exige fio de cabelo; CD 22, 1 mês de preparo).",
+         "Assume a aparência física exata de outro humano por 1 hora (Morfar 3; exige fio de cabelo; CD 22, 1 mês de preparo).",
          comercio="Boticário", peso=0.2),
     item("veritaserum", "Veritaserum (Soro da Verdade)", "Poções", 90,
          "Três gotas obrigam a dizer a verdade (Aflição Cumulativa 8 resistida por Vontade; controlada pelo Ministério; CD 25).",
@@ -254,6 +275,12 @@ EQUIPAMENTOS = [
     item("gato_escolar", "Gato ou amasso de estimação", "Animais de estimação", 10,
          "Companheiro atento aos arredores da escola e ótimo para farejar impostores.",
          comercio="Empório das Corujas", peso=3.5),
+    item("sapo_escolar", "Sapo de estimação", "Animais de estimação", 5,
+         "Pequeno anfíbio saltador clássico dos calouros (foge fácil se não vigiado).",
+         comercio="Empório das Corujas", peso=0.3),
+    item("rato_escolar", "Rato de estimação", "Animais de estimação", 5,
+         "Roedor discreto que cabe no bolso e encontra passagens estreitas pelo castelo.",
+         comercio="Empório das Corujas", peso=0.3),
 ]
 
 gravar("equipment.json", EQUIPAMENTOS)
@@ -1303,6 +1330,45 @@ VARINHAS_OPCOES = {
     ],
 }
 
+QUADRIBOL_OPCOES = {
+    "titulo": "Posição de Quadribol (opcional — 0 PP)",
+    "descricao": "Destaque sua posição no time da Casa ou da Liga na ficha e na folha de referência. Não custa PP nem altera o sorteio.",
+    "posicoes": [
+        {
+            "id": "artilheiro",
+            "nome": "Artilheiro",
+            "papel": "Ataca e marca gols com a Goles (+10 pontos)",
+            "pericias": "Veículos, Atletismo, Trabalho em Equipe",
+            "resumo": "Passe em equipe (CD 10) soma +1 cumulativo (máx. +3) no arremesso oposto contra o Goleiro.",
+            "manobras": "Pinça de Parkin, Passe Reverso, Formação Cabeça de Falcão",
+        },
+        {
+            "id": "goleiro",
+            "nome": "Goleiro",
+            "papel": "Defende os três aros contra os arremessos adversários",
+            "pericias": "Veículos, Acrobacia, Atletismo",
+            "resumo": "Disputa teste oposto contra o Artilheiro para bloquear a Goles e recoloca a bola em jogo.",
+            "manobras": "Pêndulo Estrela-do-Mar, Defesa Dupla Oito",
+        },
+        {
+            "id": "batedor",
+            "nome": "Batedor",
+            "papel": "Protege o time e rebate Balaços com o bastão",
+            "pericias": "Combate Corpo-a-Corpo: Bastão, Atletismo, Veículos",
+            "resumo": "Teste CD 12: 1 grau bloqueia 1 Balaço, 2 graus bloqueiam ambos, 3+ graus rebatem contra rival (Esquiva/Veículos CD 14 ou Dano 3).",
+            "manobras": "Rebatida Dupla",
+        },
+        {
+            "id": "apanhador",
+            "nome": "Apanhador",
+            "papel": "Caça e captura o Pomo de Ouro (+150 pontos e fim de jogo)",
+            "pericias": "Percepção, Veículos, Acrobacia",
+            "resumo": "Percepção ou Veículos (CD 20 na 1ª rodada, +1 cumulativo/rodada); disputa final oposta de Veículos somando diferença de Velocidade da vassoura.",
+            "manobras": "Finta de Wronski, Mergulho da Águia, Giro da Preguiça",
+        },
+    ],
+}
+
 gravar("player.json", {
     "_fonte": "Casas inspiradas em Hogwarts como pacotes de base (2 PP), deixando os estilos de estudante livres.",
     "riqueza": [
@@ -1322,6 +1388,7 @@ gravar("player.json", {
     "racas": CASAS,
     "quiz_raca": QUIZ_CHAPEU_SELETOR,
     "varinhas": VARINHAS_OPCOES,
+    "quadribol": QUADRIBOL_OPCOES,
     "arquetipos": ARQUETIPOS_PJ,
 })
 

@@ -59,7 +59,7 @@ def test_efeitos_de_tamanho_do_livro_basico():
 
 
 def test_lista_por_genero():
-    assert {c["id"] for c in companheiros.lista("escola_de_magia")} == {"coruja"}
+    assert {c["id"] for c in companheiros.lista("escola_de_magia")} == {"coruja", "gato", "rato", "sapo"}
     assert "cavalo" in {c["id"] for c in companheiros.lista("faroeste")}
 
 
@@ -142,7 +142,7 @@ def test_opcoes_da_tela_listam_so_o_que_se_vende():
     assert fantasia["mula"]["item"] == "burro" and fantasia["cavalo_guerra"]["np"] == 4
     assert app.opcoes_da_interface(data_loader.carregar_genero("cthulhu"))["jogador"]["companheiros"] == []
     escola = app.opcoes_da_interface(data_loader.carregar_genero("escola_de_magia"))["jogador"]["companheiros"]
-    assert [c["id"] for c in escola] == ["coruja"]
+    assert {c["id"] for c in escola} == {"coruja", "gato", "rato", "sapo"}
 
 
 def test_ficha_do_companheiro_sai_em_pdf_proprio_e_no_docx_e_txt():

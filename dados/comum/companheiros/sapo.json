@@ -1,0 +1,35 @@
+{
+  "id": "sapo",
+  "nome": "Sapo",
+  "nivel_poder": 2,
+  "generos": ["fantasia", "escola_de_magia"],
+  "compra": {"escola_de_magia": "sapo_escolar"},
+  "descricao": "Anfíbio saltador levado por calouros para a escola; nada bem e dá saltos longos apesar do tamanho mínimo.",
+  "fonte": "Derivado do Rato (Guia do Mestre de Jogo, p. 227) com Salto e Natação — regra da casa",
+  "ficha": {
+    "habilidades": {"For": -2, "Vig": -2, "Agi": 2, "Des": -1, "Lut": 0, "Int": -4, "Pro": 1, "Pre": -4},
+    "defesas_compradas": {"Fortitude": 3},
+    "pericias": {"Atletismo": 2, "Furtividade": 2},
+    "vantagens": {"Benefício (Atletismo baseado em Agilidade)": 1},
+    "poderes": [
+      {"id": "salto", "nome": "Salto 1 (até 4,5 m)", "custo": 1,
+       "explicacao": "Salta até 4,5 m de uma vez sem precisar de corrida."},
+      {"id": "natacao", "nome": "Natação 1 (2 m/rodada)", "custo": 1,
+       "explicacao": "Nada com facilidade sem precisar testar Atletismo em águas calmas."},
+      {"id": "sentidos", "nome": "Sentidos 1 (Visão na Penumbra)", "custo": 1,
+       "explicacao": "Enxerga na meia-luz sem penalidade de penumbra."},
+      {"id": "tamanho", "nome": "Encolhimento 8 (Permanente, Inato)", "custo": 17,
+       "tamanho": {"efeito": "Encolhimento", "graduacao": 8}}
+    ],
+    "ataques_naturais": [{"nome": "Mordida", "tipo": "corpo", "efeito": 0, "soma_forca": true, "critico": 20}]
+  },
+  "esperado": {
+    "habilidades": {"For": -4, "Vig": -2, "Agi": 2, "Des": -1, "Lut": 0, "Int": -4, "Pro": 1, "Pre": -4},
+    "defesas": {"Esquiva": 6, "Aparar": 4, "Fortitude": 1, "Resistência": -2, "Vontade": 1},
+    "pericias": {"Atletismo": 4, "Furtividade": 12},
+    "iniciativa": 2,
+    "ataques": {"Mordida": {"bonus": 0, "dano": -4}},
+    "custos": {"habilidades": -20, "poderes": 20, "vantagens": 1, "pericias": 2, "defesas": 3},
+    "total": 6
+  }
+}

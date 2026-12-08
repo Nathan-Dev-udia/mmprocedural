@@ -105,6 +105,97 @@
     "peso": 2.0
   },
   {
+    "id": "vassoura_shooting_star",
+    "nome": "Shooting Star",
+    "categoria": "Vassouras",
+    "comercio": "Artigos de Qualidade para Quadribol",
+    "custo": 1,
+    "preco": 18,
+    "descricao": "Modelo econômico popular entre iniciantes; estável em baixa altitude, mas perde altitude com o tempo (–1 em Veículos em mergulhos ou vendavais).",
+    "fonte": "Catálogo Escola de Magia [Casa]; preços em Galeões (1 G = 17 Sicles = 493 Nuques)",
+    "velocidade": 3,
+    "carga": 95,
+    "peso": 2.6
+  },
+  {
+    "id": "vassoura_cleansweep_5",
+    "nome": "Cleansweep 5",
+    "categoria": "Vassouras",
+    "comercio": "Artigos de Qualidade para Quadribol",
+    "custo": 1,
+    "preco": 35,
+    "descricao": "Vassoura intermediária confiável para times escolares; boa resposta em curvas fechadas.",
+    "fonte": "Catálogo Escola de Magia [Casa]; preços em Galeões (1 G = 17 Sicles = 493 Nuques)",
+    "velocidade": 4,
+    "carga": 105,
+    "peso": 2.3
+  },
+  {
+    "id": "vassoura_comet_260",
+    "nome": "Comet 260",
+    "categoria": "Vassouras",
+    "comercio": "Artigos de Qualidade para Quadribol",
+    "custo": 1,
+    "preco": 55,
+    "descricao": "Equipada com o Feitiço de Freagem patenteado (+1 em Veículos para frear, desviar ou parar bruscamente no ar).",
+    "fonte": "Catálogo Escola de Magia [Casa]; preços em Galeões (1 G = 17 Sicles = 493 Nuques)",
+    "velocidade": 4,
+    "carga": 110,
+    "peso": 2.2
+  },
+  {
+    "id": "vassoura_cleansweep_7",
+    "nome": "Cleansweep 7",
+    "categoria": "Vassouras",
+    "comercio": "Artigos de Qualidade para Quadribol",
+    "custo": 1,
+    "preco": 75,
+    "descricao": "Modelo esportivo equilibrado, favorito de Artilheiros e Goleiros escolares (+1 em Veículos em manobras de Quadribol).",
+    "fonte": "Catálogo Escola de Magia [Casa]; preços em Galeões (1 G = 17 Sicles = 493 Nuques)",
+    "velocidade": 4,
+    "carga": 110,
+    "peso": 2.1
+  },
+  {
+    "id": "vassoura_nimbus_2000",
+    "nome": "Nimbus 2000",
+    "categoria": "Vassouras",
+    "comercio": "Artigos de Qualidade para Quadribol",
+    "custo": 1,
+    "preco": 150,
+    "descricao": "Cabo de mogno polido e aceleração instantânea; referência em campeonatos escolares (+1 em Veículos em curvas fechadas e disputas de velocidade).",
+    "fonte": "Catálogo Escola de Magia [Casa]; preços em Galeões (1 G = 17 Sicles = 493 Nuques)",
+    "velocidade": 5,
+    "carga": 115,
+    "peso": 1.9
+  },
+  {
+    "id": "vassoura_nimbus_2001",
+    "nome": "Nimbus 2001",
+    "categoria": "Vassouras",
+    "comercio": "Artigos de Qualidade para Quadribol",
+    "custo": 1,
+    "preco": 240,
+    "descricao": "Versão de competição em ébano e prata, superior em linha reta (+2 em Veículos para arrancar ou ultrapassar em perseguições aéreas).",
+    "fonte": "Catálogo Escola de Magia [Casa]; preços em Galeões (1 G = 17 Sicles = 493 Nuques)",
+    "velocidade": 5,
+    "carga": 120,
+    "peso": 1.9
+  },
+  {
+    "id": "vassoura_firebolt",
+    "nome": "Firebolt",
+    "categoria": "Vassouras",
+    "comercio": "Artigos de Qualidade para Quadribol",
+    "custo": 1,
+    "preco": 500,
+    "descricao": "Obra-prima de freixo com ferro trabalhado por duendes e Feitiço de Freagem inquebrável (+2 em Veículos em manobras aéreas e +2 para resistir a azarações ou empurrões na vassoura).",
+    "fonte": "Catálogo Escola de Magia [Casa]; preços em Galeões (1 G = 17 Sicles = 493 Nuques)",
+    "velocidade": 6,
+    "carga": 125,
+    "peso": 1.8
+  },
+  {
     "id": "kit_manutencao_vassoura",
     "nome": "Kit de manutenção de vassoura",
     "categoria": "Material escolar",
@@ -320,7 +411,7 @@
     "comercio": "Boticário",
     "custo": 1,
     "preco": 60,
-    "descricao": "Assume a aparência física exata de outro humano por 1 hora (Morfo 3; exige fio de cabelo; CD 22, 1 mês de preparo).",
+    "descricao": "Assume a aparência física exata de outro humano por 1 hora (Morfar 3; exige fio de cabelo; CD 22, 1 mês de preparo).",
     "fonte": "Catálogo Escola de Magia [Casa]; preços em Galeões (1 G = 17 Sicles = 493 Nuques)",
     "peso": 0.2
   },
@@ -565,5 +656,27 @@
     "descricao": "Companheiro atento aos arredores da escola e ótimo para farejar impostores.",
     "fonte": "Catálogo Escola de Magia [Casa]; preços em Galeões (1 G = 17 Sicles = 493 Nuques)",
     "peso": 3.5
+  },
+  {
+    "id": "sapo_escolar",
+    "nome": "Sapo de estimação",
+    "categoria": "Animais de estimação",
+    "comercio": "Empório das Corujas",
+    "custo": 1,
+    "preco": 5,
+    "descricao": "Pequeno anfíbio saltador clássico dos calouros (foge fácil se não vigiado).",
+    "fonte": "Catálogo Escola de Magia [Casa]; preços em Galeões (1 G = 17 Sicles = 493 Nuques)",
+    "peso": 0.3
+  },
+  {
+    "id": "rato_escolar",
+    "nome": "Rato de estimação",
+    "categoria": "Animais de estimação",
+    "comercio": "Empório das Corujas",
+    "custo": 1,
+    "preco": 5,
+    "descricao": "Roedor discreto que cabe no bolso e encontra passagens estreitas pelo castelo.",
+    "fonte": "Catálogo Escola de Magia [Casa]; preços em Galeões (1 G = 17 Sicles = 493 Nuques)",
+    "peso": 0.3
   }
 ]

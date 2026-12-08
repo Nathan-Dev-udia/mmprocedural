@@ -226,3 +226,47 @@ def test_segunda_folha_detalhes_exibe_novos_termos_e_varinha():
     assert "Varinha personalizada" in txt and "Pena de Fênix" in txt
     termos = {item["nome"] for sec in ref["secoes"] if sec["titulo"] == "Termos de regra" for item in sec["itens"]}
     assert {"Incurável", "Persistente", "Sutil"} <= termos
+
+
+def test_catalogo_vassouras_e_polissuco_morfar():
+    dados = data_loader.carregar_genero("escola_de_magia")
+    vassouras = {k: v for k, v in dados["equipamentos"].items() if v.get("categoria") == "Vassouras"}
+    assert len(vassouras) == 10
+    esperadas = {
+        "vassoura_escolar", "vassoura_passeio", "vassoura_corrida",
+        "vassoura_shooting_star", "vassoura_cleansweep_5", "vassoura_comet_260",
+        "vassoura_cleansweep_7", "vassoura_nimbus_2000", "vassoura_nimbus_2001",
+        "vassoura_firebolt",
+    }
+    assert set(vassouras) == esperadas
+    assert vassouras["vassoura_firebolt"]["velocidade"] == 6
+    assert vassouras["vassoura_firebolt"]["preco"] == 500
+    assert "Morfar 3" in dados["equipamentos"]["pocao_polissuco"]["descricao"]
+
+
+def test_posicao_quadribol_nao_altera_pp_e_aparece_na_ficha_e_referencia():
+    from nucleo import formatter, referencia
+    dados = data_loader.carregar_genero("escola_de_magia")
+    quad = dados["jogador"].get("quadribol")
+    assert quad and len(quad["posicoes"]) == 4
+
+    rng1 = random.Random(42)
+    c1 = player.sortear_complicacoes(dados, "estudante", rng1, foco_id="quadribol")
+    f1 = player.gerar_personagem(
+        dados, "estudante", 2, "quadribol", "comum", c1, raca="grifinoria", rng=rng1
+    )
+
+    rng2 = random.Random(42)
+    c2 = player.sortear_complicacoes(dados, "estudante", rng2, foco_id="quadribol")
+    f2 = player.gerar_personagem(
+        dados, "estudante", 2, "quadribol", "comum", c2, raca="grifinoria", rng=rng2,
+        quadribol="apanhador",
+    )
+
+    assert f1["validacao"]["total_pp"] == f2["validacao"]["total_pp"]
+    assert f1["ficha"] == f2["ficha"]
+    assert f2["quadribol"]["nome"] == "Apanhador"
+    assert "Quadribol: Apanhador" in formatter.texto(f2)
+    txt_ref = referencia.texto(referencia.montar(f2, dados))
+    assert "Quadribol — Apanhador" in txt_ref
+    assert "Finta de Wronski" in txt_ref

@@ -217,6 +217,7 @@ function cartao(ficha, { regerar = false, aberto = false } = {}) {
       ${e.sanidade ? `<p><strong>Sanidade:</strong> ${escapar(e.sanidade)}</p>` : ""}
       ${e.lado_sombrio ? `<p><strong>Lado Sombrio:</strong> ${escapar(e.lado_sombrio)}</p>` : ""}
       ${e.varinha ? `<p><strong>Varinha:</strong> ${escapar(e.varinha)}</p>` : ""}
+      ${e.quadribol ? `<p><strong>Quadribol:</strong> ${escapar(e.quadribol)}</p>` : ""}
       <p><strong>Equipamento:</strong> ${escapar(e.equipamento.join(", ") || "nenhum")}</p>
       ${e.carga ? `<p><strong>Carga:</strong> <span class="carga-badge ${escapar(e.carga_dados?.categoria || '')}">${escapar(e.carga)}</span></p>` : ""}
       ${e.dinheiro ? `<p><strong>Dinheiro:</strong> ${escapar(e.dinheiro)}</p>` : ""}
@@ -1013,6 +1014,28 @@ function prepararAbaJogador() {
     blocoVarinha.hidden = true;
   }
 
+  const quadribolCfg = pj().quadribol;
+  const blocoQuadribol = el("pj-bloco-quadribol");
+  if (quadribolCfg && Array.isArray(quadribolCfg.posicoes) && quadribolCfg.posicoes.length) {
+    blocoQuadribol.hidden = false;
+    blocoQuadribol.open = false;
+    el("pj-quadribol-titulo").textContent = quadribolCfg.titulo || "Posição de Quadribol (opcional — 0 PP)";
+    el("pj-quadribol-descricao").textContent = quadribolCfg.descricao || "";
+    const selectPos = el("pj-quadribol-posicao");
+    selectPos.innerHTML = '<option value="">Não joga Quadribol / Sem posição</option>' +
+      quadribolCfg.posicoes.map((p) => `<option value="${escapar(p.id)}">${escapar(p.nome)}</option>`).join("");
+    const atualizarQuadribol = () => {
+      const pos = quadribolCfg.posicoes.find((p) => p.id === selectPos.value);
+      el("pj-quadribol-resumo").textContent = pos
+        ? `${pos.papel}. Perícias: ${pos.pericias}. Manobras: ${pos.manobras}.`
+        : "Nenhuma posição destacada na ficha.";
+    };
+    selectPos.onchange = atualizarQuadribol;
+    atualizarQuadribol();
+  } else {
+    blocoQuadribol.hidden = true;
+  }
+
   // O foco pode trocar o conceito e as sugestões de complicação da classe (ex.: o bruxo caçador de monstros).
   // Abaixo do NP mínimo da subclasse (ou da variante escolhida) os poderes essenciais não cabem. Com nível da
   // campanha, o NP fica travado nele (e a subclasse já veio filtrada); sem, todos os NPs ficam na lista, os de
@@ -1234,6 +1257,7 @@ function prepararAbaJogador() {
       implantes: modo("pj-implantes-modo") === "manual"
         ? { modo: "manual", ids: marcados("pj-implante") } : { modo: "auto" },
       varinha: dadosDaVarinha(),
+      quadribol: quadribolCfg ? (el("pj-quadribol-posicao").value || null) : null,
     });
   });
   el("pj-outra-versao").addEventListener("click", () => gerarPersonagem(estado.pj.parametros));

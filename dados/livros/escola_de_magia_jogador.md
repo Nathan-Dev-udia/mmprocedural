@@ -481,17 +481,31 @@ Sua condição financeira define com quantos Galeões você começa para comprar
 
 ### 12.3 Itens essenciais, poções e vassouras
 
-Todo personagem já começa levando **Uniforme e capa da escola**, **Kit de estudante** e sua **Varinha escolar** (comprados automaticamente do dinheiro inicial). Com o que sobrar, o gerador (ou você, no modo manual) compra livros, caldeirão, poções (*Poção Wiggenweld*, *Antídoto*, *Poção Estimulante*), itens mágicos (*Lembrol*, *Bisbilhotoscópio*, *Orelhas Extensíveis*) e **vassouras** (*Vassoura escolar* Velocidade 3, *Vassoura de passeio* Velocidade 4 ou *Vassoura de corrida* Velocidade 5). Confira todos os preços e pesos no **Apêndice**.
+Todo personagem já começa levando **Uniforme e capa da escola**, **Kit de estudante** e sua **Varinha escolar** (comprados automaticamente do dinheiro inicial). Com o que sobrar, o gerador (ou você, no modo manual) compra livros, caldeirão, poções (*Poção Wiggenweld*, *Antídoto*, *Poção Estimulante*), itens mágicos (*Lembrol*, *Bisbilhotoscópio*, *Orelhas Extensíveis*) e **vassouras** — desde as três faixas básicas (*Vassoura escolar* 20 G / Vel. 3, *Vassoura de passeio* 45 G / Vel. 4 e *Vassoura de corrida* 120 G / Vel. 5) até os sete modelos clássicos (*Shooting Star*, *Cleansweep 5*, *Comet 260*, *Cleansweep 7*, *Nimbus 2000*, *Nimbus 2001* e *Firebolt* Vel. 6). Confira todos os preços e pesos no **Apêndice**:
+
+| Modelo clássico | Voo | Máxima | Carga | Preço | Traço em M&M 3e [Casa] |
+|---|---|---|---|---|---|
+| **Shooting Star** | 3 | ~30 km/h | 95 kg | 18 G | Estável em baixa altitude; –1 em *Veículos* em mergulhos ou vendavais. |
+| **Cleansweep 5** | 4 | ~60 km/h | 105 kg | 35 G | Intermediária confiável de times escolares. |
+| **Comet 260** | 4 | ~60 km/h | 110 kg | 55 G | +1 em *Veículos* para frear, desviar ou parar bruscamente (Feitiço de Freagem). |
+| **Cleansweep 7** | 4 | ~60 km/h | 110 kg | 75 G | +1 em *Veículos* em manobras de Quadribol. |
+| **Nimbus 2000** | 5 | ~120 km/h | 115 kg | 150 G | +1 em *Veículos* em curvas fechadas e disputas de velocidade. |
+| **Nimbus 2001** | 5 | ~120 km/h | 120 kg | 240 G | +2 em *Veículos* para arrancar ou ultrapassar em perseguições aéreas. |
+| **Firebolt** | 6 | ~250 km/h | 125 kg | 500 G | +2 em *Veículos* em manobras aéreas e +2 para resistir a azarações/empurrões. |
 
 ### 12.4 Animais de estimação [Básico + Casa]
 
-A **coruja-correio** (15 G) se compra no passo **Companheiro** do site; o sorteio do estudante também costuma levar uma. Ela leva cartas, custa 0 PP e é do mestre: obedece ao aluno, mas não evolui. Se a coruja for uma companheira de verdade, que cresce com o aluno, escolha-a na segunda lista do mesmo passo, como **Parceiro** [Básico]: custa 4 PP (a vantagem Parceiro, 5 PP de ficha por graduação), é um personagem completo e melhora quando você gasta mais PP nela.
+As quatro espécies clássicas de Hogwarts — **coruja**, **gato**, **sapo** e **rato** — têm ficha própria e podem ser adquiridas no passo **Companheiro** do site (ou compradas como item; a **coruja-correio** costuma sair também no sorteio do estudante).
+
+- **Animal comprado (0 PP):** sai só do dinheiro inicial e é controlado pelo mestre; obedece a ordens simples com **Comandar** (ação de movimento), mas não evolui.
+- **Parceiro [Básico]:** escolha na segunda lista do passo **Companheiro** para que o pet seja um aliado completo e leal que evolui quando você investe mais PP na vantagem **Parceiro** (5 PP de ficha por graduação; o animal precisa respeitar o NP do bruxo — o **Gato** e o **Rato** são NP 3, então estudantes do 1º/2º ano em NP 2 só podem levá-los como item comprado ou escolher **Coruja** / **Sapo** como Parceiro).
 
 | Animal | NP | Preço | Como Parceiro | Destaques |
-|----|----|----|----|----|
-| Coruja | 2 | 15 G | 4 PP | Voo 3 silencioso (30 km/h), enxerga no escuro, Percepção +8, Furtividade +12. |
-
-O **gato** do catálogo ainda não tem ficha: ele sai só como item, e o mestre usa a ficha de gato do Guia do Mestre de Jogo se ele entrar numa cena.
+|---|---|---|---|---|
+| **Coruja** | 2 | 15 G | 4 PP | Voo 3 silencioso (30 km/h), enxerga no escuro, Percepção +8, Furtividade +12. |
+| **Gato** | 3 | 10 G | 3 PP | Visão na Penumbra, Acrobacia +6, Atletismo +6 (Agilidade), Percepção +5, Furtividade +13. |
+| **Sapo** | 2 | 5 G | 2 PP | Salto 1 (até 4,5 m), Natação 1, Visão na Penumbra, Furtividade +12. |
+| **Rato** | 3 | 5 G | 3 PP | Encolhimento 10, Faro Aguçado, Visão na Penumbra, Atletismo +5, Furtividade +13. |
 
 **Na mesa.** O animal age na sua iniciativa. Dar uma ordem é a ação **Comandar**, uma ação de movimento; ordens simples ("ataque", "fique", "busque") ele entende sem teste. Os inimigos podem atacá-lo, e ele usa as defesas da própria ficha. A ficha de cada animal sai num **PDF à parte**, com um botão próprio ao lado do PDF do personagem (no DOCX e no TXT, vem depois da sua ficha), e explica cada poder e a regra da forma de posse.
 
@@ -546,6 +560,8 @@ Uma partida é resolvida em **rodadas de quadra** nas quais cada jogador faz **1
 4. **Apanhador (1 por time — caçar o Pomo de Ouro):**
    - **Avistar e alcançar o Pomo:** faz um teste de **Percepção** ou **Veículos** (CD 20 na 1ª rodada). A cada rodada em que o Pomo não é capturado, ambos os Apanhadores recebem **+1 cumulativo** nas rolagens seguintes.
    - **Disputa final:** quando os dois Apanhadores avistam o Pomo juntos, fazem um **teste oposto de Veículos** (somando a diferença de Velocidade da vassoura, se houver). Um sucesso com **3 ou mais graus** (ou vencer a disputa direta após avistar) captura o Pomo (**+150 pontos** e fim da partida!).
+
+**Na ficha (0 PP).** No passo *Armas e itens* do site, você pode marcar sua **Posição de Quadribol** (*Artilheiro*, *Goleiro*, *Batedor* ou *Apanhador*) para destacá-la na ficha e levar o resumo de papel, perícias e manobras na segunda folha de detalhes.
 
 ### 14.3 As 12 Manobras Clássicas (*Quadribol Através dos Séculos*, cap. 10)
 

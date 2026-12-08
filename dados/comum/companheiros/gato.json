@@ -1,0 +1,31 @@
+{
+  "id": "gato",
+  "nome": "Gato",
+  "nivel_poder": 3,
+  "generos": ["fantasia", "escola_de_magia"],
+  "compra": {"escola_de_magia": "gato_escolar"},
+  "descricao": "Felino doméstico ágil e silencioso, companheiro clássico de estudantes e atentos farejadores de impostores.",
+  "fonte": "Guia do Mestre de Jogo, p. 226 (Gato)",
+  "ficha": {
+    "habilidades": {"For": -2, "Vig": -2, "Agi": 3, "Des": -2, "Lut": 2, "Int": -4, "Pro": 1, "Pre": -2},
+    "defesas_compradas": {"Fortitude": 2},
+    "pericias": {"Acrobacia": 3, "Atletismo": 3, "Percepção": 4, "Furtividade": 2},
+    "vantagens": {"Benefício (Atletismo baseado em Agilidade)": 1},
+    "poderes": [
+      {"id": "sentidos", "nome": "Sentidos 1 (Visão na Penumbra)", "custo": 1,
+       "explicacao": "Enxerga na meia-luz sem sofrer penalidade de penumbra."},
+      {"id": "tamanho", "nome": "Encolhimento 8 (Permanente, Inato)", "custo": 17,
+       "tamanho": {"efeito": "Encolhimento", "graduacao": 8}}
+    ],
+    "ataques_naturais": [{"nome": "Garras", "tipo": "corpo", "efeito": 0, "soma_forca": true, "critico": 20}]
+  },
+  "livro": {
+    "habilidades": {"For": -4, "Vig": -2, "Agi": 3, "Des": -2, "Lut": 2, "Int": -4, "Pro": 1, "Pre": -2},
+    "defesas": {"Esquiva": 7, "Aparar": 6, "Fortitude": 0, "Resistência": -2, "Vontade": 1},
+    "pericias": {"Acrobacia": 6, "Atletismo": 6, "Percepção": 5, "Furtividade": 13},
+    "iniciativa": 3,
+    "ataques": {"Garras": {"bonus": 2, "dano": -4}},
+    "custos": {"habilidades": -12, "poderes": 18, "vantagens": 1, "pericias": 6, "defesas": 2},
+    "total": 15
+  }
+}

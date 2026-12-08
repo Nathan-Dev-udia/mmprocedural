@@ -492,6 +492,44 @@
       "Inflexível (orgulhosa e constante)"
     ]
   },
+  "quadribol": {
+    "titulo": "Posição de Quadribol (opcional — 0 PP)",
+    "descricao": "Destaque sua posição no time da Casa ou da Liga na ficha e na folha de referência. Não custa PP nem altera o sorteio.",
+    "posicoes": [
+      {
+        "id": "artilheiro",
+        "nome": "Artilheiro",
+        "papel": "Ataca e marca gols com a Goles (+10 pontos)",
+        "pericias": "Veículos, Atletismo, Trabalho em Equipe",
+        "resumo": "Passe em equipe (CD 10) soma +1 cumulativo (máx. +3) no arremesso oposto contra o Goleiro.",
+        "manobras": "Pinça de Parkin, Passe Reverso, Formação Cabeça de Falcão"
+      },
+      {
+        "id": "goleiro",
+        "nome": "Goleiro",
+        "papel": "Defende os três aros contra os arremessos adversários",
+        "pericias": "Veículos, Acrobacia, Atletismo",
+        "resumo": "Disputa teste oposto contra o Artilheiro para bloquear a Goles e recoloca a bola em jogo.",
+        "manobras": "Pêndulo Estrela-do-Mar, Defesa Dupla Oito"
+      },
+      {
+        "id": "batedor",
+        "nome": "Batedor",
+        "papel": "Protege o time e rebate Balaços com o bastão",
+        "pericias": "Combate Corpo-a-Corpo: Bastão, Atletismo, Veículos",
+        "resumo": "Teste CD 12: 1 grau bloqueia 1 Balaço, 2 graus bloqueiam ambos, 3+ graus rebatem contra rival (Esquiva/Veículos CD 14 ou Dano 3).",
+        "manobras": "Rebatida Dupla"
+      },
+      {
+        "id": "apanhador",
+        "nome": "Apanhador",
+        "papel": "Caça e captura o Pomo de Ouro (+150 pontos e fim de jogo)",
+        "pericias": "Percepção, Veículos, Acrobacia",
+        "resumo": "Percepção ou Veículos (CD 20 na 1ª rodada, +1 cumulativo/rodada); disputa final oposta de Veículos somando diferença de Velocidade da vassoura.",
+        "manobras": "Finta de Wronski, Mergulho da Águia, Giro da Preguiça"
+      }
+    ]
+  },
   "arquetipos": [
     {
       "id": "estudante",

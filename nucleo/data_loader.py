@@ -265,8 +265,17 @@ def _conferir_jogador(bruto, vantagens_validas, equipamentos, erros, poderes_do_
                 for item in varinhas[grupo]:
                     if not isinstance(item, dict) or not item.get("id") or not item.get("nome"):
                         erros.append(f"player.json (varinhas.{grupo}): cada item precisa de 'id' e 'nome' ({item}).")
+    quadribol = jogador.get("quadribol")
+    if quadribol is not None:
+        posicoes = quadribol.get("posicoes") if isinstance(quadribol, dict) else None
+        if not isinstance(posicoes, list) or not posicoes:
+            erros.append("player.json (quadribol): precisa de lista não vazia 'posicoes'.")
+        else:
+            for item in posicoes:
+                if not isinstance(item, dict) or not item.get("id") or not item.get("nome"):
+                    erros.append(f"player.json (quadribol.posicoes): cada item precisa de 'id' e 'nome' ({item}).")
     return {"riqueza": jogador.get("riqueza", []), "arquetipos": arquetipos, "racas": racas,
-            "quiz_raca": quiz_raca, "varinhas": varinhas}
+            "quiz_raca": quiz_raca, "varinhas": varinhas, "quadribol": quadribol}
 
 
 CAMPOS_DA_DIVINDADE = ("id", "nome", "titulo", "dominios", "arma", "prioridades", "simbolo", "dogma")

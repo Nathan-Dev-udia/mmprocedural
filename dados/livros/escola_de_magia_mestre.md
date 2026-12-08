@@ -362,9 +362,21 @@ O equipamento do gênero traz três categorias de vassouras voadoras, todas base
 
 | Vassoura | Graduação de Velocidade / Voo | Velocidade máxima | Carga | Preço |
 |---|---|---|---|---|
-| **Vassoura escolar** | Voo 3 (Plataforma) | ~30 km/h | 100 kg | 25 G |
-| **Vassoura de passeio** | Voo 4 (Plataforma) | ~60 km/h | 110 kg | 60 G |
-| **Vassoura de corrida (modelo rápido)** | Voo 5 (Plataforma) | ~120 km/h | 120 kg | 180 G |
+| **Vassoura escolar** | Voo 3 (Plataforma) | ~30 km/h | 100 kg | 20 G |
+| **Vassoura de passeio** | Voo 4 (Plataforma) | ~60 km/h | 110 kg | 45 G |
+| **Vassoura de corrida (modelo rápido)** | Voo 5 (Plataforma) | ~120 km/h | 120 kg | 120 G |
+
+Modelos clássicos disponíveis no catálogo (*Artigos de Qualidade para Quadribol*):
+
+| Modelo | Voo | Máxima | Carga | Preço | Traço em M&M 3e [Casa] |
+|---|---|---|---|---|---|
+| **Shooting Star** | 3 | ~30 km/h | 95 kg | 18 G | Econômica; **–1** em *Veículos* em mergulhos ou vendavais (perde altitude com o tempo). |
+| **Cleansweep 5** | 4 | ~60 km/h | 105 kg | 35 G | Intermediária confiável de times escolares; boa resposta em curvas fechadas. |
+| **Comet 260** | 4 | ~60 km/h | 110 kg | 55 G | Feitiço de Freagem patenteado: **+1** em *Veículos* para frear, desviar ou parar bruscamente. |
+| **Cleansweep 7** | 4 | ~60 km/h | 110 kg | 75 G | Equilibrada para jogos escolares: **+1** em *Veículos* em manobras de Quadribol. |
+| **Nimbus 2000** | 5 | ~120 km/h | 115 kg | 150 G | Cabo de mogno e aceleração rápida: **+1** em *Veículos* em curvas fechadas e disputas de velocidade. |
+| **Nimbus 2001** | 5 | ~120 km/h | 120 kg | 240 G | Ébano e prata para competição: **+2** em *Veículos* para arrancar ou ultrapassar em perseguições. |
+| **Firebolt** | 6 | ~250 km/h | 125 kg | 500 G | Obra-prima de competição: **+2** em *Veículos* em manobras aéreas e **+2** contra azarações/empurrões na vassoura. |
 
 Outras formas de transporte no mundo bruxo:
 - **Pó de Flu (1 G a porção):** Teleporte entre lareiras conectadas à Rede de Flu. Pronunciar o destino de forma confusa (ou tossir com a cinza, falha num teste simples CD 10 sob estresse) faz o bruxo sair uma ou duas lareiras adiante (ex.: cair na *Travessa do Tranco* em vez do *Beco Diagonal*).

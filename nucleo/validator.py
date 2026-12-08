@@ -132,11 +132,13 @@ def calcular(ficha, catalogo_equipamento, ativo=None):
         for nome, valor in poder.get("circunstancias", {}).items():
             circunstancias[nome] = circunstancias.get(nome, 0) + valor
     # As perícias que o tamanho muda aparecem mesmo sem graduações (o halfling se esconde bem sem treino).
+    atletismo_por_agi = any("atletismo baseado em agilidade" in v.lower() for v in vantagens)
     for nome in list(pericias) + [p for p in circunstancias if p not in pericias]:
         graduacoes = pericias.get(nome, 0)
         circunstancia = circunstancias.get(nome, 0)
+        hab_chave = "Agi" if (nome == "Atletismo" and atletismo_por_agi) else rules.habilidade_da_pericia(nome)
         pericias_totais[nome] = {"graduacoes": graduacoes, "circunstancia": circunstancia,
-                                 "total": hab[rules.habilidade_da_pericia(nome)] + graduacoes + circunstancia}
+                                 "total": hab[hab_chave] + graduacoes + circunstancia}
 
     ataques = []
     fontes_de_ataque = list(ficha.get("ataques_naturais", []))

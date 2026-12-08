@@ -248,6 +248,8 @@ def _vantagens():
 
 
 def _efeito_da_vantagem(nome):
+    if "atletismo baseado em agilidade" in nome.lower():
+        return "Usa Agilidade no lugar de Força para a perícia Atletismo."
     info = _vantagens().get(nome) or _vantagens().get(nome.split(" (")[0]) or {}
     return info.get("efeito", "Veja o livro básico, cap. 5.")
 
