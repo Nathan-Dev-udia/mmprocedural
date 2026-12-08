@@ -17,10 +17,43 @@ MODELO_PDF = Path(__file__).resolve().parent.parent / "dados" / "comum" / "ficha
 def test_genero_e_catalogo_de_feiticos_carregam():
     assert "escola_de_magia" in data_loader.generos_disponiveis()
     dados = data_loader.carregar_genero("escola_de_magia")
-    assert len(dados["poderes_do_genero"]) == 57
+    assert len(dados["poderes_do_genero"]) == 93
     for pid in dados["poderes_do_genero"]:
         resolvido = player.poder_do_genero(dados, pid, 2)
         assert resolvido["custo_informado"] is not None, pid
+
+
+def test_quiz_chapeu_seletor_tem_10_perguntas_validas():
+    dados = data_loader.carregar_genero("escola_de_magia")
+    quiz = dados["jogador"].get("quiz_raca")
+    assert quiz and len(quiz["perguntas"]) == 10
+    casas_esperadas = {"grifinoria", "corvinal", "lufa_lufa", "sonserina"}
+    for pergunta in quiz["perguntas"]:
+        assert len(pergunta["opcoes"]) == 4
+        assert {op["raca"] for op in pergunta["opcoes"]} == casas_esperadas
+
+
+def test_personalizacao_de_varinha_nao_altera_pp_e_aparece_no_texto():
+    from nucleo import formatter
+    dados = data_loader.carregar_genero("escola_de_magia")
+    varinhas = dados["jogador"].get("varinhas")
+    assert varinhas and len(varinhas["nucleos"]) >= 6 and len(varinhas["madeiras"]) >= 13
+
+    rng1 = random.Random(42)
+    c1 = player.sortear_complicacoes(dados, "estudante", rng1, foco_id="duelista")
+    f1 = player.gerar_personagem(dados, "estudante", 2, "duelista", "comum", c1, raca="grifinoria", rng=rng1)
+
+    rng2 = random.Random(42)
+    c2 = player.sortear_complicacoes(dados, "estudante", rng2, foco_id="duelista")
+    f2 = player.gerar_personagem(
+        dados, "estudante", 2, "duelista", "comum", c2, raca="grifinoria", rng=rng2,
+        varinha={"nucleo": "fenix", "madeira": "azevinho", "comprimento": '11" (28 cm)',
+                 "flexibilidade": "Maleável (equilibrada sob pressão)", "escola_bonus": "Duelo / Defesa"},
+    )
+    assert f1["validacao"]["total_pp"] == f2["validacao"]["total_pp"]
+    assert f1["ficha"] == f2["ficha"]
+    assert f2["varinha"] and "Pena de Fênix" in f2["varinha"]["texto_resumo"]
+    assert "Varinha: Azevinho" in formatter.texto(f2)
 
 
 def test_arranjo_varinha_cobra_1_pp_por_feitico_adicional():
@@ -97,7 +130,17 @@ def test_pdf_e_rotas_web_funcionam():
 def test_feiticos_utilitarios_nao_geram_ataques_falsos_e_imperdoaveis_ocultas():
     dados = data_loader.carregar_genero("escola_de_magia")
     ids_jogador = {p["id"] for p in player.implantes_do_jogador(dados)}
-    assert not ({"avada_kedavra", "crucio", "imperio"} & ids_jogador)
+    assert not ({"avada_kedavra", "crucio", "imperio", "fogo_maldito"} & ids_jogador)
+
+    utilitarios = (
+        "lumus", "nox", "colloportus", "pericullum", "aparecium", "scourgify",
+        "lumos_maxima", "impervius", "repello_trouxatum", "geminio", "flagrate",
+        "duro", "portus", "fidelius", "metamorfomago", "animago", "ofidioglota",
+        "oclumencia", "visao_profetica", "irrastreavel", "sangue_de_gigante",
+        "magia_nao_verbal", "legilimens",
+    )
+    for pid in utilitarios:
+        assert not player.poder_do_genero(dados, pid, 7).get("ataque"), pid
 
     rng = random.Random(10)
     comps = player.sortear_complicacoes(dados, "estudante", rng, foco_id="duelista")
@@ -161,3 +204,25 @@ def test_planilhas_de_escola_de_magia_itens_poderes_armas_e_pocoes():
         assert receita["preco"] == f"{item['preco']} G"
         assert receita["peso"] == item["peso"] > 0
         assert item["comercio"] == "Boticário"
+    for pocao in alquimia["pocoes"]:
+        assert isinstance(pocao.get("custo_pp"), int) and pocao["custo_pp"] > 0
+        assert pocao.get("desafio")
+
+
+def test_segunda_folha_detalhes_exibe_novos_termos_e_varinha():
+    from nucleo import referencia
+    dados = data_loader.carregar_genero("escola_de_magia")
+    rng = random.Random(15)
+    comps = player.sortear_complicacoes(dados, "estudante", rng, foco_id="duelista")
+    ficha = player.gerar_personagem(
+        dados, "estudante", 6, foco_id="duelista", riqueza_id="comum",
+        complicacoes=comps, raca="grifinoria", rng=rng,
+        implantes={"modo": "manual", "ids": ["sectumsempra", "vulnera_sanentur", "magia_nao_verbal"]},
+        varinha={"nucleo": "fenix", "madeira": "azevinho", "comprimento": '11" (28 cm)',
+                 "flexibilidade": "Maleável (equilibrada sob pressão)", "escola_bonus": "Duelo / Defesa"},
+    )
+    ref = referencia.montar(ficha, dados)
+    txt = referencia.texto(ref)
+    assert "Varinha personalizada" in txt and "Pena de Fênix" in txt
+    termos = {item["nome"] for sec in ref["secoes"] if sec["titulo"] == "Termos de regra" for item in sec["itens"]}
+    assert {"Incurável", "Persistente", "Sutil"} <= termos

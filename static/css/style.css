@@ -934,3 +934,53 @@ a.botao { text-decoration: none; display: inline-block; }
 }
 @page escudo { size: A4 landscape; margin: 9mm; }
 #aba-escudo { page: escudo; }
+
+.quiz-raca {
+  margin-top: 14px;
+  padding: 12px 14px;
+  background: var(--campo);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+}
+.quiz-raca summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--destaque);
+}
+.quiz-perguntas {
+  display: grid;
+  gap: 10px;
+  margin: 10px 0;
+}
+.quiz-pergunta {
+  margin: 0;
+  padding: 10px 12px;
+  background: var(--papel);
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+}
+.quiz-pergunta legend {
+  font-weight: 600;
+  padding: 0 4px;
+}
+.quiz-opcoes {
+  display: grid;
+  gap: 4px;
+  margin-top: 6px;
+}
+.quiz-opcao {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 0.94rem;
+}
+.quiz-acoes { margin-top: 8px; }
+.quiz-resultado {
+  margin-top: 10px;
+  padding: 10px 12px;
+  background: var(--ok-fundo);
+  color: var(--ok);
+  border-radius: 8px;
+}
+.quiz-resultado p { margin: 0 0 6px; }

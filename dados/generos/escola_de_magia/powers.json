@@ -784,6 +784,422 @@
     "custo_por_graduacao": 2
   },
   {
+    "id": "flipendo",
+    "nome": "Flipendo",
+    "categoria": "duelo",
+    "catalogo": "cineticos__rajada_cinetica",
+    "descricao": "Feitiço de empurrão clássico: lança objetos ou adversários para trás com impacto leve. (1º ano)",
+    "ano_minimo": 1,
+    "tags": [
+      "duelo",
+      "combate"
+    ],
+    "arranjo": "Varinha",
+    "graduacao_np": -1,
+    "estatistica": "Dano à Distância / Empurrão cinético",
+    "pericia": "Combate à Distância: Varinha"
+  },
+  {
+    "id": "locomotor_mortis",
+    "nome": "Locomotor Mortis",
+    "categoria": "duelo",
+    "catalogo": "animais__teia",
+    "descricao": "Azaração da Perna Presa: cola as pernas do alvo juntas, impedindo a corrida. (1º ano)",
+    "ano_minimo": 1,
+    "tags": [
+      "duelo",
+      "controle"
+    ],
+    "arranjo": "Varinha",
+    "graduacao_np": -1,
+    "estatistica": "Aflição Cumulativa à Distância (Esquiva; impedido, imóvel)",
+    "pericia": "Combate à Distância: Varinha"
+  },
+  {
+    "id": "diffindo",
+    "nome": "Diffindo",
+    "categoria": "combate",
+    "catalogo": "cineticos__rajada_cinetica",
+    "descricao": "Feitiço de corte preciso para rasgar tecidos, cordas ou ferir alvos. (2º ano)",
+    "ano_minimo": 2,
+    "tags": [
+      "combate",
+      "utilidade"
+    ],
+    "arranjo": "Varinha",
+    "graduacao_np": -1,
+    "estatistica": "Dano à Distância (cortante)",
+    "pericia": "Combate à Distância: Varinha"
+  },
+  {
+    "id": "scourgify",
+    "nome": "Scourgify",
+    "categoria": "utilidade",
+    "catalogo": "de_transformacao__dedo_de_chave",
+    "descricao": "Limpa magicamente manchas, lama, poeira ou resíduos em segundos. (2º ano)",
+    "ano_minimo": 2,
+    "tags": [
+      "utilidade"
+    ],
+    "arranjo": "Varinha",
+    "graduacao": 1,
+    "estatistica": "Característica 1 (Limpeza mágica instantânea)"
+  },
+  {
+    "id": "lumos_maxima",
+    "nome": "Lumos Maxima",
+    "categoria": "utilidade",
+    "catalogo": "magicos__fantasmas_de_phoros_2",
+    "descricao": "Dispara um clarão branco intenso da ponta da varinha, iluminando grandes salas ou cavernas. (3º ano)",
+    "ano_minimo": 3,
+    "tags": [
+      "utilidade",
+      "luz"
+    ],
+    "arranjo": "Varinha",
+    "graduacao": 2,
+    "estatistica": "Ambiente 2 (Clarão intenso de luz branca)"
+  },
+  {
+    "id": "impervius",
+    "nome": "Impervius",
+    "categoria": "utilidade",
+    "catalogo": "de_transformacao__dedo_de_chave",
+    "descricao": "Torna vestes, óculos ou objetos impermeáveis à água, chuva e névoa. (3º ano)",
+    "ano_minimo": 3,
+    "tags": [
+      "utilidade",
+      "quadribol"
+    ],
+    "arranjo": "Varinha",
+    "graduacao": 1,
+    "estatistica": "Característica 1 (À prova d'água e névoa)"
+  },
+  {
+    "id": "ferula",
+    "nome": "Ferula",
+    "categoria": "cura",
+    "catalogo": "vitais__cura",
+    "descricao": "Conjura talas e ataduras mágicas que imobilizam fraturas e estancam ferimentos. (3º ano)",
+    "ano_minimo": 3,
+    "tags": [
+      "cura"
+    ],
+    "arranjo": "Varinha",
+    "graduacao": 2,
+    "estatistica": "Cura 2 (Talas e estabilização imediata)"
+  },
+  {
+    "id": "descendo",
+    "nome": "Descendo",
+    "categoria": "encantamento",
+    "catalogo": "cineticos__telecinesia",
+    "descricao": "Faz objetos, alçapões ou estruturas pesadas desabarem sobre um alvo ou posição. (3º ano)",
+    "ano_minimo": 3,
+    "tags": [
+      "duelo",
+      "telecinesia"
+    ],
+    "arranjo": "Varinha",
+    "graduacao_np": -1,
+    "estatistica": "Mover Objetos (derrubar estruturas)",
+    "pericia": "Combate à Distância: Varinha"
+  },
+  {
+    "id": "impedimenta",
+    "nome": "Impedimenta",
+    "categoria": "duelo",
+    "catalogo": "magicos__algemas_brilhantes_de_sirrion",
+    "descricao": "Azaração do Impedimento: atrasa, derruba ou paralisa temporariamente quem avança. (4º ano)",
+    "ano_minimo": 4,
+    "tags": [
+      "duelo",
+      "controle"
+    ],
+    "arranjo": "Varinha",
+    "graduacao_np": -1,
+    "estatistica": "Aflição à Distância (Esquiva; impedido, imóvel)",
+    "pericia": "Combate à Distância: Varinha"
+  },
+  {
+    "id": "rennervate",
+    "nome": "Rennervate",
+    "categoria": "cura",
+    "catalogo": "luminosos__cura_luminosa",
+    "descricao": "Desperta imediatamente aliados atordoados, desmaiados ou atingidos por Estupefaça. (4º ano)",
+    "ano_minimo": 4,
+    "tags": [
+      "cura"
+    ],
+    "arranjo": "Varinha",
+    "graduacao_np": 0,
+    "estatistica": "Cura Mágica / Despertar"
+  },
+  {
+    "id": "relashio",
+    "nome": "Relashio",
+    "categoria": "duelo",
+    "catalogo": "cineticos__rajada_cinetica",
+    "descricao": "Emite jato de faíscas ou água fervente que força o alvo a soltar o que segura ou agarra. (4º ano)",
+    "ano_minimo": 4,
+    "tags": [
+      "duelo",
+      "combate"
+    ],
+    "arranjo": "Varinha",
+    "graduacao_np": -1,
+    "estatistica": "Dano à Distância / Soltar agarrar",
+    "pericia": "Combate à Distância: Varinha"
+  },
+  {
+    "id": "flagrate",
+    "nome": "Flagrate",
+    "categoria": "utilidade",
+    "catalogo": "magicos__fantasmas_de_phoros_2",
+    "descricao": "Traça linhas, símbolos ou X incandescentes no ar ou em portas para marcar o caminho. (4º ano)",
+    "ano_minimo": 4,
+    "tags": [
+      "utilidade",
+      "exploracao"
+    ],
+    "arranjo": "Varinha",
+    "graduacao": 1,
+    "estatistica": "Ilusão Visual 1 (Marcas de fogo no ar)"
+  },
+  {
+    "id": "expulso",
+    "nome": "Expulso",
+    "categoria": "combate",
+    "catalogo": "cineticos__explosao_cinetica",
+    "descricao": "Explosão de força azulada que estilhaça coberturas e arremessa quem estiver por perto. (5º ano)",
+    "ano_minimo": 5,
+    "tags": [
+      "combate",
+      "area"
+    ],
+    "arranjo": "Varinha",
+    "graduacao_np": -1,
+    "estatistica": "Dano de Explosão em Área (pressão cinética)"
+  },
+  {
+    "id": "levicorpus",
+    "nome": "Levicorpus",
+    "categoria": "duelo",
+    "catalogo": "magicos__algemas_brilhantes_de_sirrion",
+    "descricao": "Azaração não-verbal que iça o alvo pelo tornozelo de cabeça para baixo no ar. (5º ano)",
+    "ano_minimo": 5,
+    "tags": [
+      "duelo",
+      "controle"
+    ],
+    "arranjo": "Varinha",
+    "graduacao_np": -1,
+    "estatistica": "Aflição à Distância (Esquiva; suspenso, vulnerável e imóvel)",
+    "pericia": "Combate à Distância: Varinha"
+  },
+  {
+    "id": "liberacorpus",
+    "nome": "Liberacorpus",
+    "categoria": "defesa",
+    "catalogo": "elementais__reacao_neutralizante",
+    "descricao": "Contrafeitiço imediato de Levicorpus: solta o alvo suspenso no ar. (5º ano)",
+    "ano_minimo": 5,
+    "tags": [
+      "defesa",
+      "utilidade"
+    ],
+    "arranjo": "Varinha",
+    "graduacao_np": -1,
+    "estatistica": "Nulificar Levicorpus à Distância",
+    "pericia": "Combate à Distância: Varinha",
+    "custo_por_graduacao": 2
+  },
+  {
+    "id": "repello_trouxatum",
+    "nome": "Repello Trouxatum",
+    "categoria": "encantamento",
+    "catalogo": "de_transformacao__dedo_de_chave",
+    "descricao": "Selo de ocultação que faz pessoas comuns lembrarem de compromissos urgentes e se afastarem. (5º ano)",
+    "ano_minimo": 5,
+    "tags": [
+      "utilidade",
+      "protecao"
+    ],
+    "arranjo": "Varinha",
+    "graduacao": 2,
+    "estatistica": "Característica 2 (Afastamento anti-trouxa)"
+  },
+  {
+    "id": "geminio",
+    "nome": "Geminio",
+    "categoria": "encantamento",
+    "catalogo": "de_transformacao__dedo_de_chave",
+    "descricao": "Cria uma cópia idêntica de um objeto (sem propriedades mágicas originais; pela Lei de Gamp, não cria riqueza real nem comida). (5º ano)",
+    "ano_minimo": 5,
+    "tags": [
+      "utilidade"
+    ],
+    "arranjo": "Varinha",
+    "graduacao": 2,
+    "estatistica": "Característica 2 (Duplicar objeto comum)"
+  },
+  {
+    "id": "duro",
+    "nome": "Duro",
+    "categoria": "transfiguracao",
+    "catalogo": "de_transformacao__forma_maleavel",
+    "descricao": "Transforma tecidos, madeira ou cortinas em pedra sólida instantaneamente. (5º ano)",
+    "ano_minimo": 5,
+    "tags": [
+      "transfiguracao",
+      "defesa"
+    ],
+    "arranjo": "Varinha",
+    "graduacao": 1,
+    "estatistica": "Transformar em Pedra 1 (Endurecer objeto)",
+    "custo_pp": 2
+  },
+  {
+    "id": "defodio",
+    "nome": "Defodio",
+    "categoria": "combate",
+    "catalogo": "cineticos__rajada_cinetica",
+    "descricao": "Feitiço escavador que rasga túneis e fendas em pedra, terra ou concreto. (5º ano)",
+    "ano_minimo": 5,
+    "tags": [
+      "combate",
+      "exploracao"
+    ],
+    "arranjo": "Varinha",
+    "graduacao_np": -1,
+    "estatistica": "Dano à Distância (escavação)",
+    "pericia": "Combate à Distância: Varinha"
+  },
+  {
+    "id": "confringo",
+    "nome": "Confringo",
+    "categoria": "combate",
+    "catalogo": "cineticos__explosao_cinetica",
+    "descricao": "Feitiço da Explosão: detona o alvo em bola de fogo e estilhaços. (6º ano)",
+    "ano_minimo": 6,
+    "tags": [
+      "combate",
+      "area",
+      "fogo"
+    ],
+    "arranjo": "Varinha",
+    "graduacao_np": 0,
+    "estatistica": "Dano à Distância, Área Explosão (fogo explosivo)"
+  },
+  {
+    "id": "sectumsempra",
+    "nome": "Sectumsempra",
+    "categoria": "combate",
+    "catalogo": "cineticos__rajada_cinetica",
+    "descricao": "Azaração cortante severa (Incurável): abre cortes profundos que só fecham com Cura Persistente (Vulnera Sanentur). (6º ano)",
+    "ano_minimo": 6,
+    "tags": [
+      "combate",
+      "duelo",
+      "trevas"
+    ],
+    "arranjo": "Varinha",
+    "graduacao_np": 0,
+    "estatistica": "Dano à Distância Cortante, Incurável",
+    "pericia": "Combate à Distância: Varinha"
+  },
+  {
+    "id": "vulnera_sanentur",
+    "nome": "Vulnera Sanentur",
+    "categoria": "cura",
+    "catalogo": "luminosos__cura_luminosa",
+    "descricao": "Cura Persistente cantada: fecha cortes profundos e desfaz ferimentos Incuráveis como os de Sectumsempra. (6º ano)",
+    "ano_minimo": 6,
+    "tags": [
+      "cura"
+    ],
+    "arranjo": "Varinha",
+    "graduacao": 4,
+    "estatistica": "Cura Persistente 4 (desfaz dano Incurável)",
+    "custo_pp": 9
+  },
+  {
+    "id": "legilimens",
+    "nome": "Legilimens",
+    "categoria": "mental",
+    "catalogo": "mentais__leitura_mental_2",
+    "descricao": "Sonda pensamentos, emoções e memórias superficiais da mente do alvo. (6º ano)",
+    "ano_minimo": 6,
+    "tags": [
+      "mental",
+      "investigacao"
+    ],
+    "arranjo": "Varinha",
+    "graduacao_np": -1,
+    "estatistica": "Leitura Mental (Vontade)"
+  },
+  {
+    "id": "protego_maxima",
+    "nome": "Protego Maxima / Horribilis / Totalum",
+    "categoria": "defesa",
+    "catalogo": "aquaticos__parede_de_agua",
+    "descricao": "Ergue cúpulas e barreiras protetoras amplas ao redor de salas, acampamentos ou terrenos. (6º ano)",
+    "ano_minimo": 6,
+    "tags": [
+      "defesa",
+      "protecao"
+    ],
+    "arranjo": "Varinha",
+    "graduacao_np": 0,
+    "estatistica": "Criar Barreira Protetora em Área"
+  },
+  {
+    "id": "portus",
+    "nome": "Portus",
+    "categoria": "encantamento",
+    "catalogo": "de_teleporte__teleporte",
+    "descricao": "Encanta um objeto comum para transformá-lo em Chave de Portal de teleporte agendado. (6º ano)",
+    "ano_minimo": 6,
+    "tags": [
+      "movimento",
+      "utilidade"
+    ],
+    "arranjo": "Varinha",
+    "graduacao": 4,
+    "estatistica": "Teleporte 4 (Chave de Portal)"
+  },
+  {
+    "id": "fidelius",
+    "nome": "Encanto Fidelius",
+    "categoria": "defesa",
+    "catalogo": "animais__camuflagem_camaleao",
+    "descricao": "Oculta um segredo ou residência na alma de um Fiel do Segredo; invisível a qualquer busca até ser revelado. (7º ano)",
+    "ano_minimo": 7,
+    "tags": [
+      "defesa",
+      "protecao"
+    ],
+    "arranjo": "Varinha",
+    "graduacao": 2,
+    "estatistica": "Camuflagem 2 / Segredo Absoluto"
+  },
+  {
+    "id": "piertotum_locomotor",
+    "nome": "Piertotum Locomotor",
+    "categoria": "transfiguracao",
+    "catalogo": "magicos__danca_de_vhoka_2",
+    "descricao": "Anima estátuas, gárgulas e armaduras de pedra para defender o castelo. (7º ano)",
+    "ano_minimo": 7,
+    "tags": [
+      "transfiguracao",
+      "combate"
+    ],
+    "arranjo": "Varinha",
+    "graduacao": 3,
+    "estatistica": "Invocar 3 (Objetos e estátuas animados)",
+    "custo_pp": 9
+  },
+  {
     "id": "avada_kedavra",
     "nome": "Avada Kedavra",
     "categoria": "proibido",
@@ -849,16 +1265,152 @@
     "so_npc": true
   },
   {
+    "id": "fogo_maldito",
+    "nome": "Fogo Maldito (Fiendfyre)",
+    "categoria": "proibido",
+    "catalogo": "magicos__chamas_dos_phoros",
+    "descricao": "[Proibido] Chamas amaldiçoadas conscientes em forma de feras (Área, Progressivo, Incurável; difícil de controlar).",
+    "ano_minimo": 7,
+    "tags": [
+      "proibido",
+      "fogo",
+      "trevas"
+    ],
+    "arranjo": "Varinha",
+    "graduacao_np": 0,
+    "estatistica": "Dano à Distância em Área (Fogo Maldito — Progressivo, Incurável)",
+    "pericia": "Combate à Distância: Varinha",
+    "so_npc": true
+  },
+  {
     "id": "aparatacao",
     "nome": "Aparatação",
     "categoria": "dom",
     "catalogo": "de_teleporte__teleporte",
-    "descricao": "Teleporte instantâneo com estalo sonoro (exige licença a partir do 6º/7º ano).",
+    "descricao": "Teleporte instantâneo com estalo sonoro (exige licença a partir do 6º/7º ano; pode usar falha Exige Teste).",
     "ano_minimo": 6,
     "tags": [
       "movimento"
     ],
     "graduacao": 4,
     "estatistica": "Teleporte 4"
+  },
+  {
+    "id": "metamorfomago",
+    "nome": "Metamorfomago",
+    "categoria": "dom",
+    "catalogo": "animais__forma_animal",
+    "descricao": "Dom raro de nascença para mudar aparência física humana à vontade sem varinha nem poções.",
+    "ano_minimo": 1,
+    "tags": [
+      "dom",
+      "transfiguracao"
+    ],
+    "graduacao": 2,
+    "estatistica": "Morfar 2 (formas humanoides; +20 em Enganação para disfarce)",
+    "custo_pp": 10
+  },
+  {
+    "id": "animago",
+    "nome": "Animago",
+    "categoria": "dom",
+    "catalogo": "animais__forma_animal",
+    "descricao": "Transformação treinada e registrada (ou secreta) em uma única forma animal fixa.",
+    "ano_minimo": 5,
+    "tags": [
+      "dom",
+      "transfiguracao"
+    ],
+    "graduacao": 1,
+    "estatistica": "Morfar 1 com Metamorfo (1 forma animal específica)",
+    "custo_pp": 6
+  },
+  {
+    "id": "ofidioglota",
+    "nome": "Ofidioglota",
+    "categoria": "dom",
+    "catalogo": "animais__falar_com_animais",
+    "descricao": "Dom raro de falar e entender a língua das serpentes.",
+    "ano_minimo": 1,
+    "tags": [
+      "dom"
+    ],
+    "graduacao": 2,
+    "estatistica": "Compreender 2 (Animais — Limitado a serpentes)",
+    "custo_pp": 2
+  },
+  {
+    "id": "oclumencia",
+    "nome": "Oclumência",
+    "categoria": "dom",
+    "catalogo": "mentais__escudo_mental",
+    "descricao": "Disciplina mental para fechar a mente contra Legilimência e invasões telepáticas.",
+    "ano_minimo": 5,
+    "tags": [
+      "dom",
+      "mental",
+      "defesa"
+    ],
+    "graduacao": 5,
+    "estatistica": "Imunidade 5 (Leitura Mental / sondagem telepática)",
+    "custo_pp": 5
+  },
+  {
+    "id": "visao_profetica",
+    "nome": "Visão Profética",
+    "categoria": "dom",
+    "catalogo": "climaticos__previsao_do_tempo",
+    "descricao": "Clarividência rara de presságios e visões do futuro fora do controle consciente.",
+    "ano_minimo": 1,
+    "tags": [
+      "dom"
+    ],
+    "graduacao": 4,
+    "estatistica": "Sentidos 4 (Precognição, Incontrolável)",
+    "custo_pp": 2
+  },
+  {
+    "id": "irrastreavel",
+    "nome": "Irrastreável",
+    "categoria": "dom",
+    "catalogo": "animais__camuflagem_camaleao",
+    "descricao": "Proteção rara contra feitiços de rastreamento, mapas mágicos e detecção mística.",
+    "ano_minimo": 3,
+    "tags": [
+      "dom",
+      "protecao"
+    ],
+    "graduacao": 2,
+    "estatistica": "Camuflagem 2 (Contra detecção e rastreamento mágico)",
+    "custo_pp": 2
+  },
+  {
+    "id": "sangue_de_gigante",
+    "nome": "Sangue de Gigante",
+    "categoria": "dom",
+    "catalogo": "de_tamanho_massa__aumento_de_densidade",
+    "descricao": "Porte imponente e resistência física extraordinária herdada de ancestrais gigantes.",
+    "ano_minimo": 1,
+    "tags": [
+      "dom"
+    ],
+    "graduacao": 2,
+    "estatistica": "Crescimento 2 / Força e Vigor naturais ampliados",
+    "custo_pp": 4
+  },
+  {
+    "id": "magia_nao_verbal",
+    "nome": "Magia Não-Verbal",
+    "categoria": "dom",
+    "catalogo": "de_transformacao__dedo_de_chave",
+    "descricao": "Domínio avançado para conjurar feitiços em silêncio sem pronunciar o encantamento.",
+    "ano_minimo": 6,
+    "tags": [
+      "dom",
+      "duelo"
+    ],
+    "graduacao": 1,
+    "estatistica": "Extra Sutil 1 (Percepção CD 20 para notar conjuração)",
+    "custo_pp": 1
   }
 ]

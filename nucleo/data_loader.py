@@ -242,7 +242,31 @@ def _conferir_jogador(bruto, vantagens_validas, equipamentos, erros, poderes_do_
                 erros.append(f"{rotulo}: poder racial desconhecido '{poder}' (não está em powers.json).")
         if raca.get("tamanho") and raca["tamanho"] not in rules.TAMANHOS:
             erros.append(f"{rotulo}: tamanho desconhecido '{raca['tamanho']}' (use {', '.join(rules.TAMANHOS)}).")
-    return {"riqueza": jogador.get("riqueza", []), "arquetipos": arquetipos, "racas": racas}
+    quiz_raca = jogador.get("quiz_raca")
+    if quiz_raca is not None:
+        perguntas = quiz_raca.get("perguntas") if isinstance(quiz_raca, dict) else None
+        if not isinstance(perguntas, list) or not perguntas:
+            erros.append("player.json (quiz_raca): 'perguntas' precisa ser uma lista não vazia.")
+        else:
+            for idx, p in enumerate(perguntas, start=1):
+                opcoes = p.get("opcoes") if isinstance(p, dict) else None
+                if not isinstance(opcoes, list) or not opcoes:
+                    erros.append(f"player.json (quiz_raca pergunta {idx}): falta lista 'opcoes'.")
+                    continue
+                for op in opcoes:
+                    if not isinstance(op, dict) or not op.get("texto") or op.get("raca") not in racas:
+                        erros.append(f"player.json (quiz_raca pergunta {idx}): opção precisa de 'texto' e 'raca' válida ({op}).")
+    varinhas = jogador.get("varinhas")
+    if varinhas is not None:
+        if not isinstance(varinhas, dict) or not varinhas.get("nucleos") or not varinhas.get("madeiras"):
+            erros.append("player.json (varinhas): precisa de listas não vazias 'nucleos' e 'madeiras'.")
+        else:
+            for grupo in ("nucleos", "madeiras"):
+                for item in varinhas[grupo]:
+                    if not isinstance(item, dict) or not item.get("id") or not item.get("nome"):
+                        erros.append(f"player.json (varinhas.{grupo}): cada item precisa de 'id' e 'nome' ({item}).")
+    return {"riqueza": jogador.get("riqueza", []), "arquetipos": arquetipos, "racas": racas,
+            "quiz_raca": quiz_raca, "varinhas": varinhas}
 
 
 CAMPOS_DA_DIVINDADE = ("id", "nome", "titulo", "dominios", "arma", "prioridades", "simbolo", "dogma")

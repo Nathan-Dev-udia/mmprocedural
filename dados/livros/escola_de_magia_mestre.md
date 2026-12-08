@@ -70,6 +70,7 @@ Cada 5 pontos acima ou abaixo da CD somam um grau.
 - **Teste de rotina:** sem pressão (como estudar na biblioteca ou preparar uma poção simples durante uma aula calma), conte o d20 como 10. O jogador pode rolar se o 10 não bastar.
 - **Teste oposto:** os dois lados rolam; vence o maior. Empate: vence quem tiver o maior bônus.
 - **Teste de equipe:** muito comum quando o grupo inteiro pesquisa um mistério na biblioteca ou prepara uma poção em conjunto. Os ajudantes fazem o mesmo teste contra CD 10. Um grau de sucesso dá +2 ao líder; três ou mais graus somados dão +5; dois ou mais graus de falha dão –2.
+- **Sequência de Desafio / Teste Estendido [Guia do Mestre]:** para cenas longas com relógio correndo ou etapas cumulativas (*Cenas de Desafio*, *Guia do Mestre de Jogo*), os personagens precisam acumular **o dobro de graus de sucesso em relação ao limite de falhas**: **4 sucessos antes de 2 falhas** (tarefa simples/média), **6 graus antes de 3 falhas** (tarefa avançada) ou **10 graus antes de 5 falhas** (tarefa muito complexa). Cada rodada ou intervalo de tempo permite um teste de perícia relevante (aceitando **Teste de Equipe** e perícias diferentes, como *Poções* + *Herbologia*), com consequências escalonadas a cada falha parcial antes do fracasso definitivo.
 - **Modificadores de circunstância:** +2 ou –2 para uma pequena vantagem ou desvantagem; +5 ou –5 para uma grande.
 - **Ferramentas:** tentar preparar poções sem um caldeirão ou kit de poções impõe –5 (ou é impossível, a critério do mestre). Usar um caldeirão de estanho amassado ou ingredientes improvisados impõe –2.
 
@@ -157,18 +158,48 @@ Mantenha um placar visível das quatro Casas (*Grifinória*, *Corvinal*, *Lufa-L
 - **Detenção:** Além da perda de pontos (que pode fazer os próprios colegas de Casa olharem torto para o personagem, ativando complicações de *Rivalidade* ou *Reputação*), a detenção consome o tempo livre do aluno (impedindo-o de estudar para uma prova, treinar quadribol ou investigar naquela noite) — ou serve como gancho para a própria aventura (como cumprir detenção na Floresta Proibida ou limpando troféus sem magia).
 - **Bônus da Taça das Casas:** Se a Casa dos jogadores conquistar a Taça das Casas no banquete de encerramento, cada integrante da Casa começa o próximo ano letivo com **1 Ponto Heroico extra** na primeira missão e **+2 de circunstância** em testes de interação social com colegas e professores orgulhosos da conquista.
 
-### 3.5 Provas de fim de ano, N.O.M.s e N.I.E.M.s [Casa]
+### 3.5 Provas de fim de ano, N.O.M.s e N.I.E.M.s [Guia do Mestre / Casa]
 
-No fim do ano letivo, cada estudante pode prestar exames nas disciplinas cursadas. Resolva cada matéria importante com um **teste da perícia correspondente** (metade teórica com *Especialização*, metade prática com o feitiço ou perícia técnica):
+No fim do ano letivo, provas simples podem ser resolvidas com um **teste da perícia correspondente** (metade teórica com *Especialização*, metade prática com o feitiço ou perícia técnica). Já avaliações longas e decisivas — **N.O.M.s (5º ano)**, **N.I.E.M.s (7º ano)**, **prova prática de Aparatação**, **pesquisas demoradas na Seção Reservada da biblioteca** e **detenções tensas na Floresta Proibida** — funcionam melhor como **Sequência de Desafio (Teste Estendido)** de **6 graus de sucesso antes de 3 falhas** (alternando etapas teóricas e práticas; provas simples aceitam **4/2**):
 
-| Conceito | Resultado do Teste | Efeito na campanha |
+| Conceito | Resultado (Teste único ou Sequência 6/3) | Efeito na campanha |
 |---|---|---|
-| **O (Ótimo)** | 3 ou mais graus de sucesso | Orgulho da Casa (+10 pontos de Casa); +2 de circunstância ao pedir favores ao professor da matéria no ano seguinte. |
-| **E (Excede Expectativas)** | 2 graus de sucesso | Aprovado com mérito (+5 pontos de Casa); qualifica para turmas avançadas de N.I.E.M. |
-| **A (Aceitável)** | 1 grau de sucesso | Aprovado sem ressalvas. |
-| **P (Péssimo)** | 1 grau de falha | Reprovado na avaliação; precisa fazer trabalho de recuperação nas férias ou repetir o tema. |
-| **D (Deplorável)** | 2 graus de falha | Reprovado; perda de –5 pontos de Casa e bronca dos pais/tutores (possível *Berreiro*). |
-| **T (Trasgo)** | 3 ou mais graus de falha | Fracasso catastrófico (caldeirão derretido, varinha soltando faíscas no examinador); –10 pontos de Casa e detenção ou restrição de acesso às aulas avançadas. |
+| **O (Ótimo)** | 3+ graus de sucesso (ou 6 sucessos com 0 falha) | Orgulho da Casa (+10 pontos de Casa); +2 de circunstância ao pedir favores ao professor da matéria no ano seguinte. |
+| **E (Excede Expectativas)** | 2 graus de sucesso (ou 6 sucessos com 1 falha) | Aprovado com mérito (+5 pontos de Casa); qualifica para turmas avançadas de N.I.E.M. |
+| **A (Aceitável)** | 1 grau de sucesso (ou 6 sucessos com 2 falhas) | Aprovado sem ressalvas. |
+| **P (Péssimo)** | 1 grau de falha (ou 3 falhas com 4–5 sucessos) | Reprovado na avaliação; precisa fazer trabalho de recuperação nas férias ou repetir o tema. |
+| **D (Deplorável)** | 2 graus de falha (ou 3 falhas com 2–3 sucessos) | Reprovado; perda de –5 pontos de Casa e bronca dos pais/tutores (possível *Berreiro*). |
+| **T (Trasgo)** | 3+ graus de falha (ou 3 falhas com 0–1 sucesso) | Fracasso catastrófico (caldeirão derretido, varinha soltando faíscas no examinador); –10 pontos de Casa e detenção ou restrição de acesso às aulas avançadas. |
+
+### 3.6 Tempo livre entre aulas e missões [Guia do Mestre / Casa]
+
+Entre uma aventura e outra (ou nos fins de semana em Hogsmeade e feriados no castelo), cada jogador pode declarar **uma atividade principal de tempo livre** por semana ou arco letivo:
+
+- **Estudar na biblioteca:** teste de `Especialidade: Teoria Mágica` ou `Investigação` (CD 12) concede **+2 de circunstância** na próxima prova/N.O.M. da matéria escolhida ou uma pista extra sobre o mistério do ano.
+- **Treinar Quadribol no campo:** teste de `Veículos` ou `Atletismo` (CD 12) garante **+2 de circunstância** em um teste decisivo na próxima partida da Casa.
+- **Preparar poções no caldeirão:** tempo livre de laboratório para produzir receitas conhecidas ou trabalhar em projetos de *Artífice* (seção 6.3).
+- **Investigar boatos e mapear o castelo:** testes de `Persuasão`, `Furtividade` ou `Percepção` revelam passagens secretas, horários de monitores ou rumores do Beco Diagonal.
+- **Cumprir detenção:** consome o bloco de tempo livre do estudante (impedindo estudo ou treino), mas frequentemente abre o gancho da próxima cena.
+
+### 3.7 A Cerimônia de Seleção e o Chapéu Seletor [Casa]
+
+Se os jogadores não quiserem escolher a Casa de antemão na Sessão Zero, conduza a **Cerimônia de Seleção** usando o questionário de **10 perguntas** abaixo (disponível também de forma interativa no passo **Casa** do gerador de fichas, em `Teste do Chapéu Seletor`):
+
+- **Como conduzir na mesa:** leia cada pergunta como se fosse o Chapéu Seletor sondando a mente do calouro (ou peça para o jogador preencher o teste no gerador). Cada resposta soma **1 ponto** na Casa correspondente; a Casa com maior pontuação é a anunciada no Salão Principal.
+- **Em caso de empate (negociação com o Chapéu):** sempre que duas ou mais Casas empatarem — ou quando um jogador demonstrar forte resistência em entrar numa Casa —, interprete um breve diálogo mental com o Chapéu Seletor e deixe o jogador escolher entre as Casas empatadas. Se ele recusar uma Casa importante para favorecer outra, anote isso como gancho para o Mapa de Relações ou para a complicação *Orgulho da Casa*.
+
+| Pergunta do Chapéu Seletor | Grifinória | Corvinal | Lufa-Lufa | Sonserina |
+|---|---|---|---|---|
+| 1. Diante de uma porta proibida trancada... | Enfrenta o perigo de frente | Estuda as runas antes de abrir | Só entra se um amigo precisar | Avalia o ganho e quem está olhando |
+| 2. Qual aula mais empolga você? | Defesa Contra as Artes das Trevas | Feitiços ou Transfiguração | Herbologia ou Trato de Criaturas | Poções ou História da Magia |
+| 3. Como lida com um colega injustiçado? | Intervém na hora | Junta provas para expor o caso | Acolhe e ajuda quem sofreu | Vira o jogo a favor do grupo |
+| 4. O que mais teme perder? | A coragem diante dos amigos | A lucidez e a curiosidade | A confiança das pessoas próximas | O controle do próprio destino |
+| 5. Em um duelo difícil, confia mais em... | Reflexo e ousadia | Repertório variado de feitiços | Resistência e ajuda mútua | Astúcia e ponto fraco do rival |
+| 6. Como prefere estudar para os N.O.M.s? | Praticando feitiços em duelo | Lendo livros extras na biblioteca | Fazendo grupo de estudo | Focando no que traz nota e prestígio |
+| 7. Qual qualidade mais admira? | Bravura | Sabedoria | Lealdade | Determinação |
+| 8. Se encontrar um artefato estranho... | Testa ou protege de imediato | Pesquisa sua origem | Entrega ou compartilha com o grupo | Guarda a vantagem até entender seu poder |
+| 9. No Quadribol, o melhor momento é... | A jogada arriscada decisiva | A leitura tática do campo | A vitória construída pelo time | A jogada limpa e implacável pelo título |
+| 10. Como quer ser lembrado? | Como quem fez o que era certo | Como uma mente brilhante | Como alguém com quem sempre contar | Como quem alcançou grandeza |
 
 ---
 
@@ -178,11 +209,13 @@ Em histórias de escola de magia, as amizades no dormitório, as rivalidades no 
 
 ### 4.1 Montando o Mapa de Relações da turma
 
-Durante a Sessão Zero (ou no início do ano letivo), depois que cada jogador calcular seus **Espaços de Relação** (`1d20 ÷ 3`, arredondado para baixo, mínimo 1, **+ Presença**, mínimo total de 1 espaço) e rolar ou escolher a **Natureza** e o **Vetor (+1 a +5)** de cada laço (veja a tabela completa na seção 4 do *Livro do Jogador* e no Escudo do Mestre):
+Durante a Sessão Zero (ou no início do ano letivo), siga os passos do *Mecha & Mangá*:
 
-1. **Desenhe o mapa:** Coloque os nomes dos personagens jogadores no centro de uma folha (ou quadro virtual) e puxe setas para os colegas, monitores, professores e familiares.
-2. **Anote os dois sentidos da seta:** O Vetor do jogador mede a intensidade do sentimento **dele** em direção ao alvo (ex.: *"Harry → Draco: Rivalidade +3"*). Como mestre, anote no seu mapa secreto o sentimento **do NPC em direção ao jogador** (que pode ser simétrico ou completamente diferente, como *"Severo → Harry: Ressentimento/Dívida Oculta +4"*).
-3. **Laços cruzados entre PJs:** Incentive que pelo menos um ou dois espaços de relação de cada jogador apontem para **outros personagens do grupo**. Quando dois jogadores têm vetores fortes entre si, eles mesmos alimentam o drama das cenas sem precisar que o mestre empurre.
+1. **Lista de elenco (1 a 20):** Monte com a mesa uma lista numerada de 1 a 20 com colegas, monitores, professores, familiares e bruxos rivais abertos a relações (pode repetir nomes importantes ou deixar espaços "Em aberto" para criar de improviso).
+2. **Espaços e atribuição unilateral:** Cada jogador calcula seus **Espaços de Relação** (`1d20 ÷ 3`, arredondado para baixo, mínimo 1, **+ Presença**, mínimo total de 1 espaço). Ele pode atribuir espaços diretamente a PJs ou PNJs escolhidos — os laços são **unilaterais** (sentir algo por alguém não obriga o outro a retribuir).
+3. **Sorteio dos espaços livres:** Para espaços restantes, role `1d20` na lista de elenco (se cair em "Em aberto", criem juntos o NPC). Depois role (ou escolha) a **Natureza** e a **Direção/Intensidade (+1 a +5)** em duas rolagens separadas de `1d20` (na linha `19–20`, re-role duas vezes só a *Natureza*; a *Direção* em `19–20` vale *Profundamente positivo +5*).
+4. **Desenhe o mapa e anote os dois sentidos:** Coloque os nomes dos PJs no centro e puxe setas para os alvos (ex.: *"Harry → Draco: Rivalidade +3"*). Como mestre, anote no seu mapa secreto o sentimento **do NPC em direção ao jogador** (ex.: *"Severo → Harry: Ressentimento/Dívida Oculta +4"*).
+5. **Laços cruzados entre PJs e Luto/Dilemas:** Incentive que pelo menos um ou dois espaços apontem para **outros PJs** e vincule perdas ou dilemas (seção 10.4) a laços rompidos ou ameaçados.
 
 ### 4.2 Jogando com Relações na prática
 
@@ -190,7 +223,7 @@ Quando uma cena coloca em jogo uma relação da ficha — proteger o melhor amig
 
 1. **Ativação com Ponto Heroico:** O jogador pode **gastar 1 Ponto Heroico** (ou **receber 1 Ponto Heroico** caso aceite que a relação complique a vida dele naquela cena, funcionando como uma *Complicação* de relacionamento).
 2. **O Bônus Flutuante (+1 a +5):** Durante todo aquele encontro ou cena, você (o mestre) aplica o valor do **Vetor (+1 a +5)** como um **bônus de circunstância flutuante** a um teste por rodada do personagem, sempre que a ação estiver diretamente ligada àquela pessoa (protegê-la, superá-la, ajudá-la ou impressioná-la).
-3. **O Custo Emocional (–2 depois da cena):** Quando a cena termina, a descarga emocional cobra seu preço. O personagem fica emocionalmente exausto e sofre **–2 nos testes de salvamento de Vontade e nos testes de perícias de interação** (*Enganação*, *Intimidação*, *Intuição* e *Persuasão*) até fazer uma pausa para descansar e colocar a cabeça no lugar.
+3. **Esgotamento emocional e Custo pós-cena (–2):** Em cenas muito longas ou extremas, o mestre pode determinar que o personagem **esgotou suas reservas emocionais** antes do fim do encontro, usando **Presença** ou **Prontidão** como guia (por exemplo, após um número de rodadas ou ativações igual a `Presença` ou `Prontidão`, mínimo 1). Ao fim da cena, a descarga emocional cobra seu preço: o personagem sofre **–2 nos testes de salvamento de Vontade e nos testes de perícias de interação** (*Enganação*, *Intimidação*, *Intuição* e *Persuasão*) até fazer uma pausa para descansar.
 
 ### 4.3 Usando o Mapa para criar ganchos e complicações
 
@@ -249,6 +282,76 @@ O M&M não tem posição tática no livro básico. Para as brigas nos corredores
 
 O Guia aplica o "1 natural atinge um aliado" só a granadas, morteiros e artilharia; aqui ele vale também para armas de disparo e de arremesso. **Feitiços de varinha** e **efeitos de área** não entram: o feitiço mira o alvo pelo Arranjo da Varinha, e a área já atinge quem estiver nela. A regra vale para o que é atirado ou arremessado com a mão (pedras, livros, vassouras, objetos).
 
+### 5.5 Estados da varinha, magia não-verbal e modificadores [Básico / Casa]
+
+Além da falha **Removível** do arranjo Varinha, o Livro Básico de M&M 3e já modela os principais fenômenos dos duelos e das Artes das Trevas:
+
+| Situação / Regra | Mecânica em M&M 3e | Observações na escola |
+|---|---|---|
+| **Magia não-verbal** | Extra **Sutil 1** (+1 PP fixo; Percepção CD 20 para notar) | Permite conjurar sem falar o encantamento; imune a *Travalíngua*. Em campanha, pode ser comprada como talento/dom (`magia_nao_verbal`) a partir do 6º ano. |
+| **Varinha alheia** | **–2 de circunstância** nos ataques e efeitos da varinha | Aplicada quando o bruxo usa uma varinha emprestada ou tomada sem conquistar a lealdade dela. |
+| **Varinha quebrada / rachada** | **–5 de circunstância** ou falha **Inconstante** | Pela falha *Inconstante*, role 1d20 antes de conjurar: **10 ou menos** (ou **5 ou menos** [Casa]) falha ou dispara acidente mágico (gastar 1 PH garante sucesso no teste de constância). |
+| **Magia sem varinha** | Apenas com **Esforço Extra** (e **–5** de circunstância) | Salvo dons natos (*Metamorfomago*, *Ofidioglota*) ou *Aparatação*, conjurar feitiços de varinha sem o foco exige desespero ou perícia extraordinária. |
+| **Afinidade da varinha** | **+2** numa escola / **–2** na oposta [Casa] | Opcional na criação: uma varinha excelente para *Feitiços/Duelo* (+2) pode resistir a *Transfiguração* (–2). |
+| **Artes das Trevas ("deixam rastro")** | Extra **Incurável** (+1 PP) | Ferimentos como *Sectumsempra* ou maldições sombrias não fecham com cura comum: exigem **Cura com extra Persistente** (*Vulnera Sanentur*) e, em lesões antigas (como as dos Longbottom ou cicatrizes severas), podem seguir a tabela de **Ferimentos persistentes** ou virar complicação. |
+| **Feitiços complexos** | Falha **Exige Teste** (CD `10 + graduações`) | Ideal para *Expecto Patronum* ou *Aparatação* de alunos: 1 natural falha automaticamente e **3+ graus de falha** geram acidentes (como *estrunchamento* na aparatação). |
+| **Devolver feitiço no duelo** | Efeito **Deflexão** com extras **Refletir** e **Redirecionar** | Permite rebater um feitiço de volta ao conjurador ou desviá-lo para outro alvo no campo de batalha. |
+
+**Notas opcionais de duelo e mundo [Casa]:**
+- **Manobras apressadas:** um duelista pode aceitar **–2 ou –5** na sua próxima ação para ganhar **+2 ou +5 na Iniciativa** da rodada seguinte (trocando precisão por velocidade de saque).
+- ***Priori Incantatem*:** quando duas varinhas de **núcleo gêmeo** se chocam com feitiços simultâneos, inicie uma disputa oposta de `d20 + graduação do feitiço` (ou **Vontade**) numa **Sequência de Desafio (4/2)**; quem vencer empurra o feixe de volta e revela os últimos feitiços da varinha derrotada.
+- **Tecnologia trouxa na escola:** ambientes com altíssima concentração mágica (como o castelo) fazem aparelhos eletrônicos modernos falharem ou queimarem automaticamente — funciona como complicação ambiental sem necessidade de PP.
+
+#### Núcleos, Madeiras (Calendário Celta) e Compatibilidade (0 PP) [Casa]
+
+No gerador (passo *Feitiços e dons*), o jogador pode personalizar a varinha sem custo em PP. Cada núcleo clássico traz um bônus de circunstância equilibrado por uma condição ou complicação de fidelidade:
+
+| Núcleo | Bônus (0 PP) | Compatibilidade e fidelidade em M&M 3e |
+|---|---|---|
+| **Pelo de Unicórnio** | **+2** numa escola escolhida | Muito fiel ao 1º dono e estável; porém, usar **Artes das Trevas** / acumular **Mácula** pode "matar" o núcleo, obrigando a trocar a varinha. |
+| **Fibra de Coração de Dragão** | **+2** numa escola escolhida *(+3 em Artes das Trevas, a critério do mestre)* | Aprende rápido, mas é temperamental: **falhas críticas / 3+ graus de falha** sempre geram **Acidente Mágico** (5.2), e a varinha **muda de fidelidade** se o dono for derrotado em duelo. |
+| **Pena de Fênix** | **+2** em *Duelo / Feitiços* | Exigente e independente: começa como **Varinha alheia / Não familiar (–2)** até o bruxo provar seu valor em uma cena decisiva (a critério do mestre). |
+| **Chifre de Serpente dos Rios** | **+2** numa escola / **–2** em outra | Anula o `–2` sempre que atuar em conjunto com outro bruxo que também possua núcleo de serpente (com madeira de *Freixo*, pode equivaler a *Dragão*). |
+| **Cabelo de Veela** | **+2** e **–2** aleatórios por dia | O mestre sorteia a escola favorecida e a prejudicada a cada sessão/dia; personagens com *Sangue de Veela* (ou grande astúcia) ganham **+2 extra** diário em *Duelo*, *Encantamentos* ou *Adivinhação*. |
+| **Outros núcleos** *(Testrálio, Pássaro-Trovão, Kelpie)* | **+2** numa escola / **–2** em outra | Peculiaridade narrativa (ex.: *Testrálio* instável, *Pássaro-Trovão* sente perigo). |
+
+**Madeiras (Calendário Celta e Método da Personalidade):** escolha pela data de nascimento do bruxo ou troque pelo perfil se a personalidade contradisser a árvore (nascidos em *Bétula* ou *Hera* usam a personalidade; *Hera* também pode puxar *Azevinho*):
+
+| Período Celta | Madeira | Traço e afinidade |
+|---|---|---|
+| **21 jan – 17 fev** | **Sorveira** | Mente pura; forte em proteção contra Artes das Trevas. |
+| **18 fev – 17 mar** | **Freixo** | Teimosa e leal ao primeiro dono (não funciona igual com outro). |
+| **18 mar – 14 abr** | **Amieiro** | Prestativa; tende a aprender **magia não-verbal** mais cedo. |
+| **15 abr – 12 mai** | **Salgueiro** | Excelente em feitiços de **cura**; atrai bruxos com potencial oculto. |
+| **13 mai – 9 jun** | **Pilriteiro** | Natureza conflituosa; igualmente apta em cura e maldições. |
+| **10 jun – 7 jul** | **Carvalho Inglês** | Coragem, força, intuição e afinidade com criaturas e plantas. |
+| **8 jul – 4 ago** | **Azevinho** | Protetora e rara; busca donos envolvidos em missões perigosas. |
+| **5 ago – 1 set** | **Aveleira** | Sensível às emoções do dono (reflete tempestades emocionais). |
+| **2 set – 29 set** | **Videira** | Personalidades profundas e visão além das aparências. |
+| **30 set – 27 out** | **Hera / Azevinho** | Determinação silenciosa (usa perfil ou *Azevinho*; evita Artes das Trevas). |
+| **28 out – 24 nov** | **Junco / Caniço** | Articulada e corajosa; boa em proteção e argumentação firme. |
+| **25 nov – 23 dez** | **Sabugueiro** | Raríssima; ligada a destinos incomuns e difíceis de controlar. |
+| **24 dez – 20 jan** | **Bétula (Personalidade)** | Usa a madeira do perfil do bruxo (em empate, favorece cura). |
+| *(Personalidade)* | **Olmo / Teixo** | *Olmo:* presença, elegância e menos acidentes; *Teixo:* poder sobre vida e morte. |
+
+- **Comprimento e Flexibilidade:** a maioria mede de **9" a 14"** (curtas ≤8" = estilo elegante/refinado; longas ≥15" = magia dramática). A **flexibilidade** (de *Dobrável* a *Inflexível / Resoluta*) mede a abertura do dono a mudanças: se o jogador escolher ou pegar emprestada uma varinha de flexibilidade **incompatível** com seu caráter, ela conta como **Varinha alheia / Não familiar (–2)** até haver sintonia.
+
+### 5.6 Contramágica e Quebrar Objetos [Básico]
+
+**Contra-atacando Efeitos (Contramágica, Livro Básico, cap. 6).** Além de bloquear feitiços com *Protego* (*Defender-se*) ou encerrar efeitos contínuos com *Finite Incantatem*, um bruxo pode **anular um feitiço no ar** no momento em que ele é conjurado:
+
+- **Como fazer:** prepare uma **ação padrão** para contra-atacar feitiços ou use **Esforço Extra** (ou **1 Ponto Heroico**) como **reação** com um poder de descritor oposto ou compatível (*Aguamenti* apagando *Incendio*, *Finite Incantatem* em choque direto, *Expelliarmus* contra azaração).
+- **Resolução:** faça um **teste oposto** de `1d20 + graduação do feitiço` (ou `Especialidade: Teoria Mágica` / ataque de varinha, a critério do mestre) contra o conjurador rival. Se você vencer, os dois feitiços se anulam no ar.
+
+**Quebrar Objetos e Portas (Livro Básico, cap. 8).** Quando feitiços como *Bombarda*, *Reducto*, *Diffindo* ou *Defodio* atingem portas trancadas, baús, estátuas ou varinhas, o objeto faz um teste de **Resistência** contra `15 + graduação do dano` (um objeto imóvel sempre sofre o ataque automático ou CD 10; *1 grau* de falha deixa o objeto **danificado/–1**, *2 graus* **quebrado** e *3+ graus* **destruído**):
+
+| Objeto no mundo bruxo | Resistência | Observações |
+|---|---|---|
+| **Varinha, frasco de poção, pergaminho** | **3** | Varinha danificada sofre –5 ou *Inconstante*; quebrada não conjura o arranjo. |
+| **Porta de madeira escolar, cabo de vassoura, armário** | **5** | *Alohomora* abre fechaduras comuns sem quebrar; *Bombarda* ou *Reducto* arrombam à força. |
+| **Baú reforçado, fechadura encantada, porta de masmorra** | **7** | Portas com *Colloportus* somam a graduação do feitiço à Resistência ou à CD de abrir. |
+| **Estátua de pedra, parede do castelo, cofre simples** | **9–10** | Exige *Bombarda*, *Reducto*, *Confringo* ou *Defodio* de graduação alta para abrir passagem. |
+
 ---
 
 ## 6. Quadribol, poções e perigos da escola [Básico / Casa]
@@ -292,24 +395,65 @@ Para narrar uma partida ágil e cinematográfica na mesa:
      - **Juiz Amador / Estudante:** CD 10 · **Juiz Escolar (Madame Hooch):** CD 15 · **Juiz da Liga Profissional:** CD 18 · **Árbitro Lendário (Copa Mundial):** CD 22 (e impõe –2 na tentativa de falta).
    - **Clima severo e arquibancada:** tempestades de vento e chuva impõem **–2** em Percepção e Veículos (óculos impermeabilizados com *Impervius* anulam a penalidade de visão). Jogadores que não fazem parte do time podem atuar na **arquibancada** investigando quem está azarando a vassoura de um colega ou lançando *Finite Incantatem* / *Aresto Momentum* em caso de sabotagem!
 
-### 6.3 Preparação de Poções e Herbologia [Básico / Casa]
+### 6.3 Preparação de Poções e Herbologia [Básico / Guia do Mestre / Casa]
 
-A planilha completa **`pocoes_escola_de_magia.xlsx`** (baixável na página do gênero) traz todas as receitas, ingredientes de criaturas de *Animais Fantásticos e Onde Habitam*, plantas das estufas e preços de Hogsmeade. Abaixo estão as principais poções e plantas do catálogo (`equipment.json`):
+A planilha completa **`pocoes_escola_de_magia.xlsx`** (baixável na página do gênero) traz todas as receitas, ingredientes de criaturas, plantas das estufas e preços de Hogsmeade. Na mesa, o preparo combina **Teste de Rotina / Sequência de Desafio** (para receitas do currículo) com a vantagem **Artífice** (*Invenções Mágicas*, Livro Básico 3e pp. 79 e 153–154) para receitas novas e improvisos:
 
-| Poção / Planta | CD de Poções / Herbologia | Efeito mecânico em M&M 3e | Preço no Boticário |
-|---|---|---|---|
-| **Poção para Curar Furúnculos** | CD 10 (1º ano) | Remove furúnculos, pústulas de Bubotúbera e aflições cutâneas leves (1º/2º grau). | 4 G |
-| **Poção Wiggenweld (cura)** | CD 12 (1º ano) | Restaura o fôlego e remove 1 condição de dano ou fadiga; desperta do Sono Mágico. | 8 G |
-| **Poção Estimulante (Pepperup)** | CD 13 (2º ano) | Remove *Fatigado*, hipotermia e resfriados imediatamente (solta fumaça pelas orelhas). | 6 G |
-| **Antídoto para venenos comuns** | CD 14 (3º ano) | Concede novo teste de Fortitude imediato com **+5** contra venenos comuns. | 10 G |
-| **Solução Encolhedora** | CD 15 (3º ano) | Anula a *Solução de Inchaço* ou aplica *Encolhimento 2* temporário. | 12 G |
-| **Esquelece (Skele-Gro)** | CD 16 (4º ano) | Regenera ossos quebrados ou removidos após 8 horas de repouso na Ala Hospitalar. | 18 G |
-| **Filtro da Paz** | CD 18 (5º ano N.O.M.) | Remove *Abalado/Assustado* e concede **+4 em Vontade** contra medo na cena. | 15 G |
-| **Poção do Morto-Vivo (sonífera)** | CD 20 (6º ano N.I.E.M.) | **Aflição Cumulativa 6** (Fortitude CD 16; *Tonto* / *Exausto* / *Adormecido profundo*). | 25 G |
-| **Poção Polissuco (dose)** | CD 22 (1 mês) | **Morfo 3** (aparência exata de outro humano por 1 hora). Pelo animal exige Ala Hospitalar! | 60 G |
-| **Veritaserum (Soro da Verdade)** | CD 25 (1 ciclo lunar) | **Aflição Cumulativa 8** (Vontade CD 18; obriga a responder a verdade no 3º grau). Restrita. | 90 G |
-| **Felix Felicis (1 gole)** | CD 28 (6 meses) | Concede **1 Ponto Heroico extra** e a vantagem *Sorte 2* durante uma missão/cena. | 150 G |
-| **Folha de Mandrágora / Guelricho** | CD 14 (Herbologia) | Mandrágora é base contra petrificação (5 G); Guelricho dá respiração aquática e *Natação 2* por 1h (12 G). | 5 a 12 G |
+1. **Receita conhecida sem pressão (aula calma):** usa teste único de `Especialidade: Poções` (ou **Teste de Rotina**, contando `d20 = 10`) contra a CD da poção.
+2. **Poção difícil, longa ou sob pressão (Teste Estendido — Sequência de Desafio [Guia do Mestre]):** exige acumular **4 sucessos antes de 2 falhas** (intermediária), **6 antes de 3** (avançada) ou **10 antes de 5** (muito complexa como *Polissuco*, *Veritaserum* e *Felix Felicis*). Permite **Teste de Equipe** e perícias auxiliares (*Herbologia*, *Criaturas Mágicas*); falhas parciais causam fumaça, perda de pontos da Casa ou superaquecimento antes de arruinar o caldeirão.
+3. **Receitas novas e poções personalizadas (vantagem *Artífice* — 3e pp. 153–154):** usa `Especialidade: Poções` no lugar de `Tecnologia`, com base no **custo em PP** do efeito desejado (respeitando o limite do NP):
+   - **Projeto (receita inédita):** CD `10 + custo em PP`, **1 hora por PP** (aceita *Teste de Rotina*; `–5` no teste por graduação de tempo cortada). Receitas conhecidas pulam o Projeto. Com **3+ graus de falha**, o defeito passa despercebido e a poção falha ou causa efeito colateral ao ser bebida.
+   - **Construção (preparo):** mesma CD `10 + custo em PP`, **4 horas por PP** (ou resolvida como Sequência de Desafio; maturações longas como o mês da *Polissuco* entram como tempo de espera).
+   - **Às pressas / Improvisar (1 Ponto Heroico):** pula o Projeto, prepara em **1 rodada por PP** com **CD 15 + custo em PP**, sem Teste de Rotina e sem cortar mais o tempo.
+   - **Defeito e duração:** **3+ graus de falha** ou **1 natural** gera efeito colateral (complicação que rende **1 Ponto Heroico**). Cada poção dura **1 cena ou 1 dose**; repetir o efeito sem cozinhar outra custa **1 Ponto Heroico** (ou exige comprá-lo como poder permanente). Encantamentos e rituais fora de combate seguem **Ritualista** (`Especialidade: Teoria Mágica`: pesquisa `4 h/PP`, execução `10 min/PP`, improviso CD `15 + PP` com `1 PH`).
+
+| Poção / Planta | CD | Custo (PP) | Sequência de Desafio | Efeito mecânico em M&M 3e | Preço |
+|---|---|---|---|---|---|
+| **Poção para Curar Furúnculos** | 10 (1º ano) | 1 PP | Rotina / 1 teste | Remove furúnculos, pústulas de Bubotúbera e aflições cutâneas leves (1º/2º grau). | 4 G |
+| **Poção Wiggenweld (cura)** | 12 (1º ano) | 2 PP | Rotina / 1 teste | Restaura o fôlego e remove 1 condição de dano ou fadiga; desperta do Sono Mágico. | 8 G |
+| **Poção Estimulante (Pepperup)** | 13 (2º ano) | 3 PP | Rotina / 1 teste | Remove *Fatigado*, hipotermia e resfriados imediatamente (solta fumaça pelas orelhas). | 6 G |
+| **Antídoto para venenos comuns** | 14 (3º ano) | 4 PP | 4 sucessos / 2 falhas | Concede novo teste de Fortitude imediato com **+5** contra venenos comuns. | 10 G |
+| **Solução Encolhedora** | 15 (3º ano) | 4 PP | 4 sucessos / 2 falhas | Anula a *Solução de Inchaço* ou aplica *Encolhimento 2* temporário. | 12 G |
+| **Esquelece (Skele-Gro)** | 16 (4º ano) | 6 PP | 6 sucessos / 3 falhas | Regenera ossos quebrados ou removidos após 8 horas de repouso na Ala Hospitalar. | 18 G |
+| **Filtro da Paz** | 18 (5º ano) | 6 PP | 6 sucessos / 3 falhas | Remove *Abalado/Assustado* e concede **+4 em Vontade** contra medo na cena. | 15 G |
+| **Poção do Morto-Vivo (sonífera)** | 20 (6º ano) | 10 PP | 6 sucessos / 3 falhas | **Aflição Cumulativa 6** (Fortitude CD 16; *Tonto* / *Exausto* / *Adormecido profundo*). | 25 G |
+| **Poção Polissuco (dose)** | 22 (1 mês) | 12 PP | 10 sucessos / 5 falhas | **Morfar 3** (aparência exata de outro humano por 1 hora). Pelo animal exige Ala Hospitalar! | 60 G |
+| **Veritaserum (Soro da Verdade)** | 25 (1 ciclo) | 15 PP | 10 sucessos / 5 falhas | **Aflição Cumulativa 8** (Vontade CD 18; obriga a responder a verdade no 3º grau). Restrita. | 90 G |
+| **Felix Felicis (1 gole)** | 28 (6 meses) | 18 PP | 10 sucessos / 5 falhas | Concede **1 Ponto Heroico extra** e a vantagem *Sorte 2* durante uma missão/cena. | 150 G |
+| **Folha de Mandrágora / Guelricho** | 14 (Herbologia) | — | Rotina / 1 teste | Mandrágora é base contra petrificação (5 G); Guelricho dá respiração aquática e *Natação 2* por 1h (12 G). | 5 a 12 G |
+
+### 6.4 Perseguições de vassoura e nos corredores [Guia do Mestre + Casa]
+
+Perseguições no ar, fugas de monitores após o toque de recolher ou caçadas a bruxos das trevas seguem a regra de **Perseguições** do *Guia do Mestre*:
+
+- **Testes opostos por rodada:** em vassouras, ambos os lados rolam **Veículos**; a pé nos corredores ou na Floresta, rolam **Atletismo** (corrida aberta) ou **Acrobacia** (atalhos, escadas móveis, galhos).
+- **Diferença de Velocidade:** quem tiver **2 a 4 graduações** de Velocidade/Voo a mais recebe **+2 de circunstância** no teste oposto; **5 ou mais graduações** acima dão **+5** (ex.: *Vassoura de corrida* Voo 5 contra estudante a pé).
+- **Meta (6 graus de sucesso):** cada vitória na rodada soma **1 grau de sucesso** (mais **+1 grau** a cada 5 pontos de margem). Quem acumular **6 graus** primeiro vence: o perseguidor alcança e inicia duelo, ou o fugitivo escapa (o mestre pode dar **1 Ponto Heroico** se um vilão escapar).
+- **Fuga por Furtividade:** se o fugitivo abrir vantagem fora de linha de visão, pode gastar o turno para se esconder com **Furtividade** oposta à **Percepção** do líder (`10 + Percepção` se não estiver procurando ativamente).
+
+**Complicações opcionais por rodada (1d10 — de 6 a 10, caminho livre; falha faz perder 1 grau acumulado):**
+
+| 1d10 | Corredores à noite / Floresta Proibida | Perseguição em vassouras |
+|---|---|---|
+| **1** | Escadaria muda de lugar: **Acrobacia CD 15** ou perde 1 grau. | Rajada de vento / tempestade: **Veículos CD 15** ou perde 1 grau. |
+| **2** | Fantasma ou quadro fofoqueiro no caminho: **Furtividade ou Enganação CD 12** ou alarma os arredores. | Bando de corujas ou morcegos cruza a frente: **Esquiva ou Veículos CD 12** ou perde 1 grau. |
+| **3** | Degrau falso / raiz retorcida: **Acrobacia ou Esquiva CD 12** ou cai **Caído**. | Copas altas de árvores da Floresta: **Acrobacia CD 14** ou sofre **Dano 2** de galhos. |
+| **4** | Porta trancada à frente: *Alohomora* ou **Atletismo CD 12** para desviar. | Névoa densa fecha a visibilidade: **Percepção CD 14** (anulada com *Impervius*/*Lumus*). |
+| **5** | Armadura ou estátua derrubada: **Força ou Esquiva CD 12** ou perde 1 grau. | Mergulho brusco rente ao lago/telhado: **Veículos CD 14** ou perde o equilíbrio (1 grau). |
+
+### 6.5 Luz, escuridão e quedas de vassoura [Básico + Casa]
+
+**Níveis de luz e o papel de *Lumus*:** nos corredores apagados, masmorras e Floresta Proibida à noite, a escuridão tem peso mecânico real:
+
+| Iluminação | Penalidade em Percepção / Ataque | Como resolver |
+|---|---|---|
+| **Luz normal** | Sem penalidade | Salões iluminados, dia aberto, tochas próximas. |
+| **Penumbra** | **–2** em Percepção visual; camuflagem parcial (**–2** no ataque) | Corredor à noite com luar ou além do raio direto de *Lumus* (9–18 m). |
+| **Breu total** | Sem Percepção visual (**–5** em ataques à distância / falha automática em alvos ocultos) | Masmorras fechadas, *Pó Escurecedor*, interior da Floresta sem luz. |
+
+- ***Lumus* (Ambiente 1):** ilumina **9 m** com luz normal (e mais **9 m** de penumbra). ***Lumos Maxima* (Ambiente 2):** ilumina **30 m** com luz normal (e **30 m** de penumbra).
+
+**Queda de vassoura ou de torre:** um bruxo que cai usa a tabela de **Queda** do Escudo do Mestre (dano base pela graduação de distância, de **Dano 4** em 6 m até **Dano 12** em 120 m, resistido por Resistência). Um teste bem-sucedido de **Acrobacia CD 15** reduz o dano da queda pela metade (em graduações). Lançar **Aresto Momentum** (com ação preparada ou reação gastando **1 Ponto Heroico**) reduz a velocidade antes do chão e anula o dano de queda.
 
 ---
 
@@ -434,3 +578,53 @@ Ao gerar um grupo no aplicativo, o sistema combina os arquétipos com três mód
 - **Reflexos de Duelo (`duelista_treinado`, epíteto *"o Duelista"*):** Adiciona as vantagens *Ataque Acurado* e *Ataque Defensivo*, permitindo ao oponente ajustar mira ou defesa a cada rodada.
 - **Voador Ágil (`batedor_vassoura`, epíteto *"dos Céus"*):** Concede treino adicional em *Veículos* (+2) e *Acrobacia* (+2) para perseguições aéreas e emboscadas em vassouras.
 - **Especialista em Azarações (`especialista_azaracoes`, epíteto *"o Azarador"*):** Adiciona os feitiços **Incarcerous** e **Confundus** para imobilizar e confundir o alvo antes de finalizar o duelo.
+
+---
+
+## 10. Regras do Mundo Bruxo [Básico / Casa]
+
+### 10.1 Leis de Gamp da Transfiguração Elementar
+
+Os efeitos **Criar** e **Transformar** (e feitiços como *Geminio* ou *Evanesco*) respeitam cinco exceções absolutas do mundo bruxo:
+
+- **Comida:** não pode ser criada do nada (pode ser invocada ou multiplicada se já existir, mas não gerada por magia pura).
+- **Dinheiro e ouro verdadeiro:** cópias feitas com *Geminio* ou transfiguração não têm valor legal nem enganam duendes de Gringotes por muito tempo.
+- **Vida, almas e ressurreição:** nenhum feitiço cria vida consciente permanente nem devolve os mortos (*Avada Kedavra* e falhas mortais não são revertidas por cura comum).
+- **Objetos animados e conjurados:** criaturas ou objetos animados (como em *Piertotum Locomotor*) não somem com um simples *Evanesco*; precisam ser destruídos ou encerrados com *Finite Incantatem*.
+
+### 10.2 Ferimento mundano vs. ferimento mágico
+
+- **Ferimentos mundanos** (quedas de vassoura, cortes comuns, contusões de balaço) curam rapidamente na Ala Hospitalar com *Episkey*, *Ferula*, *Esquelece* e poções restauradoras.
+- **Ferimentos mágicos comuns** exigem descanso e *Tratamento* no ritmo padrão de M&M (1 condição por minuto/hora conforme a letalidade) caso o curandeiro não domine o contrafeitiço adequado.
+- **Ferimentos das Artes das Trevas** possuem o extra **Incurável** (*Sectumsempra*, *Fogo Maldito*, venenos sombrios): só fecham com **Cura com extra Persistente** (*Vulnera Sanentur*) e podem deixar sequelas ou cicatrizes permanentes.
+
+### 10.3 Classificação do Ministério da Magia (`X` a `XXXXX`)
+
+Use a classificação oficial do Departamento para Regulamentação e Controle das Criaturas Mágicas para calibrar o **Nível de Poder** dos encontros:
+
+| Classificação | Descrição do Ministério | Faixa de NP sugerida | Exemplos |
+|---|---|---|---|
+| **X / XX** | Tedioso / Inofensivo (pode ser domesticado) | **NP 0 a 2** | Pufoso, Tronquilho, Trasgo doméstico, Diabrete da Cornualha (solo) |
+| **XXX** | Bruxo capaz deve dar conta | **NP 3 a 5** | Trasgo Montanhês, Hipogrifo, Testrálio, Cinzal, Erumpente |
+| **XXXX** | Perigoso / exige conhecimento especializado | **NP 6 a 8** | Lobisomem, Esfinge, Centauro guerreiro, Unicórnio, Kappa |
+| **XXXXX** | Mortal / impossível de treinar ou domesticar | **NP 9 a 12+** | Acromântula matriarca, Dementador, Dragão, Basilisco |
+
+### 10.4 Luto, Dilemas, Testrálios e Virtude da Casa
+
+- **Os 7 estágios do Luto e os 5 Dilemas:** quando um personagem sofre uma perda marcante (a morte de um familiar, mentor ou amigo do Mapa de Relações), você pode transformar o estágio atual (*Descrença*, *Choque*, *Negação*, *Raiva*, *Culpa*, *Depressão*, *Aceitação*) ou um dilema (*Repúdio*, *Esperança*, *Afastamento*, *Acalanto*, *Esquecimento*) numa **Complicação** ativa (`luto_dilema` em `complications.json`). Sempre que ela complicar a cena, o jogador recebe **1 Ponto Heroico**; quando age para honrar quem partiu, pode receber **+2 de circunstância**.
+- **Testrálios:** apenas quem testemunhou e compreendeu a morte consegue enxergar Testrálios; para os demais, são completamente invisíveis (efeito sensorial limitado/complicação narrativa).
+- **Virtude da Casa:** ao agir decididamente segundo a virtude da Casa (coragem na Grifinória, curiosidade/estudo na Corvinal, lealdade/esforço na Lufa-Lufa, ambição/astúcia na Sonserina), o mestre pode conceder **+2 de circunstância** numa ação climática ou usar o excesso dessa virtude como **Complicação** (`virtude_da_casa`, rendendo **1 Ponto Heroico**).
+
+### 10.5 Bruxos adultos, carreiras e ameaças raras
+
+Para campanhas pós-formatura (NP 7 a 10), o arquétipo **Bruxo formado** oferece seis carreiras prontas no gerador — **Auror**, **Curandeiro**, **Professor / Pesquisador**, **Inominável** (Departamento de Mistérios), **Jogador de Quadribol Profissional** e **Comerciante / Alquimista do Beco** — além de complicações de histórico adulto (**Licantropia**, **Cicatriz de maldição / Desfigurado**, **Danos psíquicos**, **Ovelha negra da família** e **Ruína financeira**).
+
+- **Ameaças raras:** **Obscuriais** podem ser representados como NPCs de NP elevado com Dano em Área descontrolado (*Incontrolável* + *Exaustão*) ligado a trauma severo; **Inferius** usam fichas de capangas mortos-vivos com Imunidade a Fortitude, vulnerabilidade a fogo (*Incendio*, *Confringo*, *Fogo Maldito*) e fraqueza à luz intensa.
+
+### 10.6 Medo, Pavor e Mácula das Artes das Trevas [Guia do Mestre + Casa]
+
+Para encontros com **Dementadores**, **Bichos-Papões**, criaturas das trevas e uso recorrente de magia proibida:
+
+- **Medo:** efeitos de terror funcionam como **Aflição resistida e superada por Vontade** (normalmente CD 12 a 18): **1º grau** *prejudicado* (`–2` em testes perto da fonte), **2º grau** *compelido* a fugir ou encolher-se e **3º grau** *incapacitado* pelo pânico. Personagens com a vantagem **Destemido** são imunes a efeitos de medo comuns (Dementadores ainda drenam o ânimo com a aura de desespero caso falhem contra o *Expecto Patronum*).
+- **Pavor agudo (curta duração — 1d10 min):** se um estudante sofrer 3º grau de falha contra horror extremo sem proteção, sofre efeito temporário em cena (ex.: *atordoado* catatônico, *compelido* a fugir, *desatento* com `–5` em Percepção ou *incapacitado* por desmaio).
+- **Mácula das Artes das Trevas (opcional — *Guia do Mestre*, Apêndice III):** cada vez que um bruxo usa deliberadamente **Maldições Imperdoáveis**, *Fogo Maldito* ou rituais profanos, anota **+1 ponto de Mácula**. Pontos acumulados geram complicações crescentes (pesadelos, frieza, paranoia, perda de laços no Mapa de Relações ou cicatrizes sombrias) e podem ser exigidos como pré-requisito narrativo para magia proibida em vilões. A Mácula só sai com **abstinência** (1 semana por ponto longe das Artes das Trevas) e **penitência / reabilitação** conduzida pelo mestre.

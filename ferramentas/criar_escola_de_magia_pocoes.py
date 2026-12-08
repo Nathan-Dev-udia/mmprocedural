@@ -47,26 +47,30 @@ def peso_em_texto(kg):
 
 
 REGRAS = [
-    ("1. Preparo de Poções no Caldeirão",
-     "Preparar uma poção exige um Caldeirão (padrão: estanho nº 2), um Estojo de Ingredientes de Poções (ou o ingrediente "
-     "específico da receita) e um teste de Especialidade: Poções (Intelecto) contra a CD da receita.\n"
-     "• Sem Caldeirão: impossível preparar.\n"
-     "• Ingredientes ou utensílios improvisados: penalidade de –2 a –5 no teste.\n"
-     "• Teste de Equipe: até dois colegas podem ajudar (CD 10 em Especialidade: Poções ou Herbologia), concedendo +2 (ou +5 com 3+ graus)."),
-    ("2. Graus de Sucesso e Acidentes Alquímicos",
+    ("1. Preparo Rotineiro vs. Teste Estendido (Sequência de Desafio)",
+     "Preparar uma poção exige um Caldeirão (padrão: estanho nº 2), ingredientes da receita e um teste de Especialidade: Poções (Intelecto) contra a CD.\n"
+     "• Sem Caldeirão: impossível preparar. Utensílios/ingredientes improvisados impõem –2 a –5.\n"
+     "• Receita conhecida sem pressão: usa teste único (ou Teste de Rotina, contando d20 = 10).\n"
+     "• Teste Estendido (Sequência de Desafio — Guia do Mestre 3e): poções difíceis, longas ou feitas sob pressão pedem o dobro de graus de sucesso em relação às falhas (4/2 simples, 6/3 avançada, 10/5 muito complexa). Permite Teste de Equipe (+2 com 1 grau; +5 com 3+ graus) e perícias auxiliares como Herbologia ou Criaturas Mágicas; falhas parciais geram consequências escalonadas antes de perder o lote."),
+    ("2. Receitas Novas e Improviso (Artífice — 3e pp. 79 e 153–154)",
+     "Criar uma receita personalizada ou poção fora do catálogo exige a vantagem Artífice (Invenções Mágicas, usando Especialidade: Poções no lugar de Tecnologia) e segue o custo em PP do efeito desejado (sujeito ao limite de NP):\n"
+     "• Projeto (pesquisa de receita nova): CD 10 + custo em PP, 1 hora/PP (aceita Teste de Rotina; –5 por graduação de tempo reduzida). Receitas conhecidas pulam esta etapa.\n"
+     "• Construção (preparo): CD 10 + custo em PP, 4 horas/PP (ou Sequência de Desafio; maturações longas como a Polissuco entram como espera).\n"
+     "• Improvisar às pressas (1 Ponto Heroico): pula o Projeto, prepara em 1 rodada/PP com CD 15 + custo em PP, sem Teste de Rotina e sem cortar mais o tempo.\n"
+     "• Duração: 1 cena ou 1 dose; reusar sem preparar de novo custa 1 Ponto Heroico (ou compre como poder permanente). Encantamentos/rituais fora de combate usam Ritualista (pesquisa 4 h/PP, execução 10 min/PP, improviso CD 15 + PP com 1 PH)."),
+    ("3. Graus de Sucesso, Defeitos e Acidentes Alquímicos",
      "• Sucesso (1 ou 2 graus): produz 1 frasco/dose perfeita da poção.\n"
      "• Sucesso Brilhante (3+ graus): rende 2 doses com os mesmos ingredientes ou aumenta a CD de resistência da poção em +1.\n"
      "• Falha (1 grau): a poção desanda (fica rala ou empelotada) e os ingredientes são perdidos.\n"
      "• Falha Grave (2 graus): fumaça fétida ou espirro cáustico; o aluno perde –5 pontos da Casa na aula.\n"
-     "• Falha Crítica (3+ graus ou 1 natural): o caldeirão derrete ou explode (Dano 2 em área próxima ou efeito colateral "
-     "cômico como furúnculos/orelhas de gato, exigindo visita à Ala Hospitalar e detenção)."),
-    ("3. Herbologia e Colheita de Criaturas Mágicas",
+     "• Defeito / Falha Crítica (3+ graus de falha ou 1 natural): na etapa de Projeto, o erro passa despercebido e a poção falha quando bebida; no Preparo, o caldeirão derrete ou gera efeito colateral (complicação que rende 1 Ponto Heroico ou visita à Ala Hospitalar)."),
+    ("4. Herbologia e Colheita de Criaturas Mágicas",
      "• Estufas de Herbologia: colher ou replantar espécies mágicas pede Especialidade: Herbologia (CD 10 a 18) e Luvas de Couro de Dragão "
      "(sem luvas ou abafadores de ouvido no caso de Mandrágoras, o aluno sofre o efeito defensivo da planta).\n"
      "• Ingredientes de Criaturas (Animais Fantásticos): pelos de unicórnio caídos, penas e cascas de ovos podem ser recolhidos "
      "com Especialidade: Criaturas Mágicas (CD 12 a 20). Já veneno de Acromântula ou chifre de Bicórnio exigem abater ou "
      "acalmar a fera."),
-    ("4. Uso em Cena e Poções Controladas",
+    ("5. Uso em Cena e Poções Controladas",
      "• Sacar um frasco do bolso/cinto é 1 ação de movimento; beber ou administrar em um aliado adjacente é 1 ação padrão.\n"
      "• Poções Restritas (Polissuco, Veritaserum, Amortentia): seus ingredientes ficam trancados no estoque privado do "
      "professor de Poções e seu uso sem autorização do Ministério da Magia ou da direção é infração gravíssima."),
@@ -81,6 +85,8 @@ POCOES = [
         "ingrediente": "Urtigas secas, presas de cobra moídas e lesmas chifrudas",
         "preparo": "Caldeirão de estanho (tirar do fogo antes de pôr os espinhos de porco-espinho!)",
         "cd": 10,
+        "custo_pp": 1,
+        "desafio": "Rotina / 1 teste",
         "tempo": "30 min",
         "duracao": "Instantâneo",
         "efeito": "Cura furúnculos, pústulas de Bubotúbera e urticárias mágicas leves (remove 1 condição de Aflição cutânea de 1º ou 2º grau).",
@@ -94,6 +100,8 @@ POCOES = [
         "ingrediente": "Água do Rio Lete, ramos de valeriana e bagas de visco",
         "preparo": "2 gotas de água do Lete aquecidas por 20 segundos + 4 bagas de visco",
         "cd": 12,
+        "custo_pp": 2,
+        "desafio": "Rotina / 1 teste",
         "tempo": "45 min",
         "duracao": "1 cena",
         "efeito": "Aflição 2 (resistida por Vontade CD 12; Tonto / Compelido a esquecer o que estava fazendo nos últimos minutos).",
@@ -107,6 +115,8 @@ POCOES = [
         "ingrediente": "Casca de Wiggentree, ditamno, muco de verme-cego e crina de unicórnio",
         "preparo": "Mexer até o líquido mudar do vermelho ao verde-esmeralda",
         "cd": 12,
+        "custo_pp": 2,
+        "desafio": "Rotina / 1 teste",
         "tempo": "45 min",
         "duracao": "Instantâneo",
         "efeito": "Restaura o fôlego e remove 1 condição de dano ou fadiga; também desperta imediatamente alguém da Poção do Morto-Vivo.",
@@ -120,6 +130,8 @@ POCOES = [
         "ingrediente": "Raiz de mandrágora seca, pimenta mágica e chifre de bicórnio",
         "preparo": "Fervura rápida em caldeirão aquecido",
         "cd": 13,
+        "custo_pp": 3,
+        "desafio": "Rotina / 1 teste",
         "tempo": "1 hora",
         "duracao": "4 horas",
         "efeito": "Remove imediatamente Fatigado, hipotermia e resfriados; efeito colateral inofensivo: sai fumaça pelas orelhas por 3 horas.",
@@ -133,6 +145,8 @@ POCOES = [
         "ingrediente": "Olhos de baiacu, urtigas secas e baço de morcego",
         "preparo": "Cozimento médio até ficar amarela-viva",
         "cd": 13,
+        "custo_pp": 3,
+        "desafio": "Rotina / 1 teste",
         "tempo": "1 hora",
         "duracao": "1 hora (ou até aplicar Solução Encolhedora)",
         "efeito": "Ao contato, faz a parte atingida inflar ao triplo do tamanho (Aflição 3 resistida por Fortitude CD 13: Impedido / Desabilitado).",
@@ -146,6 +160,8 @@ POCOES = [
         "ingrediente": "Raízes de margarida picadas, figos secos descascados, sanguessuga e baço de rato",
         "preparo": "Deve ficar verde-ácido brilhante (se ficar laranja, é veneno!)",
         "cd": 15,
+        "custo_pp": 4,
+        "desafio": "4 sucessos / 2 falhas",
         "tempo": "1h30",
         "duracao": "1 hora",
         "efeito": "Anula instantaneamente a Solução de Inchaço; também reduz pequenos seres ou objetos (Encolhimento 2 temporário).",
@@ -159,6 +175,8 @@ POCOES = [
         "ingrediente": "Bezoar triturado, bagas de visco e chifre de unicórnio",
         "preparo": "Infusão fria seguida de fervura branda",
         "cd": 14,
+        "custo_pp": 4,
+        "desafio": "4 sucessos / 2 falhas",
         "tempo": "1 hora",
         "duracao": "Instantâneo",
         "efeito": "Concede novo teste de Fortitude imediato com +5 contra venenos comuns, picadas de criaturas até XXX e poções nocivas simples.",
@@ -172,6 +190,8 @@ POCOES = [
         "ingrediente": "Escaravelhos chineses, peixe-balão e artemísia",
         "preparo": "Destilação lenta e fumegante de gosto horrível",
         "cd": 16,
+        "custo_pp": 6,
+        "desafio": "6 sucessos / 3 falhas",
         "tempo": "3 horas",
         "duracao": "8 horas (uma noite de sono)",
         "efeito": "Regenera ossos quebrados ou inteiramente desaparecidos após 8 horas de repouso doloroso na Ala Hospitalar.",
@@ -185,6 +205,8 @@ POCOES = [
         "ingrediente": "Pedra da lua em pó, xarope de eléboro e espinhos de porco-espinho",
         "preparo": "Exige precisão absoluta na temperatura e no número de mexidas (solta vapor prateado)",
         "cd": 18,
+        "custo_pp": 6,
+        "desafio": "6 sucessos / 3 falhas",
         "tempo": "1h30",
         "duracao": "1 cena",
         "efeito": "Acalma agitação e medo: remove Abalado/Assustado e concede +4 em salvamentos de Vontade contra medo e intimidação.",
@@ -198,6 +220,8 @@ POCOES = [
         "ingrediente": "Raiz de asfódelo em pó em infusão de losna, raiz de valeriana e vagem soporífera",
         "preparo": "Esmagar a vagem com a lateral da lâmina de prata; mexer 7 vezes anti-horário e 1 horário",
         "cd": 20,
+        "custo_pp": 10,
+        "desafio": "6 sucessos / 3 falhas",
         "tempo": "2 horas",
         "duracao": "Até receber Poção Wiggenweld",
         "efeito": "Aflição Cumulativa 6 (resistida por Fortitude CD 16; Tonto / Exausto / Adormecido profundo indistinguível do transe).",
@@ -211,9 +235,11 @@ POCOES = [
         "ingrediente": "Hemeróbios cozidos por 21 dias, sanguessugas, descurainia colhida na lua cheia, chifre de bicórnio, pele de araramboia e 1 fio de cabelo do alvo",
         "preparo": "Cozimento complexo de 1 mês; muda de cor e sabor conforme o caráter da pessoa-alvo",
         "cd": 22,
+        "custo_pp": 12,
+        "desafio": "10 sucessos / 5 falhas",
         "tempo": "30 dias",
         "duracao": "1 hora por dose",
-        "efeito": "Morfo 3 (assume a aparência física e voz exatas de outro humano por 1 hora). Se usar pelo de animal, sofre transformação parcial!",
+        "efeito": "Morfar 3 (assume a aparência física e voz exatas de outro humano por 1 hora). Se usar pelo de animal, sofre transformação parcial!",
         "preco": "60 G",
         "peso": 0.2,
     },
@@ -224,6 +250,8 @@ POCOES = [
         "ingrediente": "Penas de Dedo-Duro (Jobberknoll), infusão de Sophora e água lunar maturada por 1 ciclo",
         "preparo": "Líquido incolor e inodoro como água pura; leva um ciclo lunar completo",
         "cd": 25,
+        "custo_pp": 15,
+        "desafio": "10 sucessos / 5 falhas",
         "tempo": "28 dias",
         "duracao": "1 cena",
         "efeito": "Aflição Cumulativa 8 (resistida por Vontade CD 18; Tonto / Compelido / Controlado a responder com a verdade absoluta).",
@@ -237,6 +265,8 @@ POCOES = [
         "ingrediente": "Ovo de Cinzal, tentáculo de Murtisco, tintura de tomilho e casca de ovo de Occami",
         "preparo": "Líquido dourado que salta como peixinhos no caldeirão; desastrosa se errada",
         "cd": 28,
+        "custo_pp": 18,
+        "desafio": "10 sucessos / 5 falhas",
         "tempo": "6 meses",
         "duracao": "1 missão / meio dia",
         "efeito": "Sorte Líquida: concede imediatamente 1 Ponto Heroico extra e a vantagem Sorte 2 durante toda a cena ou missão.",
@@ -473,6 +503,8 @@ def criar_planilha():
             ("Ingredientes Principais", 34, ALINHA_ESQ),
             ("Preparo no Caldeirão", 32, ALINHA_ESQ),
             ("CD Poções", 11, ALINHA_CENTRO),
+            ("Custo (PP)", 11, ALINHA_CENTRO),
+            ("Sequência de Desafio", 22, ALINHA_CENTRO),
             ("Tempo", 12, ALINHA_CENTRO),
             ("Duração", 16, ALINHA_CENTRO),
             ("Efeito Mecânico (M&M 3e)", 52, ALINHA_ESQ),
@@ -482,6 +514,7 @@ def criar_planilha():
         [
             [
                 p["nome"], p["ano"], p["ingrediente"], p["preparo"], p["cd"],
+                p["custo_pp"], p["desafio"],
                 p["tempo"], p["duracao"], p["efeito"], p["preco"], peso_em_texto(p["peso"]),
             ]
             for p in POCOES

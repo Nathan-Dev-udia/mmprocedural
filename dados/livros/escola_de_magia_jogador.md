@@ -1,6 +1,6 @@
 # Livro do Jogador
 
-Guia de regras para criar e jogar com um estudante de bruxaria (ou bruxo formado) usando **Mutantes & Malfeitores 3ª edição** (M&M), o sistema de **Arranjo da Varinha** e o **Mapa de Relacionamentos** de *Mecha & Mangá*. No fim deste documento há um **apêndice gerado a partir dos dados do site**, com todas as Casas, perfis, especializações, os 57 feitiços e dons, equipamentos com preços e pesos, condições financeiras e complicações.
+Guia de regras para criar e jogar com um estudante de bruxaria (ou bruxo formado) usando **Mutantes & Malfeitores 3ª edição** (M&M), o sistema de **Arranjo da Varinha** e o **Mapa de Relacionamentos** de *Mecha & Mangá*. No fim deste documento há um **apêndice gerado a partir dos dados do site**, com todas as Casas, perfis, especializações, os 93 feitiços e dons, equipamentos com preços e pesos, condições financeiras e complicações.
 
 As seções marcam de onde vem cada regra: **[Básico]** é o livro básico de M&M; **[Guia do Mestre]** é o *Guia do Mestre de Jogo* de M&M; **[Mecha & Mangá]** é o suplemento *Mecha & Mangá* (pp. 122–124); **[Casa]** é uma adaptação criada para este cenário.
 
@@ -121,6 +121,16 @@ Quando um bando de alunos cerca você num corredor, a posição de cada um impor
 - **Tiro em corpo a corpo.** Se você atira ou arremessa (pedra, livro, objeto atirado com a mão) num alvo que está lutando com **um aliado seu** a 1,5 m dele, sofre **–2**. Com **1 natural**, o ataque **acerta um aliado** perto do alvo, que faz direto o salvamento de Resistência contra o dano, sem teste de ataque. O mesmo vale para os inimigos que atiram em você enquanto você luta com os outros.
 
 Feitiços de varinha e efeitos de área não entram nas regras de tiro e de flanco; elas valem para o que é atirado com a mão.
+
+### 3.7 Contramágica, perseguições, luz, quedas e medo [Básico + Guia do Mestre]
+
+- **Contramágica (anular um feitiço no ar):** prepare uma **ação padrão** (ou use **Esforço Extra / 1 Ponto Heroico** como reação) com um feitiço oposto ou de anulação (*Aguamenti* contra *Incendio*, *Finite Incantatem*). Faça um teste oposto de `d20 + graduação`; se vencer, os dois feitiços se anulam.
+- **Quebrar objetos:** varinhas têm **Resistência 3**; portas de madeira, **5**; fechaduras encantadas, **7**; paredes e estátuas, **9–10**.
+- **Perseguições (vassoura ou corredores):** testes opostos por rodada de **Veículos** (no ar) ou **Atletismo / Acrobacia** (a pé). Ter **2–4** graduações de Velocidade a mais dá **+2** (**5+** dá **+5**). Quem somar **6 graus de sucesso** primeiro vence (ou escapa por *Furtividade* fora da linha de visão).
+- **Luz e escuridão:** na **penumbra**, você sofre **–2** em Percepção e ataques; no **breu total**, fica sem Percepção visual (**–5** / falha em alvos ocultos). *Lumus* ilumina **9 m** e *Lumos Maxima*, **30 m**.
+- **Queda de vassoura:** se cair, um teste de **Acrobacia CD 15** reduz o dano pela metade; *Aresto Momentum* preparado (ou como reação com 1 Ponto Heroico) anula o dano de queda.
+- **Medo e Mácula:** efeitos de medo pedem **Vontade** (1º grau *prejudicado*, 2º *compelido*, 3º *incapacitado*; a vantagem **Destemido** garante imunidade). Usar magia proibida (*Maldições Imperdoáveis*, *Fogo Maldito*) pode acumular **Mácula** (complicações crescentes até passar por abstinência e reabilitação).
+- **Tempo livre entre aulas:** entre missões, você pode usar um bloco de tempo livre para **estudar na biblioteca** (+2 na próxima prova/N.O.M.), **treinar Quadribol** (+2 numa jogada da próxima partida), **preparar poções** ou **investigar boatos**.
 
 ---
 
@@ -267,6 +277,25 @@ No gerador, a sua **Casa** funciona como o pacote base da ficha (**2 PP**), deix
 | **Sonserina** | Ambição, astúcia, contatos e leitura de pessoas. | Vantagem *Bem Informado* + *Enganação* +2 |
 | **Sem Casa (Adulto / Visitante)** | Para bruxos já graduados, professores ou visitantes de outras escolas. | Nenhum traço fixo (0 PP; todos os pontos livres) |
 
+- **Virtude da Casa em jogo [Casa]:** agir decisivamente segundo a virtude da sua Casa numa cena crítica pode render **+2 de circunstância** a critério do mestre; quando essa mesma virtude coloca o estudante em apuros (*Virtude da Casa acima da prudência*), vale como **Complicação** e rende **1 Ponto Heroico**.
+
+### Quadro opcional: Seleção pelo Chapéu Seletor [Casa]
+
+Se não souber qual Casa escolher, responda às **10 perguntas** abaixo (1 ponto por resposta na Casa correspondente; empate o Chapéu negocia com o aluno):
+
+| Situação / Pergunta | Grifinória | Corvinal | Lufa-Lufa | Sonserina |
+|---|---|---|---|---|
+| 1. Diante de uma porta proibida trancada... | Enfrenta o perigo de frente | Estuda as runas antes de abrir | Só entra se um amigo precisar | Avalia o ganho e quem está olhando |
+| 2. Qual aula mais empolga você? | Defesa Contra as Artes das Trevas | Feitiços ou Transfiguração | Herbologia ou Trato de Criaturas | Poções ou História da Magia |
+| 3. Como lida com um colega injustiçado? | Intervém na hora | Junta provas para expor o caso | Acolhe e ajuda quem sofreu | Vira o jogo a favor do grupo |
+| 4. O que mais teme perder? | A coragem diante dos amigos | A lucidez e a curiosidade | A confiança das pessoas próximas | O controle do próprio destino |
+| 5. Em um duelo difícil, confia mais em... | Reflexo e ousadia | Repertório variado de feitiços | Resistência e ajuda mútua | Astúcia e ponto fraco do rival |
+| 6. Como prefere estudar para os N.O.M.s? | Praticando feitiços em duelo | Lendo livros extras na biblioteca | Fazendo grupo de estudo | Focando no que traz nota e prestígio |
+| 7. Qual qualidade mais admira? | Bravura | Sabedoria | Lealdade | Determinação |
+| 8. Se encontrar um artefato estranho... | Testa ou protege de imediato | Pesquisa sua origem | Entrega ou compartilha com o grupo | Guarda a vantagem até entender seu poder |
+| 9. No Quadribol, o melhor momento é... | A jogada arriscada decisiva | A leitura tática do campo | A vitória construída pelo time | A jogada limpa e implacável pelo título |
+| 10. Como quer ser lembrado? | Como quem fez o que era certo | Como uma mente brilhante | Como alguém com quem sempre contar | Como quem alcançou grandeza |
+
 ---
 
 ## 8. Habilidades, defesas e matérias escolares [Básico + Casa]
@@ -313,7 +342,8 @@ As disciplinas da escola usam as perícias do M&M 3e:
 
 ### 9.1 Vantagens mais importantes para bruxos
 
-- **Ritualista:** permite criar e lançar encantamentos complexos fora de combate usando `Especialidade: Teoria Mágica` (como barreiras demoradas ou quebrar maldições antigas).
+- **Artífice:** permite inventar novas poções e itens mágicos temporários usando `Especialidade: Poções` ou `Especialidade: Teoria Mágica` (Livro Básico, p. 154: Projeto `1 h/PP` e Construção `4 h/PP` contra CD `10 + custo em PP`; ou improvisar às pressas por **1 Ponto Heroico** em `1 rodada/PP` contra CD `15 + PP`).
+- **Ritualista:** permite criar e lançar encantamentos complexos fora de combate usando `Especialidade: Teoria Mágica` (pesquisa `4 h/PP`, execução `10 min/PP` contra CD `10 + custo em PP`; improviso em `1 rodada/PP` contra CD `15 + PP` gastando **1 Ponto Heroico**).
 - **Iniciativa Aprimorada:** +4 na Iniciativa por graduação — essencial em duelos de varinha.
 - **Ataque Acurado / Ataque Poderoso / Ataque Defensivo:** ajustam mira, potência e defesa nos duelos.
 - **Rolamento Defensivo:** soma +1 na Resistência ativa por graduação (reduzida à metade se você estiver vulnerável, e perdida se estiver indefeso ou imóvel).
@@ -351,14 +381,46 @@ A progressão da campanha reflete o aprendizado escolar ao longo do ano letivo:
 
 Em uma emergência, você pode usar **Esforço Extra** (acrobacia extrema de poder, livro básico p. 19) para conjurar por **uma única ação** um feitiço do catálogo que você já viu em aula mas ainda não comprou na ficha (com custo até o do seu feitiço principal). No turno seguinte, você fica **fatigado** (a menos que gaste 1 Ponto Heroico).
 
-### 10.4 Feitiços por ano e Maldições Imperdoáveis [Casa]
+### 10.4 Feitiços por ano, estados da varinha e poções [Básico + Casa]
 
-O apêndice traz a tabela completa dos **57 feitiços e dons**, organizados do 1º ao 7º ano:
+O apêndice traz a tabela completa dos **93 feitiços e dons**, organizados do 1º ao 7º ano:
 
-- **1º e 2º ano:** *Lumus*, *Nox*, *Wingardium Leviosa*, *Alohomora*, *Colloportus*, *Reparo*, *Pericullum*, *Incendio*, *Rictusempra*, *Tarantallegra*, *Petrificus Totalus*, *Trip*, *Expelliarmus*, *Aparecium*, *Aranea Exumai*, *Engorgio*, *Reducio*, *Diminuendo*, *Finite Incantatem*, *Cara-de-Lesma*, *Travalíngua*, *Mobilicorpus*, *Sonorus* e *Quietus*.
-- **3º e 4º ano:** *Aresto Momentum*, *Immobilus*, *Riddikulus*, *Expecto Patronum*, *Glacius*, *Bombarda*, *Reducto*, *Evanesco*, *Accio*, *Depulso*, *Ascendio*, *Aguamenti*, *Estupefaça*, *Incarcerous*, *Avis* e *Oppugno*.
-- **5º ao 7º ano:** *Salvio Hexia / Protego*, *Cave Inimicum*, *Confundus*, *Episkey*, *Braquium Remendo*, *Anapneo*, *Erecto*, *Homenum Revelio*, *Obliviate*, *Avifors*, *Pullus*, *Homorfo* e o dom de *Aparatação* (fora do arranjo da varinha).
-- **Maldições Imperdoáveis (*Avada Kedavra*, *Crucio*, *Imperio*) e *Morsmordre*:** são exclusivas de NPCs e bruxos das trevas (`so_npc`). O uso por estudantes é proibido pelas leis bruxas.
+- **1º e 2º ano:** *Lumus*, *Nox*, *Wingardium Leviosa*, *Alohomora*, *Colloportus*, *Reparo*, *Pericullum*, *Incendio*, *Rictusempra*, *Tarantallegra*, *Petrificus Totalus*, *Trip*, *Flipendo*, *Locomotor Mortis*, *Expelliarmus*, *Aparecium*, *Aranea Exumai*, *Engorgio*, *Reducio*, *Diminuendo*, *Finite Incantatem*, *Cara-de-Lesma*, *Travalíngua*, *Mobilicorpus*, *Sonorus*, *Quietus*, *Diffindo* e *Scourgify*.
+- **3º e 4º ano:** *Aresto Momentum*, *Immobilus*, *Riddikulus*, *Expecto Patronum*, *Glacius*, *Bombarda*, *Reducto*, *Evanesco*, *Lumos Maxima*, *Impervius*, *Ferula*, *Descendo*, *Accio*, *Depulso*, *Ascendio*, *Aguamenti*, *Estupefaça*, *Incarcerous*, *Avis*, *Oppugno*, *Impedimenta*, *Rennervate*, *Relashio* e *Flagrate*.
+- **5º ao 7º ano:** *Salvio Hexia / Protego*, *Cave Inimicum*, *Confundus*, *Episkey*, *Braquium Remendo*, *Anapneo*, *Erecto*, *Expulso*, *Levicorpus*, *Liberacorpus*, *Repello Trouxatum*, *Geminio*, *Duro*, *Defodio*, *Homenum Revelio*, *Obliviate*, *Avifors*, *Pullus*, *Confringo*, *Sectumsempra*, *Vulnera Sanentur*, *Legilimens*, *Protego Maxima / Horribilis / Totalum*, *Portus*, *Homorfo*, *Encanto Fidelius* e *Piertotum Locomotor* (além de *Aparatação* fora do arranjo).
+- **Maldições Imperdoáveis (*Avada Kedavra*, *Crucio*, *Imperio*), *Morsmordre* e *Fogo Maldito*:** são exclusivas de NPCs e bruxos das trevas (`so_npc`). O uso por estudantes é proibido pelas leis bruxas.
+
+**Regras rápidas de varinha, magia e poções na mesa:**
+- **Estados da varinha e não-verbal:** conjurar sem falar usa **Sutil 1** (Percepção CD 20 para notar; ou o dom *Magia Não-Verbal*). Usar varinha alheia impõe **–2**; varinha quebrada impõe **–5** (ou falha *Inconstante*); sem varinha exige **Esforço Extra a –5**.
+- **Personalização da varinha (Núcleo, Madeira e Afinidade — 0 PP):** no gerador (passo *Feitiços e dons*), você pode personalizar núcleo, madeira (Calendário Celta), comprimento (9"–14") e flexibilidade sem gastar PP:
+  - *Pelo de Unicórnio:* `+2` numa escola (perde eficácia com Artes das Trevas / Mácula).
+  - *Fibra de Coração de Dragão:* `+2` numa escola (falhas críticas geram acidente mágico; muda de dono se derrotado).
+  - *Pena de Fênix:* `+2` em Duelo / Feitiços (começa *Não familiar –2* até provar seu valor).
+  - *Outros núcleos (Serpente dos Rios, Veela etc.):* `+2` numa escola e `–2` em outra (ou aleatório por dia em *Veela*).
+  - *Compatibilidade:* flexibilidade incompatível com o personagem torna a varinha *Não familiar (–2)*.
+- **Leis de Gamp:** efeitos de *Criar* e *Transformar* (como *Geminio*) não criam comida do nada, dinheiro/ouro verdadeiro nem vida, e objetos animados não desaparecem com *Evanesco*.
+- **Poções (Teste Estendido e Artífice):** receitas conhecidas em aula calma usam **Teste de Rotina** ou teste único de `Especialidade: Poções`; poções avançadas ou feitas sob pressão usam **Sequência de Desafio** (**4/2**, **6/3** ou **10/5** sucessos/falhas, aceitando *Teste de Equipe*). Inventar uma receita nova exige a vantagem **Artífice** (CD `10 + PP`, Projeto `1 h/PP`, Construção `4 h/PP`; ou improviso por `1 Ponto Heroico` em `1 rodada/PP` com CD `15 + PP`).
+
+### 10.5 Dons de nascença e talentos raros [Básico / Casa]
+
+Além dos feitiços de varinha, talentos raros do mundo bruxo existem diretamente nas regras do Livro Básico de M&M 3e (os principais estão disponíveis no gerador fora do arranjo `Varinha`):
+
+| Talento / Dom em Harry Potter | Equivalente em M&M 3e | No gerador / Ficha |
+|---|---|---|
+| **Metamorfomago** | **Morfar 2** (formas humanoides; +20 Enganação) | `metamorfomago` (10 PP) |
+| **Animago** | **Morfar 1 com Metamorfo** (1 forma animal fixa) | `animago` (6 PP) |
+| **Ofidioglota** | **Compreender 2** (Animais, Limitado a serpentes) | `ofidioglota` (2 PP) |
+| **Legilimência** | **Leitura Mental** (Vontade) | Feitiço `legilimens` (arranjo) |
+| **Oclumência** | **Vontade Aumentada / Imunidade 5** (Leitura Mental) | `oclumencia` (5 PP) |
+| **Visão Profética** | **Sentidos 4** (Precognição, *Incontrolável*) | `visao_profetica` (2 PP) |
+| **Irrastreável** | **Camuflagem 2** (contra detecção mística) | `irrastreavel` (2 PP) |
+| **Sangue de Veela** | Vantagem **Atraente** (1 ou 2 graduações) | Vantagens da ficha (1–2 PP) |
+| **Família de Prestígio / Riqueza** | Vantagem **Benefício** (Riqueza ou Status) | Condição financeira / Vantagem |
+| **Elfo da família / Criatura leal** | Vantagem **Capanga** ou **Parceiro** | Passo Companheiro / Vantagem |
+| **Memória Eidética** | Vantagem **Memória Eidética** | Vantagens da ficha (1 PP) |
+| **Sangue de Gigante** | **Crescimento 2** / Força e Vigor naturais ampliados | `sangue_de_gigante` (4 PP) |
+| **Criação de Poções / Artefatos** | Vantagens **Artífice** e **Ritualista** | Vantagens da ficha (1 PP cada) |
+| **Magia Não-Verbal** | Extra **Sutil 1** (Percepção CD 20 para notar) | `magia_nao_verbal` (1 PP) |
 
 ---
 
@@ -368,13 +430,15 @@ Em histórias de escola de magia, a amizade, a admiração por um mentor e a riv
 
 ### 11.1 Calculando seus Espaços de Relacionamento [Mecha & Mangá]
 
-Na criação do personagem:
+Na criação do personagem, siga os quatro passos do *Mecha & Mangá*:
 
-1. Role **1d20 e divida por 3** (arredondado para baixo) — ou use **2** como valor médio fixo — e some a sua **Presença** (mínimo de 1 espaço).
-2. Cada espaço representa um **laço unilateral** importante que o seu personagem sente por outro PJ ou PNJ da escola (um melhor amigo, um irmão mais velho, um monitor severo, um rival de Quadribol, um professor admirado).
-3. Para cada espaço, escolha (ou role **1d20** duas vezes na tabela abaixo) a **Natureza** do vínculo e a **Direção / Intensidade** do sentimento, graduada de **+1** (leve) a **+5** (profundo), positiva ou negativa:
+1. **Espaços:** role **1d20 e divida por 3** (arredondado para baixo, mínimo 1) — ou use **2** como valor médio fixo — e some a sua **Presença** (mínimo de 1 espaço).
+2. **Lista de elenco (1 a 20):** junto com o grupo e o mestre, monte uma lista numerada de 1 a 20 com colegas, professores, monitores, familiares e rivais abertos a algum vínculo (personagens centrais podem ocupar mais de um número; números vagos ficam "Em aberto" para criar de improviso).
+3. **Atribuição unilateral:** você pode preencher espaços escolhendo personagens da lista (outros PJs ou PNJs). Os laços são **unilaterais** — o que o seu bruxo sente pelo outro não significa que o sentimento seja mútuo.
+4. **Sorteando espaços livres:** se sobrar algum espaço livre, role **1d20** na lista de elenco para descobrir com quem é o vínculo (se cair em um espaço "Em aberto", criem o NPC juntos).
+5. **Natureza e Direção (+1 a +5):** para cada espaço, escolha — ou faça **duas rolagens separadas de 1d20** na tabela abaixo (uma para a **Natureza**, outra para a **Direção e intensidade** de **+1** leve a **+5** profundo):
 
-| 1d20 | Natureza do vínculo (adaptado à escola) | Direção e intensidade |
+| 1d20 | Natureza do vínculo (rolagem 1) | Direção e intensidade (rolagem 2) |
 |---|---|---|
 | 1–2 | Conhecido de escola / de outra Casa | Profundamente negativo (+5) |
 | 3–4 | Amigo antigo / de infância | Fortemente negativo (+4) |
@@ -385,7 +449,7 @@ Na criação do personagem:
 | 13–14 | Colega de Casa ou de dormitório | Moderadamente positivo (+2) |
 | 15–16 | Rival de escola ou de Quadribol | Muito positivo (+3) |
 | 17–18 | Inimigo declarado | Fortemente positivo (+4) |
-| 19–20 | Role duas vezes na Natureza (ignore 19–20) | Profundamente positivo (+5) |
+| 19–20 | Role 1d20 duas vezes na **Natureza** (ignore novos 19–20) | Profundamente positivo (+5) |
 
 ### 11.2 Jogando com Relacionamentos em cena [Mecha & Mangá]
 
@@ -393,7 +457,7 @@ O valor numérico de cada relacionamento (**+1 a +5**) funciona tanto como uma *
 
 - **Gastar 1 Ponto Heroico:** quando você age diretamente movido por aquele sentimento — proteger seu melhor amigo (+4), vencer seu rival declarado no duelo (+3) ou salvar seu irmão mais novo (+5) —, você pode gastar **1 Ponto Heroico** para somar o valor do relacionamento (**+1 a +5**) como bônus nos seus testes relacionados durante o encontro.
 - **Complicação emocional (receber 1 Ponto Heroico):** o mestre também pode invocar um relacionamento seu contra você (por exemplo, um rival provoca você para uma armadilha somando o valor do laço no teste de Enganação dele) e **conceder 1 Ponto Heroico** a você — que pode ser gasto na mesma cena para ativar o bônus do relacionamento!
-- **Desgaste emocional:** recorrer a sentimentos tão intensos cobra seu preço. Depois de usar o bônus de um relacionamento, você sofre **–2 em todos os salvamentos de Vontade e testes de perícias de interação** (*Persuasão*, *Enganação*, *Intimidação*, *Intuição*) até ter chance de descansar.
+- **Esgotamento emocional e desgaste (–2):** o bônus dura até o fim do encontro, a menos que o mestre determine que o personagem **esgotou suas reservas emocionais** antes disso (usando **Presença** ou **Prontidão** como limite de rodadas ou usos). Depois de usar o bônus de um relacionamento, você também sofre **–2 em todos os salvamentos de Vontade e testes de perícias de interação** (*Persuasão*, *Enganação*, *Intimidação*, *Intuição*) até ter chance de descansar.
 
 ---
 
@@ -447,6 +511,9 @@ O gerador oferece dois perfis principais (detalhados no **Apêndice**):
    - **Auror:** investigador e duelista de elite contra bruxos das trevas, com *Expecto Patronum*, *Homenum Revelio* e *Aparatação*.
    - **Curandeiro:** especialista médico em cura mágica, remoção de maldições e poções avançadas.
    - **Professor / Pesquisador:** mestre acadêmico em teoria mágica, barreiras protetoras (*Cave Inimicum*) e encantamentos antigos.
+   - **Inominável:** pesquisador sigiloso do Departamento de Mistérios, focado em *Legilimens*, *Encanto Fidelius*, *Teoria Mágica* e investigação arcana.
+   - **Jogador de Quadribol Profissional:** atleta da Liga com *Vassoura de corrida*, reflexos aéreos, *Aresto Momentum* e *Impervius*.
+   - **Comerciante / Alquimista do Beco:** mercador especializado em *Artífice*, *Especialidade: Poções*, *Persuasão* e encantamento de itens (*Reparo*, *Geminio*, *Protego Maxima*).
 
 ---
 

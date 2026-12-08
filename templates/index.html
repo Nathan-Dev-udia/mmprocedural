@@ -143,6 +143,16 @@
             <small id="pj-raca-custo"></small>
           </div>
         </div>
+        <details id="pj-quiz-raca" class="quiz-raca" hidden>
+          <summary id="pj-quiz-raca-titulo">Teste do Chapéu Seletor</summary>
+          <p id="pj-quiz-raca-descricao" class="dica"></p>
+          <div id="pj-quiz-raca-perguntas" class="quiz-perguntas"></div>
+          <div class="botoes quiz-acoes">
+            <button type="button" id="pj-quiz-raca-calcular" class="botao principal pequeno">Descobrir Casa</button>
+            <button type="button" id="pj-quiz-raca-limpar" class="botao pequeno">Limpar respostas</button>
+          </div>
+          <div id="pj-quiz-raca-resultado" class="quiz-resultado" aria-live="polite" hidden></div>
+        </details>
         <p class="dica">Os traços raciais custam pontos do orçamento, como qualquer outra característica.</p>
       </section>
 
@@ -213,6 +223,42 @@
             <div id="pj-implantes-grupos"></div>
           </div>
         </fieldset>
+        <details id="pj-bloco-varinha" class="quiz-raca" hidden>
+          <summary id="pj-varinha-titulo">Personalizar Varinha (Núcleo, Madeira e Afinidade — 0 PP)</summary>
+          <p id="pj-varinha-descricao" class="dica"></p>
+          <div class="campos">
+            <label class="campo">
+              <span>Núcleo</span>
+              <select id="pj-varinha-nucleo"></select>
+              <small id="pj-varinha-nucleo-regra"></small>
+            </label>
+            <label class="campo">
+              <span>Madeira (Calendário Celta / Personalidade)</span>
+              <select id="pj-varinha-madeira"></select>
+              <small id="pj-varinha-madeira-traco"></small>
+            </label>
+            <label class="campo">
+              <span>Comprimento</span>
+              <select id="pj-varinha-comprimento"></select>
+            </label>
+            <label class="campo">
+              <span>Flexibilidade</span>
+              <select id="pj-varinha-flexibilidade"></select>
+            </label>
+            <label class="campo" id="pj-varinha-escola-bonus-campo">
+              <span>Escola favorecida (+2)</span>
+              <select id="pj-varinha-escola-bonus"></select>
+            </label>
+            <label class="campo" id="pj-varinha-escola-redutor-campo" hidden>
+              <span>Escola prejudicada (–2)</span>
+              <select id="pj-varinha-escola-redutor"></select>
+            </label>
+          </div>
+          <div class="botoes quiz-acoes">
+            <button type="button" id="pj-varinha-sortear" class="botao pequeno">Sortear varinha</button>
+          </div>
+          <p id="pj-varinha-resumo" class="dica"></p>
+        </details>
       </section>
 
       <section class="passo" data-passo="equipamento" role="tabpanel" hidden>

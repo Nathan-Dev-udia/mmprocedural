@@ -196,6 +196,8 @@ def opcoes_da_interface(DADOS):
                        "tracos": player.tracos_da_raca(DADOS, r),
                        "custo_por_np": {np: player.custo_da_raca(DADOS, r, np) for np in config["nps_jogador"]}}
                       for r in player.racas(DADOS)],
+            "quiz_raca": DADOS["jogador"].get("quiz_raca"),
+            "varinhas": DADOS["jogador"].get("varinhas"),
             "divindades": _divindades_para_a_tela(DADOS),
             # Animais à venda neste gênero (o passo "Companheiro"); vazio em gêneros que pagam com pontos.
             "companheiros": [] if player.equipamento_em_pontos(DADOS) else companheiros.disponiveis(DADOS),
@@ -395,7 +397,8 @@ def gerar_jogador():
         implantes=corpo.get("implantes"), raca=str(corpo.get("raca") or "") or None,
         variante=str(corpo.get("variante") or "") or None,
         divindade=str(corpo.get("divindade") or "") or None, panteao=str(corpo.get("panteao") or "") or None,
-        companheiro=str(corpo.get("companheiro") or "") or None, parceiro=str(corpo.get("parceiro") or "") or None)
+        companheiro=str(corpo.get("companheiro") or "") or None, parceiro=str(corpo.get("parceiro") or "") or None,
+        varinha=corpo.get("varinha"))
     return jsonify({"personagem": _preparar(personagem)})
 
 

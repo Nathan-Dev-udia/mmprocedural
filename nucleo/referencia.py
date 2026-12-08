@@ -95,6 +95,17 @@ MODIFICADORES = [
     ("penetrante", "Penetrante", "Atravessa parte da Proteção impenetrável do alvo."),
     ("seletivo", "Seletivo", "Você escolhe quem, na área, é afetado."),
     ("limitad", "Limitado", "Só funciona na situação indicada (por isso custa menos)."),
+    ("incurável", "Incurável", "Cura e Regeneração comuns não fecham este dano: o alvo só se recupera no ritmo normal ou "
+                               "com Cura que tenha o extra Persistente."),
+    ("persistente", "Persistente", "Cura capaz de desfazer ferimentos Incuráveis e maldições que resistem à cura comum."),
+    ("sutil", "Sutil", "Difícil de perceber (Sutil 1 exige Percepção CD 20; Sutil 2 é indetectável). Em Escola de Magia "
+                       "representa magia não-verbal."),
+    ("incontrolável", "Incontrolável", "O poder se ativa quando o mestre decidir (como visões proféticas), fora do "
+                                       "controle consciente do personagem."),
+    ("metamorfo", "Metamorfo", "Ao mudar de forma com Morfar, o personagem também assume as características físicas "
+                               "da forma escolhida."),
+    ("progressivo", "Progressivo", "Se o alvo continuar falhando nos testes de resistência, o efeito piora "
+                                   "automaticamente um grau por rodada."),
 ]
 
 # Condições (livro básico, cap. 8). Chave: trecho procurado (minúsculo).
@@ -330,6 +341,10 @@ def _secao_equipamento(npc, dados, relatorio):
     quantidades = npc["ficha"].get("quantidades", {})
     ataques = _ataques_por_nome(relatorio)
     itens, qualidades, textos = [], set(), []
+    if npc.get("varinha") and npc["varinha"].get("texto_resumo"):
+        linha_varinha = npc["varinha"]["texto_resumo"].rstrip(".") + "."
+        itens.append({"nome": "Varinha personalizada", "etiqueta": "Varinha · 0 PP", "linhas": [linha_varinha]})
+        textos.append(linha_varinha)
     for item_id in dict.fromkeys(npc["ficha"].get("equipamento", [])):
         item = catalogo.get(item_id)
         if not item or item.get("kit"):

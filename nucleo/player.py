@@ -999,10 +999,70 @@ def _passos(dados, arquetipo, foco, vantagens_extras, so_vantagens_escolhidas, v
     return escalar.sem_repetidos(passos)
 
 
+def _resolver_varinha(dados, pedido):
+    """Resolve a personalização opcional da varinha (0 PP) sem alterar o orçamento nem o sorteio principal."""
+    catalogo = dados["jogador"].get("varinhas")
+    if not catalogo or not isinstance(pedido, dict):
+        return None
+    nucleo_id = str(pedido.get("nucleo") or "").strip()
+    if not nucleo_id:
+        return None
+    nucleos = {n["id"]: n for n in catalogo.get("nucleos", [])}
+    nucleo = nucleos.get(nucleo_id)
+    if not nucleo:
+        return None
+    madeiras = {m["id"]: m for m in catalogo.get("madeiras", [])}
+    madeira = madeiras.get(str(pedido.get("madeira") or "").strip())
+    comprimento = str(pedido.get("comprimento") or "").strip()
+    flexibilidade = str(pedido.get("flexibilidade") or "").strip()
+    escolas = catalogo.get("escolas", [])
+    escola_bonus = str(pedido.get("escola_bonus") or "").strip()
+    if escola_bonus not in escolas:
+        escola_bonus = nucleo.get("escola_padrao") or (escolas[0] if escolas else "")
+    escola_redutor = str(pedido.get("escola_redutor") or "").strip()
+    if escola_redutor not in escolas or escola_redutor == escola_bonus:
+        escola_redutor = next((e for e in escolas if e != escola_bonus), "")
+
+    if nucleo_id == "veela":
+        efeito = nucleo["regra"]
+    elif nucleo.get("usa_redutor") and escola_redutor:
+        efeito = f"+2 em {escola_bonus}, –2 em {escola_redutor}"
+        if nucleo_id == "serpente_rios":
+            efeito += " (anula –2 junto de outro núcleo de serpente)"
+    elif nucleo_id == "unicornio":
+        efeito = f"+2 em {escola_bonus}; usar Artes das Trevas / Mácula pode matar o núcleo"
+    elif nucleo_id == "dragao":
+        efeito = f"+2 em {escola_bonus}; falhas críticas geram acidente grave e muda lealdade se derrotado"
+    elif nucleo_id == "fenix":
+        efeito = f"+2 em {escola_bonus}; começa Não familiar (–2) até se provar digno"
+    else:
+        efeito = nucleo.get("regra", "")
+
+    partes = []
+    if madeira:
+        partes.append(madeira["nome"])
+    partes.append(nucleo["nome"])
+    if comprimento:
+        partes.append(comprimento)
+    if flexibilidade:
+        partes.append(flexibilidade)
+    resumo = f"{', '.join(partes)} — {efeito}" if efeito else ", ".join(partes)
+    return {
+        "nucleo": nucleo["nome"],
+        "madeira": madeira["nome"] if madeira else "",
+        "comprimento": comprimento,
+        "flexibilidade": flexibilidade,
+        "escola_bonus": escola_bonus if nucleo.get("usa_bonus") else "",
+        "escola_redutor": escola_redutor if nucleo.get("usa_redutor") else "",
+        "efeito": efeito,
+        "texto_resumo": resumo,
+    }
+
+
 def gerar_personagem(dados, arquetipo_id, np, foco_id, riqueza_id, complicacoes,
                      nome=None, jogador="", rng=None, equipamento=None, vantagens=None, implantes=None,
                      raca=None, variante=None, divindade=None, panteao=None, companheiro=None,
-                     parceiro=None):
+                     parceiro=None, varinha=None):
     """Gera uma ficha de PJ.
 
     equipamento: {"modo": "auto"} (padrão) ou {"modo": "manual", "ids": [...], "excesso": "pontos" | "divida"}.
@@ -1251,6 +1311,9 @@ def gerar_personagem(dados, arquetipo_id, np, foco_id, riqueza_id, complicacoes,
     divindade_resumo = resumo_da_divindade(divindade) if divindade else None
     if divindade:
         observacao += f" Divindade: {divindade['nome']} ({divindade['panteao']['nome'].lower()})."
+    varinha_resumo = _resolver_varinha(dados, varinha)
+    if varinha_resumo:
+        observacao += f" Varinha: {varinha_resumo['texto_resumo']}."
     escolhas = {"equipamento": "manual" if manual_equipamento else "auto",
                 "vantagens": "manual" if manual_vantagens else "auto"}
     if tem_implantes:
@@ -1266,6 +1329,7 @@ def gerar_personagem(dados, arquetipo_id, np, foco_id, riqueza_id, complicacoes,
         "arquetipo": {"id": arquetipo["id"], "nome": arquetipo["nome"]},
         "raca": {"id": raca["id"], "nome": raca["nome"]} if raca else None,
         "divindade": divindade_resumo,
+        "varinha": varinha_resumo,
         "capanga": False,
         "np_pretendido": np,
         "faixa": {"np": np, "nome": arquetipo["nome"],

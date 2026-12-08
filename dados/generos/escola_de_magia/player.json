@@ -106,6 +106,392 @@
       "poderes": []
     }
   ],
+  "quiz_raca": {
+    "titulo": "Teste do Chapéu Seletor (10 perguntas)",
+    "descricao": "Opcional: responda às perguntas abaixo para o Chapéu Seletor indicar sua Casa automaticamente (em caso de empate, você escolhe entre elas).",
+    "perguntas": [
+      {
+        "id": "p1",
+        "texto": "1. Diante de uma porta proibida trancada...",
+        "opcoes": [
+          {
+            "texto": "Enfrenta o perigo de frente",
+            "raca": "grifinoria"
+          },
+          {
+            "texto": "Estuda as runas antes de abrir",
+            "raca": "corvinal"
+          },
+          {
+            "texto": "Só entra se um amigo precisar",
+            "raca": "lufa_lufa"
+          },
+          {
+            "texto": "Avalia o ganho e quem está olhando",
+            "raca": "sonserina"
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "texto": "2. Qual aula mais empolga você?",
+        "opcoes": [
+          {
+            "texto": "Defesa Contra as Artes das Trevas",
+            "raca": "grifinoria"
+          },
+          {
+            "texto": "Feitiços ou Transfiguração",
+            "raca": "corvinal"
+          },
+          {
+            "texto": "Herbologia ou Trato de Criaturas",
+            "raca": "lufa_lufa"
+          },
+          {
+            "texto": "Poções ou História da Magia",
+            "raca": "sonserina"
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "texto": "3. Como lida com um colega injustiçado?",
+        "opcoes": [
+          {
+            "texto": "Intervém na hora",
+            "raca": "grifinoria"
+          },
+          {
+            "texto": "Junta provas para expor o caso",
+            "raca": "corvinal"
+          },
+          {
+            "texto": "Acolhe e ajuda quem sofreu",
+            "raca": "lufa_lufa"
+          },
+          {
+            "texto": "Vira o jogo a favor do grupo",
+            "raca": "sonserina"
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "texto": "4. O que mais teme perder?",
+        "opcoes": [
+          {
+            "texto": "A coragem diante dos amigos",
+            "raca": "grifinoria"
+          },
+          {
+            "texto": "A lucidez e a curiosidade",
+            "raca": "corvinal"
+          },
+          {
+            "texto": "A confiança das pessoas próximas",
+            "raca": "lufa_lufa"
+          },
+          {
+            "texto": "O controle do próprio destino",
+            "raca": "sonserina"
+          }
+        ]
+      },
+      {
+        "id": "p5",
+        "texto": "5. Em um duelo difícil, confia mais em...",
+        "opcoes": [
+          {
+            "texto": "Reflexo e ousadia",
+            "raca": "grifinoria"
+          },
+          {
+            "texto": "Repertório variado de feitiços",
+            "raca": "corvinal"
+          },
+          {
+            "texto": "Resistência e ajuda mútua",
+            "raca": "lufa_lufa"
+          },
+          {
+            "texto": "Astúcia e ponto fraco do rival",
+            "raca": "sonserina"
+          }
+        ]
+      },
+      {
+        "id": "p6",
+        "texto": "6. Como prefere estudar para os N.O.M.s?",
+        "opcoes": [
+          {
+            "texto": "Praticando feitiços em duelo",
+            "raca": "grifinoria"
+          },
+          {
+            "texto": "Lendo livros extras na biblioteca",
+            "raca": "corvinal"
+          },
+          {
+            "texto": "Fazendo grupo de estudo",
+            "raca": "lufa_lufa"
+          },
+          {
+            "texto": "Focando no que traz nota e prestígio",
+            "raca": "sonserina"
+          }
+        ]
+      },
+      {
+        "id": "p7",
+        "texto": "7. Qual qualidade mais admira?",
+        "opcoes": [
+          {
+            "texto": "Bravura",
+            "raca": "grifinoria"
+          },
+          {
+            "texto": "Sabedoria",
+            "raca": "corvinal"
+          },
+          {
+            "texto": "Lealdade",
+            "raca": "lufa_lufa"
+          },
+          {
+            "texto": "Determinação",
+            "raca": "sonserina"
+          }
+        ]
+      },
+      {
+        "id": "p8",
+        "texto": "8. Se encontrar um artefato estranho...",
+        "opcoes": [
+          {
+            "texto": "Testa ou protege de imediato",
+            "raca": "grifinoria"
+          },
+          {
+            "texto": "Pesquisa sua origem",
+            "raca": "corvinal"
+          },
+          {
+            "texto": "Entrega ou compartilha com o grupo",
+            "raca": "lufa_lufa"
+          },
+          {
+            "texto": "Guarda a vantagem até entender seu poder",
+            "raca": "sonserina"
+          }
+        ]
+      },
+      {
+        "id": "p9",
+        "texto": "9. No Quadribol, o melhor momento é...",
+        "opcoes": [
+          {
+            "texto": "A jogada arriscada decisiva",
+            "raca": "grifinoria"
+          },
+          {
+            "texto": "A leitura tática do campo",
+            "raca": "corvinal"
+          },
+          {
+            "texto": "A vitória construída pelo time",
+            "raca": "lufa_lufa"
+          },
+          {
+            "texto": "A jogada limpa e implacável pelo título",
+            "raca": "sonserina"
+          }
+        ]
+      },
+      {
+        "id": "p10",
+        "texto": "10. Como quer ser lembrado?",
+        "opcoes": [
+          {
+            "texto": "Como quem fez o que era certo",
+            "raca": "grifinoria"
+          },
+          {
+            "texto": "Como uma mente brilhante",
+            "raca": "corvinal"
+          },
+          {
+            "texto": "Como alguém com quem sempre contar",
+            "raca": "lufa_lufa"
+          },
+          {
+            "texto": "Como quem alcançou grandeza",
+            "raca": "sonserina"
+          }
+        ]
+      }
+    ]
+  },
+  "varinhas": {
+    "titulo": "Personalizar Varinha (Núcleo, Madeira e Afinidade — 0 PP)",
+    "descricao": "Opcional: defina núcleo, madeira (Calendário Celta), comprimento, flexibilidade e afinidade (+2 / complicação ou –2 em outra escola, sem custo em PP).",
+    "escolas": [
+      "Feitiços",
+      "Duelo / Defesa",
+      "Transfiguração",
+      "Encantamentos",
+      "Cura",
+      "Artes das Trevas",
+      "Adivinhação"
+    ],
+    "nucleos": [
+      {
+        "id": "unicornio",
+        "nome": "Pelo de Unicórnio",
+        "usa_bonus": true,
+        "usa_redutor": false,
+        "regra": "+2 na escola escolhida; sem redutor, mas usar Artes das Trevas / Mácula pode matar o núcleo."
+      },
+      {
+        "id": "dragao",
+        "nome": "Fibra de Coração de Dragão",
+        "usa_bonus": true,
+        "usa_redutor": false,
+        "regra": "+2 na escola escolhida (+3 em Artes das Trevas se escolhida, a critério do mestre); falhas críticas geram acidente grave e pode mudar de lealdade se derrotado."
+      },
+      {
+        "id": "fenix",
+        "nome": "Pena de Fênix",
+        "usa_bonus": true,
+        "usa_redutor": false,
+        "escola_padrao": "Duelo / Defesa",
+        "regra": "+2 em Duelo / Feitiços; começa como Não familiar (–2) até conquistar lealdade em cena marcante."
+      },
+      {
+        "id": "serpente_rios",
+        "nome": "Chifre de Serpente dos Rios",
+        "usa_bonus": true,
+        "usa_redutor": true,
+        "regra": "+2 na escola escolhida e –2 em outra (anula o –2 ao atuar junto de outro bruxo com núcleo de serpente)."
+      },
+      {
+        "id": "veela",
+        "nome": "Cabelo de Veela",
+        "usa_bonus": false,
+        "usa_redutor": false,
+        "regra": "+2 e –2 aleatórios por dia (o Mestre sorteia); Sangue de Veela ou grande astúcia ganham +2 extra diário."
+      },
+      {
+        "id": "outro",
+        "nome": "Outro núcleo (Testrálio, Pássaro-Trovão, Kelpie etc.)",
+        "usa_bonus": true,
+        "usa_redutor": true,
+        "regra": "+2 numa escola e –2 em outra, com peculiaridade narrativa do núcleo."
+      }
+    ],
+    "madeiras": [
+      {
+        "id": "sorveira",
+        "nome": "Sorveira (21 jan – 17 fev)",
+        "traco": "Mente pura e proteção contra Artes das Trevas"
+      },
+      {
+        "id": "freixo",
+        "nome": "Freixo (18 fev – 17 mar)",
+        "traco": "Teimosa e fiel ao primeiro dono"
+      },
+      {
+        "id": "amieiro",
+        "nome": "Amieiro (18 mar – 14 abr)",
+        "traco": "Prestativa e forte em magia não-verbal"
+      },
+      {
+        "id": "salgueiro",
+        "nome": "Salgueiro (15 abr – 12 mai)",
+        "traco": "Cura e potencial oculto; atrai inseguranças"
+      },
+      {
+        "id": "pilriteiro",
+        "nome": "Pilriteiro (13 mai – 9 jun)",
+        "traco": "Natureza conflituosa; ótima em cura e maldições"
+      },
+      {
+        "id": "carvalho",
+        "nome": "Carvalho Inglês (10 jun – 7 jul)",
+        "traco": "Coragem, força, lealdade e magia natural"
+      },
+      {
+        "id": "azevinho",
+        "nome": "Azevinho (8 jul – 4 ago)",
+        "traco": "Protetora e rara; busca missões difíceis"
+      },
+      {
+        "id": "aveleira",
+        "nome": "Aveleira (5 ago – 1 set)",
+        "traco": "Sensível às emoções do dono"
+      },
+      {
+        "id": "videira",
+        "nome": "Videira (2 set – 29 set)",
+        "traco": "Personalidades profundas e visão além do óbvio"
+      },
+      {
+        "id": "hera",
+        "nome": "Hera / Azevinho (30 set – 27 out)",
+        "traco": "Determinação silenciosa (usa perfil ou Azevinho)"
+      },
+      {
+        "id": "junco",
+        "nome": "Junco / Caniço (28 out – 24 nov)",
+        "traco": "Articulada e corajosa; boa em proteção"
+      },
+      {
+        "id": "sabugueiro",
+        "nome": "Sabugueiro (25 nov – 23 dez)",
+        "traco": "Raríssima, associada a destinos incomuns"
+      },
+      {
+        "id": "betula",
+        "nome": "Bétula / Personalidade (24 dez – 20 jan)",
+        "traco": "Definida pelo temperamento (favorece cura)"
+      },
+      {
+        "id": "olmo",
+        "nome": "Olmo (Personalidade)",
+        "traco": "Presença, elegância e menos acidentes mágicos"
+      },
+      {
+        "id": "teixo",
+        "nome": "Teixo (Personalidade)",
+        "traco": "Poder intenso sobre vida e morte"
+      }
+    ],
+    "comprimentos": [
+      "8\" (20 cm — rara, estilo elegante)",
+      "9\" (23 cm)",
+      "10\" (25 cm)",
+      "10,5\" (27 cm)",
+      "11\" (28 cm)",
+      "11,5\" (29 cm)",
+      "12\" (30 cm)",
+      "12,5\" (32 cm)",
+      "13\" (33 cm)",
+      "14\" (35 cm)",
+      "15\" (38 cm — rara, estilo dramático)"
+    ],
+    "flexibilidades": [
+      "Dobrável (adapta-se fácil)",
+      "Suave (gentil e acolhedora)",
+      "Flexível (aberta a mudanças)",
+      "Razoavelmente Flexível (pragmática)",
+      "Maleável (equilibrada sob pressão)",
+      "Áspera (direta e mordaz)",
+      "Maciça (firme nos compromissos)",
+      "Rígida (austera e exigente)",
+      "Resoluta (código moral inabalável)",
+      "Inflexível (orgulhosa e constante)"
+    ]
+  },
   "arquetipos": [
     {
       "id": "estudante",
@@ -115,6 +501,7 @@
         "Ritualista"
       ],
       "vantagens_opcionais": [
+        "Artífice",
         "Sorte",
         "Rolamento Defensivo",
         "Iniciativa Aprimorada",
@@ -359,12 +746,13 @@
     {
       "id": "bruxo_formado",
       "nome": "Bruxo formado",
-      "conceito": "Adulto graduado: auror, curandeiro ou pesquisador (recomendado NP 7 a 10).",
+      "conceito": "Adulto graduado: auror, curandeiro, pesquisador, inominável, atleta ou comerciante (recomendado NP 7 a 10).",
       "vantagens_essenciais": [
         "Ritualista",
         "Iniciativa Aprimorada"
       ],
       "vantagens_opcionais": [
+        "Artífice",
         "Sorte",
         "Rolamento Defensivo",
         "Bem Informado",
@@ -509,6 +897,115 @@
           "armas": [],
           "itens": [
             "livros_ano"
+          ]
+        },
+        {
+          "id": "inominavel",
+          "nome": "Inominável",
+          "descricao": "Pesquisador sigiloso do Departamento de Mistérios, voltado a mente, segredos e magia arcana.",
+          "implantes": [
+            "legilimens",
+            "salvio_hexia"
+          ],
+          "implantes_opcionais": [
+            "fidelius",
+            "finite_incantatem",
+            "homenum_revelio",
+            "aparatacao"
+          ],
+          "falhas": [
+            {
+              "id": "varinha_removivel",
+              "nome": "Varinha (Removível)",
+              "arranjo": "Varinha",
+              "custo": -1,
+              "descricao": "Sem a varinha o bruxo não consegue conjurar os feitiços do arranjo (pode ser desarmado)."
+            }
+          ],
+          "vantagens": [
+            "Memória Eidética"
+          ],
+          "prioridades": [
+            "habilidade:Int",
+            "pericia:Especialidade: Teoria Mágica",
+            "pericia:Investigação",
+            "defesa:Vontade"
+          ],
+          "armas": [],
+          "itens": [
+            "livros_ano"
+          ]
+        },
+        {
+          "id": "quadribol_pro",
+          "nome": "Jogador de Quadribol Profissional",
+          "descricao": "Atleta da Liga profissional, especialista em voo veloz e reflexos em tempestades.",
+          "implantes": [
+            "aresto_momentum",
+            "ascendio"
+          ],
+          "implantes_opcionais": [
+            "accio",
+            "expelliarmus",
+            "impervius",
+            "aparatacao"
+          ],
+          "falhas": [
+            {
+              "id": "varinha_removivel",
+              "nome": "Varinha (Removível)",
+              "arranjo": "Varinha",
+              "custo": -1,
+              "descricao": "Sem a varinha o bruxo não consegue conjurar os feitiços do arranjo (pode ser desarmado)."
+            }
+          ],
+          "vantagens": [],
+          "prioridades": [
+            "pericia:Veículos",
+            "pericia:Atletismo",
+            "pericia:Acrobacia",
+            "habilidade:Agi"
+          ],
+          "armas": [],
+          "itens": [
+            "vassoura_corrida"
+          ]
+        },
+        {
+          "id": "comerciante_beco",
+          "nome": "Comerciante / Alquimista do Beco",
+          "descricao": "Mercador especializado em poções, artefatos encantados e atendimento no Beco Diagonal.",
+          "implantes": [
+            "reparo",
+            "finite_incantatem"
+          ],
+          "implantes_opcionais": [
+            "geminio",
+            "alohomora",
+            "protego_maxima",
+            "aparatacao"
+          ],
+          "falhas": [
+            {
+              "id": "varinha_removivel",
+              "nome": "Varinha (Removível)",
+              "arranjo": "Varinha",
+              "custo": -1,
+              "descricao": "Sem a varinha o bruxo não consegue conjurar os feitiços do arranjo (pode ser desarmado)."
+            }
+          ],
+          "vantagens": [
+            "Artífice"
+          ],
+          "prioridades": [
+            "pericia:Especialidade: Poções",
+            "pericia:Persuasão",
+            "habilidade:Int",
+            "pericia:Especialidade: Teoria Mágica"
+          ],
+          "armas": [],
+          "itens": [
+            "kit_pocoes"
           ]
         }
       ],
