@@ -564,11 +564,11 @@ Nem todos os perigos do Velho Oeste causam dano físico direto por projétil ou 
 | **1º Grau** | **1 a 5 pontos abaixo da CD** | **Leve:** *Tonto* **OU** *Impedido* **OU** *Prejudicado* **OU** *Vulnerável* **OU** *Fatigado* | O veneno/efeito começa a pesar. O alvo sofre um incômodo inicial (ex: perde metade do movimento ou sofre -2 nos testes). |
 | **2º Grau** | **6 a 10 pontos abaixo da CD** | **Moderada:** *Atordoado* **OU** *Imóvel* **OU** *Desabilitado* **OU** *Exausto* **OU** *Caído* | O efeito trava o monstro/personagem! Ele fica sem agir, preso ao chão ou com **-5 em todos os testes**. |
 | **3º Grau** | **11 a 15 pontos abaixo da CD** | **Grave:** *Incapacitado* **OU** *Paralisado* **OU** *Adormecido* **OU** *Transformado* **OU** *Controlado* | O alvo cai indefeso, entra em rigidez total de paralisia, desmaia ou é dominado. |
-| **4º Grau** | **16 ou mais pontos abaixo da CD** | **Crítica / Colapso:** *Incapacitado + Coma / Toxidade Extrema / Mutação Definitiva* | O corpo ou mente do alvo entra em colapso total (ex: veneno mortal que exige estabilização para não matar). |
+| **4º Grau** *(só na letalidade Mortal, a padrão; seção 6.5)* | **16 ou mais pontos abaixo da CD** | **Crítica / Colapso:** *Incapacitado + Coma / Toxidade Extrema / Mutação Definitiva* | O corpo ou mente do alvo entra em colapso total (ex: veneno mortal que exige estabilização para não matar). |
 
 ### 6.2 Dano Letal e Condições de Tiro [Guia do Mestre + Casa]
 
-Armas de fogo, lâminas e explosivos usam a regra de **Dano Letal** do Guia do Mestre. O grau de falha no salvamento de Resistência (contra CD 15 + graduação de Dano) define a condição:
+Armas de fogo, lâminas e explosivos usam a regra de **Dano Letal** do Guia do Mestre. Esta é a letalidade **Mortal**, a padrão do faroeste; as outras duas (Heroica e Equilibrada) estão na seção 6.5. O grau de falha no salvamento de Resistência (contra CD 15 + graduação de Dano) define a condição:
 
 | **Grau de Falha** | **Margem no d20** | **Condição Aplicada** | **O que acontece na prática?** |
 | --- | --- | --- | --- |
@@ -602,6 +602,67 @@ Ao ficar moribundo, o personagem faz na hora um **teste de Fortitude CD 15**, e 
 
 Outra pessoa pode estabilizá-lo com **Tratamento CD 15** (ação padrão). A vantagem **Duro de Matar** estabiliza automaticamente.
 
+### 6.5 Níveis de letalidade [Básico + Guia do Mestre + Casa]
+
+Quão fácil é morrer é uma escolha da mesa, não da ficha: o personagem é o mesmo nos três níveis. O que muda são a **tabela de Dano**, a **Aflição** (o 4º grau), o **moribundo** e a **recuperação**. O **Escudo do Mestre** do site tem um seletor de letalidade (Heroica, Equilibrada ou Mortal) que troca essas tabelas na tela, no PDF e na planilha. Sem escolha, o padrão do faroeste é **Mortal**: é a regra das seções 6.2 a 6.4 e 7.1.
+
+| | **Heroica** | **Equilibrada** | **Mortal** (padrão) |
+|----|----|----|----|
+| **Origem** | Livro básico, sem mudanças | [Casa] | Dano Letal do Guia do Mestre |
+| **Ideia** | Ninguém morre de um tiro só; o bando deixa o herói amarrado no deserto e ele escapa. | Bala deixa marca, mas só morre quem já está caído e leva outro tiro. | O 4º grau já deixa moribundo; um tiro bem dado pode ser o fim. |
+| **Dano padrão** (socos, coronhadas, garrafadas) | Tabela do livro básico para todos os ataques | Tabela do livro básico | Tabela do livro básico |
+| **Dano letal** (tiros, lâminas, explosivos) | Igual ao padrão | Ferido; o –1 não some sozinho | Ferido, com 3º grau desabilitado e 4º grau moribundo |
+| **Moribundo** | Só quem já está incapacitado e falha de novo | Só quem já está incapacitado e falha de novo | O 4º grau de dano letal já deixa moribundo |
+| **Aflição** | Três graus | Três graus | Três graus mais o 4º grau [Casa] (veja a seção 6.1) |
+| **Recuperação** | Uma condição de dano por minuto | Uma condição de dano por hora | Uma condição por hora (por dia na escala brutal; seção 7.1) |
+| **Combina com** | Faroeste de matinê, heróis lendários, campanhas curtas | Faroeste de aventura, com tiroteios frequentes | Faroeste spaghetti e revisionista, em que cada duelo pode matar |
+
+Em todos os níveis, o salvamento é **d20 + Resistência contra CD 15 + Dano**, o moribundo faz **Fortitude CD 15** a cada rodada (dois graus de sucesso estabilizam, três graus de falha somados matam), **Tratamento CD 15** estabiliza, **Duro de Matar** estabiliza sozinho e um **ponto heroico** remove tonto, atordoado ou fatigado na hora.
+
+#### Heroica
+
+Uma só tabela para todos os ataques, a do livro básico:
+
+| **Grau de falha** | **Efeito** |
+|----|----|
+| Sucesso | Sem efeito. |
+| 1º grau (1 a 5) | –1 nos próximos salvamentos de Resistência (cumulativo). |
+| 2º grau (6 a 10) | –1 e tonto até o fim do próximo turno. |
+| 3º grau (11 a 15) | –1 e abatido (tonto e impedido). Se já estava abatido, aplique o 4º grau. |
+| 4º grau (16 ou mais) | Incapacitado. |
+
+Incapacitado que falha de novo fica moribundo; moribundo que falha morre. Para matar de propósito (o tiro de misericórdia), use a manobra **Ataque Final**. A recuperação é a do livro básico: **uma condição de dano por minuto** de descanso, da pior para a melhor, e a fadiga some com uma hora.
+
+#### Equilibrada [Casa]
+
+Socos, coronhadas e garrafadas usam a tabela da Heroica. **Tiros, lâminas e explosivos** usam a tabela letal:
+
+| **Grau de falha** | **Efeito (dano letal)** |
+|----|----|
+| Sucesso | Sem efeito. |
+| 1º grau (1 a 5) | Ferido: –1 na Resistência (cumulativo). |
+| 2º grau (6 a 10) | Ferido e tonto até o fim do próximo turno. |
+| 3º grau (11 a 15) | Ferido e abatido (tonto e impedido). |
+| 4º grau (16 ou mais) | Incapacitado. |
+
+O –1 de ferido **não some sozinho**: só com descanso. Incapacitado que falha de novo fica moribundo. Na recuperação, o personagem tira **uma condição de dano por hora** de descanso, da pior para a melhor (cada –1 de ferido é uma condição); o Tratamento de longo prazo reduz o tempo em uma graduação.
+
+#### Mortal
+
+Socos, coronhadas e garrafadas continuam na tabela padrão. O dano letal usa a tabela da seção 6.2:
+
+| **Grau de falha** | **Efeito (dano letal)** |
+|----|----|
+| Sucesso | Sem efeito. |
+| 1º grau (1 a 5) | Ferido: –1 na Resistência (cumulativo). |
+| 2º grau (6 a 10) | Ferido e tonto até o fim do próximo turno. |
+| 3º grau (11 a 15) | Ferido, abatido e desabilitado (–5 em todos os testes). |
+| 4º grau (16 ou mais) | Incapacitado e moribundo. |
+
+O 4º grau já deixa moribundo, sem esperar outro tiro. **Opcional:** cinco ou mais graus de falha contra dano letal matam na hora (seção 6.3). Na Aflição, vale o **4º grau [Casa]**: colapso, com coma, toxicidade extrema ou mutação definitiva (o veneno de cascavel que exige estabilização). A recuperação é a **lenta** da seção 7.1: 1 hora de descanso por condição, da pior para a melhor, ou 1 dia na escala brutal.
+
+**Como escolher.** Para o grupo que quer duelar ao meio-dia sem medo, use a Heroica. Para tiroteios frequentes em que o grupo precisa continuar de pé na sessão seguinte, a Equilibrada. Para o faroeste em que cada saque pode ser o último, a Mortal. A mesa pode mudar de nível no meio da campanha, porque nenhuma ficha precisa ser refeita.
+
 ---
 
 ## 7. Cura e recuperação
@@ -610,7 +671,7 @@ Com a recuperação lenta, o ritmo de super-herói ("balançar a cabeça e volta
 
 ### 7.1 Recuperação Lenta [Guia do Mestre + Casa]
 
-Para fechar o pacote "pé no chão", lembre-se: no M&M padrão, essas condições somem em minutos. No seu faroeste, use a regra de **Recuperação Lenta**:
+Para fechar o pacote "pé no chão", lembre-se: no M&M padrão, essas condições somem em minutos. No seu faroeste, use a regra de **Recuperação Lenta** (é a da letalidade Mortal; a Heroica e a Equilibrada estão na seção 6.5):
 
 1. **Ferido (-1):** Recupera 1 ponto por hora de descanso (ou por dia, se quiser ser brutal).
 2. **Condições graves (Abatido, Desabilitado):** Só começam a ser recuperadas depois que todas as penalidades de -1 forem removidas, ou exigem um teste de **Tratamento** (CD 15) para estabilizar.

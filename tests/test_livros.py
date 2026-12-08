@@ -85,6 +85,29 @@ def test_livro_do_mestre_da_fantasia_explica_os_tres_niveis_de_letalidade():
     assert len(titulos) == len(set(titulos))
 
 
+@pytest.mark.parametrize("genero, inicio, fim, padrao", [
+    ("faroeste", "### 6.5 Níveis de letalidade", "## 7. Cura e recuperação", "**Mortal** (padrão)"),
+    ("cyberpunk", "### 6.5 Níveis de letalidade", "## 7. Cura e recuperação", "**Equilibrada** (padrão)"),
+])
+def test_livros_do_mestre_explicam_os_tres_niveis_de_letalidade(genero, inicio, fim, padrao):
+    """Faroeste e Cyberpunk repetem as tabelas de Dano do Escudo do Mestre, com o padrão do gênero."""
+    from nucleo import escudo
+    dados = data_loader.carregar_genero(genero)
+    texto = livros.caminho_do_texto(genero, "mestre").read_text(encoding="utf-8")
+    secao = texto[texto.index(inicio):texto.index(fim)]
+    montado = escudo.montar(genero, dados)
+    assert padrao in secao
+    assert f"**{escudo.LETALIDADES[escudo.letalidade_padrao(montado)]}** (padrão)" == padrao
+    for modo in escudo.LETALIDADES:
+        assert f"#### {escudo.LETALIDADES[modo]}" in secao
+        tabela = escudo._dano(montado["letalidade"], modo)
+        coluna = -1 if modo != "heroica" else 1
+        for linha in tabela["linhas"][1:]:
+            assert linha[coluna].rstrip(".") in secao, (genero, modo, linha[coluna])
+    titulos = re.findall(r"^### (\d+\.\d+) ", texto, re.M)
+    assert len(titulos) == len(set(titulos))
+
+
 def test_livros_disponiveis_e_download():
     cliente = app.app.test_client()
     for genero in data_loader.generos_disponiveis():

@@ -70,6 +70,12 @@ O Escudo do Mestre permite alternar entre três níveis de risco físico sem mud
 | **4º grau** (–16 ou menos) | **Incapacitado** | **Incapacitado** *(só fica moribundo se já incapacitado sofrer nova falha)* | **Incapacitado e moribundo na hora** |
 | **Ritmo de recuperação** | 1 condição de dano por **minuto** de descanso | **1 condição de dano por hora `[Casa]`**, da pior para a melhor (Tratamento de longo prazo reduz 1 graduação de tempo) | **Sem atendimento: 1 condição por dia `[Casa]`**. **Com Tratamento de longo prazo e repouso em hospital: 1 a cada 8 horas `[Casa]`** |
 
+Na Heroica, a mesma tabela vale para todos os ataques; para matar de propósito, use a manobra **Ataque Final**. Na Equilibrada e na Mortal, os ataques padrão (socos, coronhadas e cassetetes) continuam na coluna Heroica. O –1 de ferido **não some sozinho**: só com descanso.
+
+**Morte instantânea (opcional) `[Guia do Mestre]`:** na Mortal, cinco ou mais graus de falha contra dano letal matam na hora, sem passar por moribundo. Reserve para o Shoggoth, a escopeta à queima-roupa e a queda do penhasco de Innsmouth.
+
+**Como escolher.** Para uma campanha *pulp*, em que os investigadores trocam socos com cultistas e saltam de aviões, use a Heroica. Para a investigação clássica, em que o perigo maior é a mente, a Equilibrada (padrão). Para o horror cru, em que um tiro de cultista na viela escura pode encerrar a carreira do investigador, a Mortal. A mesa pode mudar de nível no meio da campanha, porque nenhuma ficha precisa ser refeita; a **Sanidade** (seção 5) é a mesma nos três.
+
 ### Estado Moribundo `[Básico]`
 
 Sempre que um personagem fica **moribundo** (pelo 4º grau letal na letalidade *Mortal*, ou por sofrer nova falha já estando *incapacitado*):

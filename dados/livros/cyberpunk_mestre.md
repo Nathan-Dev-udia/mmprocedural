@@ -664,7 +664,7 @@ O Guia aplica o "1 natural atinge um aliado" só a granadas, morteiros e artilha
 
 ### 6.1 Tiros são letais [Guia do Mestre + Casa]
 
-Armas de fogo, lâminas, explosivos e implantes de ataque usam a regra de **Dano Letal** do Guia do Mestre. O grau de falha no salvamento de Resistência define a condição:
+Armas de fogo, lâminas, explosivos e implantes de ataque usam a regra de **Dano Letal** do Guia do Mestre. A tabela abaixo é a da letalidade **Mortal**; a Equilibrada (padrão do Escudo) e a Heroica estão na seção 6.5. O grau de falha no salvamento de Resistência define a condição:
 
 | Grau de falha | Pontos abaixo da CD | Condição |
 |----|----|----|
@@ -681,7 +681,7 @@ Socos, coronhadas, munição de borracha e armas atordoantes continuam usando a 
 
 No RED, quando dois dados de dano dão 6, a vítima sofre uma **lesão crítica**: um efeito duradouro e 5 de dano extra. No M&M [Casa]:
 
-- **Quando acontece:** num **acerto crítico** com dano letal (20 natural que supera a defesa), ou quando o alvo sofre o **3º grau de falha ou pior** contra dano letal. Um personagem **moribundo** que é atingido de novo também sofre uma.
+- **Quando acontece:** num **acerto crítico** com dano letal (20 natural que supera a defesa), ou quando o alvo sofre o **3º grau de falha ou pior** contra dano letal (na letalidade Equilibrada, só o 4º grau; seção 6.5). Um personagem **moribundo** que é atingido de novo também sofre uma.
 - **O que acontece:** role 2d6 na tabela do corpo (ou na da cabeça, se foi um tiro mirado na cabeça). Se sair uma lesão que o alvo já tem, role de novo.
 - **Dano extra:** a lesão soma –1 na Resistência do alvo (como mais um ferimento).
 - Capangas não sofrem lesões críticas: eles simplesmente caem.
@@ -740,6 +740,67 @@ Outra pessoa pode estabilizá-lo com **Tratamento CD 15** (ação padrão). A va
 
 > No RED, cada lesão crítica grave piora o *Death Save*. Aqui, as lesões marcadas com "complicação permanente" e a lesão no pescoço fazem esse papel.
 
+### 6.5 Níveis de letalidade [Básico + Guia do Mestre + Casa]
+
+Quão fácil é morrer é uma escolha da mesa, não da ficha: o personagem é o mesmo nos três níveis. O que muda são a **tabela de Dano**, quando sai a **lesão crítica**, o **moribundo** e a **recuperação**. O **Escudo do Mestre** do site tem um seletor de letalidade (Heroica, Equilibrada ou Mortal) que troca essas tabelas na tela, no PDF e na planilha. Sem escolha, o padrão do Escudo é **Equilibrada**. A tabela da seção 6.1 e o relógio da cura da seção 7.1 são a **Mortal**, para quem quer o Futuro Sombrio no máximo.
+
+| | **Heroica** | **Equilibrada** (padrão) | **Mortal** |
+|----|----|----|----|
+| **Origem** | Livro básico, sem mudanças | [Casa] | Dano Letal do Guia do Mestre |
+| **Ideia** | Ninguém morre de uma rajada só; a gangue joga o edgerunner na caçamba e ele acorda. | Bala deixa marca, mas só morre quem já está no chão e leva outra. | O 4º grau já deixa moribundo; um tiro mirado na cabeça pode ser o fim. |
+| **Dano padrão** (socos, borracha, atordoantes) | Tabela do livro básico para todos os ataques | Tabela do livro básico | Tabela do livro básico |
+| **Dano letal** (tiros, lâminas, explosivos, implantes de ataque) | Igual ao padrão | Ferido; o –1 não some sozinho | Ferido, com 3º grau desabilitado e 4º grau moribundo |
+| **Lesão crítica** (seção 6.2) | Não usa | No 4º grau de dano letal | No 3º e no 4º grau de dano letal |
+| **Moribundo** | Só quem já está incapacitado e falha de novo | Só quem já está incapacitado e falha de novo | O 4º grau de dano letal já deixa moribundo |
+| **Recuperação** | Uma condição de dano por minuto | Uma condição de dano por hora | Uma condição por dia (relógio da cura, seção 7.1) |
+| **Combina com** | Campanha cinematográfica, estilo filme de ação | Bicos e tiroteios frequentes, a campanha padrão | Sobrevivência nas ruas, em que cada bico pode matar |
+
+Em todos os níveis, o salvamento é **d20 + Resistência contra CD 15 + Dano**, o moribundo faz **Fortitude CD 15** a cada rodada (dois graus de sucesso estabilizam, três graus de falha somados matam), **Tratamento CD 15** estabiliza, **Duro de Matar** estabiliza sozinho e um **ponto heroico** remove tonto, atordoado ou fatigado na hora. O **Airhypo** com estabilizante, a **Trauma Team** e o **Nanorreparo** (seções 6.4, 7.3 e 7.4) valem em qualquer nível.
+
+#### Heroica
+
+Uma só tabela para todos os ataques, a do livro básico, sem lesões críticas:
+
+| **Grau de falha** | **Efeito** |
+|----|----|
+| Sucesso | Sem efeito. |
+| 1º grau (1 a 5) | –1 nos próximos salvamentos de Resistência (cumulativo). |
+| 2º grau (6 a 10) | –1 e tonto até o fim do próximo turno. |
+| 3º grau (11 a 15) | –1 e abatido (tonto e impedido). Se já estava abatido, aplique o 4º grau. |
+| 4º grau (16 ou mais) | Incapacitado. |
+
+Incapacitado que falha de novo fica moribundo; moribundo que falha morre. Para matar de propósito, use a manobra **Ataque Final**. A recuperação é a do livro básico: **uma condição de dano por minuto** de descanso, da pior para a melhor, e a fadiga some com uma hora.
+
+#### Equilibrada [Casa]
+
+Socos, munição de borracha e armas atordoantes usam a tabela da Heroica. **Tiros, lâminas, explosivos e implantes de ataque** usam a tabela letal:
+
+| **Grau de falha** | **Efeito (dano letal)** |
+|----|----|
+| Sucesso | Sem efeito. |
+| 1º grau (1 a 5) | Ferido: –1 na Resistência (cumulativo). |
+| 2º grau (6 a 10) | Ferido e tonto até o fim do próximo turno. |
+| 3º grau (11 a 15) | Ferido e abatido (tonto e impedido). |
+| 4º grau (16 ou mais) | Incapacitado. Rola uma lesão crítica. |
+
+O –1 de ferido **não some sozinho**: só com descanso. Incapacitado que falha de novo fica moribundo. A lesão crítica sai no 4º grau e no acerto crítico com dano letal (seção 6.2). Na recuperação, o personagem tira **uma condição de dano por hora** de descanso, da pior para a melhor (cada –1 de ferido é uma condição); o Tratamento de longo prazo reduz o tempo em uma graduação. As lesões críticas seguem a própria tabela.
+
+#### Mortal
+
+Socos, borracha e atordoantes continuam na tabela padrão. O dano letal usa a tabela da seção 6.1:
+
+| **Grau de falha** | **Efeito (dano letal)** |
+|----|----|
+| Sucesso | Sem efeito. |
+| 1º grau (1 a 5) | Ferido: –1 na Resistência (cumulativo). |
+| 2º grau (6 a 10) | Ferido e tonto até o fim do próximo turno. |
+| 3º grau (11 a 15) | Ferido, abatido e desabilitado (–5 em todos os testes). Rola uma lesão crítica. |
+| 4º grau (16 ou mais) | Incapacitado e moribundo. Rola uma lesão crítica. |
+
+O 4º grau já deixa moribundo, sem esperar outro tiro. **Opcional:** cinco ou mais graus de falha contra dano letal matam na hora (seção 6.3). A recuperação é o **relógio da cura** da seção 7.1: 1 condição por dia de descanso, da pior para a melhor; com um Medtech cuidando (Tratamento CD 15), 16 horas por condição.
+
+**Como escolher.** Para a mesa que quer cenas de ação de cinema, use a Heroica. Para a campanha de bicos e tiroteios em que o grupo precisa voltar à rua na semana seguinte, a Equilibrada. Para a sobrevivência crua do Futuro Sombrio, em que cada lesão empurra o personagem para o cromo e para a cyberpsicose, a Mortal. A mesa pode mudar de nível no meio da campanha, porque nenhuma ficha precisa ser refeita.
+
 ---
 
 ## 7. Cura e recuperação
@@ -748,7 +809,7 @@ Com a recuperação lenta, o ritmo de super-herói dá lugar às clínicas de po
 
 ### 7.1 O relógio da cura [Guia do Mestre + Casa]
 
-Nas regras padrão, o personagem recupera uma condição de dano **por minuto** de descanso. Com dano letal:
+Nas regras padrão, o personagem recupera uma condição de dano **por minuto** de descanso. Com dano letal na letalidade Mortal (a Equilibrada usa 1 condição por hora; seção 6.5):
 
 - Recupera **1 condição por dia de descanso** (recomendado para o cyberpunk: no RED, um personagem recupera só alguns pontos de vida por dia). Mesas mais cinematográficas podem usar **1 por hora**, como no guia do faroeste.
 - A cura vai da pior condição para a melhor:
