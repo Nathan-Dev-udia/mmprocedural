@@ -1,0 +1,29 @@
+      <section class="passo" data-passo="equipamento" role="tabpanel" hidden>
+        <fieldset class="escolha-form" id="pj-bloco-equipamento">
+          <legend class="titulo-passo">Armas e itens</legend>
+          <div class="modo-escolha">
+            <label><input type="radio" name="pj-equipamento-modo" value="auto" checked> Sortear de acordo com o arquétipo</label>
+            <label><input type="radio" name="pj-equipamento-modo" value="manual"> Escolher</label>
+          </div>
+          <div id="pj-equipamento-lista" class="lista-escolha" hidden>
+            <p id="pj-equipamento-contador" class="contador"></p>
+            <div id="pj-excesso" class="excesso" hidden>
+              <p class="excesso-titulo">Passou do dinheiro. Como pagar a diferença?</p>
+              <label><input type="radio" name="pj-excesso" value="pontos" checked> <span id="pj-excesso-pontos"></span></label>
+              <label><input type="radio" name="pj-excesso" value="divida"> <span id="pj-excesso-divida"></span></label>
+            </div>
+            <div id="pj-equipamento-grupos"></div>
+          </div>
+        </fieldset>
+        <details id="pj-bloco-quadribol" class="quiz-raca" hidden>
+          <summary id="pj-quadribol-titulo">Posição de Quadribol (opcional — 0 PP)</summary>
+          <p id="pj-quadribol-descricao" class="dica"></p>
+          <div class="campos">
+            <label class="campo">
+              <span>Posição no time</span>
+              <select id="pj-quadribol-posicao"></select>
+            </label>
+          </div>
+          <p id="pj-quadribol-resumo" class="dica"></p>
+        </details>
+      </section>

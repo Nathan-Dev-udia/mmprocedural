@@ -1,0 +1,26 @@
+      <section class="passo" data-passo="raca" role="tabpanel" hidden>
+        <h2 class="titulo-passo">Raça</h2>
+        <div class="campos">
+          <label class="campo">
+            <span>Raça</span>
+            <select id="pj-raca"></select>
+            <small id="pj-raca-descricao"></small>
+          </label>
+          <div class="campo">
+            <span>Traços raciais</span>
+            <ul id="pj-raca-tracos" class="tracos"></ul>
+            <small id="pj-raca-custo"></small>
+          </div>
+        </div>
+        <details id="pj-quiz-raca" class="quiz-raca" hidden>
+          <summary id="pj-quiz-raca-titulo">Teste do Chapéu Seletor</summary>
+          <p id="pj-quiz-raca-descricao" class="dica"></p>
+          <div id="pj-quiz-raca-perguntas" class="quiz-perguntas"></div>
+          <div class="botoes quiz-acoes">
+            <button type="button" id="pj-quiz-raca-calcular" class="botao principal pequeno">Descobrir Casa</button>
+            <button type="button" id="pj-quiz-raca-limpar" class="botao pequeno">Limpar respostas</button>
+          </div>
+          <div id="pj-quiz-raca-resultado" class="quiz-resultado" aria-live="polite" hidden></div>
+        </details>
+        <p class="dica">Os traços raciais custam pontos do orçamento, como qualquer outra característica.</p>
+      </section>

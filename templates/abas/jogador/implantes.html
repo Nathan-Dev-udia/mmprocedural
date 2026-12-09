@@ -1,0 +1,49 @@
+      <section class="passo" data-passo="implantes" role="tabpanel" hidden>
+        <fieldset class="escolha-form" id="pj-bloco-implantes">
+          <legend class="titulo-passo" id="pj-implantes-titulo">Poderes</legend>
+          <div class="modo-escolha">
+            <label><input type="radio" name="pj-implantes-modo" value="auto" checked> Sortear de acordo com o arquétipo</label>
+            <label><input type="radio" name="pj-implantes-modo" value="manual"> Escolher</label>
+          </div>
+          <div id="pj-implantes-lista" class="lista-escolha" hidden>
+            <p id="pj-implantes-contador" class="contador"></p>
+            <div id="pj-implantes-grupos"></div>
+          </div>
+        </fieldset>
+        <details id="pj-bloco-varinha" class="quiz-raca" hidden>
+          <summary id="pj-varinha-titulo">Personalizar Varinha (Núcleo, Madeira e Afinidade — 0 PP)</summary>
+          <p id="pj-varinha-descricao" class="dica"></p>
+          <div class="campos">
+            <label class="campo">
+              <span>Núcleo</span>
+              <select id="pj-varinha-nucleo"></select>
+              <small id="pj-varinha-nucleo-regra"></small>
+            </label>
+            <label class="campo">
+              <span>Madeira (Calendário Celta / Personalidade)</span>
+              <select id="pj-varinha-madeira"></select>
+              <small id="pj-varinha-madeira-traco"></small>
+            </label>
+            <label class="campo">
+              <span>Comprimento</span>
+              <select id="pj-varinha-comprimento"></select>
+            </label>
+            <label class="campo">
+              <span>Flexibilidade</span>
+              <select id="pj-varinha-flexibilidade"></select>
+            </label>
+            <label class="campo" id="pj-varinha-escola-bonus-campo">
+              <span>Escola favorecida (+2)</span>
+              <select id="pj-varinha-escola-bonus"></select>
+            </label>
+            <label class="campo" id="pj-varinha-escola-redutor-campo" hidden>
+              <span>Escola prejudicada (–2)</span>
+              <select id="pj-varinha-escola-redutor"></select>
+            </label>
+          </div>
+          <div class="botoes quiz-acoes">
+            <button type="button" id="pj-varinha-sortear" class="botao pequeno">Sortear varinha</button>
+          </div>
+          <p id="pj-varinha-resumo" class="dica"></p>
+        </details>
+      </section>

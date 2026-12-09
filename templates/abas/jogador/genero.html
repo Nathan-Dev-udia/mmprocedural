@@ -1,0 +1,80 @@
+      <section class="passo" data-passo="genero" role="tabpanel">
+        <h2 class="titulo-passo">Gênero da campanha</h2>
+        <div class="campos">
+          <label class="campo">
+            <span>Gênero</span>
+            <select id="genero"></select>
+            <small id="genero-descricao"></small>
+          </label>
+          <label class="campo">
+            <span>Nível da campanha (opcional)</span>
+            <select id="pj-np-campanha"></select>
+            <small id="pj-np-campanha-descricao"></small>
+          </label>
+        </div>
+        <p class="dica">Trocar o gênero recarrega a página com os arquétipos, equipamentos e preços dele.</p>
+        {% set deste_genero = livros | selectattr("genero", "equalto", opcoes.genero.id) | list %}
+        {% set planilhas_deste_genero = planilhas | selectattr("genero", "equalto", opcoes.genero.id) | list %}
+        {% if deste_genero or planilhas_deste_genero %}
+        {% set tipos_livro = deste_genero[0].tipos if deste_genero else [] %}
+        {% set principais = tipos_livro | select("in", ["jogador", "mestre"]) | list %}
+        {% set suplementos = tipos_livro | reject("in", ["jogador", "mestre"]) | list %}
+        {% set tipos_planilha = planilhas_deste_genero[0].tipos if planilhas_deste_genero else [] %}
+        <div class="materiais-genero">
+          <div class="materiais-cabecalho">
+            <span class="materiais-titulo">Materiais de apoio — {{ opcoes.genero.nome }}</span>
+          </div>
+          {% if principais %}
+          <div class="materiais-principais">
+            {% for tipo in principais %}
+            <a class="botao pequeno destaque material-principal" data-livro href="{{ url_for('materiais.baixar_livro', genero_id=opcoes.genero.id, tipo=tipo) }}">
+              <span>{{ nomes_dos_livros[tipo] }}</span>
+              <span class="badge-formato badge-docx">DOCX</span>
+            </a>
+            {% endfor %}
+          </div>
+          {% endif %}
+          {% if suplementos or tipos_planilha %}
+          <details class="materiais-extras">
+            <summary>
+              {% if suplementos and tipos_planilha %}
+              Suplementos e planilhas ({{ suplementos | length }} {{ 'guia' if suplementos | length == 1 else 'guias' }} · {{ tipos_planilha | length }} {{ 'planilha' if tipos_planilha | length == 1 else 'planilhas' }})
+              {% elif suplementos %}
+              Guias e suplementos ({{ suplementos | length }})
+              {% else %}
+              Planilhas de consulta ({{ tipos_planilha | length }})
+              {% endif %}
+            </summary>
+            <div class="materiais-grid">
+              {% if suplementos %}
+              <div class="materiais-grupo">
+                <h4>Guias e suplementos (.docx)</h4>
+                <div class="materiais-lista">
+                  {% for tipo in suplementos %}
+                  <a class="material-link" data-livro href="{{ url_for('materiais.baixar_livro', genero_id=opcoes.genero.id, tipo=tipo) }}">
+                    <span>{{ nomes_dos_livros[tipo] }}</span>
+                    <span class="badge-formato badge-docx">DOCX</span>
+                  </a>
+                  {% endfor %}
+                </div>
+              </div>
+              {% endif %}
+              {% if tipos_planilha %}
+              <div class="materiais-grupo">
+                <h4>Planilhas de consulta (.xlsx)</h4>
+                <div class="materiais-lista">
+                  {% for tipo in tipos_planilha %}
+                  <a class="material-link" href="{{ url_for('materiais.baixar_planilha', genero_id=opcoes.genero.id, tipo=tipo) }}">
+                    <span>{{ nomes_das_planilhas[tipo] }}</span>
+                    <span class="badge-formato badge-xlsx">XLSX</span>
+                  </a>
+                  {% endfor %}
+                </div>
+              </div>
+              {% endif %}
+            </div>
+          </details>
+          {% endif %}
+        </div>
+        {% endif %}
+      </section>
