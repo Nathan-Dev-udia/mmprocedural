@@ -100,7 +100,7 @@ Muitos obstáculos da fantasia não se resolvem com um teste só: escalar o pare
 
 **Pontos heroicos.** Dê um ponto heroico a quem propõe uma solução boa e divertida, quando uma falha deixa a situação muito pior ou quando você complica a cena de propósito.
 
-As perseguições (9.14), as armadilhas em fases (14.5), forçar a montaria (14.8) e os desastres (14.11) são cenas de desafio com regras prontas.
+As perseguições (9.14), as armadilhas em fases (14.5), forçar a montaria (14.8), os desastres (14.11) e o ritual em combate (7.6.1) são cenas de desafio com regras prontas.
 
 ### 2.4 Tabela de medidas (resumida)
 
@@ -624,30 +624,88 @@ Todas as magias de ataque à distância usam **uma única perícia: Combate à D
 
 ### 7.6 Rituais [Básico + Casa]
 
-O livro básico tem regras de **rituais mágicos** para personagens com a vantagem **Ritualista** (essencial para mago, clérigo e druida no gerador, e para o caçador de monstros). Um ritual é um poder de **uso único** que exige tempo e um teste de **Especialidade: Magia**:
+O livro básico tem regras de **rituais mágicos** para personagens com a vantagem **Ritualista** (essencial para mago, clérigo e druida no gerador, e para o caçador de monstros). Um ritual é um poder de **uso único** que exige tempo e um teste de **Especialidade: Magia**.
 
-- **Projeto:** o mestre define o efeito e o custo em PP. Projetar leva **4 horas por PP** e pede Especialidade: Magia contra **CD 10 + custo**.
-- **Realização:** leva **10 minutos por PP** e pede outro teste contra a mesma CD.
-- **Duração:** o ritual dura **uma cena**.
-- **Falha:** uma falha no projeto torna o ritual inútil; três ou mais graus de falha criam um defeito que o mestre decide.
-- **Improvisar:** gastando 1 ponto heroico, o ritualista pula o projeto e realiza o ritual em um número de **rodadas** igual ao custo, com um teste contra **CD 15 + custo**.
+**Quanto custa um ritual [Básico].** O custo **não é uma nota de dificuldade que o mestre inventa**. O livro diz que rituais "são semelhantes a invenções: poderes utilizáveis apenas uma vez", e o custo de uma invenção é o **custo total em pontos de poder do efeito, com todos os extras e falhas** (só a falha Removível não conta). Na prática:
+
+1. **Escreva o efeito como se fosse um poder** comprado na ficha: efeito, graduação, extras e falhas.
+2. **Some os PP.** Esse total é o custo do ritual.
+3. O custo define a **CD** e o **tempo**. O ritualista **não gasta** esses PP: o preço é o tempo, o teste e os componentes.
+
+Exemplo: trazer um demônio de 90 PP é Invocar 6 (2 PP por graduação; cada graduação dá 15 PP ao invocado), então custa **12 PP**. Se ele vier obedecendo, aplique o extra Controlado (+1 por graduação): Invocar 6 Controlado custa **18 PP**.
+
+**As regras do ritual [Básico]:**
+
+- **Projeto:** projetar leva **4 horas por PP** (pesquisar grimórios, desenhar diagramas, consultar as estrelas) e pede Especialidade: Magia contra **CD 10 + custo**.
+- **Realização:** leva **10 minutos por PP** e pede outro teste contra a mesma CD. Um ritual de 10 PP consome 40 horas de projeto e 100 minutos de realização.
+- **Duração:** o efeito dura **uma cena**.
+- **Falha:** uma falha no projeto torna o ritual inútil; três ou mais graus de falha criam um **defeito** que o mestre decide.
+- **Improvisar:** gastando 1 ponto heroico, o ritualista pula o projeto e realiza o ritual em um número de **rodadas** igual ao custo, com um teste contra **CD 15 + custo**. Não dá para improvisar como teste de rotina. Uma falha desperdiça o tempo e o esforço.
 - **Limites:** o ritual respeita os limites do NP como qualquer efeito.
+- **Vários ritualistas [Básico + Casa]:** os ajudantes do círculo fazem **teste de equipe** (seção 2.3) e dão +2 ou +5 a quem conduz. É assim que um culto realiza rituais grandes demais para um só sacerdote.
 
-Como o teste pode ser de rotina (d20 = 10), um ritualista com +12 em Especialidade: Magia faz, sem risco, rituais de até 12 PP fora de combate.
+Como o teste pode ser de rotina (d20 = 10), um ritualista com +12 em Especialidade: Magia faz, sem risco, rituais de até 12 PP fora de combate. Com +12 e quatro acólitos ajudando (+5), chega a 17 PP.
 
-**Rituais de D&D como rituais de M&M (exemplos):**
+**Tabela de custo de rituais.** Use as faixas como parâmetro: ache o exemplo mais parecido com o que você quer e ajuste a graduação.
 
-| Magia ritual no D&D | Efeito no M&M | Custo aproximado | CD |
-|----|----|----|----|
-| Detectar magia | Sentidos 2 (detectar magia, à distância) | 2 PP | 12 |
-| Falar com os mortos | Sentidos 4 (pós-cognição, só com mortos), como a magia do gerador | 4 PP | 14 |
-| Augúrio | Sentidos (precognição) e Segunda Chance, como a magia do gerador | 3 PP | 13 |
-| Proteção contra o mal | Imunidade a efeitos de controle de criaturas malignas, ou +5 de Vontade limitada | 5 a 10 PP | 15 a 20 |
-| Círculo mágico contra demônios | Armadilha ou Imunidade com área, a critério do mestre | 10 PP ou mais | 20 ou mais |
+| Custo | Porte | CD (normal / improvisado) | Realização (improvisado) | Exemplos |
+|----|----|----|----|----|
+| 1–2 PP | Truque | 11–12 / 16–17 | 10–20 min (1–2 rodadas) | *Alarme:* Sentidos 1 (sentir quem cruza o círculo), 1 PP. *Detectar magia:* Sentidos 2 (detectar magia, à distância), 2 PP. *Falar com animais:* Compreender 1 (animais), 2 PP. |
+| 3–5 PP | Menor | 13–15 / 18–20 | 30–50 min (3–5 rodadas) | *Augúrio:* Sentidos (precognição) e Segunda Chance, 3 PP. *Rastrear pelo sangue:* Sentidos 3 (detectar o dono do sangue, à distância, rastrear), 3 PP. *Falar com os mortos:* Sentidos 4 (pós-cognição, só com mortos), 4 PP. *Proteção contra o mal:* Imunidade 5 (controle vindo de criaturas malignas), 5 PP. |
+| 6–10 PP | Médio | 16–20 / 21–25 | 1h–1h40 (6–10 rodadas) | *Chamar um elemental menor:* Invocar 4 (servo de 60 PP), 8 PP. *Círculo mágico contra demônios:* Imunidade ou Armadilha com Área, 10 PP ou mais. |
+| 11–20 PP | Maior | 21–30 / 26–35 | 1h50–3h20 (11–20 rodadas) | *Invocar um demônio:* Invocar 6 (servo de 90 PP), 12 PP. *Abrir um portal para outro plano:* Movimento 3 (Viagem Dimensional, qualquer plano), Afeta Outros, Área, cerca de 12 PP. *Ressurreição:* Cura 5 com Ressurreição, 15 PP (veja a seção 10.8 e os componentes caros abaixo). *Dissipar toda a magia:* Nulificar 10 (Amplo: magia), 20 PP. *Chamar um dragão jovem (NP 10):* Invocar 10, 20 PP. |
+| 21–40 PP | Grandioso | 31–50 / 36–55 | 3h30–6h40 (21–40 rodadas) | *Chamar um dragão jovem obediente:* Invocar 10 Controlado, 30 PP. *Chamar um dragão adulto obediente (NP 13):* Invocar 13 Controlado, 39 PP. |
+| 41+ PP | Dispositivo de trama | — | — | Trazer um deus, abrir os portões do inferno, apagar o sol. O Guia do Mestre trata entidades desse porte como **dispositivos de trama**: nenhuma rolagem decide se acontece, só a aventura (os componentes, a conjunção dos astros, os sacrifícios). |
+
+Para invocações, a graduação de Invocar é igual ao **NP da criatura** (e cada graduação dá 15 PP a ela). Barateie com a falha **Atitude** (–1 ou –2 por graduação): a criatura chega indiferente ou hostil, inclusive com quem a chamou. É um ótimo gancho para cultistas que acham que vão controlar o que estão invocando.
+
+**Rituais de D&D.** Uma magia com a etiqueta *ritual* no D&D vira ritual em M&M direto pela tabela. Para magias sem essa etiqueta, prefira um poder no arranjo; deixe para ritual só o que é grande, lento ou raro.
 
 **Tradição e perícia [Casa].** O livro manda usar Especialidade: Magia. Na fantasia, deixe cada tradição usar a sua perícia de conhecimento: Especialidade: Religião para clérigos e paladinos, Especialidade: Natureza para druidas, Especialidade: Bruxo para o caçador de monstros. O próprio gerador já faz isso no Mestre do culto, que usa Conhecimentos do Culto nos rituais.
 
 **Componentes caros [D&D + Casa].** Rituais que no D&D consomem componentes caros (o diamante de uma ressurreição) continuam consumindo: cobre o preço em peças de ouro e faça a busca pelo componente virar aventura.
+
+### 7.6.1 Ritual em combate: o relógio [Guia do Mestre + Casa]
+
+Pelas regras normais, ritual nenhum cabe num combate: um ritual de 30 PP leva 5 horas, e mesmo improvisado leva 30 rodadas, enquanto uma luta raramente passa de 10 rodadas (1 minuto). Só que a cena clássica da fantasia é justamente essa: o culto entoa o cântico, o portal se abre, e os heróis têm poucas rodadas para impedir. O Guia do Mestre resolve com a **cena de desafio/conflito** (como "completar um ritual antigo enquanto um exército de demônios ataca"), e pede que a meta seja **menor** que a de um desafio comum, porque ninguém dá atenção total às duas metades da cena.
+
+**1. O ritual já está em andamento.** Quando a luta começa, o projeto está pronto e as horas de preparo já passaram. Falta só o **trecho final**, e é ele que vira o relógio. Um componente indispensável (a pedra, o sangue do herdeiro, o grimório) pode ser a última peça: o relógio só começa quando ele está no círculo.
+
+**2. Monte o relógio pelo custo do ritual:**
+
+| Custo do ritual | Graus para completar | Falhas para arruinar | **CD do relógio** | Duração típica |
+|----|----|----|----|----|
+| Até 10 PP | 4 | 2 | 10 + metade do custo | 2–4 rodadas |
+| 11–25 PP | 6 | 3 | 10 + metade do custo | 3–6 rodadas |
+| 26–40 PP | 8 | 4 | 10 + metade do custo | 4–8 rodadas |
+
+A CD do relógio é mais baixa que a do ritual inteiro (10 + custo) porque a parte pesada do trabalho ficou para trás. Arredonde a metade para baixo.
+
+**3. A cada rodada, no turno de quem conduz:**
+
+- O condutor gasta a **ação padrão e a de movimento** e faz Especialidade: Magia (ou a perícia da tradição) contra a CD do relógio. Ele não sai do círculo.
+- Os ajudantes do círculo fazem **teste de equipe** (+2, ou +5 com três graus somados). Cada ajudante que ajuda não faz outra coisa na rodada.
+- **Cada grau de sucesso** avança o relógio em 1. **Cada teste falho** conta 1 falha; dois ou mais graus de falha contam 2.
+
+**4. O que os heróis podem fazer contra o ritual:**
+
+| Ação dos heróis | Efeito no relógio |
+|----|----|
+| Deixar o condutor **atordoado, incapacitado, agarrado ou fora do círculo** | A rodada não conta. Se ninguém assumir no turno seguinte, conta **1 falha por rodada** sem condutor. |
+| O condutor **falha num salvamento de Resistência** | –2 no teste do ritual naquela rodada. |
+| **Derrubar ajudantes** | Cada um a menos tira o bônus que ele daria no teste de equipe. |
+| **Quebrar o círculo** (apagar o diagrama, derrubar o altar, quebrar os braseiros): ação padrão com teste de perícia ou ataque contra a CD do relógio | **1 falha** (2 com três ou mais graus de sucesso). |
+| **Tirar o componente** do círculo (Prestidigitação, Desarmar, Agarrar) | O relógio **para** até o componente voltar. |
+| **Contrarritual:** um ritualista do grupo faz Especialidade: Magia contra a CD do relógio | Cada grau de sucesso **apaga 1 grau** do ritual. |
+| **Ponto heroico para editar a cena** ("o pilar rachado desaba em cima do círculo") | **1 falha**. |
+
+**5. Como termina:**
+
+- **O ritual se completa:** o efeito acontece (o portal abre, a criatura chega). Se o ritual se completou **com falhas acumuladas**, algo saiu torto: a criatura chega sem o extra Controlado (ou com a falha Atitude) e pode se voltar contra o culto, ou chega tonta na primeira rodada.
+- **O ritual é arruinado** (atingiu o limite de falhas): o efeito não acontece. Se o último teste teve três ou mais graus de falha, vem um **defeito**: o portal fica instável e solta criaturas menores por algumas rodadas, só um fragmento da entidade atravessa, a energia acumulada explode (dano em área igual à metade do custo), ou o condutor é arrastado para o outro lado.
+- **Todos os condutores caem antes do fim:** o ritual para. O que já foi feito pode virar gancho: o portal fica entreaberto, e outro culto pode tentar terminar o trabalho.
+
+**Exemplo: o portal do dragão.** O culto quer trazer um dragão jovem obediente: Invocar 10 Controlado, **30 PP**. O relógio é de **8 graus e 4 falhas**, com **CD 25** (10 + 15). O sumo-sacerdote tem Especialidade: Magia +12, e quatro acólitos ajudam (+5), então ele rola d20 + 17: passa com 8 ou mais e tira dois graus com 13 ou mais. Sem interferência, o dragão chega em umas 5 a 7 rodadas. Os heróis chegam com a pedra que falta. Assim que ela é posta no altar, o relógio começa, e cada acólito derrubado e cada braseiro quebrado conta.
 
 ### 7.7 O Mago rúnico e a falha Ativação [Básico + Casa]
 
