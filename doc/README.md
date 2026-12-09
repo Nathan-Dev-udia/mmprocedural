@@ -16,15 +16,15 @@ Este diretório centraliza a documentação de arquitetura funcional, histórico
 
 ## O que foi implementado
 
-### Núcleo da aplicação (`nucleo/` e `app.py`)
+### Núcleo da aplicação (`core/`, `features/` e `app.py`)
 - **Gerador de PJ e NPC** (`player.py`, `generator.py`, `validator.py`, `rules.py`, `power_profiles.py`, `complications.py`): geração procedural completa no sistema *Mutantes & Malfeitores 3ª Edição*, respeitando limites de NP, pareamentos de ataque/efeito e defesa/Resistência, tamanhos, moedas por gênero, carga/montarias e regras de Lado Sombrio no Star Wars (`lado_sombrio.py`).
 - **Companheiros** (`companions.py`): geração de aliados, familiares e montarias vinculados ao personagem.
 - **Exportação de fichas** (`formatter.py`, `pdf_export.py`, `docx_export.py`, `lado_sombrio_pdf.py`): visualização na interface web, texto simples, `.docx` e `.pdf` com diagrama de defesas e blocos temáticos.
 - **Bestiário** (`bestiario.py`): catálogo de criaturas escalável dinamicamente por NP, com visualização na aba própria e exportação em PDF/DOCX.
 - **Viagem e Eventos Aleatórios** (`viagem.py`): rolagem de encontros, clima/condições e eventos por terreno/rota. Na Fantasia Medieval, aceita **NP da campanha** e **tamanho do grupo** (*Grupo 3–5 PJs* ou *Solo 1–2 PJs*) para buscar criaturas compatíveis diretamente no Bestiário conforme o papel (*Lacaio*, *Soldado/Predador*, *Chefe*), exibindo resumo de ficha e link direto no NP sugerido.
 - **Escudo do Mestre** (`escudo.py`): tabelas de consulta rápida por gênero na interface web, PDF e planilha.
-- **Livros automáticos em `.docx`** (`nucleo/livros.py` + `dados/livros/*.md`): geração dinâmica de manuais combinando texto editorial com apêndices extraídos dos catálogos (`Vantagens`, `Efeitos`, `Extras e Falhas`, arquétipos, índices do bestiário, naves/hiperespaço e comércio).
-- **Planilhas de consulta em `.xlsx`** (`nucleo/planilhas.py`): exportação formatada de armas, itens, poderes e poções/alquimia por gênero.
+- **Livros automáticos em `.docx`** (`features/materiais/livros.py` + `dados/livros/*.md`): geração dinâmica de manuais combinando texto editorial com apêndices extraídos dos catálogos (`Vantagens`, `Efeitos`, `Extras e Falhas`, arquétipos, índices do bestiário, naves/hiperespaço e comércio).
+- **Planilhas de consulta em `.xlsx`** (`features/materiais/planilhas.py`): exportação formatada de armas, itens, poderes e poções/alquimia por gênero.
 - **Heróis Conhecidos** (`herois.py`): consulta a 664 fichas convertidas/auditadas (116 Marvel, 536 DC, 11 Invencível e 1 Outros).
 
 ### Resumo por gênero

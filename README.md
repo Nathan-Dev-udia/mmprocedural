@@ -22,29 +22,35 @@ python -m pytest
 
 ## Arquivos
 
+O código segue o `ARCHITECTURES_GUIDE.md` (Feature-first com Blueprints): `core/` guarda o motor que mais de uma aba usa (regras, validação, catálogos, geração e exportação das fichas) e `features/<aba>/` guarda as rotas e o que só aquela aba usa.
+
 | Caminho | O que faz |
 |----|----|
-| `app.py` | Rotas do Flask: a página e a API (`/api/gerar`, `/api/regerar`, `/api/jogador/...`, downloads). Toda chamada leva o `genero`. |
-| `nucleo/generator.py` | NPCs: escolhe a ficha-base, sorteia módulos conforme o estilo, aplica e tenta de novo se a combinação não servir. |
-| `nucleo/player.py` | Monta fichas de personagem de jogador (equipamento em dinheiro ou em pontos, implantes). |
-| `nucleo/escalar.py` | Sobe a ficha passo a passo (+1 por vez) seguindo prioridades, sempre dentro dos limites do NP. |
-| `nucleo/validator.py` | Calcula valores, custos e limites do NP de uma ficha pronta e define o status. Não sorteia nada. |
-| `nucleo/rules.py` | Tabelas do livro básico: custos, perícias, limites do NP. |
-| `nucleo/poderes.py` | Transforma um poder do catálogo (Perfis de Poder) em poder da ficha: custo, ajustes, ataque. |
-| `nucleo/data_loader.py` | Lê e confere os JSON de cada gênero. Mostra todos os erros de uma vez. |
-| `nucleo/formatter.py` | Monta os textos do cartão e o bloco para copiar. |
-| `nucleo/pdf_export.py`, `nucleo/docx_export.py` | Ficha editável em PDF e fichas em Word. |
-| `nucleo/referencia.py`, `nucleo/referencia_pdf.py` | Referência do personagem: páginas no fim do PDF, do DOCX e do TXT que explicam o que cada vantagem, poder (magia, sinal, implante) e item da ficha faz, o teste do alvo, quanto custa subir uma graduação e os termos de regra citados (efeitos, modificadores, condições). |
-| `nucleo/livros.py` | Livros do Jogador e do Mestre em .docx (texto de `dados/livros/` + apêndice gerado dos dados). |
-| `nucleo/planilhas.py` | Planilhas de armas, itens e poderes em .xlsx, geradas dos dados. |
-| `nucleo/escudo.py`, `nucleo/escudo_pdf.py`, `nucleo/escudo_xlsx.py` | Aba **Escudo do Mestre**: tabelas de consulta por gênero (veja a seção própria). |
-| `nucleo/sanidade.py`, `nucleo/sanidade_pdf.py` | Sanidade d100 do Chamado de Cthulhu e a 3ª página da ficha em PDF (Registro de Sanidade). |
-| `nucleo/viagem.py` | Aba **Rolagem de Eventos**: rola clima, se algo acontece, tipo de evento, evento, criatura e intensidade de um período de viagem. |
-| `nucleo/bestiario.py`, `nucleo/bestiario_pdf.py`, `nucleo/bestiario_docx.py` | Aba **Bestiário**: fichas prontas de `dados/bestiario/<gênero>/<categoria>/*.json`, com filtros (tipo, NP, papel, só possíveis chefes) e download em PDF ou DOCX. A quantidade gera várias cópias numeradas ("Carniçal 1, 2, 3"), cada uma com a sua linha de ferimentos; em PDF elas vêm num .zip. Cada criatura abre no NP padrão do arquivo; o campo NP da ficha a leva a outro NP (1 a 20) sem mexer no arquivo: cada NP a mais vale +1 em Força, Vigor, Agilidade, Destreza, Luta e Prontidão, nas defesas, nos ataques e nas graduações dos efeitos (`bestiario.no_np`), e os downloads saem nesse NP (`?np=12`). Criaturas com `"chefe": true` (ou papel com Chefe, Líder ou Solo) contam como possíveis chefes; fraquezas, maldições e restrições ficam em `complicacoes`, como nas fichas do livro básico. Formato das fichas, escolha do NP padrão e guia de conversão do D&D: [`dados/bestiario/README.md`](dados/bestiario/README.md). |
+| `app.py` | Cria o app Flask, registra as rotas e abre o navegador. |
+| `core/web.py` | Dados dos gêneros carregados ao subir o servidor, `VERSAO` do programa (suba a cada entrega), tipos MIME e funções usadas por todas as rotas. |
+| `core/caminhos.py` | Pastas do projeto (`RAIZ`, `dados/`, `static/`), para os módulos acharem os dados de onde estiverem. |
+| `features/<aba>/rotas.py` | O Blueprint de cada aba: `pagina` (página inicial; campos do formulário em `opcoes.py`), `npcs` (`/api/gerar`, `/api/regerar`), `jogador` (`/api/jogador/...`), `fichas` (downloads da ficha: PDF, DOCX, companheiro e .zip), `escudo`, `materiais` (livros e planilhas), `bestiario`, `herois` e `viagem`. Toda chamada leva o `genero`; a regra fica nos outros módulos. |
+| `core/geracao/generator.py` | NPCs: escolhe a ficha-base, sorteia módulos conforme o estilo, aplica e tenta de novo se a combinação não servir. |
+| `core/geracao/player.py` | Monta fichas de personagem de jogador (equipamento em dinheiro ou em pontos, implantes). |
+| `core/escalar.py` | Sobe a ficha passo a passo (+1 por vez) seguindo prioridades, sempre dentro dos limites do NP. |
+| `core/validator.py` | Calcula valores, custos e limites do NP de uma ficha pronta e define o status. Não sorteia nada. |
+| `core/rules.py` | Tabelas do livro básico: custos, perícias, limites do NP. |
+| `core/poderes.py` | Transforma um poder do catálogo (Perfis de Poder) em poder da ficha: custo, ajustes, ataque. |
+| `core/data_loader.py` | Lê e confere os JSON de cada gênero. Mostra todos os erros de uma vez. |
+| `core/formatter.py` | Monta os textos do cartão e o bloco para copiar. |
+| `core/export/pdf_export.py`, `core/export/docx_export.py` | Ficha editável em PDF e fichas em Word. |
+| `core/referencia.py`, `core/export/referencia_pdf.py` | Referência do personagem: páginas no fim do PDF, do DOCX e do TXT que explicam o que cada vantagem, poder (magia, sinal, implante) e item da ficha faz, o teste do alvo, quanto custa subir uma graduação e os termos de regra citados (efeitos, modificadores, condições). |
+| `features/materiais/livros.py` | Livros do Jogador e do Mestre em .docx (texto de `dados/livros/` + apêndice gerado dos dados). |
+| `features/materiais/planilhas.py` | Planilhas de armas, itens e poderes em .xlsx, geradas dos dados. |
+| `features/escudo/escudo.py`, `features/escudo/escudo_pdf.py`, `features/escudo/escudo_xlsx.py` | Aba **Escudo do Mestre**: tabelas de consulta por gênero (veja a seção própria). |
+| `core/geracao/sanidade.py`, `core/export/sanidade_pdf.py` | Sanidade d100 do Chamado de Cthulhu e a 3ª página da ficha em PDF (Registro de Sanidade). |
+| `features/viagem/viagem.py` | Aba **Rolagem de Eventos**: rola clima, se algo acontece, tipo de evento, evento, criatura e intensidade de um período de viagem. |
+| `core/bestiario.py`, `features/bestiario/bestiario_pdf.py`, `features/bestiario/bestiario_docx.py` | Aba **Bestiário**: fichas prontas de `dados/bestiario/<gênero>/<categoria>/*.json`, com filtros (tipo, NP, papel, só possíveis chefes) e download em PDF ou DOCX. A quantidade gera várias cópias numeradas ("Carniçal 1, 2, 3"), cada uma com a sua linha de ferimentos; em PDF elas vêm num .zip. Cada criatura abre no NP padrão do arquivo; o campo NP da ficha a leva a outro NP (1 a 20) sem mexer no arquivo: cada NP a mais vale +1 em Força, Vigor, Agilidade, Destreza, Luta e Prontidão, nas defesas, nos ataques e nas graduações dos efeitos (`bestiario.no_np`), e os downloads saem nesse NP (`?np=12`). Criaturas com `"chefe": true` (ou papel com Chefe, Líder ou Solo) contam como possíveis chefes; fraquezas, maldições e restrições ficam em `complicacoes`, como nas fichas do livro básico. Formato das fichas, escolha do NP padrão e guia de conversão do D&D: [`dados/bestiario/README.md`](dados/bestiario/README.md). |
 | `dados/comum/` | O que vale para todos os gêneros: `settings.json`, `styles.json`, `vantagens.json`, a ficha editável e o catálogo de poderes. |
 | `dados/generos/<id>/` | Um gênero: `genero.json`, `archetypes.json`, `modules.json`, `equipment.json`, `names.json`, `player.json`, `complications.json` e, se tiver, `powers.json`. |
 | `dados/viagem/<genero>.json` | Tabelas da Rolagem de Eventos de um gênero: `fantasia.json`, com a planilha de mesa ao lado (`fantasia.xlsx`, gerada por `ferramentas/gerar_planilha_viagem_witcher.py`), e `escola_de_magia.json` (gerado por `ferramentas/criar_escola_de_magia_viagem.py`; edite o script, não o JSON). Para um gênero novo ganhar rolagens, crie o arquivo dele com os mesmos campos; ele aparece sozinho no seletor de Categoria. |
 | `dados/escudo/<gênero>.json` | Conteúdo do Escudo do Mestre. Cthulhu e Cyberpunk são gerados por `ferramentas/criar_*_escudo.py`; fantasia e faroeste são editados à mão. |
+| `ferramentas/comparar_resultados.py` | Backup de resultados com sementes fixas (NPCs, PJs, bestiário, escudos, livros, planilhas, PDFs) e comparação entre dois backups: confere que mexer na organização do código não mudou nenhuma conta. Backups em `.snapshots/`, fora do git. |
 | `ferramentas/` | Scripts de apoio: extração do Perfis de Poder, criação da base do cyberpunk, da fantasia e do Cthulhu, e os escudos (`escudo_mm.py` guarda as regras gerais do livro básico usadas por eles). |
 | `templates/`, `static/` | A página (HTML, CSS e JavaScript). |
 | `tests/` | Testes com sementes fixas. |
@@ -97,7 +103,7 @@ Sem poderes. Equipamento em dólares, com as condições financeiras do Guia do 
 Investigadores comuns contra o horror cósmico. Tudo é gerado por `ferramentas/criar_cthulhu_base.py` (edite o script, não os JSON).
 
 - **Jogador:** 15 ocupações do CoC 7ª edição (rótulo "Ocupação"), cada uma com 2 a 4 especialidades. NP 1 a 5, padrão 3. Equipamento em dólares dos anos 20; seis condições financeiras do Nível de Crédito (Pobretão $20 a Ricaço $50.000).
-- **Sanidade d100** (`nucleo/sanidade.py`): SAN inicial = 45 + 5 × Vontade; máxima = 99 − 5 × graduação em `Especialidade: Mythos de Cthulhu`. A ficha mostra a Sanidade, e o PDF ganha uma 3ª página com o Registro de Sanidade.
+- **Sanidade d100** (`core/geracao/sanidade.py`): SAN inicial = 45 + 5 × Vontade; máxima = 99 − 5 × graduação em `Especialidade: Mythos de Cthulhu`. A ficha mostra a Sanidade, e o PDF ganha uma 3ª página com o Registro de Sanidade.
 - **NPCs:** cultista e policial de ronda; o **Bestiário** traz cultistas e aberrações do Mythos com a perda de SAN.
 - **Livros:** possui **Livro do Jogador** (`dados/livros/cthulhu_jogador.md`) e **Livro do Mestre** (`dados/livros/cthulhu_mestre.md`). A preparação está em `dados/generos/cthulhu/PREPARACAO_LIVROS.md`.
 
@@ -171,7 +177,7 @@ O programa entende os efeitos que mudam habilidades e defesas (Força Aumentada,
 
 ## Livros do Jogador e do Mestre
 
-Cada gênero tem um **Livro do Jogador** e um **Livro do Mestre** para baixar em .docx: botões no passo "Gênero" e links no rodapé. O texto fica em `dados/livros/<gênero>_<jogador|mestre>.md` (Markdown: títulos, listas, tabelas, citações, **negrito**, *itálico*). Ao baixar, `nucleo/livros.py` converte o texto e acrescenta um **apêndice montado dos dados** (classes e focos, raças, poderes, equipamento com preços, condição financeira, complicações e, no livro do mestre, os NPCs e seus tipos). Assim, mudar um JSON já muda o livro; só o texto corrido é editado à mão. O livro montado fica em memória até o .md mudar (montar leva alguns segundos).
+Cada gênero tem um **Livro do Jogador** e um **Livro do Mestre** para baixar em .docx: botões no passo "Gênero" e links no rodapé. O texto fica em `dados/livros/<gênero>_<jogador|mestre>.md` (Markdown: títulos, listas, tabelas, citações, **negrito**, *itálico*). Ao baixar, `features/materiais/livros.py` converte o texto e acrescenta um **apêndice montado dos dados** (classes e focos, raças, poderes, equipamento com preços, condição financeira, complicações e, no livro do mestre, os NPCs e seus tipos). Assim, mudar um JSON já muda o livro; só o texto corrido é editado à mão. O livro montado fica em memória até o .md mudar (montar leva alguns segundos).
 
 A fantasia tem ainda o **Livro das Classes e Subclasses** (`dados/livros/fantasia_classes.md`): uma explicação de como joga cada uma das 13 classes, 118 subclasses e 8 escolas do caçador de monstros. O texto tem marcadores como `{{classe:barbaro}}`, `{{subclasse:barbaro:totemico}}` e `{{escola:bruxo:cacador_monstros:lobo}}`, que viram o bloco "Na ficha" (habilidades, perícias, vantagens, magias e itens) montado dos dados na hora do download. O teste `test_livro_das_classes_explica_todas_as_classes_e_subclasses` falha se uma subclasse nova do gerador ficar sem texto.
 
@@ -180,12 +186,12 @@ A fantasia tem ainda o **Livro das Classes e Subclasses** (`dados/livros/fantasi
 A aba **Escudo do Mestre** mostra as tabelas de mesa do gênero (testes, combate, condições, perigos, objetos e as do gênero, como Sanidade no Cthulhu e NET no cyberpunk), com botões para imprimir e baixar em PDF (uma página por aba) e em planilha. Existe para fantasia, faroeste, Cthulhu, cyberpunk, Escola de Magia e Star Wars; um gênero ganha a aba quando tem `dados/escudo/<gênero>.json`.
 
 - **Letalidade:** um seletor na aba escolhe **Heroica** (livro básico: o 4º grau só incapacita), **Equilibrada** [Casa] (tiros deixam o –1 de ferido até a cura, mas só morre quem já está caído e é atingido de novo) ou **Mortal** (dano letal do Guia do Mestre: o 4º grau deixa moribundo). Mudam as tabelas de Dano, Aflição (o 4º grau [Casa] só no Mortal) e Moribundo e recuperação; a ficha não muda. A escolha vale para o PDF e a planilha (`/escudo/<gênero>.pdf?letalidade=heroica`). Padrão: Mortal no faroeste, Equilibrada nos outros (`"letalidade"` no JSON do escudo, com o que muda por gênero: quais ataques são letais, velocidade de cura, lesões críticas).
-- Blocos `{"tipo": "gerado"}` (queda, tempo de viagem, montarias, carga e a Tabela de Medidas) são calculados por `nucleo/escudo.py` a partir dos dados, para baterem com o gerador.
+- Blocos `{"tipo": "gerado"}` (queda, tempo de viagem, montarias, carga e a Tabela de Medidas) são calculados por `features/escudo/escudo.py` a partir dos dados, para baterem com o gerador.
 - As regras gerais (ações, manobras, condições, dano, Aflição, pontos heroicos, Tratamento) vêm de `ferramentas/escudo_mm.py`, conferido com o livro básico. O teste `test_regras_gerais_seguem_o_livro_basico` falha se voltar um termo de outro sistema.
 
 ## Planilhas
 
-Ao lado dos livros ficam as planilhas (.xlsx) do gênero. As da fantasia (**Armas**, **Itens** e **Poderes**) são montadas na hora a partir dos JSON por `nucleo/planilhas.py`, como o apêndice dos livros: a de poderes traz todas as magias, dons, Sinais, mutações e traços raciais, com estatística, arranjo, quem usa (classe, subclasse, escola ou raça) e o custo em cada NP. As do faroeste (**Armas** e **Itens**) também saem dos dados, com preço em dólar, classe, tiros, munição e distância das armas de fogo, e as folhas de referência das classes do *Manual dos Mecanismos*. Nos dois gêneros, a folha "Por comércio" agrupa tudo pela loja que vende (Armeiro, Armazém geral, Saloon, Ferreiro, Taberna…). Para um gênero passar a ter planilhas geradas, basta incluí-lo em `planilhas.GERADAS`.
+Ao lado dos livros ficam as planilhas (.xlsx) do gênero. As da fantasia (**Armas**, **Itens** e **Poderes**) são montadas na hora a partir dos JSON por `features/materiais/planilhas.py`, como o apêndice dos livros: a de poderes traz todas as magias, dons, Sinais, mutações e traços raciais, com estatística, arranjo, quem usa (classe, subclasse, escola ou raça) e o custo em cada NP. As do faroeste (**Armas** e **Itens**) também saem dos dados, com preço em dólar, classe, tiros, munição e distância das armas de fogo, e as folhas de referência das classes do *Manual dos Mecanismos*. Nos dois gêneros, a folha "Por comércio" agrupa tudo pela loja que vende (Armeiro, Armazém geral, Saloon, Ferreiro, Taberna…). Para um gênero passar a ter planilhas geradas, basta incluí-lo em `planilhas.GERADAS`.
 
 ## Heróis conhecidos
 
@@ -194,12 +200,12 @@ O gênero **Heróis conhecidos** (`dados/generos/herois/`) é um **catálogo** s
 - `marvel/`: 116 perfis do *Marvel Files* (M&M 2ª edição) convertidos para a 3ª edição, com custos fechados, vantagens/perícias em português e notas de conversão (veja o `README.md` da pasta).
 - `dc/volume1/` e `dc/volume2/`: 536 fichas publicadas em *DC Adventures: Heroes and Villains* (3ª edição); `traducoes/dc/` traz 532 traduções em português (8 conferidas manualmente com o livro e 524 adaptadas via `ferramentas/traduzir_dc.py`), enquanto 4 perfis permanecem em inglês para testar o fallback bruto.
 - `invencivel/` e `outros/`: 11 perfis de *Invencível* e 1 de *Outros* (*Kratos*), importados de `dados/livros/invencivel.md` por `ferramentas/importar_invencivel.py`.
-- `nucleo/herois.py` põe os formatos num padrão comum para a tela e `nucleo/herois_pdf.py` gera a ficha em PDF editável. Os PDFs de origem da Marvel e DC ficam fora do git.
+- `features/herois/herois.py` põe os formatos num padrão comum para a tela e `features/herois/herois_pdf.py` gera a ficha em PDF editável. Os PDFs de origem da Marvel e DC ficam fora do git.
 - Rotas: `/api/herois` (lista), `/api/herois/<id>` (ficha) e `/herois/<id>.pdf`.
 
 ## Peso, massa e Velocidade
 
-`dados/comum/medidas.json` é a **Tabela de Medidas** do livro básico (graduações –5 a 30 de massa, tempo, distância e volume); `nucleo/medidas.py` converte peso em graduação de massa (a menor graduação que alcança o valor; abaixo de –5, cada graduação divide a anterior pela metade) e Velocidade em km/h (Distância = Tempo + Velocidade, com uma hora = tempo 9). Na fantasia, cada item tem `peso` em kg, do Livro do Jogador (D&D 5e); `0` é o que o livro não pesa ("desprezível", sem graduação) e `peso_estimado` marca os que não estão no livro. Kits pesam a soma do conteúdo. Montarias têm `velocidade` (Guia do Mestre: Cavalo 4, Animal de rebanho 3) e `carga` em kg; veículos têm `peso` e `velocidade`. Os pesos ficam em `PESOS` no `ferramentas/criar_fantasia_base.py`, que avisa se algum item ficar sem peso.
+`dados/comum/medidas.json` é a **Tabela de Medidas** do livro básico (graduações –5 a 30 de massa, tempo, distância e volume); `core/medidas.py` converte peso em graduação de massa (a menor graduação que alcança o valor; abaixo de –5, cada graduação divide a anterior pela metade) e Velocidade em km/h (Distância = Tempo + Velocidade, com uma hora = tempo 9). Na fantasia, cada item tem `peso` em kg, do Livro do Jogador (D&D 5e); `0` é o que o livro não pesa ("desprezível", sem graduação) e `peso_estimado` marca os que não estão no livro. Kits pesam a soma do conteúdo. Montarias têm `velocidade` (Guia do Mestre: Cavalo 4, Animal de rebanho 3) e `carga` em kg; veículos têm `peso` e `velocidade`. Os pesos ficam em `PESOS` no `ferramentas/criar_fantasia_base.py`, que avisa se algum item ficar sem peso.
 
 ## Downloads
 

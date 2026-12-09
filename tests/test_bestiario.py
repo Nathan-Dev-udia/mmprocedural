@@ -8,7 +8,9 @@ from pathlib import Path
 from docx import Document
 
 import app
-from nucleo import bestiario, bestiario_docx, bestiario_pdf, pdf_export
+from core import bestiario
+from core.export import pdf_export
+from features.bestiario import bestiario_docx, bestiario_pdf
 
 
 def test_catalogo_contem_criaturas_e_variantes():
@@ -447,7 +449,7 @@ def test_descer_o_np_nunca_estoura_limites():
 def test_bestiario_cthulhu_fichas_coerentes():
     """Vantagens do catálogo, Aflição com três graus, fonte honesta e sem termos de D&D."""
     import re
-    from nucleo import rules
+    from core import rules
     vantagens = {v["nome"] for v in json.loads(
         (Path(__file__).parent.parent / "dados" / "comum" / "vantagens.json").read_text(encoding="utf-8"))["vantagens"]}
     proibido = ("desvantagem", "Necrótico", "necrótico", "Nefrófago", "Lacradora", "não-euclidiana", "Supernatural")

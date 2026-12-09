@@ -12,8 +12,8 @@ import sys
 
 # Importar o motor de termos do tradutor de heróis
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from nucleo.herois import _dividir_por_custo
-from nucleo import rules
+from features.herois.herois import _dividir_por_custo
+from core import rules
 from ferramentas import tradutor_herois as t
 
 RAIZ = Path(__file__).resolve().parent.parent

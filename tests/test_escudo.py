@@ -8,7 +8,8 @@ import pypdf
 import pytest
 
 import app
-from nucleo import data_loader, escudo, escudo_pdf, escudo_xlsx, medidas
+from core import data_loader, medidas
+from features.escudo import escudo, escudo_pdf, escudo_xlsx
 
 
 @pytest.fixture(scope="module")
@@ -119,7 +120,7 @@ def test_pagina_e_download():
 
 
 def test_escudo_cthulhu_usa_regras_do_mm_e_a_fonte_unica_de_sanidade():
-    from nucleo import sanidade
+    from core.geracao import sanidade
     dados = data_loader.carregar_genero("cthulhu")
     montado_c = escudo.montar("cthulhu", dados)
     dano = _bloco(montado_c, "Dano")

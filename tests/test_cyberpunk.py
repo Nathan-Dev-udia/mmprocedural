@@ -6,7 +6,8 @@ import random
 
 import pytest
 
-from nucleo import data_loader, formatter, generator, player, rules, validator
+from core import data_loader, formatter, rules, validator
+from core.geracao import generator, player
 
 
 @pytest.fixture(scope="module")

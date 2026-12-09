@@ -11,7 +11,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ))
 
-from nucleo import bestiario, rules  # noqa: E402
+from core import bestiario, rules  # noqa: E402
 
 PASTA = RAIZ / "dados" / "bestiario" / "fantasia"
 VANTAGENS_VALIDAS = {

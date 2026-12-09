@@ -5,7 +5,8 @@ import random
 import pytest
 
 import app
-from nucleo import bestiario, viagem
+from core import bestiario
+from features.viagem import viagem
 
 SITUACAO = {"area": "Média", "periodo": "Noite", "estacao": "Outono", "terreno": "Floresta",
             "situacao": "Acampado com fogueira"}

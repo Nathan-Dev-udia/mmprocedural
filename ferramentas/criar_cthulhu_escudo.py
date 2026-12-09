@@ -1,7 +1,7 @@
 """Gera o arquivo dados/escudo/cthulhu.json para o Escudo do Mestre de Chamado de Cthulhu.
 
 As regras gerais de M&M (ações, manobras, condições, dano, tratamento) vêm de ferramentas/escudo_mm.py; os textos de Sanidade (acessos de loucura, estados de
-loucura e recuperação) vêm de nucleo/sanidade.py, a mesma fonte da página de Sanidade do PDF da ficha.
+loucura e recuperação) vêm de core/geracao/sanidade.py, a mesma fonte da página de Sanidade do PDF da ficha.
 
 Uso: python ferramentas/criar_cthulhu_escudo.py
 """
@@ -13,7 +13,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ))
 
-from nucleo import sanidade  # noqa: E402
+from core.geracao import sanidade  # noqa: E402
 
 sys.path.insert(0, str(RAIZ / "ferramentas"))
 import escudo_mm as mm  # noqa: E402
@@ -453,7 +453,7 @@ CIDADE = {
     ],
 }
 
-# Tabelas de dano, Aflição e recuperação: geradas por nucleo/escudo.py conforme a letalidade escolhida.
+# Tabelas de dano, Aflição e recuperação: geradas por features/escudo/escudo.py conforme a letalidade escolhida.
 LETALIDADE = {
     "padrao": "equilibrada",
     "ataques_letais": "tiros, lâminas, garras e mordidas",
@@ -465,8 +465,8 @@ LETALIDADE = {
 
 escudo_cthulhu = {
     "_fonte": "Resumo das regras de Chamado de Cthulhu 7ª edição adaptadas para Mutantes & Malfeitores 3ª edição. "
-              "Gerado por ferramentas/criar_cthulhu_escudo.py; os textos de Sanidade vêm de nucleo/sanidade.py e os "
-              "blocos 'gerado' são calculados por nucleo/escudo.py.",
+              "Gerado por ferramentas/criar_cthulhu_escudo.py; os textos de Sanidade vêm de core/geracao/sanidade.py e os "
+              "blocos 'gerado' são calculados por features/escudo/escudo.py.",
     "genero": "cthulhu",
     "titulo": "Escudo do Mestre: Chamado de Cthulhu",
     "letalidade": LETALIDADE,

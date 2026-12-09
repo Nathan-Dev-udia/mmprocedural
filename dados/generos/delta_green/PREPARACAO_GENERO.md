@@ -11,7 +11,7 @@ relações pessoais e carreira.
 ## O que reaproveita
 
 - **Quase todo o gênero Cthulhu** (`dados/generos/cthulhu/`, `ferramentas/criar_cthulhu_base.py`):
-  - Sanidade d100 (`nucleo/sanidade.py`), a 3ª página da ficha (`nucleo/sanidade_pdf.py`) e o escudo com a aba de Sanidade;
+  - Sanidade d100 (`core/geracao/sanidade.py`), a 3ª página da ficha (`core/export/sanidade_pdf.py`) e o escudo com a aba de Sanidade;
   - o bestiário do Mythos (`dados/bestiario/cthulhu/`): carniçal, profundo, mi-go, shoggoth, cultistas;
   - a tabela de conversão de perícias do CoC (`dados/generos/cthulhu/PREPARACAO_GENERO.md`).
 - **Armas modernas** do cyberpunk (`dados/generos/cyberpunk/equipment.json`) como ponto de partida para pistolas, fuzis
@@ -21,7 +21,7 @@ relações pessoais e carreira.
 
 1. **Gênero próprio ou época dentro do Cthulhu?**
    - (a) **Gênero próprio** `delta_green` (sugestão): ocupações, equipamento e escudo diferentes o bastante; reaproveita
-     `nucleo/sanidade.py` sem duplicar código (basta `"sanidade": true` no `genero.json`).
+     `core/geracao/sanidade.py` sem duplicar código (basta `"sanidade": true` no `genero.json`).
    - (b) **Época dentro do Cthulhu:** exigiria um seletor de época no gerador, que não existe.
 
 ## Outras decisões
@@ -62,6 +62,6 @@ relações pessoais e carreira.
 1. Decidir a questão 1. Se for gênero próprio, copiar `criar_cthulhu_base.py` para `criar_delta_green_base.py` e trocar
    ocupações, riqueza (salário federal), equipamento e nomes.
 2. Reaproveitar o bestiário: o Bestiário filtra por gênero pela pasta; ou copiar as criaturas para
-   `dados/bestiario/delta_green/`, ou ensinar `nucleo/bestiario.py` a ler a pasta de outro gênero (decidir).
+   `dados/bestiario/delta_green/`, ou ensinar `core/bestiario.py` a ler a pasta de outro gênero (decidir).
 3. Escudo: copiar `criar_cthulhu_escudo.py`, trocar as abas da cidade dos anos 1920 por operações (cobertura, perícia
    forense, tempo de resposta da polícia, armas modernas).

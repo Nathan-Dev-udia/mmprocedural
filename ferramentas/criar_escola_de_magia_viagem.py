@@ -1,7 +1,7 @@
 """Gera dados/viagem/escola_de_magia.json: a Rolagem de Eventos da Escola de Magia (castelo, terrenos,
 Floresta Proibida e Hogsmeade).
 
-Usa os mesmos campos e as mesmas regras de dados de dados/viagem/fantasia.json (nucleo/viagem.py não muda):
+Usa os mesmos campos e as mesmas regras de dados de dados/viagem/fantasia.json (features/viagem/viagem.py não muda):
 clima (d100 por estação), acontece algo (d20 contra o limiar da área), tipo (d100), qual evento (d6),
 criatura (d100 pesado por área, período e lugar) e intensidade (d6).
 

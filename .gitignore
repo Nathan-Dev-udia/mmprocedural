@@ -37,3 +37,6 @@ desktop.ini
 # Logs e arquivos temporários
 *.log
 *.tmp
+
+# Backups de resultados (ferramentas/comparar_resultados.py)
+.snapshots/

@@ -20,7 +20,7 @@ sys.path.insert(0, str(RAIZ))
 sys.path.insert(0, str(RAIZ / "ferramentas"))
 
 import escudo_mm as mm  # noqa: E402
-from nucleo import lado_sombrio  # noqa: E402
+from core.geracao import lado_sombrio  # noqa: E402
 
 GENERO = RAIZ / "dados" / "generos" / "star_wars"
 FONTE = GENERO / "fonte" / "saga"

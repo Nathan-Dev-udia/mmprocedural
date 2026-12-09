@@ -9,7 +9,9 @@ from docx import Document
 from pypdf import PdfReader
 
 import app
-from nucleo import data_loader, docx_export, generator, player, referencia, referencia_pdf, validator
+from core import data_loader, referencia, validator
+from core.export import docx_export, referencia_pdf
+from core.geracao import generator, player
 
 COMPLICACOES = [{"categoria": "motivacao", "nome": "Fé", "detalhe": ""},
                 {"categoria": "complicacao", "nome": "Honra", "detalhe": "Nunca quebra a palavra dada."}]

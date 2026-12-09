@@ -4,7 +4,7 @@ import copy
 
 import pytest
 
-from nucleo import validator
+from core import validator
 
 
 def ficha_base(dados, arquetipo, np):

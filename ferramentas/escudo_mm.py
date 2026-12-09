@@ -3,7 +3,7 @@
 Texto conferido com o livro básico e com as seções 2.5 a 2.8, 5.4, 5.5, 6 e 7 dos Livros do Mestre do faroeste e do
 cyberpunk. Cada gênero passa só os exemplos e as linhas próprias (recarga, dirigir, dinamite...).
 Usado por ferramentas/criar_cthulhu_escudo.py e para corrigir dados/escudo/faroeste.json (que é editado à mão).
-As tabelas de dano, Aflição e recuperação não ficam aqui: mudam com a letalidade e são geradas por nucleo/escudo.py.
+As tabelas de dano, Aflição e recuperação não ficam aqui: mudam com a letalidade e são geradas por features/escudo/escudo.py.
 """
 
 

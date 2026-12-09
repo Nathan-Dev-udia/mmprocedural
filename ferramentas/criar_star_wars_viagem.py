@@ -1,6 +1,6 @@
 """Gera dados/viagem/star_wars.json: a Rolagem de Eventos de viagem espacial e de contrabando em Star Wars.
 
-Usa os mesmos campos e as mesmas regras de nucleo/viagem.py, com rótulos temáticos opcionais:
+Usa os mesmos campos e as mesmas regras de features/viagem/viagem.py, com rótulos temáticos opcionais:
 condição espacial (d100 por tipo de rota), acontece algo (d20 contra o limiar da zona galáctica),
 tipo (d100), qual evento (d6), encontro / força (d100 pesado por zona, fase do voo e setor) e intensidade (d6).
 
@@ -16,7 +16,7 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ))
-from nucleo import viagem as viagem_mod  # noqa: E402
+from features.viagem import viagem as viagem_mod  # noqa: E402
 
 DESTINO = RAIZ / "dados" / "viagem" / "star_wars.json"
 

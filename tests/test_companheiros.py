@@ -4,7 +4,7 @@ import zipfile
 
 import pytest
 
-from nucleo import companheiros
+from core.geracao import companheiros
 
 TODOS = companheiros.lista()
 
@@ -72,7 +72,9 @@ from docx import Document
 from pypdf import PdfReader
 
 import app
-from nucleo import data_loader, player
+from features.pagina import opcoes
+from core import data_loader
+from core.geracao import player
 
 COMPLICACOES = [{"categoria": "motivacao", "nome": "Fé", "detalhe": ""},
                 {"categoria": "complicacao", "nome": "Honra", "detalhe": "Nunca quebra a palavra dada."}]
@@ -136,12 +138,12 @@ def test_sem_dinheiro_para_o_animal_da_erro(fantasia):
 
 
 def test_opcoes_da_tela_listam_so_o_que_se_vende():
-    fantasia = {c["id"]: c for c in app.opcoes_da_interface(data_loader.carregar_genero("fantasia"))
+    fantasia = {c["id"]: c for c in opcoes.opcoes_da_interface(data_loader.carregar_genero("fantasia"))
                 ["jogador"]["companheiros"]}
     assert set(fantasia) == {"cao", "cavalo", "cavalo_guerra", "mula", "ponei"} and fantasia["cavalo"]["preco"] == 75
     assert fantasia["mula"]["item"] == "burro" and fantasia["cavalo_guerra"]["np"] == 4
-    assert app.opcoes_da_interface(data_loader.carregar_genero("cthulhu"))["jogador"]["companheiros"] == []
-    escola = app.opcoes_da_interface(data_loader.carregar_genero("escola_de_magia"))["jogador"]["companheiros"]
+    assert opcoes.opcoes_da_interface(data_loader.carregar_genero("cthulhu"))["jogador"]["companheiros"] == []
+    escola = opcoes.opcoes_da_interface(data_loader.carregar_genero("escola_de_magia"))["jogador"]["companheiros"]
     assert {c["id"] for c in escola} == {"coruja", "gato", "rato", "sapo"}
 
 
@@ -326,11 +328,11 @@ def test_parceiro_precisa_caber_no_np(fantasia):
 
 
 def test_parceiros_da_tela():
-    fantasia = {p["id"]: p for p in app.opcoes_da_interface(data_loader.carregar_genero("fantasia"))["jogador"]["parceiros"]}
+    fantasia = {p["id"]: p for p in opcoes.opcoes_da_interface(data_loader.carregar_genero("fantasia"))["jogador"]["parceiros"]}
     assert fantasia["lobo"] == {**fantasia["lobo"], "np": 3, "total_pp": 23, "graduacao": 5}
     assert fantasia["ponei"]["graduacao"] == 1 and fantasia["cavalo_guerra"]["graduacao"] == 3
     # Cthulhu não vende animais, mas o cão pode ser Parceiro.
-    cthulhu = app.opcoes_da_interface(data_loader.carregar_genero("cthulhu"))["jogador"]
+    cthulhu = opcoes.opcoes_da_interface(data_loader.carregar_genero("cthulhu"))["jogador"]
     assert cthulhu["companheiros"] == [] and [p["id"] for p in cthulhu["parceiros"]] == ["cao"]
 
 

@@ -46,7 +46,7 @@ tela e nos dois PDFs, e a reextração não o apaga.
      coadjuvantes na mesma página (como Tom Kalmaku e Iris Allen).
 
    Para isso falta criar campos no formato da tradução (por exemplo, `identidade` e `descricao` com uma entrada por
-   seção), mostrá-los na tela (`_secoes_traduzidas` em `nucleo/herois.py`) e decidir o que vai para o PDF padrão. Por
+   seção), mostrá-los na tela (`_secoes_traduzidas` em `features/herois/herois.py`) e decidir o que vai para o PDF padrão. Por
    enquanto, nas 8 fichas prontas, só os quadros que importam para o jogo foram resumidos em `notas`.
 3. **Criar um glossário inglês → português** (efeitos, modificadores, vantagens, condições, nomes de personagens e
    lugares). Hoje os termos estão espalhados pelas 8 fichas e pelos dados em `dados/comum`; um glossário único evita

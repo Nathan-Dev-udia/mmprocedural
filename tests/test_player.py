@@ -5,9 +5,10 @@ import random
 import pytest
 
 import app
-from nucleo import generator
-from nucleo import player
-from nucleo import rules
+from core import formatter
+from core.geracao import generator
+from core.geracao import player
+from core import rules
 
 ARQUETIPOS_PJ = ["pistoleiro", "cacador", "xerife", "fora_da_lei", "jogador", "medico", "veterano"]
 
@@ -239,7 +240,7 @@ def test_pdf_do_jogador_tem_complicacoes_e_jogador(dados):
 
     from pypdf import PdfReader
 
-    from nucleo import pdf_export
+    from core.export import pdf_export
     pj = gerar(dados, jogador="Nathan")
     campos = PdfReader(io.BytesIO(pdf_export.gerar_pdf(
         dados["ficha_pdf"], pj, pj["validacao"], dados["genero"]["nome"]
@@ -277,7 +278,7 @@ def test_quantidade_multiplica_o_preco_e_aparece_na_ficha(dados):
                                    "quantidades": {"racoes": 4, "municao_pistola": 3}})
     assert pj["dinheiro"]["gasto"] == 2.5 * 4 + 3 * 3 + 150
     assert pj["ficha"]["quantidades"] == {"racoes": 4, "municao_pistola": 3}
-    itens = app.formatter.exibicao(pj)["equipamento"]
+    itens = formatter.exibicao(pj)["equipamento"]
     assert "Rações de viagem (5 dias) ×4 (30 kg)" in itens
     assert "Cavalo" in itens
 
@@ -321,11 +322,11 @@ def test_ficha_do_faroeste_mostra_a_carga_e_a_sela_vai_no_cavalo(dados):
     assert a_pe["validacao"]["valores"]["carga"]["peso_total"] == 2 + 15
     carga = a_cavalo["validacao"]["valores"]["carga"]
     assert carga["peso_total"] == 2 and carga["na_montaria"] == 15
-    assert "mais 15 kg na montaria" in app.formatter.exibicao(a_cavalo)["carga"]
+    assert "mais 15 kg na montaria" in formatter.exibicao(a_cavalo)["carga"]
 
 
 def test_peso_que_passa_da_carga_leve_vai_na_montaria(dados):
-    from nucleo import validator
+    from core import validator
     pedido = {"modo": "manual", "ids": ["revolver_pesado", "racoes", "cavalo"], "quantidades": {"racoes": 3}}
     pj = gerar(dados, "jogador", 3, equipamento=pedido)
     ficha = dict(pj["ficha"], habilidades=dict(pj["ficha"]["habilidades"], For=0))

@@ -6,8 +6,11 @@ import random
 import pytest
 
 import app
-from nucleo import data_loader, player
-from nucleo.generator import GeneratorError
+from core import web as comum
+from features.pagina.opcoes import opcoes_da_interface
+from core import data_loader
+from core.geracao import player
+from core.geracao.generator import GeneratorError
 
 COMPLICACOES = [{"categoria": "motivacao", "nome": "Fé", "detalhe": ""},
                 {"categoria": "complicacao", "nome": "Honra", "detalhe": "Nunca quebra a palavra dada."}]
@@ -75,7 +78,7 @@ def test_no_np_minimo_toda_subclasse_sai_com_os_poderes_essenciais(genero):
 
 
 def test_tela_recebe_o_np_minimo():
-    opcoes = app.opcoes_da_interface(app._dados("fantasia"))
+    opcoes = opcoes_da_interface(comum.dados("fantasia"))
     bruxo = next(a for a in opcoes["jogador"]["arquetipos"] if a["id"] == "bruxo")
     cacador = next(f for f in bruxo["focos"] if f["id"] == "cacador_monstros")
     assert cacador["np_minimo"] == 4

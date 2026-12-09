@@ -3,7 +3,7 @@
 O conteúdo resume o Livro do Mestre do gênero (dados/livros/cyberpunk_mestre.md): as regras do livro básico de M&M
 com os exemplos do Futuro Sombrio e as conversões do Cyberpunk RED (munição, lesões críticas, Humanidade, NET,
 custo de vida). Cada bloco cita a seção do livro de onde saiu. Os blocos 'gerado' são calculados por
-nucleo/escudo.py.
+features/escudo/escudo.py.
 
 Uso: python ferramentas/criar_cyberpunk_escudo.py
 """
@@ -519,7 +519,7 @@ RUA = {"id": "rua", "nome": "Reputação e lei", "blocos": [
             "cyberpsicopata vivo vale o de trabalho perigoso."),
 ]}
 
-# Tabelas de dano, Aflição e recuperação: geradas por nucleo/escudo.py conforme a letalidade escolhida.
+# Tabelas de dano, Aflição e recuperação: geradas por features/escudo/escudo.py conforme a letalidade escolhida.
 LETALIDADE = {
     "padrao": "equilibrada",
     "ataques_letais": "tiros, lâminas, explosivos, implantes de ataque",
@@ -538,7 +538,7 @@ LETALIDADE = {
 escudo_cyberpunk = {
     "_fonte": "Resumo do Livro do Mestre do cyberpunk (dados/livros/cyberpunk_mestre.md): regras do livro básico "
               "de M&M e conversões do Cyberpunk RED. Gerado por ferramentas/criar_cyberpunk_escudo.py; os blocos "
-              "'gerado' são calculados por nucleo/escudo.py.",
+              "'gerado' são calculados por features/escudo/escudo.py.",
     "genero": "cyberpunk",
     "titulo": "Escudo do Mestre: Cyberpunk",
     "letalidade": LETALIDADE,

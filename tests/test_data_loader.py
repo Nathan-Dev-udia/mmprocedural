@@ -5,7 +5,7 @@ import shutil
 
 import pytest
 
-from nucleo import data_loader
+from core import data_loader
 
 
 @pytest.fixture

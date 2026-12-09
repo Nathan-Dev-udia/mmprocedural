@@ -22,7 +22,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from nucleo import herois, herois_pdf, rules  # noqa: E402
+from core import rules  # noqa: E402
+from features.herois import herois, herois_pdf  # noqa: E402
 
 problemas = collections.defaultdict(list)  # código -> [(id, detalhe)]
 contagem = collections.Counter()

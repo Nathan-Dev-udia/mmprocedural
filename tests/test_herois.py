@@ -1,13 +1,15 @@
 """Heróis conhecidos: catálogo de fichas prontas da Marvel e da DC, só para consulta e download."""
 
 import app
-from nucleo import data_loader, herois
+from core import web as comum
+from core import data_loader
+from features.herois import herois
 
 
 def test_herois_e_um_catalogo_fora_do_gerador():
     assert data_loader.catalogos_disponiveis() == ["herois"]
     assert "herois" not in data_loader.generos_disponiveis()
-    assert "herois" not in app.DADOS_POR_GENERO
+    assert "herois" not in comum.DADOS_POR_GENERO
 
 
 def test_catalogo_traz_as_duas_editoras():
@@ -54,9 +56,9 @@ def test_fichas_traduzidas_substituem_o_texto_extraido():
 
 
 def test_pdf_usa_a_ficha_traduzida():
-    from nucleo import herois_pdf
+    from features.herois import herois_pdf
     for ficha_id in TRADUZIDAS:
-        assert herois_pdf.gerar_pdf(app.Path(app.__file__).parent / "dados" / "comum" / "ficha_editavel.pdf", ficha_id)
+        assert herois_pdf.gerar_pdf(comum.RAIZ / "dados" / "comum" / "ficha_editavel.pdf", ficha_id)
     hal = herois_pdf.campos_do_heroi("dc/volume1/green_lantern_hal_jordan")
     assert hal["Herói"] == "Lanterna Verde (Hal Jordan)" and hal["Ataque 1"] == "Anel de Poder +10"
     assert hal["Dano 1"] == "18" and hal["Vontade"] == "18" and hal["Total"] == "222" and hal["Iniciativa"] == "+2"
@@ -95,7 +97,7 @@ def test_pagina_e_consulta():
 
 
 def test_pdf_preenche_ficha_da_marvel_e_da_dc():
-    from nucleo import herois_pdf
+    from features.herois import herois_pdf
     beast = herois_pdf.campos_do_heroi("marvel/beast")
     assert beast["Herói"] in ("Beast", "Fera") and beast["Força"] == "6" and beast["Esquiva"] == "9"
     assert beast["AcrobPer"] == "12" and beast["Total"] == "183"
@@ -107,7 +109,7 @@ def test_pdf_preenche_ficha_da_marvel_e_da_dc():
 
 
 def test_pdf_de_todas_as_fichas_e_gerado():
-    from nucleo import herois_pdf
+    from features.herois import herois_pdf
     for h in herois.lista():
         assert herois_pdf.campos_do_heroi(h["id"])["Herói"], h["id"]
 
@@ -123,7 +125,7 @@ def test_rota_do_pdf_do_heroi():
 
 
 def test_pdf_ajustes_da_conferencia():
-    from nucleo import herois_pdf
+    from features.herois import herois_pdf
     iron = herois_pdf.campos_do_heroi("marvel/iron_fist")
     assert iron["Habilidades"] == "70" and iron["Iniciativa"] == "+12"
     assert "≤" not in herois_pdf._compativel_com_a_fonte(iron["Notas & Condições"])
@@ -149,7 +151,7 @@ def test_glossario_canonico_e_limpeza_herois():
     assert traduzir_vantagem("Well- informed") == "Bem Informado"
 
     # Marvel: Chamber legal, perícias acentuadas e vantagens traduzidas
-    chamber = json.loads((app.Path(app.__file__).parent / "dados" / "generos" / "herois" / "marvel" / "chamber.json").read_text("utf-8"))
+    chamber = json.loads((comum.RAIZ / "dados" / "generos" / "herois" / "marvel" / "chamber.json").read_text("utf-8"))
     assert chamber["ficha"]["validacao_np"]["legal"] is True
     archangel = herois.ficha("marvel/archangel")
     pericias_arch = next(s for s in archangel["secoes"] if s["titulo"] == "Perícias")["itens"]
@@ -170,10 +172,10 @@ def test_glossario_canonico_e_limpeza_herois():
 
     # Invencível e Outros: sem escapes Markdown residuais e perícias canônicas
     for pasta in ("invencivel", "outros"):
-        for arq in (app.Path(app.__file__).parent / "dados" / "generos" / "herois" / pasta).glob("*.json"):
+        for arq in (comum.RAIZ / "dados" / "generos" / "herois" / pasta).glob("*.json"):
             txt = arq.read_text("utf-8")
             assert "\\-" not in txt and "\\+" not in txt and "\\[" not in txt, arq.name
-    battle_beast = json.loads((app.Path(app.__file__).parent / "dados" / "generos" / "herois" / "invencivel" / "battle_beast.json").read_text("utf-8"))
+    battle_beast = json.loads((comum.RAIZ / "dados" / "generos" / "herois" / "invencivel" / "battle_beast.json").read_text("utf-8"))
     assert "Acrobacia" in battle_beast["ficha"]["pericias"]
 
     # Auditoria executa sem erros estruturais nem escapes residuais

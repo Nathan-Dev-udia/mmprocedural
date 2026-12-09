@@ -6,7 +6,7 @@ Leia este arquivo inteiro antes de começar. O gênero, o escudo e o bestiário 
 ## 1. O que entregar
 
 - `dados/livros/cthulhu_jogador.md` e `dados/livros/cthulhu_mestre.md`, em Markdown simples: títulos `#`, `##`, `###`, listas,
-  tabelas, citações `>`, **negrito** e *itálico*. É o que `nucleo/livros.py` sabe converter para .docx.
+  tabelas, citações `>`, **negrito** e *itálico*. É o que `features/materiais/livros.py` sabe converter para .docx.
 - Assim que os dois arquivos existirem, o site mostra os botões de download sozinho (`livros.livros_disponiveis`).
 - No fim de cada livro, o programa acrescenta um **apêndice gerado dos dados**: ocupações e especialidades, equipamento com preços,
   condições financeiras, complicações e, no livro do mestre, os NPCs. **Não copie essas tabelas para o texto.** Explique as regras
@@ -47,8 +47,8 @@ O código é a fonte da verdade. Se o texto e o código discordarem, o código v
 
 | Assunto | Onde |
 |----|----|
-| Sanidade: inicial, máxima, teste d100, insanidade temporária e indefinida, ponto de ruptura | `nucleo/sanidade.py` (funções e constantes) |
-| Acessos de loucura (d10), duração, estados de loucura, recuperação de SAN | constantes `ACESSOS_DE_LOUCURA`, `DURACAO_DO_ACESSO`, `ESTADOS_DE_LOUCURA`, `RECUPERACAO_DE_SANIDADE` em `nucleo/sanidade.py` |
+| Sanidade: inicial, máxima, teste d100, insanidade temporária e indefinida, ponto de ruptura | `core/geracao/sanidade.py` (funções e constantes) |
+| Acessos de loucura (d10), duração, estados de loucura, recuperação de SAN | constantes `ACESSOS_DE_LOUCURA`, `DURACAO_DO_ACESSO`, `ESTADOS_DE_LOUCURA`, `RECUPERACAO_DE_SANIDADE` em `core/geracao/sanidade.py` |
 | Ocupações, especialidades (focos), prioridades, itens | `dados/generos/cthulhu/player.json`, gerado por `ferramentas/criar_cthulhu_base.py` |
 | Condições financeiras e dinheiro inicial | `riqueza` no `player.json` (Pobretão $20 · Pobre $75 · Classe média $250 · Abastado $1.000 · Rico $10.000 · Ricaço $50.000) |
 | Equipamento, preços, Velocidade dos veículos | `dados/generos/cthulhu/equipment.json` |
@@ -95,7 +95,7 @@ Para ler os PDFs no Windows, use `PYTHONIOENCODING=utf-8` e extraia página por 
 - como usar o gerador e um **exemplo de ficha completo** gerado pelo próprio site (rode o gerador e transcreva; não invente valores).
 
 **Livro do Mestre** (o que o mestre precisa para conduzir):
-- a regra completa de Sanidade, com as tabelas de `nucleo/sanidade.py`, perdas típicas e como pedir o teste;
+- a regra completa de Sanidade, com as tabelas de `core/geracao/sanidade.py`, perdas típicas e como pedir o teste;
 - insanidade temporária, indefinida e permanente; acessos de loucura; tratamento (sanatório, psicanálise) e recuperação;
 - tomos do Mythos: o que ler custa (tempo, SAN) e o que dá (graduações de Mythos, feitiços);
 - criaturas: como usar o bestiário, a perda de SAN de cada uma e como escalar o NP (`bestiario.no_np`);

@@ -121,7 +121,7 @@ O resto da ficha continua sendo M&M puro, com d20.
 
 ### No software
 
-- **Funções puras** num módulo novo, `nucleo/sanidade.py`, cada uma com teste:
+- **Funções puras** num módulo novo, `core/geracao/sanidade.py`, cada uma com teste:
   - `sanidade_inicial(vontade)`;
   - `sanidade_maxima(graduacao_mythos)`;
   - `teste_de_sanidade(rolagem, atual, perda)`, que devolve sucesso ou fracasso, a perda e se o investigador precisa do teste de insanidade temporária;
@@ -214,7 +214,7 @@ O CoC tem seis padrões de vida (p. 39 e Tabela II, p. 46). Eles batem com as se
 **Dinheiro inicial:** em dólares dos anos 20, tirado da Tabela II e ajustado aos preços das p. 396–398.
 - O formato `$` do faroeste em `formatter.texto_dinheiro` serve.
 - No CoC, os itens do padrão de vida não são pagos (p. 47). É parecido com os "itens básicos" do faroeste.
-- Manter as regras de dinheiro que já existem: a parte guardada de 15% e o piso de 5% em `nucleo/player.py`.
+- Manter as regras de dinheiro que já existem: a parte guardada de 15% e o piso de 5% em `core/geracao/player.py`.
 
 ## Equipamento
 
@@ -277,7 +277,7 @@ que combinam com Arkham, Boston e Nova York.
 
 Fica para uma segunda etapa, depois do gênero de PJ funcionando.
 - **Pastas:** `dados/bestiario/cthulhu/<tipo>/`, por exemplo mythos, horrores e feras. Registrar o gênero em
-  `NOMES_DOS_GENEROS` (`nucleo/bestiario.py`, linha 67).
+  `NOMES_DOS_GENEROS` (`core/bestiario.py`, linha 67).
 - **Criaturas prioritárias:**
   - Monstros do Mythos: Profundo, Carniçal, Mi-Go, Byakhee, Shoggoth e Cão de Tíndalos (Monstros do Mythos, p. 282);
   - Cultistas como NPCs, que já podem sair do gerador.
@@ -300,10 +300,10 @@ Fica para uma segunda etapa, depois do gênero de PJ funcionando.
    - `"id": "cthulhu"`;
    - `"perfis_de_poder": []`, ou só os perfis usados pelos feitiços;
    - `"configuracoes": {"rotulo_poderes": "Feitiços do Mythos", "equipamento": "dinheiro", "sanidade": true}`.
-3. **Código específico de gênero:** em `nucleo/player.py`, perto da linha 95, o filtro de vantagens está fixo no faroeste
+3. **Código específico de gênero:** em `core/geracao/player.py`, perto da linha 95, o filtro de vantagens está fixo no faroeste
    (`dados["genero"]["id"] == "faroeste"`). Transformar o filtro numa configuração do `genero.json`, ou acrescentar uma coluna
    equivalente em `dados/comum/vantagens.json`, para Cthulhu também esconder vantagens que não combinam (as de super-herói).
-4. **Sanidade:** criar `nucleo/sanidade.py` e ligá-lo:
+4. **Sanidade:** criar `core/geracao/sanidade.py` e ligá-lo:
    - no gerador, para guardar `npc["sanidade"]`;
    - em `formatter.py`, `pdf_export.py` e `docx_export.py`.
 5. **Testes:** criar `tests/test_cthulhu.py`, no molde de `test_cyberpunk.py` e `test_fantasia.py`. Ele deve cobrir:

@@ -4,7 +4,9 @@ import copy
 import random
 import pytest
 
-from nucleo import data_loader, formatter, generator, pdf_export, player, rules, sanidade, validator
+from core import data_loader, formatter, rules, validator
+from core.export import pdf_export
+from core.geracao import generator, player, sanidade
 
 
 @pytest.fixture(scope="module")
@@ -207,7 +209,7 @@ def test_ponto_de_ruptura_bate_com_insanidade_indefinida():
 
 
 def test_pagina_de_sanidade_usa_a_ficha_e_a_ruptura_certa(cthulhu):
-    from nucleo import sanidade_pdf
+    from core.export import sanidade_pdf
     pj = gerar_investigador(cthulhu, "professor", np=3)
     pj["sanidade"] = {"inicial": 62, "atual": 62, "maxima": 99}
     assert sanidade_pdf._sanidade_do_personagem(pj)["ruptura_diaria"] == 13
@@ -220,7 +222,7 @@ def test_pagina_de_sanidade_usa_a_ficha_e_a_ruptura_certa(cthulhu):
 def test_pagina_de_sanidade_cabe_numa_folha_com_complicacoes_longas(cthulhu):
     import io
     from pypdf import PdfReader
-    from nucleo import sanidade_pdf
+    from core.export import sanidade_pdf
     longa = "Desconfia de qualquer autoridade, sobretudo de policiais e padres que fazem perguntas demais. " * 3
     complicacoes = _complicacoes() + [{"categoria": "complicacao", "nome": nome, "detalhe": longa}
                                       for nome in ("Paranoia", "Mania", "Obsessão", "Pesadelos")]

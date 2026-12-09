@@ -243,7 +243,7 @@ def com_precos_dos_kits(itens):
 
 
 ALQUIMIA = GERAL + "; receita, preço e peso de ferramentas/gerar_planilha_pocoes.py"
-# Os kits de escola têm "de_origem": no sorteio, o gerador cobra só a parte da origem (nucleo/player.py).
+# Os kits de escola têm "de_origem": no sorteio, o gerador cobra só a parte da origem (core/geracao/player.py).
 KIT_DA_ESCOLA = ("Quem é da escola sai com ele: no sorteio, em vez do preço, o bruxo deixa metade do "
                  "dinheiro inicial (no máximo o preço do kit).")
 

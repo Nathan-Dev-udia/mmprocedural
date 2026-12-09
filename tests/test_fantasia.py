@@ -4,7 +4,8 @@ import random
 
 import pytest
 
-from nucleo import data_loader, formatter, generator, player, poderes, rules, validator
+from core import data_loader, formatter, poderes, rules, validator
+from core.geracao import generator, player
 
 
 @pytest.fixture(scope="module")
@@ -421,7 +422,7 @@ def test_ficha_mostra_tipo_de_dano_e_qualidades(fantasia):
 
 
 def test_dinheiro_da_fantasia_em_pecas_de_ouro_prata_e_cobre():
-    from nucleo import formatter
+    from core import formatter
     assert [formatter.dolares(v, "po") for v in (79.2, 79.25, 1500, 0.5, 0.04, 0, -2.3)] == \
         ["79 po e 2 pp", "79 po, 2 pp e 5 pc", "1.500 po", "5 pp", "4 pc", "0 po", "–2 po e 3 pp"]
     assert formatter.dolares(79.2, "$") == "$79,20"

@@ -9,7 +9,11 @@ import openpyxl
 from pypdf import PdfReader
 
 import app
-from nucleo import data_loader, escudo, generator, pdf_export, player, poderes as poderes_mod
+from core import web as comum
+from core import data_loader, poderes as poderes_mod
+from core.export import pdf_export
+from core.geracao import generator, player
+from features.escudo import escudo
 
 MODELO_PDF = Path(__file__).resolve().parent.parent / "dados" / "comum" / "ficha_editavel.pdf"
 
@@ -34,7 +38,7 @@ def test_quiz_chapeu_seletor_tem_10_perguntas_validas():
 
 
 def test_personalizacao_de_varinha_nao_altera_pp_e_aparece_no_texto():
-    from nucleo import formatter
+    from core import formatter
     dados = data_loader.carregar_genero("escola_de_magia")
     varinhas = dados["jogador"].get("varinhas")
     assert varinhas and len(varinhas["nucleos"]) >= 6 and len(varinhas["madeiras"]) >= 13
@@ -178,7 +182,7 @@ def test_planilhas_de_escola_de_magia_itens_poderes_armas_e_pocoes():
         assert f"/planilhas/escola_de_magia/{tipo}.xlsx" in pagina
         resp = cliente.get(f"/planilhas/escola_de_magia/{tipo}.xlsx")
         assert resp.status_code == 200
-        assert resp.mimetype == app.MIME_XLSX
+        assert resp.mimetype == comum.MIME_XLSX
         assert resp.headers["Content-Disposition"].endswith(f"{tipo}_escola_de_magia.xlsx")
 
     # Todo item do catálogo tem comércio e aparece em armas.xlsx ou itens.xlsx + na aba "Por comércio"
@@ -210,7 +214,7 @@ def test_planilhas_de_escola_de_magia_itens_poderes_armas_e_pocoes():
 
 
 def test_segunda_folha_detalhes_exibe_novos_termos_e_varinha():
-    from nucleo import referencia
+    from core import referencia
     dados = data_loader.carregar_genero("escola_de_magia")
     rng = random.Random(15)
     comps = player.sortear_complicacoes(dados, "estudante", rng, foco_id="duelista")
@@ -245,7 +249,7 @@ def test_catalogo_vassouras_e_polissuco_morfar():
 
 
 def test_posicao_quadribol_nao_altera_pp_e_aparece_na_ficha_e_referencia():
-    from nucleo import formatter, referencia
+    from core import formatter, referencia
     dados = data_loader.carregar_genero("escola_de_magia")
     quad = dados["jogador"].get("quadribol")
     assert quad and len(quad["posicoes"]) == 4

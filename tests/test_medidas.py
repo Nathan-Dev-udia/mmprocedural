@@ -2,7 +2,8 @@
 
 import pytest
 
-from nucleo import data_loader, medidas, player
+from core import data_loader, medidas
+from core.geracao import player
 
 
 def test_tabela_bate_com_os_exemplos_do_livro():
@@ -66,7 +67,7 @@ def test_ficha_calcula_peso_total_e_exibe_peso_dos_itens():
         "habilidades": {"For": 2, "Vig": 2, "Agi": 1, "Des": 1, "Lut": 2, "Int": 0, "Pro": 1, "Pre": 0},
         "equipamento": ["espada_longa", "cota_malha", "mochila"],
     }
-    from nucleo import validator, formatter
+    from core import validator, formatter
     rel = validator.validar(ficha, 6, dados["equipamentos"])
     val = rel["valores"]
     assert "Espada longa (1,5 kg)" in val["itens"]

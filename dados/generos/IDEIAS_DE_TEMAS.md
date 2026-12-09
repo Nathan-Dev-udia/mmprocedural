@@ -41,7 +41,7 @@ Foi assim que Cthulhu e Cyberpunk foram construídos. Siga a mesma ordem.
    (ações, manobras, condições, Tratamento) vêm de `ferramentas/escudo_mm.py`; dano, Aflição e recuperação são blocos
    gerados (`{"tipo": "gerado", "fonte": "dano"}` etc.) com a chave `"letalidade"` (padrão, quais ataques são letais,
    cura no modo mortal). Inclua o gênero nos testes parametrizados de `tests/test_escudo.py`.
-5. **Bestiário:** `dados/bestiario/<id>/<categoria>/*.json` e o nome em `NOMES_DOS_GENEROS` (`nucleo/bestiario.py`).
+5. **Bestiário:** `dados/bestiario/<id>/<categoria>/*.json` e o nome em `NOMES_DOS_GENEROS` (`core/bestiario.py`).
 6. **Livros:** `dados/livros/<id>_jogador.md` e `<id>_mestre.md`, seguindo `dados/generos/cthulhu/PREPARACAO_LIVROS.md`
    (as regras de escrita e as armadilhas de lá valem para qualquer gênero).
 7. **Documentação:** `README.md` e `PENDENCIAS.md`.

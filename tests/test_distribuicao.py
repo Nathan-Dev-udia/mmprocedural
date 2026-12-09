@@ -9,7 +9,8 @@ import statistics
 
 import pytest
 
-from nucleo import data_loader, player
+from core import data_loader
+from core.geracao import player
 
 
 def _fichas(genero):

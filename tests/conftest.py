@@ -7,7 +7,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from nucleo import data_loader  # noqa: E402
+from core import data_loader  # noqa: E402
 
 
 @pytest.fixture(scope="session")

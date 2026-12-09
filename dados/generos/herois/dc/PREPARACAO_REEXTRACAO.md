@@ -26,7 +26,7 @@ Problemas por causa, em ordem de impacto:
 4. **Complicações ausentes (165) ou cortadas (27)**, e algumas com o título comido (`blockbuster_roland_desmond`:
    "for His Own Good").
 5. **Letra capitular separada** no Vol. I: "d odge 10 f or titude 12", "e xoskeleton", "f lying Ca rd". As palavras de
-   estrutura já são religadas em `nucleo/herois_pdf.py` (`_religar`), mas o texto dos JSONs continua com as letras soltas.
+   estrutura já são religadas em `features/herois/herois_pdf.py` (`_religar`), mas o texto dos JSONs continua com as letras soltas.
    O certo é corrigir na extração.
 6. **Perícias** com total menor que graduação + habilidade (72 fichas) e `pericias` com itens não lidos (~109):
    pode ser colunas trocadas na extração ou erro/errata do próprio livro. Confira a página do PDF antes de "corrigir".
@@ -44,17 +44,17 @@ Problemas por causa, em ordem de impacto:
   extrator e regenere; correção manual só para um caso isolado e registrado.
 - Os PDFs ficam em `referencias/dc/` (fora do git). A página de cada ficha está em `fonte.pagina_pdf`: confira lá.
 - **Mantenha os ids** (nome do arquivo = id da ficha) e a estrutura `ficha_publicada` com as mesmas chaves. O catálogo
-  (`nucleo/herois.py`), o PDF (`nucleo/herois_pdf.py`) e os testes (`tests/test_herois.py`, que contam 536 fichas)
+  (`features/herois/herois.py`), o PDF (`features/herois/herois_pdf.py`) e os testes (`tests/test_herois.py`, que contam 536 fichas)
   dependem deles. Se o número de fichas mudar, atualize o teste de propósito.
 - Os JSONs desta pasta ficam em inglês, como no livro. A tradução vai em `../traducoes/dc/` (veja "Tradução: o que falta
   fazer" no README desta pasta), que a reextração não toca.
 - Depois de regenerar: `python ferramentas/auditar_herois.py <saida.json> --editora dc`, compare com a linha de base,
   e rode `python -m pytest` (a suíte gera o PDF das 652 fichas). Atualize `auditoria_extracao.json` e a tabela acima.
-- Se mudar o formato de algum campo, ajuste `_ler_dc` em `nucleo/herois_pdf.py` e crie um teste com uma ficha real.
+- Se mudar o formato de algum campo, ajuste `_ler_dc` em `features/herois/herois_pdf.py` e crie um teste com uma ficha real.
 
 ## Onde olhar
 
 - `ferramentas/extrair_fichas_dc.py`: o extrator (colunas por coordenada em `_coordinate_profile_sections`,
   fallback por texto em `_extract_sections`).
-- `nucleo/herois_pdf.py`: leitura das fichas DC para o PDF (`_ler_dc`, `_ataques_dc`, `_religar`).
+- `features/herois/herois_pdf.py`: leitura das fichas DC para o PDF (`_ler_dc`, `_ataques_dc`, `_religar`).
 - `ferramentas/auditar_herois.py`: os códigos de problema e as regras conferidas.

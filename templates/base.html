@@ -30,7 +30,7 @@
         <div class="rodape-genero">
           <strong>{{ livro.nome }}:</strong>
           {% for tipo in livro.tipos %}
-          <a data-livro href="{{ url_for('baixar_livro', genero_id=livro.genero, tipo=tipo) }}">{{ nomes_dos_livros[tipo] | replace("Livro do ", "") | replace("Livro das ", "") }}</a>{% if not loop.last %} · {% endif %}
+          <a data-livro href="{{ url_for('materiais.baixar_livro', genero_id=livro.genero, tipo=tipo) }}">{{ nomes_dos_livros[tipo] | replace("Livro do ", "") | replace("Livro das ", "") }}</a>{% if not loop.last %} · {% endif %}
           {% endfor %}
         </div>
         {% endfor %}

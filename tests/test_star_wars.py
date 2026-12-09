@@ -7,7 +7,8 @@ from pathlib import Path
 import pytest
 
 import app
-from nucleo import data_loader, formatter, generator, lado_sombrio, player, poderes as poderes_mod
+from core import data_loader, formatter, poderes as poderes_mod
+from core.geracao import generator, lado_sombrio, player
 
 FONTE = Path(__file__).resolve().parent.parent / "dados" / "generos" / "star_wars" / "fonte" / "saga"
 
@@ -176,7 +177,7 @@ def test_speeders_do_equipamento_usam_a_ficha_da_tabela_de_naves(dados):
 
 
 def _escudo(dados, letalidade=None):
-    from nucleo import escudo
+    from features.escudo import escudo
     return escudo.montar("star_wars", dados, letalidade)
 
 
@@ -185,7 +186,7 @@ def _bloco_do_escudo(montado, titulo):
 
 
 def test_escudo_tem_as_abas_e_a_letalidade_equilibrada(dados):
-    from nucleo import escudo
+    from features.escudo import escudo
     montado = _escudo(dados)
     assert escudo.conferir(montado) == []
     assert montado["letalidade_atual"] == "equilibrada"
@@ -327,7 +328,7 @@ def test_ficha_pj_e_npc_star_wars_incluem_lado_sombrio(dados):
 def test_exportacao_pdf_star_wars_inclui_lado_sombrio(dados):
     import io
     import pypdf
-    from nucleo import lado_sombrio_pdf, pdf_export
+    from core.export import lado_sombrio_pdf, pdf_export
 
     rng = random.Random(7)
     complicacoes = player.sortear_complicacoes(dados, "jedi", rng, foco_id="guardiao")
@@ -426,7 +427,7 @@ def test_planilhas_de_star_wars_saem_dos_dados(dados):
 def test_livros_de_star_wars_disponiveis_e_baixam_com_apendices(dados):
     import io
     import docx
-    from nucleo import livros
+    from features.materiais import livros
 
     assert livros.livros_disponiveis("star_wars") == ["jogador", "mestre"]
     cliente = app.app.test_client()

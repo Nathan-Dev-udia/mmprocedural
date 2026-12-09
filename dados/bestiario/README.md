@@ -1,8 +1,8 @@
 # Bestiário — formato das fichas e guia de conversão
 
 Este é o guia para quem (pessoa ou IA) for **criar, converter ou revisar** criaturas em `dados/bestiario/`. O código
-que lê estas fichas está em `nucleo/bestiario.py` (catálogo, filtros, escala de NP), `nucleo/bestiario_pdf.py` e
-`nucleo/bestiario_docx.py` (downloads). Os testes ficam em `tests/test_bestiario.py`.
+que lê estas fichas está em `core/bestiario.py` (catálogo, filtros, escala de NP), `features/bestiario/bestiario_pdf.py` e
+`features/bestiario/bestiario_docx.py` (downloads). Os testes ficam em `tests/test_bestiario.py`.
 
 ## Princípios
 

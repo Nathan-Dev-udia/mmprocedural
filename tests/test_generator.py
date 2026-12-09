@@ -6,8 +6,8 @@ from collections import Counter
 
 import pytest
 
-from nucleo import generator
-from nucleo import validator
+from core.geracao import generator
+from core import validator
 
 
 def gerar(dados, arquetipo="capanga", np=4, estilo="aleatorio", quantidade=4, semente=1):

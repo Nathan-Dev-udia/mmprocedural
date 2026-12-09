@@ -63,7 +63,7 @@
           {% if principais %}
           <div class="materiais-principais">
             {% for tipo in principais %}
-            <a class="botao pequeno destaque material-principal" data-livro href="{{ url_for('baixar_livro', genero_id=opcoes.genero.id, tipo=tipo) }}">
+            <a class="botao pequeno destaque material-principal" data-livro href="{{ url_for('materiais.baixar_livro', genero_id=opcoes.genero.id, tipo=tipo) }}">
               <span>{{ nomes_dos_livros[tipo] }}</span>
               <span class="badge-formato badge-docx">DOCX</span>
             </a>
@@ -87,7 +87,7 @@
                 <h4>Guias e suplementos (.docx)</h4>
                 <div class="materiais-lista">
                   {% for tipo in suplementos %}
-                  <a class="material-link" data-livro href="{{ url_for('baixar_livro', genero_id=opcoes.genero.id, tipo=tipo) }}">
+                  <a class="material-link" data-livro href="{{ url_for('materiais.baixar_livro', genero_id=opcoes.genero.id, tipo=tipo) }}">
                     <span>{{ nomes_dos_livros[tipo] }}</span>
                     <span class="badge-formato badge-docx">DOCX</span>
                   </a>
@@ -100,7 +100,7 @@
                 <h4>Planilhas de consulta (.xlsx)</h4>
                 <div class="materiais-lista">
                   {% for tipo in tipos_planilha %}
-                  <a class="material-link" href="{{ url_for('baixar_planilha', genero_id=opcoes.genero.id, tipo=tipo) }}">
+                  <a class="material-link" href="{{ url_for('materiais.baixar_planilha', genero_id=opcoes.genero.id, tipo=tipo) }}">
                     <span>{{ nomes_das_planilhas[tipo] }}</span>
                     <span class="badge-formato badge-xlsx">XLSX</span>
                   </a>
@@ -553,8 +553,8 @@
         <h2 class="titulo-passo">{{ escudo.titulo }}</h2>
         <div class="acoes-escudo">
           <button type="button" id="escudo-imprimir" class="botao pequeno">Imprimir</button>
-          <a class="botao pequeno escudo-download" data-base="{{ url_for('baixar_escudo', genero_id=escudo.genero, formato='xlsx') }}" href="{{ url_for('baixar_escudo', genero_id=escudo.genero, formato='xlsx', letalidade=escudo.letalidade_atual) }}">Baixar planilha (.xlsx)</a>
-          <a class="botao pequeno destaque escudo-download" data-base="{{ url_for('baixar_escudo', genero_id=escudo.genero, formato='pdf') }}" href="{{ url_for('baixar_escudo', genero_id=escudo.genero, formato='pdf', letalidade=escudo.letalidade_atual) }}">Baixar PDF</a>
+          <a class="botao pequeno escudo-download" data-base="{{ url_for('escudo.baixar_escudo', genero_id=escudo.genero, formato='xlsx') }}" href="{{ url_for('escudo.baixar_escudo', genero_id=escudo.genero, formato='xlsx', letalidade=escudo.letalidade_atual) }}">Baixar planilha (.xlsx)</a>
+          <a class="botao pequeno destaque escudo-download" data-base="{{ url_for('escudo.baixar_escudo', genero_id=escudo.genero, formato='pdf') }}" href="{{ url_for('escudo.baixar_escudo', genero_id=escudo.genero, formato='pdf', letalidade=escudo.letalidade_atual) }}">Baixar PDF</a>
         </div>
       </div>
       <div class="escudo-letalidade">

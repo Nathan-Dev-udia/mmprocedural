@@ -9,7 +9,10 @@ import openpyxl
 import pytest
 
 import app
-from nucleo import data_loader, livros, planilhas, player
+from core import web as comum
+from core import data_loader
+from core.geracao import player
+from features.materiais import livros, planilhas
 
 
 def _texto(conteudo):
@@ -43,7 +46,7 @@ def test_apendice_traz_os_catalogos_do_genero(genero):
 
 
 def test_apendice_do_mestre_traz_as_fichas_e_as_regras():
-    from nucleo import bestiario
+    from core import bestiario
     dados = data_loader.carregar_genero("fantasia")
     texto = livros.apendice(dados, "mestre")
     # Uma ficha completa por faixa de cada arquétipo de NPC.
@@ -69,7 +72,7 @@ def test_apendice_do_mestre_traz_as_fichas_e_as_regras():
 
 def test_livro_do_mestre_da_fantasia_explica_os_tres_niveis_de_letalidade():
     """A seção 10.9 repete as tabelas de Dano que o Escudo do Mestre monta, e nenhum número de seção se repete."""
-    from nucleo import escudo
+    from features.escudo import escudo
     dados = data_loader.carregar_genero("fantasia")
     texto = livros.caminho_do_texto("fantasia", "mestre").read_text(encoding="utf-8")
     secao = texto[texto.index("### 10.9 Níveis de letalidade"):texto.index("## 11. Equipamento e tesouro")]
@@ -88,7 +91,7 @@ def test_livro_do_mestre_da_fantasia_explica_os_tres_niveis_de_letalidade():
 
 def test_fantasia_explica_ataque_de_equipe_e_cenas_de_desafio():
     """Regras do Livro Básico (Ataque de Equipe) e do Guia do Mestre (cenas de desafio) nos livros e no Escudo."""
-    from nucleo import escudo
+    from features.escudo import escudo
     mestre = livros.caminho_do_texto("fantasia", "mestre").read_text(encoding="utf-8")
     jogador = livros.caminho_do_texto("fantasia", "jogador").read_text(encoding="utf-8")
     assert "### 9.17 Ataque de equipe [Básico]" in mestre and "### 2.3.1 Cenas de desafio [Guia do Mestre]" in mestre
@@ -122,7 +125,7 @@ def test_livros_do_mestre_explicam_o_alcance_das_magias(genero, secao):
 ])
 def test_livros_do_mestre_explicam_os_tres_niveis_de_letalidade(genero, inicio, fim, padrao):
     """Faroeste e Cyberpunk repetem as tabelas de Dano do Escudo do Mestre, com o padrão do gênero."""
-    from nucleo import escudo
+    from features.escudo import escudo
     dados = data_loader.carregar_genero(genero)
     texto = livros.caminho_do_texto(genero, "mestre").read_text(encoding="utf-8")
     secao = texto[texto.index(inicio):texto.index(fim)]
@@ -156,7 +159,7 @@ def test_planilhas_de_equipamento_sao_baixaveis(genero, tipo):
     resposta = app.app.test_client().get(f"/planilhas/{genero}/{tipo}.xlsx")
 
     assert resposta.status_code == 200
-    assert resposta.mimetype == app.MIME_XLSX
+    assert resposta.mimetype == comum.MIME_XLSX
     assert resposta.headers["Content-Disposition"].endswith(f"{tipo}_{genero}.xlsx")
     assert resposta.data.startswith(b"PK")
 
@@ -395,7 +398,7 @@ def test_tabelas_de_equipamento_fantasia_incluem_precos_e_equivalentes():
 
 def test_chefe_goblinoide_nao_e_capanga():
     import random
-    from nucleo import generator
+    from core.geracao import generator
     dados = data_loader.carregar_genero("fantasia")
     grupo = generator.gerar_grupo(dados, "bugbear", 6, "aleatorio", 2, random.Random(1), tipo="bugbear_chefe")
     assert not any(n["capanga"] for n in grupo["npcs"])
@@ -406,7 +409,7 @@ def test_chefe_goblinoide_nao_e_capanga():
 def test_planilha_de_pocoes_e_valida():
     resposta = app.app.test_client().get("/planilhas/fantasia/pocoes.xlsx")
     assert resposta.status_code == 200
-    assert resposta.mimetype == app.MIME_XLSX
+    assert resposta.mimetype == comum.MIME_XLSX
     assert resposta.headers["Content-Disposition"].endswith("pocoes_fantasia.xlsx")
     assert resposta.data.startswith(b"PK")
 

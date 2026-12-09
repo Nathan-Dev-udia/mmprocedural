@@ -57,5 +57,5 @@ alterar nada. O arquivo `dados/generos/herois/auditoria_marvel.json` é o retrat
   Knowledge (Technology) vira `Especialidade: Tecnologia` (são perícias distintas; não elimine).
 - Vantagens, perícias e efeitos seguem os nomes canônicos em português de M&M 3e; o campo `nome` de cada poder preserva o identificador original em inglês da fonte para busca e compatibilidade.
 - Mantenha o nome do arquivo (é o id da ficha), a indentação de 2 espaços e o fim de linha CRLF dos arquivos.
-- `nucleo/herois.py` e `nucleo/herois_pdf.py` leem estas fichas; o teste conta 116 da Marvel. Se mudar o esquema,
+- `features/herois/herois.py` e `features/herois/herois_pdf.py` leem estas fichas; o teste conta 116 da Marvel. Se mudar o esquema,
   ajuste `_ler_marvel` e crie um teste com uma ficha real.

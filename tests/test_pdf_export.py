@@ -8,7 +8,11 @@ import pytest
 from pypdf import PdfReader
 
 import app
-from nucleo import formatter, generator, pdf_export, player, validator
+from core import web as comum
+from features.fichas import rotas as fichas
+from core import formatter, validator
+from core.export import pdf_export
+from core.geracao import generator, player
 
 CASOS = [("capanga", 3), ("capanga", 5), ("policial", 5), ("cavalo", 4)]
 
@@ -86,11 +90,11 @@ def test_mudar_habilidade_no_pdf_recalcula_o_que_depende_dela(dados):
     """O jogador troca Agilidade por Força no PDF: custo, Iniciativa, ataque, dano e totais têm fórmula, e cada
     total vem depois das parcelas na ordem de cálculo (senão ficaria um passo atrasado)."""
     from test_fantasia import _complicacoes
-    from nucleo import data_loader
+    from core import data_loader
     fantasia = data_loader.carregar_genero("fantasia")
     pj = player.gerar_personagem(fantasia, "guerreiro", 5, "campeao", "classe_media", _complicacoes(),
                                  rng=random.Random(3))
-    calculos = _calculos(pdf_export.gerar_pdf(fantasia["ficha_pdf"], pj, app._relatorio(pj), "Fantasia"))
+    calculos = _calculos(pdf_export.gerar_pdf(fantasia["ficha_pdf"], pj, fichas.relatorio(pj), "Fantasia"))
     ordem = [nome for nome, _ in calculos]
     for nome, js in calculos:
         for usado in set(pdf_export.re.findall(r'"([^"]+)"', js)) & set(ordem) - {nome}:
@@ -136,7 +140,7 @@ def test_rotas_de_download(dados):
 
 
 def test_serie_da_ficha_reflete_o_genero():
-    dados_fantasia = app.DADOS_POR_GENERO["fantasia"]
+    dados_fantasia = comum.DADOS_POR_GENERO["fantasia"]
     arquetipo_id = next(iter(dados_fantasia["arquetipos"]))
     arquetipo = dados_fantasia["arquetipos"][arquetipo_id]
     np = generator.nps_disponiveis(dados_fantasia, arquetipo)[0]
@@ -154,7 +158,7 @@ def test_serie_da_ficha_reflete_o_genero():
 
 
 def test_pdf_do_bruxo_inclui_graduacoes_e_efeitos_das_magias():
-    dados = app.DADOS_POR_GENERO["fantasia"]
+    dados = comum.DADOS_POR_GENERO["fantasia"]
     complicacoes = [
         {"categoria": "motivacao", "nome": "Fé", "detalhe": ""},
         {"categoria": "complicacao", "nome": "Honra", "detalhe": ""},

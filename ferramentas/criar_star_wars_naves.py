@@ -17,7 +17,7 @@ Toda a conversão é [Casa]:
 - Resistência = a do tamanho + (redução de dano – 10) / 5 + escudos. Os escudos viram Proteção Sustentada:
   log2(valor de escudo / 7,5), arredondado (15 → 1, 25 → 2, 100 e 150 → 4). Redução de dano 20 dá Impenetrável.
 - Velocidade na atmosfera ou no chão: a graduação cuja distância em uma hora mais se aproxima da velocidade máxima do
-  Saga (nucleo.medidas.km_por_hora). No espaço: 10 + o deslocamento em escala de nave interestelar do Saga.
+  Saga (core.medidas.km_por_hora). No espaço: 10 + o deslocamento em escala de nave interestelar do Saga.
 - Hiperpropulsor: Movimento 2 (Viagem Espacial 2), com a classe do Saga anotada.
 - Armas: Dano = 6 + 2 × log2(média / 16,5), arredondado, sobre a média dos dados vezes o multiplicador do Saga
   (3d10 → 6, como o rifle pesado; 6d10×2 → 10, como o caça espacial do livro básico). Modo automático → Multiataque;
@@ -34,7 +34,7 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ))
-from nucleo import medidas  # noqa: E402
+from core import medidas  # noqa: E402
 
 PASTA = RAIZ / "dados" / "generos" / "star_wars"
 SAGA = json.loads((PASTA / "fonte" / "saga" / "veiculos.json").read_text(encoding="utf-8"))

@@ -8,9 +8,10 @@ import pytest
 from docx import Document
 
 import app
-from nucleo import docx_export
-from nucleo import generator
-from nucleo import validator
+from core import web as comum
+from core.export import docx_export
+from core.geracao import generator
+from core import validator
 
 
 def gerar_docx(dados, arquetipo, np, quantidade=1, semente=1):
@@ -59,7 +60,7 @@ def test_rota_docx_e_zip(dados):
                                              "quantidade": 2, "semente": 3}).get_json()["npcs"]
     resposta = cliente.post("/api/ficha.docx", json={"npc": grupo[0]})
     assert resposta.status_code == 200
-    assert resposta.mimetype == app.MIME_DOCX
+    assert resposta.mimetype == comum.MIME_DOCX
     assert grupo[0]["nome"] in texto_completo(Document(io.BytesIO(resposta.data)))
 
     nomes = zipfile.ZipFile(io.BytesIO(cliente.post("/api/fichas.zip", json={"npcs": grupo}).data)).namelist()
