@@ -52,7 +52,7 @@ O código segue o `ARCHITECTURES_GUIDE.md` (Feature-first com Blueprints): `core
 | `dados/escudo/<gênero>.json` | Conteúdo do Escudo do Mestre. Cthulhu e Cyberpunk são gerados por `ferramentas/criar_*_escudo.py`; fantasia e faroeste são editados à mão. |
 | `ferramentas/comparar_resultados.py` | Backup de resultados com sementes fixas (NPCs, PJs, bestiário, escudos, livros, planilhas, PDFs) e comparação entre dois backups: confere que mexer na organização do código não mudou nenhuma conta. Backups em `.snapshots/`, fora do git. |
 | `ferramentas/` | Scripts de apoio: extração do Perfis de Poder, criação da base do cyberpunk, da fantasia e do Cthulhu, e os escudos (`escudo_mm.py` guarda as regras gerais do livro básico usadas por eles). |
-| `templates/`, `static/` | A página (HTML, CSS e JavaScript). |
+| `templates/`, `static/` | A página. `templates/index.html` inclui um partial por aba (`templates/abas/`). O JS é global e carrega na ordem das tags do `index.html`: `static/js/core/` (utilitários, API, downloads e o cartão da ficha), `static/js/features/` (um arquivo por aba; a do jogador é a pasta `jogador/`) e `static/js/inicio.js` (liga tudo quando a página carrega). |
 | `tests/` | Testes com sementes fixas. |
 
 ## Gêneros

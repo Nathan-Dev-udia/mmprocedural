@@ -1,0 +1,54 @@
+  {% if escudo %}
+  <!-- ===================== Aba: Escudo do Mestre ===================== -->
+  <section id="aba-escudo" class="painel-aba" role="tabpanel" hidden>
+    <div class="painel escudo">
+      <div class="escudo-topo">
+        <h2 class="titulo-passo">{{ escudo.titulo }}</h2>
+        <div class="acoes-escudo">
+          <button type="button" id="escudo-imprimir" class="botao pequeno">Imprimir</button>
+          <a class="botao pequeno escudo-download" data-base="{{ url_for('escudo.baixar_escudo', genero_id=escudo.genero, formato='xlsx') }}" href="{{ url_for('escudo.baixar_escudo', genero_id=escudo.genero, formato='xlsx', letalidade=escudo.letalidade_atual) }}">Baixar planilha (.xlsx)</a>
+          <a class="botao pequeno destaque escudo-download" data-base="{{ url_for('escudo.baixar_escudo', genero_id=escudo.genero, formato='pdf') }}" href="{{ url_for('escudo.baixar_escudo', genero_id=escudo.genero, formato='pdf', letalidade=escudo.letalidade_atual) }}">Baixar PDF</a>
+        </div>
+      </div>
+      <div class="escudo-letalidade">
+        <label for="escudo-letalidade">Letalidade</label>
+        <select id="escudo-letalidade" data-padrao="{{ escudo.letalidade_atual }}">
+          {% for l in escudo.letalidades %}<option value="{{ l.id }}" data-descricao="{{ l.descricao }}"{% if l.id == escudo.letalidade_atual %} selected{% endif %}>{{ l.nome }}{% if l.id == escudo.letalidade_atual %} (padrão do gênero){% endif %}</option>{% endfor %}
+        </select>
+        <span id="escudo-letalidade-descricao" class="escudo-nota">{% for l in escudo.letalidades %}{% if l.id == escudo.letalidade_atual %}{{ l.descricao }}{% endif %}{% endfor %}</span>
+      </div>
+      <ol class="passos escudo-abas" role="tablist">
+        {% for aba in escudo.abas %}
+        <li><button type="button" class="passo-aba" role="tab" data-escudo="{{ aba.id }}">{{ aba.nome }}</button></li>
+        {% endfor %}
+      </ol>
+      {% for aba in escudo.abas %}
+      <section class="escudo-aba" data-escudo="{{ aba.id }}" role="tabpanel" aria-label="{{ aba.nome }}"{% if not loop.first %} hidden{% endif %}>
+        <h3 class="escudo-aba-titulo">{{ aba.nome }}</h3>
+        <div class="escudo-blocos">
+          {% for bloco in aba.blocos %}
+          <article class="escudo-bloco{% if bloco.tipo == 'tabela' and bloco.colunas|length > 4 %} largo{% endif %}"{% if bloco.letalidade %} data-letalidade="{{ bloco.letalidade }}"{% if bloco.letalidade != escudo.letalidade_atual %} hidden{% endif %}{% endif %}>
+            {% if bloco.titulo %}<h4>{{ bloco.titulo }}</h4>{% endif %}
+            {% if bloco.tipo == 'tabela' %}
+            <div class="escudo-tabela">
+              <table>
+                <thead><tr>{% for c in bloco.colunas %}<th>{{ c | negrito }}</th>{% endfor %}</tr></thead>
+                <tbody>
+                  {% for linha in bloco.linhas %}<tr>{% for c in linha %}<td>{{ c | negrito }}</td>{% endfor %}</tr>{% endfor %}
+                </tbody>
+              </table>
+            </div>
+            {% elif bloco.tipo == 'formulas' %}
+            <ul class="escudo-formulas">{% for item in bloco.itens %}<li>{{ item | negrito }}</li>{% endfor %}</ul>
+            {% else %}
+            <ul class="escudo-lista">{% for item in bloco.itens %}<li>{{ item | negrito }}</li>{% endfor %}</ul>
+            {% endif %}
+            {% if bloco.nota %}<p class="escudo-nota">{{ bloco.nota | negrito }}</p>{% endif %}
+          </article>
+          {% endfor %}
+        </div>
+      </section>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}

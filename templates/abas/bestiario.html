@@ -1,0 +1,68 @@
+  <!-- ===================== Aba: Bestiário ===================== -->
+  <section id="aba-bestiario" class="painel-aba" role="tabpanel" hidden>
+    <div class="painel formulario">
+      <div class="campos">
+        <label class="campo">
+          <span>Gênero</span>
+          <select id="bestiario-genero">
+            {% for g in opcoes.bestiario.generos %}
+            <option value="{{ g.id }}">{{ g.nome }} ({{ g.quantidade }})</option>
+            {% endfor %}
+          </select>
+          <small>Escolha o gênero do universo das criaturas.</small>
+        </label>
+
+        <label class="campo">
+          <span>Tipo de Criatura</span>
+          <select id="bestiario-tipo">
+            <option value="todos">Todos os tipos ({{ opcoes.bestiario.tipos | sum(attribute='quantidade') }})</option>
+            {% for t in opcoes.bestiario.tipos %}
+            <option value="{{ t.id }}">{{ t.nome }} ({{ t.quantidade }})</option>
+            {% endfor %}
+          </select>
+          <small>Filtre por espécie ou natureza.</small>
+        </label>
+
+        <label class="campo">
+          <span>Faixa de NP</span>
+          <select id="bestiario-np">
+            {% for f in opcoes.bestiario.faixas_np %}
+            <option value="{{ f.id }}">{{ f.nome }} ({{ f.quantidade }})</option>
+            {% endfor %}
+          </select>
+          <small>Nível de Poder e ameaça no encontro.</small>
+        </label>
+
+        <label class="campo">
+          <span>Papel de Combate</span>
+          <select id="bestiario-papel">
+            <option value="todos">Todos os papéis ({{ opcoes.bestiario.generos[0].quantidade }})</option>
+            {% for p in opcoes.bestiario.papeis %}
+            <option value="{{ p.id }}">{{ p.nome }} ({{ p.quantidade }})</option>
+            {% endfor %}
+          </select>
+          <small>Função tática (Lacaio, Soldado, Chefe, etc.). "Bruto / Chefe" aparece nos dois.</small>
+        </label>
+
+        <label class="campo">
+          <span>Buscar Criatura</span>
+          <input id="bestiario-busca" type="search" placeholder="Nome, poder, ambiente (ex.: Carniçal, Fogo, Cripta)" autocomplete="off">
+          <small>Pesquise qualquer termo da ficha em tempo real.</small>
+        </label>
+      </div>
+    </div>
+
+    <div class="bestiario">
+      <div class="painel lista-de-criaturas">
+        <div class="barra-resultado">
+          <p id="contagem-criaturas">Carregando…</p>
+          <div class="controles-lista">
+            <label class="controle-agrupamento"><input type="checkbox" id="bestiario-chefes"> Só possíveis chefes ({{ opcoes.bestiario.chefes }})</label>
+            <label class="controle-agrupamento"><input type="checkbox" id="bestiario-agrupar" checked> Agrupar famílias</label>
+          </div>
+        </div>
+        <ul id="lista-criaturas" class="lista-criaturas"></ul>
+      </div>
+      <article id="ficha-criatura" class="cartao ficha-criatura" hidden></article>
+    </div>
+  </section>

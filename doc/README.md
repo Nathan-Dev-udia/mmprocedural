@@ -41,6 +41,6 @@ Este diretório centraliza a documentação de arquitetura funcional, histórico
 ---
 
 ## Interface Web (`templates/` e `static/`)
-- **Passo 1 — Materiais de apoio por gênero** (`templates/index.html`): exibe em destaque os manuais principais (*Livro do Jogador* e *Livro do Mestre*) com etiqueta `DOCX` e agrupa guias suplementares (`.docx`) e planilhas de consulta (`.xlsx`) num painel expansível (`Suplementos e planilhas`).
+- **Passo 1 — Materiais de apoio por gênero** (`templates/abas/jogador.html`, passo Gênero): exibe em destaque os manuais principais (*Livro do Jogador* e *Livro do Mestre*) com etiqueta `DOCX` e agrupa guias suplementares (`.docx`) e planilhas de consulta (`.xlsx`) num painel expansível (`Suplementos e planilhas`).
 - **Rodapé** (`templates/base.html`): biblioteca completa de todos os livros agrupada por gênero dentro de `<details>`.
-- **Abas da aplicação**: Gerador de PJ, Gerador de NPC, Viagem/Eventos, Bestiário, Escudo do Mestre e Heróis Conhecidos (`templates/index.html` e `static/js/*.js`).
+- **Abas da aplicação**: Gerador de PJ, Gerador de NPC, Viagem/Eventos, Bestiário, Escudo do Mestre e Heróis Conhecidos (`templates/index.html` inclui um partial por aba em `templates/abas/`; o JS fica em `static/js/core/` e `static/js/features/`).

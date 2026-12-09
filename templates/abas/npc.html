@@ -1,0 +1,51 @@
+  <!-- ===================== Aba: fichas de NPC ===================== -->
+  <section id="aba-npc" class="painel-aba" role="tabpanel" hidden>
+    <form id="formulario-npc" class="painel formulario">
+      <label class="campo">
+        <span>Gênero</span>
+        <select id="npc-genero"></select>
+      </label>
+      <label class="campo">
+        <span>Arquétipo</span>
+        <select id="arquetipo"></select>
+        <small id="arquetipo-descricao"></small>
+      </label>
+      <label class="campo">
+        <span>Tipo</span>
+        <select id="tipo"></select>
+        <small id="tipo-descricao"></small>
+      </label>
+      <label class="campo">
+        <span>Nível de poder</span>
+        <select id="np"></select>
+        <small>A ficha sobe até 70–100% dos limites do NP escolhido.</small>
+      </label>
+      <label class="campo">
+        <span>Variação</span>
+        <select id="estilo"></select>
+        <small id="estilo-descricao"></small>
+      </label>
+      <label class="campo">
+        <span>Quantidade</span>
+        <input id="quantidade" type="number" min="1">
+        <small id="quantidade-ajuda"></small>
+      </label>
+      <div class="acoes-formulario">
+        <button type="submit" class="botao principal">Gerar NPCs</button>
+      </div>
+    </form>
+
+    <section id="resultado-npc" hidden>
+      <div class="barra-resultado">
+        <p id="resumo"></p>
+        <div class="botoes">
+          <button type="button" id="gerar-de-novo" class="botao">Gerar de novo</button>
+          <button type="button" id="baixar-todos" class="botao">Baixar todas as fichas (.zip)</button>
+          <button type="button" id="copiar-todos" class="botao">Copiar todos (texto)</button>
+          <button type="button" id="baixar-json" class="botao">Baixar JSON</button>
+        </div>
+      </div>
+      <ul id="avisos" class="avisos"></ul>
+      <div id="cartoes" class="cartoes"></div>
+    </section>
+  </section>

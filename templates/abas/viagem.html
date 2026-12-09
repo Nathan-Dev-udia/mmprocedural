@@ -1,0 +1,75 @@
+  <!-- ===================== Aba: Rolagem de eventos de viagem ===================== -->
+  <section id="aba-viagem" class="painel-aba" role="tabpanel" hidden>
+    <div class="painel viagem">
+      <h2 class="titulo-passo">1. Situação</h2>
+      <div class="campos viagem-categoria">
+        <label class="campo">
+          <span>Categoria</span>
+          <select id="viagem-categoria"></select>
+          <small id="viagem-categoria-descricao"></small>
+        </label>
+        <label class="campo">
+          <span>NP da campanha <small>(opcional)</small></span>
+          <input type="number" id="viagem-np" min="1" max="20" placeholder="Livre">
+          <small>Filtra criaturas do Bestiário pelo NP e papel (Lacaio, Soldado ou Chefe).</small>
+        </label>
+        <label class="campo">
+          <span>Tamanho do grupo</span>
+          <select id="viagem-grupo">
+            <option value="grupo">Grupo (3–5 PJs)</option>
+            <option value="solo">Solo / dupla (1–2 PJs)</option>
+          </select>
+          <small>Ajusta o NP dos encontros quando o NP da campanha está preenchido.</small>
+        </label>
+      </div>
+      <div class="campos">
+        {% for campo, rotulo in [("area", "Área"), ("periodo", "Período"), ("estacao", "Estação"), ("terreno", "Terreno"), ("situacao", "Situação do grupo")] %}
+        <label class="campo">
+          <span data-viagem-rotulo="{{ campo }}">{{ rotulo }}</span>
+          <select id="viagem-{{ campo }}" data-viagem-campo="{{ campo }}"></select>
+          <small id="viagem-{{ campo }}-descricao"></small>
+        </label>
+        {% endfor %}
+      </div>
+      <p class="viagem-dia"><strong id="viagem-dia">Dia 1</strong> · <span id="viagem-clima-atual">Clima: ainda não rolado (sai no primeiro período do dia)</span></p>
+
+      <h2 class="titulo-passo">2. Rolagem</h2>
+      <details class="viagem-dados">
+        <summary>Vou rolar meus próprios dados (opcional)</summary>
+        <p class="dica">Digite o que saiu na mesa, na ordem. A tela avisa qual é o próximo dado e quando não precisa rolar o resto. O que ficar em branco o app rola; os campos limpam depois de cada rolagem.</p>
+        <div class="campos viagem-campos-dados">
+          {% for chave, rotulo, faces in [("clima", "Clima", 100), ("mudanca_clima", "Clima muda?", 6), ("evento", "Acontece algo?", 20), ("tipo", "Tipo de evento", 100), ("qual", "Qual evento", 6), ("criatura", "Criatura", 100), ("intensidade", "Intensidade", 6)] %}
+          <label class="campo">
+            <span><span data-viagem-dado-rotulo="{{ chave }}">{{ rotulo }}</span> <small>(d{{ faces }})</small></span>
+            <input type="number" min="1" max="{{ faces }}" data-viagem-dado="{{ chave }}" placeholder="1–{{ faces }}">
+            <small data-viagem-previa="{{ chave }}"></small>
+          </label>
+          {% endfor %}
+        </div>
+        <p id="viagem-previa" class="viagem-previa" role="status"></p>
+      </details>
+      <div class="botoes viagem-botoes">
+        <button type="button" id="viagem-rolar" class="botao principal">Rolar período</button>
+        <button type="button" id="viagem-proximo" class="botao">Próximo período →</button>
+        <button type="button" id="viagem-novo-dia" class="botao">Novo dia</button>
+      </div>
+      <table id="viagem-etapas" class="viagem-etapas" hidden>
+        <thead><tr><th>Etapa</th><th>Dado</th><th>Resultado</th><th>Detalhe</th></tr></thead>
+        <tbody></tbody>
+      </table>
+
+      <div id="viagem-narrar-bloco" hidden>
+        <h2 class="titulo-passo">3. Para narrar</h2>
+        <ul id="viagem-avisos" class="avisos"></ul>
+        <dl id="viagem-narrar" class="resumo"></dl>
+      </div>
+    </div>
+
+    <div id="viagem-diario-bloco" class="painel viagem-diario" hidden>
+      <div class="barra-resultado">
+        <p>Diário da viagem</p>
+        <button type="button" id="viagem-limpar-diario" class="botao pequeno">Nova viagem (limpa o diário)</button>
+      </div>
+      <ol id="viagem-diario"></ol>
+    </div>
+  </section>

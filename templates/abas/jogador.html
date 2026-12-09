@@ -1,0 +1,329 @@
+  <!-- ===================== Aba: ficha de jogador (passo a passo) ===================== -->
+  <section id="aba-jogador" class="painel-aba" role="tabpanel">
+    <form id="formulario-pj" class="painel assistente">
+      <ol class="passos" role="tablist">
+        <li><button type="button" class="passo-aba" role="tab" data-passo="genero">Gênero</button></li>
+        <li><button type="button" class="passo-aba" role="tab" data-passo="identidade">Nome</button></li>
+        <li id="pj-passo-raca-aba"><button type="button" class="passo-aba" role="tab" data-passo="raca">Raça</button></li>
+        <li><button type="button" class="passo-aba" role="tab" data-passo="arquetipo" data-rotulo-arquetipo>Arquétipo</button></li>
+        <li><button type="button" class="passo-aba" role="tab" data-passo="vantagens">Vantagens</button></li>
+        <li id="pj-passo-implantes-aba"><button type="button" class="passo-aba" role="tab" data-passo="implantes" id="pj-implantes-aba">Poderes</button></li>
+        <li><button type="button" class="passo-aba" role="tab" data-passo="equipamento">Armas e itens</button></li>
+        <li id="pj-passo-companheiro-aba"><button type="button" class="passo-aba" role="tab" data-passo="companheiro">Companheiro</button></li>
+        <li><button type="button" class="passo-aba" role="tab" data-passo="complicacoes">Complicações</button></li>
+        <li><button type="button" class="passo-aba" role="tab" data-passo="ficha">Ficha</button></li>
+      </ol>
+
+      <section class="passo" data-passo="genero" role="tabpanel">
+        <h2 class="titulo-passo">Gênero da campanha</h2>
+        <div class="campos">
+          <label class="campo">
+            <span>Gênero</span>
+            <select id="genero"></select>
+            <small id="genero-descricao"></small>
+          </label>
+          <label class="campo">
+            <span>Nível da campanha (opcional)</span>
+            <select id="pj-np-campanha"></select>
+            <small id="pj-np-campanha-descricao"></small>
+          </label>
+        </div>
+        <p class="dica">Trocar o gênero recarrega a página com os arquétipos, equipamentos e preços dele.</p>
+        {% set deste_genero = livros | selectattr("genero", "equalto", opcoes.genero.id) | list %}
+        {% set planilhas_deste_genero = planilhas | selectattr("genero", "equalto", opcoes.genero.id) | list %}
+        {% if deste_genero or planilhas_deste_genero %}
+        {% set tipos_livro = deste_genero[0].tipos if deste_genero else [] %}
+        {% set principais = tipos_livro | select("in", ["jogador", "mestre"]) | list %}
+        {% set suplementos = tipos_livro | reject("in", ["jogador", "mestre"]) | list %}
+        {% set tipos_planilha = planilhas_deste_genero[0].tipos if planilhas_deste_genero else [] %}
+        <div class="materiais-genero">
+          <div class="materiais-cabecalho">
+            <span class="materiais-titulo">Materiais de apoio — {{ opcoes.genero.nome }}</span>
+          </div>
+          {% if principais %}
+          <div class="materiais-principais">
+            {% for tipo in principais %}
+            <a class="botao pequeno destaque material-principal" data-livro href="{{ url_for('materiais.baixar_livro', genero_id=opcoes.genero.id, tipo=tipo) }}">
+              <span>{{ nomes_dos_livros[tipo] }}</span>
+              <span class="badge-formato badge-docx">DOCX</span>
+            </a>
+            {% endfor %}
+          </div>
+          {% endif %}
+          {% if suplementos or tipos_planilha %}
+          <details class="materiais-extras">
+            <summary>
+              {% if suplementos and tipos_planilha %}
+              Suplementos e planilhas ({{ suplementos | length }} {{ 'guia' if suplementos | length == 1 else 'guias' }} · {{ tipos_planilha | length }} {{ 'planilha' if tipos_planilha | length == 1 else 'planilhas' }})
+              {% elif suplementos %}
+              Guias e suplementos ({{ suplementos | length }})
+              {% else %}
+              Planilhas de consulta ({{ tipos_planilha | length }})
+              {% endif %}
+            </summary>
+            <div class="materiais-grid">
+              {% if suplementos %}
+              <div class="materiais-grupo">
+                <h4>Guias e suplementos (.docx)</h4>
+                <div class="materiais-lista">
+                  {% for tipo in suplementos %}
+                  <a class="material-link" data-livro href="{{ url_for('materiais.baixar_livro', genero_id=opcoes.genero.id, tipo=tipo) }}">
+                    <span>{{ nomes_dos_livros[tipo] }}</span>
+                    <span class="badge-formato badge-docx">DOCX</span>
+                  </a>
+                  {% endfor %}
+                </div>
+              </div>
+              {% endif %}
+              {% if tipos_planilha %}
+              <div class="materiais-grupo">
+                <h4>Planilhas de consulta (.xlsx)</h4>
+                <div class="materiais-lista">
+                  {% for tipo in tipos_planilha %}
+                  <a class="material-link" href="{{ url_for('materiais.baixar_planilha', genero_id=opcoes.genero.id, tipo=tipo) }}">
+                    <span>{{ nomes_das_planilhas[tipo] }}</span>
+                    <span class="badge-formato badge-xlsx">XLSX</span>
+                  </a>
+                  {% endfor %}
+                </div>
+              </div>
+              {% endif %}
+            </div>
+          </details>
+          {% endif %}
+        </div>
+        {% endif %}
+      </section>
+
+      <section class="passo" data-passo="identidade" role="tabpanel" hidden>
+        <h2 class="titulo-passo">Nome</h2>
+        <div class="campos">
+          <label class="campo">
+            <span>Nome do personagem</span>
+            <input id="pj-nome" type="text" placeholder="Em branco: o gerador sorteia">
+          </label>
+          <label class="campo">
+            <span>Jogador</span>
+            <input id="pj-jogador" type="text" placeholder="Opcional">
+          </label>
+        </div>
+      </section>
+
+      <section class="passo" data-passo="raca" role="tabpanel" hidden>
+        <h2 class="titulo-passo">Raça</h2>
+        <div class="campos">
+          <label class="campo">
+            <span>Raça</span>
+            <select id="pj-raca"></select>
+            <small id="pj-raca-descricao"></small>
+          </label>
+          <div class="campo">
+            <span>Traços raciais</span>
+            <ul id="pj-raca-tracos" class="tracos"></ul>
+            <small id="pj-raca-custo"></small>
+          </div>
+        </div>
+        <details id="pj-quiz-raca" class="quiz-raca" hidden>
+          <summary id="pj-quiz-raca-titulo">Teste do Chapéu Seletor</summary>
+          <p id="pj-quiz-raca-descricao" class="dica"></p>
+          <div id="pj-quiz-raca-perguntas" class="quiz-perguntas"></div>
+          <div class="botoes quiz-acoes">
+            <button type="button" id="pj-quiz-raca-calcular" class="botao principal pequeno">Descobrir Casa</button>
+            <button type="button" id="pj-quiz-raca-limpar" class="botao pequeno">Limpar respostas</button>
+          </div>
+          <div id="pj-quiz-raca-resultado" class="quiz-resultado" aria-live="polite" hidden></div>
+        </details>
+        <p class="dica">Os traços raciais custam pontos do orçamento, como qualquer outra característica.</p>
+      </section>
+
+      <section class="passo" data-passo="arquetipo" role="tabpanel" hidden>
+        <h2 class="titulo-passo" data-rotulo-arquetipo>Arquétipo</h2>
+        <div class="campos">
+          <label class="campo">
+            <span data-rotulo-arquetipo>Arquétipo</span>
+            <select id="pj-arquetipo"></select>
+            <small id="pj-conceito"></small>
+          </label>
+          <label class="campo">
+            <span data-rotulo-foco>Foco</span>
+            <select id="pj-foco"></select>
+            <small id="pj-foco-descricao"></small>
+          </label>
+          <label class="campo" id="pj-variante-campo" hidden>
+            <span id="pj-variante-rotulo">Variante</span>
+            <select id="pj-variante"></select>
+            <small id="pj-variante-descricao"></small>
+          </label>
+          <label class="campo" id="pj-panteao-campo" hidden>
+            <span>Panteão</span>
+            <select id="pj-panteao"></select>
+            <small id="pj-panteao-descricao"></small>
+          </label>
+          <label class="campo" id="pj-divindade-campo" hidden>
+            <span id="pj-divindade-rotulo">Divindade</span>
+            <select id="pj-divindade"></select>
+            <small id="pj-divindade-descricao"></small>
+          </label>
+          <label class="campo">
+            <span>Nível de poder</span>
+            <select id="pj-np"></select>
+            <small id="pj-np-descricao">Personagem de jogador gasta exatamente 15 PP por NP.</small>
+          </label>
+          <label class="campo" id="pj-riqueza-campo">
+            <span>Condição financeira</span>
+            <select id="pj-riqueza"></select>
+            <small id="pj-riqueza-descricao"></small>
+          </label>
+        </div>
+      </section>
+
+      <section class="passo" data-passo="vantagens" role="tabpanel" hidden>
+        <fieldset class="escolha-form" id="pj-bloco-vantagens">
+          <legend class="titulo-passo">Vantagens</legend>
+          <div class="modo-escolha">
+            <label><input type="radio" name="pj-vantagens-modo" value="auto" checked> Sortear de acordo com o arquétipo</label>
+            <label><input type="radio" name="pj-vantagens-modo" value="manual"> Escolher</label>
+          </div>
+          <div id="pj-vantagens-lista" class="lista-escolha" hidden>
+            <p id="pj-vantagens-contador" class="contador"></p>
+            <div id="pj-vantagens-grupos"></div>
+          </div>
+        </fieldset>
+      </section>
+
+      <section class="passo" data-passo="implantes" role="tabpanel" hidden>
+        <fieldset class="escolha-form" id="pj-bloco-implantes">
+          <legend class="titulo-passo" id="pj-implantes-titulo">Poderes</legend>
+          <div class="modo-escolha">
+            <label><input type="radio" name="pj-implantes-modo" value="auto" checked> Sortear de acordo com o arquétipo</label>
+            <label><input type="radio" name="pj-implantes-modo" value="manual"> Escolher</label>
+          </div>
+          <div id="pj-implantes-lista" class="lista-escolha" hidden>
+            <p id="pj-implantes-contador" class="contador"></p>
+            <div id="pj-implantes-grupos"></div>
+          </div>
+        </fieldset>
+        <details id="pj-bloco-varinha" class="quiz-raca" hidden>
+          <summary id="pj-varinha-titulo">Personalizar Varinha (Núcleo, Madeira e Afinidade — 0 PP)</summary>
+          <p id="pj-varinha-descricao" class="dica"></p>
+          <div class="campos">
+            <label class="campo">
+              <span>Núcleo</span>
+              <select id="pj-varinha-nucleo"></select>
+              <small id="pj-varinha-nucleo-regra"></small>
+            </label>
+            <label class="campo">
+              <span>Madeira (Calendário Celta / Personalidade)</span>
+              <select id="pj-varinha-madeira"></select>
+              <small id="pj-varinha-madeira-traco"></small>
+            </label>
+            <label class="campo">
+              <span>Comprimento</span>
+              <select id="pj-varinha-comprimento"></select>
+            </label>
+            <label class="campo">
+              <span>Flexibilidade</span>
+              <select id="pj-varinha-flexibilidade"></select>
+            </label>
+            <label class="campo" id="pj-varinha-escola-bonus-campo">
+              <span>Escola favorecida (+2)</span>
+              <select id="pj-varinha-escola-bonus"></select>
+            </label>
+            <label class="campo" id="pj-varinha-escola-redutor-campo" hidden>
+              <span>Escola prejudicada (–2)</span>
+              <select id="pj-varinha-escola-redutor"></select>
+            </label>
+          </div>
+          <div class="botoes quiz-acoes">
+            <button type="button" id="pj-varinha-sortear" class="botao pequeno">Sortear varinha</button>
+          </div>
+          <p id="pj-varinha-resumo" class="dica"></p>
+        </details>
+      </section>
+
+      <section class="passo" data-passo="equipamento" role="tabpanel" hidden>
+        <fieldset class="escolha-form" id="pj-bloco-equipamento">
+          <legend class="titulo-passo">Armas e itens</legend>
+          <div class="modo-escolha">
+            <label><input type="radio" name="pj-equipamento-modo" value="auto" checked> Sortear de acordo com o arquétipo</label>
+            <label><input type="radio" name="pj-equipamento-modo" value="manual"> Escolher</label>
+          </div>
+          <div id="pj-equipamento-lista" class="lista-escolha" hidden>
+            <p id="pj-equipamento-contador" class="contador"></p>
+            <div id="pj-excesso" class="excesso" hidden>
+              <p class="excesso-titulo">Passou do dinheiro. Como pagar a diferença?</p>
+              <label><input type="radio" name="pj-excesso" value="pontos" checked> <span id="pj-excesso-pontos"></span></label>
+              <label><input type="radio" name="pj-excesso" value="divida"> <span id="pj-excesso-divida"></span></label>
+            </div>
+            <div id="pj-equipamento-grupos"></div>
+          </div>
+        </fieldset>
+        <details id="pj-bloco-quadribol" class="quiz-raca" hidden>
+          <summary id="pj-quadribol-titulo">Posição de Quadribol (opcional — 0 PP)</summary>
+          <p id="pj-quadribol-descricao" class="dica"></p>
+          <div class="campos">
+            <label class="campo">
+              <span>Posição no time</span>
+              <select id="pj-quadribol-posicao"></select>
+            </label>
+          </div>
+          <p id="pj-quadribol-resumo" class="dica"></p>
+        </details>
+      </section>
+
+      <section class="passo" data-passo="companheiro" role="tabpanel" hidden>
+        <fieldset class="escolha-form" id="pj-bloco-compra-animal">
+          <legend class="titulo-passo">Companheiro</legend>
+          <p class="dica">Um animal comprado com o dinheiro do personagem. Não custa pontos de poder e o mestre o controla. A ficha dele sai num PDF à parte, com botão próprio ao lado do PDF do personagem. Se o kit do arquétipo ou os itens escolhidos já trazem um animal (o cavalo do pistoleiro, por exemplo), ele também ganha a ficha, mesmo com "Nenhum" aqui.</p>
+          <div id="pj-companheiro-lista" class="lista-escolha"></div>
+          <p id="pj-companheiro-nota" class="dica"></p>
+        </fieldset>
+        <fieldset class="escolha-form" id="pj-bloco-parceiro">
+          <legend class="titulo-passo">Parceiro <small>(custa PP)</small></legend>
+          <p class="dica">Um animal leal que é seu: a vantagem Parceiro do livro básico. Cada graduação custa 1 PP e dá 5 PP de ficha ao animal, que precisa caber no seu NP. O mestre tem a palavra final, mas o parceiro costuma obedecer ao jogador (dar uma ordem é uma ação de movimento). Ele não tem pontos heroicos e só melhora quando você gasta PP nele.</p>
+          <div id="pj-parceiro-lista" class="lista-escolha"></div>
+        </fieldset>
+      </section>
+
+      <section class="passo" data-passo="complicacoes" role="tabpanel" hidden>
+        <fieldset class="complicacoes-form">
+          <legend class="titulo-passo">Complicações</legend>
+          <p class="dica">Pelo menos duas, uma delas a Motivação.</p>
+          <p class="dica" id="pj-dogma" hidden></p>
+          <div class="linha-complicacao">
+            <select id="pj-motivacao" aria-label="Motivação"></select>
+            <input id="pj-motivacao-detalhe" type="text" placeholder="Detalhe da motivação (opcional)">
+            <span class="rotulo-fixo">Motivação</span>
+          </div>
+          <div id="pj-complicacoes"></div>
+          <div class="botoes">
+            <button type="button" id="pj-adicionar-complicacao" class="botao pequeno">Adicionar complicação</button>
+            <button type="button" id="pj-sortear" class="botao pequeno">Sortear complicações</button>
+          </div>
+        </fieldset>
+      </section>
+
+      <section class="passo" data-passo="ficha" role="tabpanel" hidden>
+        <h2 class="titulo-passo">Ficha</h2>
+        <dl id="pj-resumo" class="resumo"></dl>
+        <div class="acoes-formulario">
+          <button type="submit" class="botao principal">Gerar ficha</button>
+        </div>
+
+        <section id="resultado-pj" hidden>
+          <div class="barra-resultado">
+            <p>Sua ficha</p>
+            <div class="botoes">
+              <button type="button" id="pj-outra-versao" class="botao">Gerar outra versão</button>
+            </div>
+          </div>
+          <div id="cartao-pj" class="cartoes cartoes-um"></div>
+        </section>
+      </section>
+
+      <div class="navegacao-passos">
+        <button type="button" id="pj-voltar" class="botao">← Voltar</button>
+        <button type="button" id="pj-proximo" class="botao principal">Próximo →</button>
+      </div>
+    </form>
+  </section>
