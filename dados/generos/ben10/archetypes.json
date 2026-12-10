@@ -1,0 +1,380 @@
+[
+  {
+    "id": "capanga",
+    "nome": "Capanga alienígena (Minion)",
+    "nomes": "designacao",
+    "capanga": true,
+    "np_maximo": 10,
+    "descricao": "Bucha de canhão que ataca em ondas e cai com um golpe: soldados Incurseanos, biodróides, escudeiros de cavaleiros fanáticos.",
+    "prioridades": [
+      "pericia:Combate à Distância: Blasters",
+      "defesa:Esquiva",
+      "habilidade:Des",
+      "defesa:Fortitude",
+      "pericia:Percepção",
+      "pericia:Intimidação",
+      "defesa:Aparar",
+      "habilidade:Vig"
+    ],
+    "faixas": [
+      {
+        "np": 4,
+        "nome": "Soldado de infantaria",
+        "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Threat Archetype: Minion",
+        "status_dados": "ilustrativo",
+        "observacao": "Blaster e armadura; ataca em grupo.",
+        "ficha": {
+          "habilidades": {
+            "For": 2,
+            "Vig": 2,
+            "Agi": 1,
+            "Des": 2,
+            "Lut": 2,
+            "Int": 0,
+            "Pro": 1,
+            "Pre": 0
+          },
+          "defesas_compradas": {
+            "Esquiva": 2,
+            "Fortitude": 1,
+            "Vontade": 1
+          },
+          "pericias": {
+            "Combate à Distância: Blasters": 2,
+            "Percepção": 2,
+            "Intimidação": 2
+          },
+          "vantagens": {
+            "Trabalho em Equipe": 1,
+            "Equipamento": 2
+          },
+          "equipamento": [
+            "blaster",
+            "armadura_de_combate"
+          ],
+          "ataque_desarmado": true
+        }
+      },
+      {
+        "np": 6,
+        "nome": "Biodróide de assalto",
+        "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Threat Archetype: Minion",
+        "status_dados": "ilustrativo",
+        "observacao": "Dróide de combate com carabina de plasma.",
+        "ficha": {
+          "habilidades": {
+            "For": 4,
+            "Vig": 4,
+            "Agi": 1,
+            "Des": 3,
+            "Lut": 3,
+            "Int": 0,
+            "Pro": 1,
+            "Pre": 0
+          },
+          "defesas_compradas": {
+            "Esquiva": 2,
+            "Fortitude": 2,
+            "Vontade": 4
+          },
+          "pericias": {
+            "Combate à Distância: Blasters": 4,
+            "Percepção": 2
+          },
+          "vantagens": {
+            "Trabalho em Equipe": 1,
+            "Equipamento": 3
+          },
+          "equipamento": [
+            "carabina_de_plasma",
+            "armadura_de_combate"
+          ],
+          "ataque_desarmado": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "brutamontes",
+    "nome": "Brutamontes (Brute)",
+    "nomes": "alienigena",
+    "capanga": false,
+    "np_maximo": 14,
+    "descricao": "Força física pura: resolve tudo batendo muito forte. Mercenários de quatro braços, mechas selvagens, lutadores de arena.",
+    "prioridades": [
+      "pericia:Combate Corpo-a-Corpo: Desarmado",
+      "habilidade:For",
+      "defesa:Fortitude",
+      "habilidade:Lut",
+      "defesa:Aparar",
+      "pericia:Intimidação",
+      "habilidade:Vig",
+      "pericia:Atletismo"
+    ],
+    "faixas": [
+      {
+        "np": 6,
+        "nome": "Mercenário brutamontes",
+        "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Threat Archetype: Brute (Relentless Force)",
+        "status_dados": "ilustrativo",
+        "observacao": "O primeiro dano do turno vem com tudo (Ataque Poderoso).",
+        "ficha": {
+          "habilidades": {
+            "For": 5,
+            "Vig": 5,
+            "Agi": 0,
+            "Des": 1,
+            "Lut": 4,
+            "Int": 0,
+            "Pro": 1,
+            "Pre": 1
+          },
+          "defesas_compradas": {
+            "Esquiva": 2,
+            "Aparar": 1,
+            "Fortitude": 2,
+            "Vontade": 2
+          },
+          "pericias": {
+            "Combate Corpo-a-Corpo: Desarmado": 1,
+            "Intimidação": 6,
+            "Atletismo": 4
+          },
+          "vantagens": {
+            "Ataque Poderoso": 1,
+            "Duro de Matar": 1,
+            "Equipamento": 1
+          },
+          "equipamento": [
+            "soqueiras_tetramand"
+          ],
+          "ataque_desarmado": true
+        }
+      },
+      {
+        "np": 10,
+        "nome": "Brutamontes de elite",
+        "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Threat Archetype: Brute",
+        "status_dados": "ilustrativo",
+        "observacao": "Campeão de arena com armadura e soqueiras de impacto.",
+        "ficha": {
+          "habilidades": {
+            "For": 9,
+            "Vig": 8,
+            "Agi": 1,
+            "Des": 1,
+            "Lut": 5,
+            "Int": 0,
+            "Pro": 2,
+            "Pre": 1
+          },
+          "defesas_compradas": {
+            "Esquiva": 3,
+            "Aparar": 2,
+            "Fortitude": 2,
+            "Vontade": 4
+          },
+          "pericias": {
+            "Combate Corpo-a-Corpo: Desarmado": 4,
+            "Intimidação": 8,
+            "Atletismo": 6
+          },
+          "vantagens": {
+            "Ataque Poderoso": 1,
+            "Duro de Matar": 1,
+            "Imobilizar Aprimorado": 1,
+            "Equipamento": 1
+          },
+          "equipamento": [
+            "soqueiras_tetramand",
+            "armadura_de_combate"
+          ],
+          "ataque_desarmado": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "general",
+    "nome": "General (comandante)",
+    "nomes": "alienigena",
+    "capanga": false,
+    "np_maximo": 14,
+    "descricao": "Comanda a batalha e reergue os aliados: imperadores sapos, comandantes de frota, mercenários de elite.",
+    "prioridades": [
+      "pericia:Combate à Distância: Blasters",
+      "pericia:Especialidade: Táticas",
+      "pericia:Intimidação",
+      "defesa:Vontade",
+      "habilidade:Des",
+      "defesa:Esquiva",
+      "pericia:Percepção",
+      "habilidade:Pre"
+    ],
+    "faixas": [
+      {
+        "np": 6,
+        "nome": "Mercenário de elite",
+        "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Sotoraggian Mercenary (Tier D Threat, General)",
+        "status_dados": "ilustrativo",
+        "observacao": "O Mercenário Sotoraggiano do playtest: carabina, propulsores e sinalizador UV. Move um aliado por turno (Liderança).",
+        "ficha": {
+          "habilidades": {
+            "For": 2,
+            "Vig": 2,
+            "Agi": 2,
+            "Des": 3,
+            "Lut": 2,
+            "Int": 1,
+            "Pro": 1,
+            "Pre": 1
+          },
+          "defesas_compradas": {
+            "Esquiva": 3,
+            "Aparar": 2,
+            "Fortitude": 2,
+            "Vontade": 3
+          },
+          "pericias": {
+            "Combate à Distância: Blasters": 4,
+            "Intimidação": 4,
+            "Percepção": 4,
+            "Especialidade: Táticas": 4
+          },
+          "vantagens": {
+            "Liderança": 1,
+            "Trabalho em Equipe": 1,
+            "Equipamento": 6
+          },
+          "equipamento": [
+            "carabina_de_plasma",
+            "armadura_de_combate",
+            "sinalizador_uv"
+          ],
+          "ataque_desarmado": true,
+          "poderes": {
+            "propulsores": {
+              "do_genero": "propulsores"
+            }
+          }
+        }
+      },
+      {
+        "np": 10,
+        "nome": "Comandante de frota",
+        "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Threat Archetype: General",
+        "status_dados": "ilustrativo",
+        "observacao": "Dá ordens do alto e levanta os aliados caídos uma vez por episódio.",
+        "ficha": {
+          "habilidades": {
+            "For": 2,
+            "Vig": 4,
+            "Agi": 2,
+            "Des": 4,
+            "Lut": 4,
+            "Int": 3,
+            "Pro": 3,
+            "Pre": 4
+          },
+          "defesas_compradas": {
+            "Esquiva": 5,
+            "Aparar": 3,
+            "Fortitude": 4,
+            "Vontade": 5
+          },
+          "pericias": {
+            "Combate à Distância: Blasters": 6,
+            "Intimidação": 8,
+            "Persuasão": 6,
+            "Percepção": 6,
+            "Especialidade: Táticas": 8
+          },
+          "vantagens": {
+            "Liderança": 1,
+            "Inspirar": 1,
+            "Trabalho em Equipe": 1,
+            "Equipamento": 3
+          },
+          "equipamento": [
+            "carabina_de_plasma",
+            "armadura_de_combate"
+          ],
+          "ataque_desarmado": true,
+          "poderes": {
+            "propulsores": {
+              "do_genero": "propulsores"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "cacador",
+    "nome": "Caçador de recompensas",
+    "nomes": "alienigena",
+    "capanga": false,
+    "np_maximo": 14,
+    "descricao": "Profissional frio, com propulsores, algemas e um contrato com o seu nome.",
+    "prioridades": [
+      "pericia:Combate à Distância: Blasters",
+      "defesa:Esquiva",
+      "pericia:Investigação",
+      "pericia:Percepção",
+      "defesa:Fortitude",
+      "habilidade:Des",
+      "pericia:Furtividade",
+      "habilidade:Agi"
+    ],
+    "faixas": [
+      {
+        "np": 8,
+        "nome": "Caçador de recompensas",
+        "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest)",
+        "status_dados": "ilustrativo",
+        "observacao": "Rastreia o alvo, prende com algemas de luz sólida e some.",
+        "ficha": {
+          "habilidades": {
+            "For": 3,
+            "Vig": 4,
+            "Agi": 3,
+            "Des": 4,
+            "Lut": 4,
+            "Int": 2,
+            "Pro": 3,
+            "Pre": 1
+          },
+          "defesas_compradas": {
+            "Esquiva": 4,
+            "Aparar": 2,
+            "Fortitude": 2,
+            "Vontade": 3
+          },
+          "pericias": {
+            "Combate à Distância: Blasters": 6,
+            "Investigação": 6,
+            "Percepção": 6,
+            "Furtividade": 4,
+            "Intimidação": 4
+          },
+          "vantagens": {
+            "Rastrear": 1,
+            "Mira Aprimorada": 1,
+            "Equipamento": 4
+          },
+          "equipamento": [
+            "carabina_de_plasma",
+            "armadura_de_combate",
+            "algemas_de_energia"
+          ],
+          "ataque_desarmado": true,
+          "poderes": {
+            "propulsores": {
+              "do_genero": "propulsores"
+            }
+          }
+        }
+      }
+    ]
+  }
+]

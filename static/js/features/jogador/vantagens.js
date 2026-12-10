@@ -88,7 +88,11 @@ function desenharImplantes(manterMarcados = false) {
   const f = focoPj();
   const porId = Object.fromEntries(pj().implantes.map((i) => [i.id, i]));
   // Mesma regra do servidor (o foco pode trocar as magias da classe pelas dele).
-  const [essenciais, opcionais] = f.implantes_da_escolha;
+  const [daClasse, opcionaisDaClasse] = f.implantes_da_escolha;
+  // A raça pode trazer poderes compráveis (as aptidões das espécies do Ben 10): entram depois dos da classe.
+  const daRaca = temRacas() ? (racaPj().implantes || { essenciais: [], opcionais: [] }) : { essenciais: [], opcionais: [] };
+  const essenciais = [...new Set([...daClasse, ...daRaca.essenciais])];
+  const opcionais = [...new Set([...opcionaisDaClasse, ...daRaca.opcionais])].filter((id) => !essenciais.includes(id));
   const marcadosAntes = new Set([...document.querySelectorAll('input[name="pj-implante"]:checked')].map((c) => c.value));
   const linha = (id, marcado) => {
     const i = porId[id];
@@ -101,9 +105,11 @@ function desenharImplantes(manterMarcados = false) {
   const porCategoria = {};
   pj().implantes.filter((i) => !essenciais.includes(i.id) && !opcionais.includes(i.id))
     .forEach((i) => (porCategoria[i.categoria || "outros"] ||= []).push(linha(i.id, false)));
+  const quem = temRacas() && (daRaca.essenciais.length || daRaca.opcionais.length)
+    ? `${a.nome} · ${f.nome} · ${racaPj().nome}` : `${a.nome} · ${f.nome}`;
   el("pj-implantes-grupos").innerHTML =
-    grupo(`Essenciais: ${a.nome} · ${f.nome}`, essenciais.map((id) => linha(id, true)).join("")) +
-    grupo(`Opcionais: ${a.nome}`, opcionais.map((id) => linha(id, false)).join("")) +
+    grupo(`Essenciais: ${quem}`, essenciais.map((id) => linha(id, true)).join("")) +
+    grupo(`Opcionais: ${quem}`, opcionais.map((id) => linha(id, false)).join("")) +
     Object.entries(porCategoria).map(([cat, itens]) => grupo(`Outros: ${cat}`, itens.join(""), false)).join("");
   atualizarContadorDeVantagens();
 }

@@ -48,6 +48,9 @@ def _opcoes_do_jogador(DADOS, config):
         "implantes": [_implante_para_a_tela(DADOS, config, i) for i in player.implantes_do_jogador(DADOS)],
         "racas": [{"id": r["id"], "nome": r["nome"], "descricao": r["descricao"],
                    "tracos": player.tracos_da_raca(DADOS, r),
+                   # Poderes compráveis da raça (as aptidões das espécies do Ben 10), somados aos da classe.
+                   "implantes": r.get("implantes", {"essenciais": [], "opcionais": []}),
+                   "complicacao": r.get("complicacao"),
                    "custo_por_np": {np: player.custo_da_raca(DADOS, r, np) for np in config["nps_jogador"]}}
                   for r in player.racas(DADOS)],
         "quiz_raca": DADOS["jogador"].get("quiz_raca"),

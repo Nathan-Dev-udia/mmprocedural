@@ -1,0 +1,174 @@
+[
+  {
+    "id": "atirador",
+    "nome": "Atirador",
+    "epiteto": "o Atirador",
+    "descricao": "Mira com calma e não erra.",
+    "tatica": "Fica atrás de cobertura e escolhe o alvo mais perigoso.",
+    "tags": [
+      "combate"
+    ],
+    "estilos": [
+      "combate",
+      "tematico"
+    ],
+    "arquetipos": [
+      "capanga",
+      "general",
+      "cacador"
+    ],
+    "papel": "ambos",
+    "status_dados": "ilustrativo",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest)",
+    "adiciona": {
+      "vantagens": {
+        "Ataque Acurado": 1,
+        "Mira Aprimorada": 1
+      }
+    }
+  },
+  {
+    "id": "brigador",
+    "nome": "Brigador",
+    "epiteto": "o Brigador",
+    "descricao": "Grande, forte e teimoso.",
+    "tatica": "Avança direto e agarra quem estiver perto.",
+    "tags": [
+      "combate"
+    ],
+    "estilos": [
+      "combate",
+      "tematico"
+    ],
+    "arquetipos": [
+      "brutamontes",
+      "cacador"
+    ],
+    "papel": "ambos",
+    "status_dados": "ilustrativo",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest)",
+    "adiciona": {
+      "vantagens": {
+        "Agarrar Aprimorado": 1,
+        "Duro de Matar": 1
+      }
+    }
+  },
+  {
+    "id": "tecnico",
+    "nome": "Técnico",
+    "epiteto": "o Técnico",
+    "descricao": "Conserta, sabota e invade sistemas.",
+    "tatica": "Desliga as portas e as câmeras antes do tiroteio.",
+    "tags": [
+      "tecnologia"
+    ],
+    "estilos": [
+      "utilidade",
+      "tematico"
+    ],
+    "arquetipos": [
+      "capanga",
+      "brutamontes",
+      "general",
+      "cacador"
+    ],
+    "papel": "ambos",
+    "status_dados": "ilustrativo",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest)",
+    "adiciona": {
+      "pericias": {
+        "Tecnologia": 4,
+        "Especialidade: Tecnologia Alienígena": 2
+      }
+    }
+  },
+  {
+    "id": "lider_nato",
+    "nome": "Líder nato",
+    "epiteto": "o Comandante",
+    "descricao": "Os outros o seguem.",
+    "tatica": "Dá ordens e mantém o grupo junto.",
+    "tags": [
+      "social"
+    ],
+    "estilos": [
+      "utilidade",
+      "tematico"
+    ],
+    "arquetipos": [
+      "general",
+      "cacador",
+      "brutamontes"
+    ],
+    "papel": "principal",
+    "status_dados": "ilustrativo",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest)",
+    "adiciona": {
+      "vantagens": {
+        "Liderança": 1,
+        "Inspirar": 1
+      }
+    }
+  },
+  {
+    "id": "couracado",
+    "nome": "Couraçado",
+    "epiteto": "o Couraçado",
+    "descricao": "Pele grossa, placas ou um corpo denso demais.",
+    "tatica": "Aguenta os primeiros golpes sem recuar.",
+    "tags": [
+      "defesa"
+    ],
+    "estilos": [
+      "combate",
+      "tematico"
+    ],
+    "arquetipos": [
+      "capanga",
+      "brutamontes",
+      "general",
+      "cacador"
+    ],
+    "papel": "ambos",
+    "status_dados": "ilustrativo",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest)",
+    "adiciona": {
+      "poderes": {
+        "corpo_resistente": {
+          "do_genero": "corpo_resistente"
+        }
+      }
+    }
+  },
+  {
+    "id": "piroquinetico",
+    "nome": "Piroquinético",
+    "epiteto": "o Incandescente",
+    "descricao": "Um alienígena de fogo vivo.",
+    "tatica": "Incendeia a cobertura dos heróis e ataca de longe.",
+    "tags": [
+      "combate",
+      "fogo"
+    ],
+    "estilos": [
+      "combate",
+      "tematico"
+    ],
+    "arquetipos": [
+      "brutamontes",
+      "general",
+      "cacador"
+    ],
+    "papel": "ambos",
+    "status_dados": "ilustrativo",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest)",
+    "adiciona": {
+      "poderes": {
+        "jato_de_plasma": {
+          "do_genero": "jato_de_plasma"
+        }
+      }
+    }
+  }
+]

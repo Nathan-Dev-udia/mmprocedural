@@ -40,6 +40,11 @@ function prepararPassoRaca() {
     el("pj-raca-descricao").textContent = r.descricao;
     el("pj-raca-tracos").innerHTML = r.tracos.map((t) => `<li>${escapar(t)}</li>`).join("");
     el("pj-raca-custo").textContent = `Custo no NP ${npPj()}: ${custoDaRaca()} PP.`;
+    // Raças com poderes compráveis (Ben 10) mudam a lista de poderes do passo seguinte.
+    // (Na abertura da página o arquétipo ainda não está montado; ele mesmo desenha a lista depois.)
+    if (r.implantes && (r.implantes.essenciais.length || r.implantes.opcionais.length)) {
+      try { desenharImplantes(); } catch (e) { /* arquétipo ainda não escolhido */ }
+    }
     atualizarContadorDeVantagens();
   };
   el("pj-raca").addEventListener("change", atualizarRaca);

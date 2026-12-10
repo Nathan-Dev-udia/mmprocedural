@@ -1,0 +1,224 @@
+[
+  {
+    "id": "blaster",
+    "nome": "Blaster dos Encanadores",
+    "categoria": "Arma de energia",
+    "custo": 7,
+    "preco": null,
+    "notas": "Troca entre plasma letal e atordoar (Aflição 3, Fortitude) com ação livre. Arma alternativa: +1 ponto.",
+    "ataque": {
+      "tipo": "distancia",
+      "efeito": 3,
+      "critico": 20,
+      "pericia": "Combate à Distância: Blasters"
+    },
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Blaster (1 PAX, 1d6 de Energia, +1 no ataque)"
+  },
+  {
+    "id": "carabina_de_plasma",
+    "nome": "Carabina de plasma",
+    "categoria": "Arma de energia",
+    "custo": 12,
+    "preco": null,
+    "notas": "A arma da infantaria Incurseana e dos mercenários.",
+    "ataque": {
+      "tipo": "distancia",
+      "efeito": 4,
+      "critico": 20,
+      "pericia": "Combate à Distância: Blasters",
+      "multiataque": true
+    },
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Plasma Carbine (Proto-Tool e inimigos)"
+  },
+  {
+    "id": "lamina_de_energia",
+    "nome": "Lâmina de energia",
+    "categoria": "Arma de energia",
+    "custo": 4,
+    "preco": null,
+    "notas": "Lâmina de luz sólida que sai de um cabo.",
+    "ataque": {
+      "tipo": "corpo",
+      "efeito": 3,
+      "critico": 19,
+      "pericia": "Combate Corpo-a-Corpo: Lâminas de energia",
+      "soma_forca": true
+    },
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Energy Blade (Proto-Tool)"
+  },
+  {
+    "id": "protoferramenta",
+    "nome": "Protoferramenta dos Encanadores",
+    "categoria": "Arma de energia",
+    "custo": 9,
+    "preco": null,
+    "notas": "Arma modular: troca de modo com ação livre entre carabina de plasma, lâmina de energia (Dano 3 + Força), rede de energia (Aflição 3 à distância: impedido, imobilizado) e cabo de arpéu (Movimento 1: balançar-se). Os modos alternativos custam +1 ponto cada.",
+    "ataque": {
+      "tipo": "distancia",
+      "efeito": 3,
+      "critico": 20,
+      "pericia": "Combate à Distância: Blasters"
+    },
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Proto-Tool Modular Configuration (Omni-Tech Arsenal)"
+  },
+  {
+    "id": "soqueiras_tetramand",
+    "nome": "Soqueiras de impacto Tetramand",
+    "categoria": "Arma corpo a corpo",
+    "custo": 2,
+    "preco": null,
+    "notas": "Pistões hidráulicos que chiam a cada passo (–2 em Furtividade).",
+    "ataque": {
+      "tipo": "corpo",
+      "efeito": 2,
+      "critico": 20,
+      "pericia": "Combate Corpo-a-Corpo: Desarmado",
+      "soma_forca": true
+    },
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Tetramand Impact Knuckles (+1 de dano desarmado; onda de choque)"
+  },
+  {
+    "id": "sinalizador_uv",
+    "nome": "Sinalizador solar UV",
+    "categoria": "Granada",
+    "custo": 12,
+    "preco": null,
+    "notas": "Cegueira (visão prejudicada, desabilitada, cego). Revela criaturas intangíveis ou invisíveis. 3 cargas por episódio.",
+    "ataque": {
+      "tipo": "area",
+      "efeito": 4,
+      "critico": 20,
+      "efeito_nome": "Aflição",
+      "resistido_por": "Fortitude"
+    },
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): UV Sun-Burst Flare (1 PAX)"
+  },
+  {
+    "id": "traje_encanador",
+    "nome": "Traje de campo dos Encanadores",
+    "categoria": "Armadura",
+    "custo": 4,
+    "preco": null,
+    "descricao": "Proteção 2 e Imunidade 2 (vácuo e ar rarefeito, por algumas horas com o capacete selado).",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Armor / Protective Suit (ficha do herói)",
+    "protecao": 2
+  },
+  {
+    "id": "armadura_de_combate",
+    "nome": "Armadura de combate alienígena",
+    "categoria": "Armadura",
+    "custo": 3,
+    "preco": null,
+    "descricao": "Proteção 3. Placas de liga Incurseana ou Tetramand.",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): armaduras das Ameaças",
+    "protecao": 3
+  },
+  {
+    "id": "distintivo",
+    "nome": "Distintivo dos Encanadores",
+    "categoria": "Equipamento padrão",
+    "custo": 3,
+    "preco": null,
+    "descricao": "Tradutor universal (Compreender 2: idiomas), comunicador criptografado do esquadrão, localizador e projetor de mapa holográfico do local; dispara um sinalizador de emergência dos Encanadores.",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Plumber Badge (de graça para os Encanadores)"
+  },
+  {
+    "id": "algemas_de_energia",
+    "nome": "Algemas de luz sólida",
+    "categoria": "Contenção",
+    "custo": 2,
+    "preco": null,
+    "descricao": "Prendem o alvo já imobilizado, atordoado ou derrotado (Resistência 12). Quem forçar ou arrombar leva um choque (Dano 3 elétrico).",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Energy Cuffs (1 PAX, 3 cargas)"
+  },
+  {
+    "id": "holovisor",
+    "nome": "Holovisor Galvan",
+    "categoria": "Infiltração",
+    "custo": 2,
+    "preco": null,
+    "descricao": "Projeta um holograma perfeito como distração (Ilusão visual 2) e dá +2 para invadir fechaduras eletrônicas. 3 cargas por episódio.",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Holo-Viewer (1 PAX)"
+  },
+  {
+    "id": "mascara_id",
+    "nome": "Máscara de identidade",
+    "categoria": "Infiltração",
+    "custo": 5,
+    "preco": null,
+    "descricao": "Coleira de camuflagem de luz sólida: muda aparência, pele e voz (Morfar 1, disfarce). Quem toca sente a forma verdadeira.",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): ID Mask (1 PAX)"
+  },
+  {
+    "id": "botas_magneticas",
+    "nome": "Botas de tração magnética",
+    "categoria": "Equipamento tático",
+    "custo": 4,
+    "preco": null,
+    "descricao": "Movimento 2: anda em paredes de metal e não se desorienta sem gravidade; não é empurrado pelo vento.",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Magno-Traction Boots (2 PAX)"
+  },
+  {
+    "id": "relogio_cronossalto",
+    "nome": "Relógio Cronossalto",
+    "categoria": "Equipamento tático",
+    "custo": 3,
+    "preco": null,
+    "descricao": "+2 de Iniciativa; uma vez por cena, volta 2 segundos para refazer um teste de Agilidade ou Destreza (Sorte limitada). Tica alto ao contrário.",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Chrono-Skipper Watch (arsenal de Undertown)"
+  },
+  {
+    "id": "carretel_de_arpeu",
+    "nome": "Carretel de arpéu Galvânico",
+    "categoria": "Equipamento tático",
+    "custo": 2,
+    "preco": null,
+    "descricao": "Movimento 1 (balançar-se) e +2 em Acrobacia e Atletismo para escalar.",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Galvanic Grapple-Spool (arsenal de Undertown)"
+  },
+  {
+    "id": "macarico_planchakule",
+    "nome": "Maçarico \"conserta-tudo\" Planchakûle",
+    "categoria": "Ferramentas",
+    "custo": 2,
+    "preco": null,
+    "descricao": "+2 em Tecnologia para consertar veículos e passar por trancas mecânicas; solda portas.",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Planchakûle \"Fix-It\" Torch (arsenal de Undertown)"
+  },
+  {
+    "id": "kit_ferramentas",
+    "nome": "Kit de ferramentas alienígenas",
+    "categoria": "Ferramentas",
+    "custo": 1,
+    "preco": null,
+    "descricao": "Usa Tecnologia sem a penalidade de –5 por falta de ferramentas.",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Tech e Alien Tech"
+  },
+  {
+    "id": "kit_primeiros_socorros",
+    "nome": "Kit médico de campo",
+    "categoria": "Ferramentas",
+    "custo": 1,
+    "preco": null,
+    "descricao": "Usa Tratamento sem a penalidade de –5, inclusive em outras espécies.",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Emergency First Aid"
+  },
+  {
+    "id": "bolsa_de_utilidades",
+    "nome": "Bolsa de utilidades alienígenas",
+    "categoria": "Ferramentas",
+    "custo": 3,
+    "preco": null,
+    "descricao": "3 cargas por episódio: dispositivo PEM, bomba de gel adesivo, sequenciador criptográfico ou isca holográfica (cada uma é um efeito de 1 uso combinado com o mestre).",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Alien Utility Bag (traço, 4 PAX)"
+  },
+  {
+    "id": "visor_scanner",
+    "nome": "Visor-scanner",
+    "categoria": "Eletrônicos",
+    "custo": 2,
+    "preco": null,
+    "descricao": "Sentidos 2: infravisão e análise de assinaturas de energia.",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): equipamento da casa"
+  }
+]

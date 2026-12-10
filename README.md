@@ -1,6 +1,6 @@
 # Gerador de fichas · M&M 3ª edição
 
-Gera fichas de Mutantes & Malfeitores 3e para vários gêneros de campanha (hoje: **Faroeste**, **Cyberpunk**, **Fantasia medieval**, **Chamado de Cthulhu**, **Escola de Magia** e **Star Wars**). Cada gênero tem duas abas principais, mais o **Escudo do Mestre** e o **Bestiário**:
+Gera fichas de Mutantes & Malfeitores 3e para vários gêneros de campanha (hoje: **Faroeste**, **Cyberpunk**, **Fantasia medieval**, **Chamado de Cthulhu**, **Escola de Magia**, **Star Wars** e **Ben 10**). Cada gênero tem duas abas principais, mais o **Escudo do Mestre** e o **Bestiário**:
 
 - **Ficha de jogador:** um personagem por vez, num passo a passo (Gênero → Nome → Raça, só na fantasia → Arquétipo ou Classe → Vantagens → Implantes ou Magias, nos gêneros com poderes → Armas e itens → Complicações → Ficha). O último passo resume as escolhas antes de gerar. Feito a partir dos arquétipos de jogador do gênero. Gasta exatamente 15 PP por NP e exige Motivação e mais uma complicação. O equipamento é comprado com o dinheiro inicial: dólares no faroeste e no Cthulhu, eurobucks no cyberpunk (preços do Cyberpunk RED), peças de ouro na fantasia (preços do Livro do Jogador de D&D 5e). No cyberpunk, o personagem também pode ter implantes, que custam PP e eurobucks; na fantasia, magias e dons de classe e traços raciais.
 - **Fichas de NPC:** grupos a partir de fichas-base dos livros e módulos cadastrados em JSON. Escolha o arquétipo e, se quiser, o **tipo** (ex.: Dragão → branco, azul, negro…), ou deixe o gerador sortear. A ficha sobe até 70–100% dos limites do NP escolhido.
@@ -127,6 +127,17 @@ Convertido do *Star Wars Roleplaying Game: Edição Saga* (d20). O livro foi ext
 - **NPCs:** stormtrooper, oficial imperial, soldado rebelde, capanga do submundo, caçador de recompensas e agente do lado sombrio, mais 6 módulos.
 - **Escudo do Mestre** (`dados/escudo/star_wars.json`, gerado por `ferramentas/criar_star_wars_escudo.py`): 8 abas, letalidade padrão Equilibrada. Inclui as tabelas de armas e de naves, lidas do `equipment.json` e do `naves.json`, e a aba **A Força e o Lado Sombrio**, com os poderes, a Pontuação do Lado Sombrio do Saga (limite 10 + 2 × Prontidão), as transgressões e a penitência. A aba Galáxia traz os objetos restritos e os serviços do Saga.
 - **Ainda não tem:** bestiário (dróides como Construto). Viagem espacial, comércio, planilhas e Livros do Jogador e do Mestre já estão implementados (veja `doc/PENDENCIAS.md`).
+
+### Ben 10: Encanadores
+
+Convertido do playtest gratuito do *Ben 10 Beyond RPG* (`referencias/b10/`, fora do git) por `ferramentas/criar_ben10_base.py` (edite o script, não os JSON). Toda a conversão é [Casa]; as decisões estão em `dados/generos/ben10/PREPARACAO_GENERO.md`.
+
+- **Tiers viram NP:** D 6, C 8, B 10, A 12, S 14.
+- **Espécies** (`player.json`): as 7 do playtest (Auguraviano, Galvan, Humano, Kineceleran, Necrofriggiano, Pyronite, Tetramand) e 7 da série [Casa]. Os Usos Criativos são poderes raciais; as Aptidões Evolutivas são poderes compráveis **da espécie** (`implantes` na raça, somados aos da classe); a Complicação da espécie entra na ficha.
+- **Arquétipos:** Brigão, Fora da Lei, Prodígio, Protetor e Tecnocérebro, com a Falha como complicação fixa e as Habilidades de Arquétipo como estilos; mais o **Portador do Omnitrix** [Casa] (arranjo de formas alienígenas).
+- **Equipamento** do arsenal dos Encanadores, pago com a vantagem Equipamento. **Ameaças:** Capanga, Brutamontes, General e Caçador de recompensas.
+- **Livro do Mestre** (`dados/livros/ben10_mestre.md`) com as regras de mesa [Casa]: Tensão → CD, Cenas de Resgate, Pontos de Vilão e Dado Omni.
+- **Ainda não tem:** escudo, bestiário e Livro do Jogador. Tudo está em validação (veja `doc/PENDENCIAS.md`).
 
 ### Cyberpunk
 

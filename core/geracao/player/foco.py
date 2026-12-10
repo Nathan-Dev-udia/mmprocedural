@@ -217,18 +217,25 @@ def resumo_da_divindade(divindade):
                      f"Símbolo sagrado: {divindade['simbolo'][0].lower()}{divindade['simbolo'][1:]}."}
 
 
-def implantes_da_escolha(arquetipo, foco):
+def implantes_da_escolha(arquetipo, foco, raca=None):
     """(essenciais, opcionais) de implantes/magias para o arquétipo com esse foco: os do arquétipo (ou os que o
-    foco põe no lugar) mais os do foco."""
+    foco põe no lugar) mais os do foco.
+
+    raca: a raça pode trazer poderes compráveis ("implantes" na raça, como as aptidões evolutivas das espécies do
+    Ben 10). Os essenciais dela entram depois dos da classe e do foco: se o teto de PP dos poderes apertar, o que
+    define a classe (o arranjo do Omnitrix, por exemplo) entra primeiro.
+    """
     da_classe = arquetipo_com_foco(arquetipo, foco).get("implantes", {})
-    essenciais = da_classe.get("essenciais", []) + foco.get("implantes", [])
-    opcionais = da_classe.get("opcionais", []) + foco.get("implantes_opcionais", [])
+    da_raca = (raca or {}).get("implantes", {})
+    essenciais = da_classe.get("essenciais", []) + foco.get("implantes", []) + da_raca.get("essenciais", [])
+    opcionais = (da_classe.get("opcionais", []) + foco.get("implantes_opcionais", [])
+                 + da_raca.get("opcionais", []))
     essenciais = list(dict.fromkeys(essenciais))
     return essenciais, [i for i in dict.fromkeys(opcionais) if i not in essenciais]
 
 
-def _implantes_automaticos(arquetipo, foco, rng):
-    lista, opcionais = implantes_da_escolha(arquetipo, foco)
+def _implantes_automaticos(arquetipo, foco, rng, raca=None):
+    lista, opcionais = implantes_da_escolha(arquetipo, foco, raca)
     return lista + rng.sample(opcionais, k=min(len(opcionais), rng.randint(0, 2)))
 
 

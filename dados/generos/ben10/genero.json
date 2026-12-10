@@ -1,0 +1,115 @@
+{
+  "id": "ben10",
+  "nome": "Ben 10: Encanadores",
+  "descricao": "A nova geração dos Encanadores: recrutas alienígenas (e alguns humanos) que patrulham a galáxia contra invasões, contrabandistas e tecnologia perigosa. Espécies, arquétipos e Aptidões Evolutivas do playtest do Ben 10 Beyond RPG. Tier D = NP 6, C = 8, B = 10, A = 12, S = 14.",
+  "perfis_de_poder": [
+    "Animais",
+    "Blindados",
+    "Congelantes",
+    "Cósmicos",
+    "De Tamanho & Massa",
+    "De Transformação",
+    "Elementais",
+    "Elétricos",
+    "Flamejantes",
+    "Fortes",
+    "Luminosos",
+    "Sônicos",
+    "Talentos Poderosos",
+    "Tecnológicos",
+    "Terrestres",
+    "Vegetais",
+    "Velozes",
+    "Vitais"
+  ],
+  "configuracoes": {
+    "rotulo_poderes": "Aptidões evolutivas",
+    "rotulo_arquetipo": "Arquétipo",
+    "rotulo_foco": "Estilo",
+    "rotulo_raca": "Espécie",
+    "equipamento": "pontos",
+    "np_padrao_jogador": 6,
+    "nps_jogador": [
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "nps_disponiveis": [
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "itens_basicos": [
+      "distintivo"
+    ],
+    "prioridades_gerais": [
+      "defesa:Esquiva",
+      "defesa:Aparar",
+      "defesa:Fortitude",
+      "defesa:Vontade",
+      "pericia:Percepção",
+      "pericia:Atletismo",
+      "pericia:Intuição",
+      "pericia:Persuasão",
+      "vantagem:Rolamento Defensivo",
+      "habilidade:Vig"
+    ],
+    "pericias_de_reserva": [
+      "Percepção",
+      "Atletismo",
+      "Intuição",
+      "Acrobacia",
+      "Persuasão",
+      "Investigação",
+      "Tecnologia",
+      "Veículos",
+      "Tratamento",
+      "Furtividade",
+      "Especialidade: Tecnologia Alienígena",
+      "Especialidade: Xenobiologia",
+      "Especialidade: Astronavegação"
+    ]
+  },
+  "tiers": [
+    {
+      "tier": "D",
+      "nome": "Novato",
+      "np": 6,
+      "pax": 30
+    },
+    {
+      "tier": "C",
+      "nome": "Local",
+      "np": 8,
+      "pax": 50
+    },
+    {
+      "tier": "B",
+      "nome": "Veterano",
+      "np": 10,
+      "pax": 100
+    },
+    {
+      "tier": "A",
+      "nome": "Elite",
+      "np": 12,
+      "pax": 150
+    },
+    {
+      "tier": "S",
+      "nome": "Cósmico",
+      "np": 14,
+      "pax": 250
+    }
+  ],
+  "letalidade": {
+    "padrao": "heroica",
+    "ataques_letais": "Quase nada é letal: os Encanadores derrotam, prendem e levam para a Zona Nula. Blasters têm modo atordoar; só armas de vilões e desastres (implosões, núcleos de energia) podem matar.",
+    "cura_mortal": "Kits médicos de campo (Tratamento CD 15) estabilizam; a base dos Encanadores cura o resto."
+  }
+}

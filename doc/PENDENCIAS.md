@@ -484,6 +484,19 @@ Confronto de `referencias/harry potter/harry-potter-diagramado-e-expandido-bibli
   - **Velha República (adiado):** o *KOTOR Campaign Guide* é um scan em inglês sem texto. O OCR parou em 34 de 226 páginas; como retomar está no `PREPARACAO_GENERO.md`.
   - **Dróide jogável sem Vigor:** quando o gerador de PJ aceitar habilidade ausente, trocar o pacote pelo Construto do livro básico.
 
+## Gênero Ben 10: Encanadores (em validação, 10/12/2026)
+Convertido do playtest gratuito do *Ben 10 Beyond RPG* (`referencias/b10/`, fora do git). Gerador: `ferramentas/criar_ben10_base.py`; testes: `tests/test_ben10.py`; decisões: `dados/generos/ben10/PREPARACAO_GENERO.md`; Livro do Mestre: `dados/livros/ben10_mestre.md`. Tudo foi feito sem jogar. **Falta validar na mesa e no navegador:**
+- **Tier → NP:** D 6, C 8, B 10, A 12, S 14 (padrão NP 6). Conferir se um recruta Tier D em NP 6 tem o tamanho certo frente às ameaças do episódio do playtest.
+- **Atributos:** Precisão → Destreza; Mente → Intelecto e Prontidão; Espírito → Presença. Energia, Defesa, bônus de ataque e dado de tier não existem no M&M.
+- **Espécies:** custo e poderes raciais das 7 do playtest (o Galvan é Pequeno, Int +3 e Vig –1) e das 7 [Casa] (Petrosapiano, Lepidopterrano, Metanosiano, Arburiano Pelarota, Anodita, Osmosiano, Appoplexiano). As Aptidões Evolutivas acompanham o NP; o playtest só traz o grau 1.
+- **Código novo das espécies:** `implantes` (essenciais e opcionais) e `complicacao` na raça (`core/geracao/player/foco.py`, `gerador.py`, `core/data_loader/validacao.py`, `features/pagina/opcoes.py`). Na tela, `vantagens.js` e `formulario.js` mostram as aptidões da espécie junto com as da classe. **Não foi testado num navegador de verdade:** trocar de espécie com a ficha aberta e conferir se a lista de aptidões muda.
+- **Arquétipos e estilos:** os 5 do playtest (Falha → complicação fixa; Bônus → vantagem; Habilidades de Arquétipo → 3 estilos cada) e o **Portador do Omnitrix** [Casa].
+- **Omnitrix:** arranjo de 8 formas com a falha Recarga (–1 PP). Problema conhecido: as formas de força bruta (Tetramand, Arburiano) somam a Força do portador, então um Galvan com Força –1 bate fraco ("Forma Tetramand +4 (Dano 3)"). Decidir se a forma ganha Força Aumentada (que hoje sobe a ficha de forma permanente) ou Dano fixo.
+- **Equipamento:** custos em pontos de equipamento (blaster 7, trajes com Proteção 2 e 3 etc.).
+- **Ameaças:** Capanga (NP 4/6), Brutamontes (6/10), General (6 = Mercenário Sotoraggiano; 10), Caçador (8). Conferir contra as fichas do episódio do playtest.
+- **Regras de mesa só no Livro do Mestre** (seções 4 e 7, todas [Casa]): Tensão → CD (12/15/18/21/26 → 10/15/20/25/30), Cenas de Resgate com relógios de 4/6/8 partes, interlúdios, Pontos de Vilão, Dado Omni opcional, turbinadas alienígenas e os truques das ameaças.
+- **Falta fazer:** Escudo do Mestre (com as regras acima), Bestiário (Incurseanos, biodróides, Cavaleiros Eternos, feras de Undertown), Livro do Jogador, planilhas e os graus 2 a 5 das Aptidões quando o livro completo sair.
+
 ## Cyberpunk: mecânicas do M&M a importar (levantamento de 08/12/2026)
 Comparação de `dados/livros/cyberpunk_mestre.md` com os livros de `referencias/mm/`. O livro já cobre propriedades, reputação, encarada, atitudes, riqueza, invenção, perigos da cidade e drones. O *Guia de Gadgets* (`guia de gadgets.pdf`, coletânea em inglês das *Gadget Guides* da Green Ronin) ainda não é usado em nenhum gênero. Os itens 1 a 5 vêm dele: o 1 foi lido; dos outros, foram vistos só os títulos das seções.
 

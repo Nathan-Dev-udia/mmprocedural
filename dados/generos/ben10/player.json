@@ -1,0 +1,1232 @@
+{
+  "_fonte": "Arquétipos, espécies, Aptidões Evolutivas, perícias, traços e equipamento do Ben 10 Beyond RPG — Quickstart (playtest), convertidos para M&M 3e [Casa]. Equipamento pago com a vantagem Equipamento (o livro paga com PAX).",
+  "riqueza": [
+    {
+      "id": "encanador",
+      "nome": "Recruta dos Encanadores",
+      "riqueza": 0,
+      "dinheiro": 0,
+      "beneficio": 0,
+      "ajuste_de_pontos": 0,
+      "descricao": "O equipamento vem do arsenal dos Encanadores, pago com a vantagem Equipamento."
+    }
+  ],
+  "racas": [
+    {
+      "id": "humano",
+      "nome": "Humano",
+      "descricao": "Gente comum da Terra, sem biologia especial: tudo vem do treino e da coragem. Versatilidade: os pontos que outras espécies gastam na biologia ficam livres para perícias e vantagens. Caminhos evolutivos: Líder Tático, Adaptador Universal ou Vontade Inabalável (como vantagens: Liderança, Faz Tudo, Destemido).",
+      "nomes": "humano",
+      "habilidades": {},
+      "vantagens": {},
+      "pericias": {},
+      "poderes": [],
+      "implantes": {
+        "essenciais": [],
+        "opcionais": [
+          "escudo_defletor",
+          "invasao_de_sistemas",
+          "drone_batedor"
+        ]
+      },
+      "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Human (Omni-Tech Arsenal, Versatility, Unenhanced Vulnerability)",
+      "complicacao": {
+        "nome": "Fraqueza",
+        "detalhe": "Sem aprimoramentos: sem armadura natural nem resistência a energia, sofre em ambientes cósmicos e elementais sem o equipamento certo."
+      }
+    },
+    {
+      "id": "auguraviano",
+      "nome": "Auguraviano",
+      "descricao": "Aves pensantes das florestas gigantes de Solumbra, afinadas com os ritmos do planeta: esporões que chutam como canhões, ouvidos que mapeiam prédios pelo eco e vozes que imitam qualquer som. Caminhos evolutivos: Golpeador de Esporão (garras), Raptor Noturno (penas silenciosas) ou Mímico Harmônico (mimetismo vocal).",
+      "nomes": "auguraviano",
+      "habilidades": {
+        "Agi": 1
+      },
+      "vantagens": {},
+      "pericias": {
+        "Acrobacia": 2
+      },
+      "poderes": [
+        "r_salto",
+        "r_mapa_sonoro"
+      ],
+      "implantes": {
+        "essenciais": [
+          "garras"
+        ],
+        "opcionais": [
+          "pulso_acustico",
+          "reflexos_felinos",
+          "mimetismo_vocal",
+          "voo_silencioso",
+          "grande_salto"
+        ]
+      },
+      "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Auguravian (Enhanced Agility, Hyper Leaping, Natural Weapons, Vocal Resonators)",
+      "complicacao": {
+        "nome": "Peculiaridade",
+        "detalhe": "Fixação de cadência: uma finta errática ou um ruído irregular quebra seu ritmo, e ele hesita ou exagera."
+      }
+    },
+    {
+      "id": "galvan",
+      "nome": "Galvan",
+      "descricao": "Pequeninos de Galvan Prime, os maiores gênios da galáxia. Cabem num bolso e entendem qualquer máquina. Caminhos evolutivos: Ciberinfiltrador (invasão de sistemas), Arquiteto Mestre (Inventor) ou Microacrobata (tamanho pequeno).",
+      "nomes": "galvan",
+      "habilidades": {
+        "Int": 3,
+        "Vig": -1
+      },
+      "vantagens": {
+        "Inventor": 1
+      },
+      "pericias": {
+        "Tecnologia": 2,
+        "Especialidade: Tecnologia Alienígena": 2
+      },
+      "poderes": [
+        "r_microvisao"
+      ],
+      "implantes": {
+        "essenciais": [
+          "interface_alienigena"
+        ],
+        "opcionais": [
+          "invasao_de_sistemas",
+          "sentidos_agucados",
+          "drone_batedor"
+        ]
+      },
+      "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Galvan (Enhanced Senses, Hyper-Cognition: Bigger Brain +3 Mente)",
+      "complicacao": {
+        "nome": "Fraqueza",
+        "detalhe": "Fragilidade física: minúsculo, sofre mais com golpes contundentes e explosões."
+      },
+      "tamanho": "pequeno"
+    },
+    {
+      "id": "kineceleran",
+      "nome": "Kineceleran",
+      "descricao": "Répteis azuis de Kinet com rodas naturais nos pés: entre os seres mais rápidos do universo, e o cérebro acompanha a velocidade. Caminhos evolutivos: Acelerador Sônico, Golpeador Velocista (rajada de golpes) ou Deslizador de Superfície.",
+      "nomes": "kineceleran",
+      "habilidades": {
+        "Agi": 2
+      },
+      "vantagens": {},
+      "pericias": {},
+      "poderes": [
+        "r_correr_paredes",
+        "r_correr_agua"
+      ],
+      "implantes": {
+        "essenciais": [
+          "supervelocidade"
+        ],
+        "opcionais": [
+          "rapidez",
+          "reflexos_felinos",
+          "rajada_de_golpes",
+          "corpo_resistente"
+        ]
+      },
+      "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Kineceleran (Enhanced Agility, Enhanced Durability, Frictionless Acceleration)",
+      "complicacao": {
+        "nome": "Fraqueza",
+        "detalhe": "Sensibilidade ao frio: frio extremo ou adesivos travam as esferas dos pés, e ele fica lento e sem velocidade por um tempo."
+      }
+    },
+    {
+      "id": "necrofriggiano",
+      "nome": "Necrofriggiano",
+      "descricao": "Fantasmas alados do planeta gelado Kylmyys: voam, atravessam paredes, sobrevivem no vácuo e congelam o que tocam. Parecem frios, mas vivem em comunidade. Caminhos evolutivos: Mais Frio que o Frio, Fantasma Gelado ou Fantasma de Gelo.",
+      "nomes": "necrofriggiano",
+      "habilidades": {},
+      "vantagens": {},
+      "pericias": {},
+      "poderes": [
+        "r_asas",
+        "r_criatura_espacial",
+        "r_visao_termica"
+      ],
+      "implantes": {
+        "essenciais": [
+          "sopro_congelante"
+        ],
+        "opcionais": [
+          "fase_molecular",
+          "prisao_de_gelo",
+          "ancorado"
+        ]
+      },
+      "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Necrofriggian (Cryokinesis, Density Manipulation, Flight, Molecular Phasing)",
+      "complicacao": {
+        "nome": "Fraqueza",
+        "detalhe": "Vulnerável a calor e luz solar: fogo e calor extremo causam o dobro do efeito."
+      }
+    },
+    {
+      "id": "pyronite",
+      "nome": "Pyronite",
+      "descricao": "Seres de magma do planeta-estrela Pyros: o calor é sua vida e sua filosofia. Para eles, temperatura ambiente é um vazio frio e hostil. Caminhos evolutivos: Aviador Flamejante (voo de chamas), Armadura Derretida (couraça flamejante) ou Blaster Supernova.",
+      "nomes": "pyronite",
+      "habilidades": {},
+      "vantagens": {},
+      "pericias": {},
+      "poderes": [
+        "r_imune_fogo",
+        "r_visao_termica"
+      ],
+      "implantes": {
+        "essenciais": [
+          "jato_de_plasma"
+        ],
+        "opcionais": [
+          "voo_de_chamas",
+          "couraca_flamejante",
+          "autossustento"
+        ]
+      },
+      "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Pyronite (Energy Blast, Flight, Pyrokinesis, Self-Sustenance)",
+      "complicacao": {
+        "nome": "Fraqueza",
+        "detalhe": "Submersão apaga a chama: água ou espuma anti-incêndio o ferem e cortam os poderes de fogo por um tempo."
+      }
+    },
+    {
+      "id": "tetramand",
+      "nome": "Tetramand",
+      "descricao": "Guerreiros de quatro braços de Khoros, onde força é tudo. Socam quatro vezes antes de perguntar. Caminhos evolutivos: Gladiador de Quatro Braços (rajada de golpes), Campeão da Onda de Choque ou Lutador Titã.",
+      "nomes": "tetramand",
+      "habilidades": {
+        "For": 2,
+        "Vig": 1
+      },
+      "vantagens": {},
+      "pericias": {},
+      "poderes": [
+        "r_quatro_bracos",
+        "r_salto"
+      ],
+      "implantes": {
+        "essenciais": [
+          "golpe_brutal"
+        ],
+        "opcionais": [
+          "rajada_de_golpes",
+          "onda_de_choque",
+          "corpo_resistente",
+          "arremesso"
+        ]
+      },
+      "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Tetramand (Enhanced Durability, Hyper Leaping, Hyper-Musculature, Poly-Limb Musculature)",
+      "complicacao": {
+        "nome": "Honra",
+        "detalhe": "Orgulho de guerreiro: não recusa um desafio físico nem foge de uma briga."
+      }
+    },
+    {
+      "id": "petrosapiano",
+      "nome": "Petrosapiano",
+      "descricao": "Gigantes de cristal vivo de Petropia: duros como diamante, disparam estilhaços e refletem raios de energia.",
+      "nomes": "alienigena",
+      "habilidades": {
+        "Vig": 1
+      },
+      "vantagens": {},
+      "pericias": {},
+      "poderes": [
+        "r_sentir_tremor"
+      ],
+      "implantes": {
+        "essenciais": [
+          "estilhacos"
+        ],
+        "opcionais": [
+          "armadura_cristalina",
+          "refletir_energia",
+          "ancorado"
+        ]
+      },
+      "fonte": "[Casa] espécie da série, fora do playtest, montada com as Aptidões do playtest",
+      "complicacao": {
+        "nome": "Fraqueza",
+        "detalhe": "Ressonância: vibrações sônicas na frequência certa racham o corpo cristalino."
+      }
+    },
+    {
+      "id": "lepidopterrano",
+      "nome": "Lepidopterrano",
+      "descricao": "Insetos alados de olhos em talos, de Lepidopterra: voam rápido e cospem gosma grudenta.",
+      "nomes": "alienigena",
+      "habilidades": {
+        "Agi": 1
+      },
+      "vantagens": {},
+      "pericias": {},
+      "poderes": [
+        "r_asas"
+      ],
+      "implantes": {
+        "essenciais": [
+          "gosma_adesiva"
+        ],
+        "opcionais": [
+          "cuspe_caustico",
+          "sentidos_agucados",
+          "respingo_venenoso"
+        ]
+      },
+      "fonte": "[Casa] espécie da série, fora do playtest, montada com as Aptidões do playtest",
+      "complicacao": {
+        "nome": "Fraqueza",
+        "detalhe": "Asas frágeis: asas molhadas ou grudadas o derrubam do céu."
+      }
+    },
+    {
+      "id": "metanosiano",
+      "nome": "Metanosiano",
+      "descricao": "Plantas vivas de Methanos que soltam metano inflamável e controlam raízes e cipós.",
+      "nomes": "alienigena",
+      "habilidades": {},
+      "vantagens": {},
+      "pericias": {},
+      "poderes": [
+        "r_fotossintese"
+      ],
+      "implantes": {
+        "essenciais": [
+          "vinhas"
+        ],
+        "opcionais": [
+          "chama_de_metano",
+          "regeneracao",
+          "nuvem_de_polen",
+          "falar_com_plantas"
+        ]
+      },
+      "fonte": "[Casa] espécie da série, fora do playtest, montada com as Aptidões do playtest",
+      "complicacao": {
+        "nome": "Fraqueza",
+        "detalhe": "Herbicidas e frio intenso murcham o corpo vegetal."
+      }
+    },
+    {
+      "id": "arburiano",
+      "nome": "Arburiano Pelarota",
+      "descricao": "Grandalhões de casca dura que se enrolam numa bola blindada e rolam como balas de canhão.",
+      "nomes": "alienigena",
+      "habilidades": {
+        "Vig": 2
+      },
+      "vantagens": {},
+      "pericias": {},
+      "poderes": [
+        "r_carapaca"
+      ],
+      "implantes": {
+        "essenciais": [
+          "investida_esferica"
+        ],
+        "opcionais": [
+          "rolar_em_esfera",
+          "corpo_resistente",
+          "ancorado"
+        ]
+      },
+      "fonte": "[Casa] espécie da série, fora do playtest, montada com as Aptidões do playtest",
+      "complicacao": {
+        "nome": "Peculiaridade",
+        "detalhe": "Desajeitado fora da esfera: rolando, para mal; a pé, é lento e tropeça."
+      }
+    },
+    {
+      "id": "anodita",
+      "nome": "Anodita",
+      "descricao": "Seres de pura energia de Anodyne que manipulam a mana. Vivendo entre outras espécies, costumam usar uma forma de carne e osso.",
+      "nomes": "alienigena",
+      "habilidades": {
+        "Pre": 1,
+        "Pro": 1
+      },
+      "vantagens": {},
+      "pericias": {},
+      "poderes": [
+        "r_sentir_vida"
+      ],
+      "implantes": {
+        "essenciais": [
+          "explosao_de_mana"
+        ],
+        "opcionais": [
+          "voo_de_energia",
+          "escudo_de_mana",
+          "vinhas"
+        ]
+      },
+      "fonte": "[Casa] espécie da série, fora do playtest, montada com as Aptidões do playtest",
+      "complicacao": {
+        "nome": "Segredo",
+        "detalhe": "Forma de energia instável: emoções fortes rasgam o disfarce de carne e osso."
+      }
+    },
+    {
+      "id": "osmosiano",
+      "nome": "Osmosiano",
+      "descricao": "Parecem humanos, mas absorvem a matéria que tocam e cobrem o corpo com ela.",
+      "nomes": "humano",
+      "habilidades": {
+        "For": 1
+      },
+      "vantagens": {},
+      "pericias": {},
+      "poderes": [],
+      "implantes": {
+        "essenciais": [
+          "absorver_materia"
+        ],
+        "opcionais": [
+          "golpe_brutal",
+          "corpo_resistente"
+        ]
+      },
+      "fonte": "[Casa] espécie da série, fora do playtest, montada com as Aptidões do playtest",
+      "complicacao": {
+        "nome": "Vício",
+        "detalhe": "Fome de energia: absorver energia demais vicia e muda o comportamento."
+      }
+    },
+    {
+      "id": "appoplexiano",
+      "nome": "Appoplexiano",
+      "descricao": "Felinos listrados de Appoplexia, lutadores de garras no pulso e pavio curtíssimo.",
+      "nomes": "alienigena",
+      "habilidades": {
+        "For": 2,
+        "Lut": 1
+      },
+      "vantagens": {
+        "Ataque Imprudente": 1
+      },
+      "pericias": {},
+      "poderes": [],
+      "implantes": {
+        "essenciais": [
+          "garras"
+        ],
+        "opcionais": [
+          "golpe_brutal",
+          "corpo_resistente",
+          "grande_salto"
+        ]
+      },
+      "fonte": "[Casa] espécie da série, fora do playtest, montada com as Aptidões do playtest",
+      "complicacao": {
+        "nome": "Irritação",
+        "detalhe": "Fúria constante: grita, ameaça e ataca quem o contraria."
+      }
+    }
+  ],
+  "arquetipos": [
+    {
+      "id": "brigao",
+      "nome": "Brigão",
+      "conceito": "Resolve de perto, com os punhos. Não precisa ser o maior da sala, só o mais disposto a dar o primeiro soco.",
+      "vantagens_essenciais": [
+        "Ataque Poderoso"
+      ],
+      "vantagens_opcionais": [
+        "Agarrar Aprimorado",
+        "Duro de Matar",
+        "Destemido",
+        "Quebrar Aprimorado",
+        "Ataque Imprudente",
+        "Imobilizar Aprimorado"
+      ],
+      "prioridades": [
+        "habilidade:For",
+        "habilidade:Lut",
+        "pericia:Combate Corpo-a-Corpo: Desarmado",
+        "habilidade:Vig",
+        "defesa:Aparar",
+        "defesa:Fortitude",
+        "pericia:Intimidação",
+        "pericia:Atletismo",
+        "defesa:Esquiva"
+      ],
+      "armas": {
+        "principais": [
+          "soqueiras_tetramand"
+        ],
+        "secundarias": [
+          "blaster"
+        ]
+      },
+      "itens": {
+        "essenciais": [
+          "traje_encanador"
+        ],
+        "opcionais": [
+          "algemas_de_energia",
+          "kit_primeiros_socorros"
+        ]
+      },
+      "implantes": {
+        "essenciais": [],
+        "opcionais": []
+      },
+      "sugestoes": {
+        "motivacoes": [
+          "Adrenalina",
+          "Reconhecimento",
+          "Fazer o Bem",
+          "Honra"
+        ],
+        "complicacoes": [
+          {
+            "nome": "Pavio curto",
+            "detalhe": "Gosta de uma briga um pouco demais: quando erra um golpe num lugar frágil ou cheio, o cenário paga o preço.",
+            "fixa": true
+          },
+          {
+            "nome": "Rivalidade",
+            "detalhe": "Um campeão de arena quer a revanche."
+          },
+          {
+            "nome": "Reputação",
+            "detalhe": "Conhecido pela conta de reparos que deixa em cada missão."
+          }
+        ]
+      },
+      "focos": [
+        {
+          "id": "agarrador",
+          "nome": "Agarrador",
+          "descricao": "Prende o oponente num aperto esmagador (Clustered Clasp).",
+          "vantagens": [
+            "Agarrar Aprimorado",
+            "Agarrar Rápido"
+          ],
+          "prioridades": [
+            "pericia:Atletismo",
+            "habilidade:For"
+          ],
+          "armas": [],
+          "itens": [],
+          "fonte": "Ben 10 Beyond RPG — Quickstart (playtest): Clustered Clasp"
+        },
+        {
+          "id": "demolidor",
+          "nome": "Demolidor",
+          "descricao": "\"É hora de socar!\": atravessa barreiras, blindagem e paredes.",
+          "vantagens": [
+            "Quebrar Aprimorado"
+          ],
+          "prioridades": [
+            "habilidade:For"
+          ],
+          "armas": [],
+          "itens": [],
+          "implantes": [
+            "golpe_demolidor"
+          ],
+          "fonte": "Ben 10 Beyond RPG — Quickstart (playtest): \"It's Punching Time!\""
+        },
+        {
+          "id": "imparavel",
+          "nome": "Imparável",
+          "descricao": "A dor só faz bater mais forte; quando fica com raiva, nada o segura.",
+          "vantagens": [
+            "Duro de Matar",
+            "De Pé"
+          ],
+          "prioridades": [
+            "defesa:Fortitude",
+            "defesa:Vontade"
+          ],
+          "armas": [],
+          "itens": [],
+          "fonte": "Ben 10 Beyond RPG — Quickstart (playtest): Humungousaur Logic e \"I'm So Angry Right Now!\""
+        }
+      ],
+      "habilidades_de_reserva": [
+        "For",
+        "Lut",
+        "Vig",
+        "Agi",
+        "Des",
+        "Pro"
+      ],
+      "fonte": "Ben 10 Beyond RPG — Quickstart (playtest), Hero Archetypes: The Brawler"
+    },
+    {
+      "id": "fora_da_lei",
+      "nome": "Fora da Lei",
+      "conceito": "Conhece mercados negros, contrabandistas, tecnologia ilegal e muita gente que não se apresenta aos pais.",
+      "vantagens_essenciais": [
+        "Contatos"
+      ],
+      "vantagens_opcionais": [
+        "Esconder-se à Plena Vista",
+        "Finta Ágil",
+        "Saque Rápido",
+        "Tontear",
+        "Evasão",
+        "Bem Informado"
+      ],
+      "prioridades": [
+        "pericia:Enganação",
+        "habilidade:Agi",
+        "pericia:Furtividade",
+        "pericia:Prestidigitação",
+        "pericia:Combate à Distância: Blasters",
+        "habilidade:Des",
+        "defesa:Esquiva",
+        "pericia:Intuição",
+        "pericia:Especialidade: Submundo"
+      ],
+      "armas": {
+        "principais": [
+          "blaster"
+        ],
+        "secundarias": [
+          "lamina_de_energia"
+        ]
+      },
+      "itens": {
+        "essenciais": [
+          "mascara_id"
+        ],
+        "opcionais": [
+          "holovisor",
+          "kit_ferramentas",
+          "relogio_cronossalto"
+        ]
+      },
+      "implantes": {
+        "essenciais": [],
+        "opcionais": []
+      },
+      "sugestoes": {
+        "motivacoes": [
+          "Cobiça",
+          "Adrenalina",
+          "Redenção",
+          "Responsabilidade"
+        ],
+        "complicacoes": [
+          {
+            "nome": "Má reputação",
+            "detalhe": "O passado sombrio o segue: autoridades e magistrados dos Encanadores desconfiam dele.",
+            "fixa": true
+          },
+          {
+            "nome": "Inimigo",
+            "detalhe": "Um antigo sócio quer cobrar uma dívida."
+          },
+          {
+            "nome": "Segredo",
+            "detalhe": "Ainda tem mandados de prisão em aberto em outros setores."
+          }
+        ]
+      },
+      "focos": [
+        {
+          "id": "cacador_de_recompensas",
+          "nome": "Caçador de recompensas",
+          "descricao": "Pega quem tenta fugir e não perdoa um alvo caído (Bounty Hunter Reflex, Cheap Shot).",
+          "vantagens": [
+            "Mira Aprimorada",
+            "Rastrear"
+          ],
+          "prioridades": [
+            "pericia:Combate à Distância: Blasters",
+            "pericia:Investigação"
+          ],
+          "armas": [
+            "carabina_de_plasma"
+          ],
+          "itens": [],
+          "fonte": "Ben 10 Beyond RPG — Quickstart (playtest): Bounty Hunter Reflex e Cheap Shot"
+        },
+        {
+          "id": "escapista",
+          "nome": "Escapista",
+          "descricao": "Sai de algemas, agarrões e armadilhas (Slip the Plumber Cuffs).",
+          "vantagens": [
+            "Evasão"
+          ],
+          "prioridades": [
+            "pericia:Prestidigitação",
+            "pericia:Acrobacia"
+          ],
+          "armas": [],
+          "itens": [],
+          "implantes": [
+            "escapista"
+          ],
+          "fonte": "Ben 10 Beyond RPG — Quickstart (playtest): Slip the Plumber Cuffs"
+        },
+        {
+          "id": "contrabandista",
+          "nome": "Contrabandista de Undertown",
+          "descricao": "Acha armas, peças contrabandeadas e médicos clandestinos em qualquer porto (Undertown Connections).",
+          "vantagens": [
+            "Bem Relacionado"
+          ],
+          "prioridades": [
+            "pericia:Persuasão",
+            "pericia:Especialidade: Submundo",
+            "pericia:Veículos"
+          ],
+          "armas": [],
+          "itens": [
+            "holovisor"
+          ],
+          "fonte": "Ben 10 Beyond RPG — Quickstart (playtest): Undertown Connections"
+        }
+      ],
+      "habilidades_de_reserva": [
+        "Agi",
+        "Des",
+        "Pre",
+        "Pro",
+        "Int",
+        "Lut"
+      ],
+      "fonte": "Ben 10 Beyond RPG — Quickstart (playtest), Hero Archetypes: The Outlaw"
+    },
+    {
+      "id": "prodigio",
+      "nome": "Prodígio",
+      "conceito": "Talento natural, inspiração súbita e aqueles momentos impossíveis em que alguém precisa virar herói.",
+      "vantagens_essenciais": [
+        "Sorte"
+      ],
+      "vantagens_opcionais": [
+        "Sorte de Principiante",
+        "Esforço Supremo",
+        "Tomar a Iniciativa",
+        "Faz Tudo",
+        "Inspirar",
+        "Trabalho em Equipe"
+      ],
+      "prioridades": [
+        "habilidade:Agi",
+        "habilidade:Pre",
+        "pericia:Acrobacia",
+        "defesa:Esquiva",
+        "habilidade:Des",
+        "pericia:Combate à Distância: Blasters",
+        "pericia:Atletismo",
+        "defesa:Vontade",
+        "pericia:Intuição"
+      ],
+      "armas": {
+        "principais": [
+          "blaster"
+        ],
+        "secundarias": [
+          "lamina_de_energia"
+        ]
+      },
+      "itens": {
+        "essenciais": [],
+        "opcionais": [
+          "relogio_cronossalto",
+          "carretel_de_arpeu",
+          "botas_magneticas"
+        ]
+      },
+      "implantes": {
+        "essenciais": [],
+        "opcionais": []
+      },
+      "sugestoes": {
+        "motivacoes": [
+          "Adrenalina",
+          "Reconhecimento",
+          "Fazer o Bem",
+          "Aceitação"
+        ],
+        "complicacoes": [
+          {
+            "nome": "Excesso de confiança",
+            "detalhe": "Talentoso e cabeça-dura: tenta o impossível sem esperar ajuda nem plano.",
+            "fixa": true
+          },
+          {
+            "nome": "Relacionamento",
+            "detalhe": "A família ainda acha que ele está num acampamento de ciências."
+          },
+          {
+            "nome": "Rivalidade",
+            "detalhe": "Outro recruta prodígio quer provar que é melhor."
+          }
+        ]
+      },
+      "focos": [
+        {
+          "id": "heroi_nato",
+          "nome": "Herói nato",
+          "descricao": "Quando falha, o instinto assume e o poder passa do limite (Going Hero!, Accidental Masterpiece).",
+          "vantagens": [
+            "Sorte de Principiante"
+          ],
+          "prioridades": [
+            "habilidade:Pre"
+          ],
+          "armas": [],
+          "itens": [],
+          "fonte": "Ben 10 Beyond RPG — Quickstart (playtest): Going Hero! e Accidental Masterpiece"
+        },
+        {
+          "id": "incansavel",
+          "nome": "Incansável",
+          "descricao": "Um gole de vitamina e está de pé de novo (Smoothie-Fueled Adrenaline).",
+          "vantagens": [
+            "Duro de Matar",
+            "De Pé"
+          ],
+          "prioridades": [
+            "defesa:Fortitude",
+            "habilidade:Vig"
+          ],
+          "armas": [],
+          "itens": [],
+          "fonte": "Ben 10 Beyond RPG — Quickstart (playtest): Smoothie-Fueled Adrenaline"
+        },
+        {
+          "id": "experimentador",
+          "nome": "Experimentador",
+          "descricao": "\"O que esse botão faz?!\": o experimento maluco abre uma chance para um colega.",
+          "vantagens": [
+            "Trabalho em Equipe",
+            "Faz Tudo"
+          ],
+          "prioridades": [
+            "pericia:Tecnologia"
+          ],
+          "armas": [],
+          "itens": [],
+          "fonte": "Ben 10 Beyond RPG — Quickstart (playtest): What Does This Button Do?!"
+        }
+      ],
+      "habilidades_de_reserva": [
+        "Agi",
+        "Pre",
+        "Des",
+        "Lut",
+        "Pro",
+        "Vig"
+      ],
+      "fonte": "Ben 10 Beyond RPG — Quickstart (playtest), Hero Archetypes: The Prodigy"
+    },
+    {
+      "id": "protetor",
+      "nome": "Protetor",
+      "conceito": "O primeiro instinto é se pôr entre o perigo e quem não aguenta. Um Galvan minúsculo pode ser um ótimo Protetor.",
+      "vantagens_essenciais": [
+        "Interpor-se"
+      ],
+      "vantagens_opcionais": [
+        "Rolamento Defensivo",
+        "Destemido",
+        "Inspirar",
+        "Liderança",
+        "Duro de Matar",
+        "Defesa Aprimorada"
+      ],
+      "prioridades": [
+        "defesa:Aparar",
+        "defesa:Esquiva",
+        "habilidade:Vig",
+        "defesa:Fortitude",
+        "defesa:Vontade",
+        "habilidade:Lut",
+        "pericia:Tratamento",
+        "pericia:Atletismo",
+        "pericia:Persuasão"
+      ],
+      "armas": {
+        "principais": [
+          "blaster"
+        ],
+        "secundarias": [
+          "protoferramenta"
+        ]
+      },
+      "itens": {
+        "essenciais": [
+          "traje_encanador",
+          "kit_primeiros_socorros"
+        ],
+        "opcionais": [
+          "algemas_de_energia"
+        ]
+      },
+      "implantes": {
+        "essenciais": [],
+        "opcionais": [
+          "escudo_defletor"
+        ]
+      },
+      "sugestoes": {
+        "motivacoes": [
+          "Fazer o Bem",
+          "Responsabilidade",
+          "Justiça",
+          "Proteger os Inocentes"
+        ],
+        "complicacoes": [
+          {
+            "nome": "Código de proteção",
+            "detalhe": "Civis primeiro, depois os colegas em perigo, e só então o vilão.",
+            "fixa": true
+          },
+          {
+            "nome": "Relacionamento",
+            "detalhe": "Um irmão mais novo que vive se metendo em encrenca."
+          },
+          {
+            "nome": "Responsabilidade",
+            "detalhe": "Treina os cadetes da base nas horas vagas."
+          }
+        ]
+      },
+      "focos": [
+        {
+          "id": "guarda_costas",
+          "nome": "Guarda-costas",
+          "descricao": "\"Vai ter que passar por mim!\": pula na frente do golpe.",
+          "vantagens": [
+            "Rolamento Defensivo",
+            "Defesa Aprimorada"
+          ],
+          "prioridades": [
+            "defesa:Aparar",
+            "habilidade:Vig"
+          ],
+          "armas": [],
+          "itens": [],
+          "fonte": "Ben 10 Beyond RPG — Quickstart (playtest): \"You'll Have to Get Through Me!\""
+        },
+        {
+          "id": "baluarte",
+          "nome": "Baluarte",
+          "descricao": "A postura firme acalma o esquadrão e levanta quem caiu (Inspiring Bastion, I Got Your Back!).",
+          "vantagens": [
+            "Inspirar",
+            "Liderança"
+          ],
+          "prioridades": [
+            "habilidade:Pre"
+          ],
+          "armas": [],
+          "itens": [],
+          "fonte": "Ben 10 Beyond RPG — Quickstart (playtest): Inspiring Bastion e I Got Your Back!"
+        },
+        {
+          "id": "socorrista",
+          "nome": "Socorrista",
+          "descricao": "Brilha quando há vidas em jogo (Civilians First).",
+          "vantagens": [
+            "Esforço Extraordinário"
+          ],
+          "prioridades": [
+            "pericia:Tratamento",
+            "pericia:Atletismo",
+            "pericia:Especialidade: Xenobiologia"
+          ],
+          "armas": [],
+          "itens": [
+            "kit_primeiros_socorros"
+          ],
+          "fonte": "Ben 10 Beyond RPG — Quickstart (playtest): Civilians First"
+        }
+      ],
+      "habilidades_de_reserva": [
+        "Vig",
+        "Lut",
+        "Agi",
+        "Pre",
+        "Pro",
+        "For"
+      ],
+      "fonte": "Ben 10 Beyond RPG — Quickstart (playtest), Hero Archetypes: The Protector"
+    },
+    {
+      "id": "tecnocerebro",
+      "nome": "Tecnocérebro",
+      "conceito": "Uns derrubam portas; você descobre como abri-las, reprogramá-las ou transformá-las numa torre de laser.",
+      "vantagens_essenciais": [
+        "Inventor"
+      ],
+      "vantagens_opcionais": [
+        "Bem Informado",
+        "Memória Eidética",
+        "Ferramentas Aprimoradas",
+        "Maestria em Perícia",
+        "Avaliação",
+        "Faz Tudo"
+      ],
+      "prioridades": [
+        "habilidade:Int",
+        "pericia:Tecnologia",
+        "pericia:Especialidade: Tecnologia Alienígena",
+        "pericia:Investigação",
+        "habilidade:Des",
+        "pericia:Combate à Distância: Blasters",
+        "pericia:Percepção",
+        "defesa:Vontade",
+        "defesa:Esquiva"
+      ],
+      "armas": {
+        "principais": [
+          "blaster"
+        ],
+        "secundarias": [
+          "carabina_de_plasma"
+        ]
+      },
+      "itens": {
+        "essenciais": [
+          "kit_ferramentas"
+        ],
+        "opcionais": [
+          "holovisor",
+          "bolsa_de_utilidades",
+          "macarico_planchakule",
+          "visor_scanner"
+        ]
+      },
+      "implantes": {
+        "essenciais": [],
+        "opcionais": [
+          "drone_batedor",
+          "invasao_de_sistemas",
+          "escudo_defletor"
+        ]
+      },
+      "sugestoes": {
+        "motivacoes": [
+          "Conhecimento",
+          "Reconhecimento",
+          "Fazer o Bem",
+          "Curiosidade"
+        ],
+        "complicacoes": [
+          {
+            "nome": "Pensa demais",
+            "detalhe": "Calcula dezessete jeitos de tudo dar errado enquanto os outros já estão correndo (Iniciativa ruim).",
+            "fixa": true
+          },
+          {
+            "nome": "Rivalidade",
+            "detalhe": "Um ex-professor da Academia Galvânica que nunca o levou a sério."
+          },
+          {
+            "nome": "Obsessão",
+            "detalhe": "Não resiste a desmontar tecnologia alienígena desconhecida."
+          }
+        ]
+      },
+      "focos": [
+        {
+          "id": "inventor",
+          "nome": "Inventor",
+          "descricao": "Transforma sucata numa engenhoca de uma carga (Jury-Rigged Invention).",
+          "vantagens": [
+            "Ferramentas Aprimoradas"
+          ],
+          "prioridades": [
+            "pericia:Tecnologia"
+          ],
+          "armas": [],
+          "itens": [
+            "bolsa_de_utilidades"
+          ],
+          "fonte": "Ben 10 Beyond RPG — Quickstart (playtest): Jury-Rigged Invention e Have You Tried Turning It Off and On Again?"
+        },
+        {
+          "id": "hacker",
+          "nome": "Hacker",
+          "descricao": "Assume o controle de drones e torretas (Override).",
+          "vantagens": [],
+          "prioridades": [
+            "pericia:Tecnologia",
+            "pericia:Furtividade"
+          ],
+          "armas": [],
+          "itens": [],
+          "implantes": [
+            "invasao_de_sistemas"
+          ],
+          "fonte": "Ben 10 Beyond RPG — Quickstart (playtest): Override"
+        },
+        {
+          "id": "artilheiro",
+          "nome": "Artilheiro Galvânico",
+          "descricao": "Usa a matemática para mirar armas pesadas (Galvan Science, Bro!).",
+          "vantagens": [
+            "Ataque Acurado",
+            "Mira Aprimorada"
+          ],
+          "prioridades": [
+            "pericia:Combate à Distância: Blasters"
+          ],
+          "armas": [
+            "carabina_de_plasma"
+          ],
+          "itens": [],
+          "fonte": "Ben 10 Beyond RPG — Quickstart (playtest): Galvan Science, Bro!"
+        }
+      ],
+      "habilidades_de_reserva": [
+        "Int",
+        "Des",
+        "Pro",
+        "Agi",
+        "Pre",
+        "Vig"
+      ],
+      "fonte": "Ben 10 Beyond RPG — Quickstart (playtest), Hero Archetypes: The Techno-Brain"
+    },
+    {
+      "id": "portador_do_omnitrix",
+      "nome": "Portador do Omnitrix",
+      "conceito": "[Casa] Achou (ou recebeu) um relógio alienígena que transforma o DNA: vira um alienígena diferente para cada problema, mas só um de cada vez e por pouco tempo.",
+      "vantagens_essenciais": [
+        "Sorte"
+      ],
+      "vantagens_opcionais": [
+        "Sorte de Principiante",
+        "Destemido",
+        "Tomar a Iniciativa",
+        "Esforço Supremo",
+        "Faz Tudo"
+      ],
+      "prioridades": [
+        "habilidade:Agi",
+        "habilidade:Lut",
+        "pericia:Combate à Distância: Rajadas alienígenas",
+        "pericia:Combate Corpo-a-Corpo: Desarmado",
+        "defesa:Esquiva",
+        "defesa:Aparar",
+        "defesa:Vontade",
+        "pericia:Acrobacia",
+        "pericia:Intuição"
+      ],
+      "armas": {
+        "principais": [
+          "blaster"
+        ],
+        "secundarias": []
+      },
+      "itens": {
+        "essenciais": [],
+        "opcionais": [
+          "kit_primeiros_socorros",
+          "relogio_cronossalto"
+        ]
+      },
+      "implantes": {
+        "essenciais": [
+          "omni_pyronite",
+          "omni_tetramand",
+          "omni_kineceleran"
+        ],
+        "opcionais": [
+          "omni_necrofriggiano",
+          "omni_petrosapiano",
+          "omni_lepidopterrano",
+          "omni_arburiano",
+          "omni_galvan"
+        ]
+      },
+      "sugestoes": {
+        "motivacoes": [
+          "Fazer o Bem",
+          "Adrenalina",
+          "Reconhecimento",
+          "Responsabilidade"
+        ],
+        "complicacoes": [
+          {
+            "nome": "Relógio cobiçado",
+            "detalhe": "Metade dos vilões da galáxia quer o Omnitrix, e não liga para o braço que o usa.",
+            "fixa": true
+          },
+          {
+            "nome": "Relacionamento",
+            "detalhe": "Um primo ou uma prima que vive dizendo o que ele faz de errado."
+          },
+          {
+            "nome": "Excesso de confiança",
+            "detalhe": "Aperta o relógio antes de pensar, e às vezes sai a forma errada."
+          }
+        ]
+      },
+      "focos": [
+        {
+          "id": "heroi_impulsivo",
+          "nome": "Herói impulsivo",
+          "descricao": "Prefere as formas de briga: fogo, quatro braços e velocidade.",
+          "vantagens": [],
+          "prioridades": [
+            "habilidade:Lut",
+            "habilidade:For"
+          ],
+          "armas": [],
+          "itens": [],
+          "falhas": [
+            {
+              "id": "recarga_do_omnitrix",
+              "nome": "Recarga do Omnitrix",
+              "arranjo": "Omnitrix",
+              "custo": -1,
+              "descricao": "O relógio volta para a forma original depois de alguns minutos e precisa recarregar (falha de Ativação/Desvanecer do arranjo inteiro, –1 PP)."
+            }
+          ]
+        },
+        {
+          "id": "estrategista",
+          "nome": "Estrategista",
+          "descricao": "Escolhe a forma certa para o problema: gênio, cristal ou fantasma.",
+          "vantagens": [
+            "Bem Informado"
+          ],
+          "prioridades": [
+            "habilidade:Int",
+            "pericia:Investigação"
+          ],
+          "armas": [],
+          "itens": [],
+          "implantes": [
+            "omni_galvan",
+            "omni_necrofriggiano",
+            "omni_petrosapiano"
+          ],
+          "falhas": [
+            {
+              "id": "recarga_do_omnitrix",
+              "nome": "Recarga do Omnitrix",
+              "arranjo": "Omnitrix",
+              "custo": -1,
+              "descricao": "O relógio volta para a forma original depois de alguns minutos e precisa recarregar (falha de Ativação/Desvanecer do arranjo inteiro, –1 PP)."
+            }
+          ]
+        }
+      ],
+      "habilidades_de_reserva": [
+        "Agi",
+        "Lut",
+        "Pre",
+        "Des",
+        "Vig",
+        "Pro"
+      ],
+      "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest)"
+    }
+  ]
+}

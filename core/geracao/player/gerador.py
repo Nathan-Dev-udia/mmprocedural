@@ -124,6 +124,11 @@ def gerar_personagem(dados, arquetipo_id, np, foco_id, riqueza_id, complicacoes,
     rotulo = config.get("rotulo_poderes", "Poderes")
     tem_implantes = bool(implantes_do_jogador(dados))
     raca = _raca(dados, raca)
+    # A complicação da biologia da raça (ex.: o Pyronite que se apaga na água) entra como a do dogma.
+    complicacao_da_raca = (raca or {}).get("complicacao")
+    if complicacao_da_raca and not any(c["nome"] == complicacao_da_raca["nome"]
+                                       and c["detalhe"] == complicacao_da_raca["detalhe"] for c in complicacoes):
+        complicacoes.append({"categoria": "complicacao", **complicacao_da_raca})
     animal, item_do_animal = _animal_comprado(dados, companheiro)
     animal_parceiro, graduacao_parceiro = _parceiro(dados, parceiro, np)
 
@@ -242,7 +247,7 @@ def gerar_personagem(dados, arquetipo_id, np, foco_id, riqueza_id, complicacoes,
             instalados, implantes_fora, compras_de_implantes = _instalar_implantes(
                 dados, ficha, pedidos, np, opcoes, dinheiro=caixa)
         else:
-            sorteados = _implantes_automaticos(arquetipo, foco, rng)
+            sorteados = _implantes_automaticos(arquetipo, foco, rng, raca)
             instalados, implantes_fora, compras_de_implantes = _instalar_implantes(
                 dados, ficha, sorteados, np, opcoes, teto_de_pontos=teto_dos_poderes(orcamento), dinheiro=caixa)
     _aplicar_falhas_do_foco(ficha, foco)

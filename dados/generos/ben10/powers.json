@@ -1,0 +1,951 @@
+[
+  {
+    "id": "r_visao_termica",
+    "nome": "Visão térmica",
+    "categoria": "racial",
+    "catalogo": "congelantes__visao_termal",
+    "descricao": "Vê rastros de calor de criaturas e máquinas, até no escuro total.",
+    "estatistica": "Sentidos 1 (infravisão)",
+    "tags": [],
+    "so_racial": true,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Usos Criativos de Thermal Sight / Heat Vision (Percepção Única)"
+  },
+  {
+    "id": "r_microvisao",
+    "nome": "Microdiagnóstico",
+    "categoria": "racial",
+    "catalogo": "de_tamanho_massa__microvisao",
+    "descricao": "Olhos de lente composta: enxerga resíduos químicos e rachaduras microscópicas.",
+    "estatistica": "Sentidos 2 (visão microscópica)",
+    "tags": [],
+    "graduacao": 2,
+    "so_racial": true,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Usos Criativos de Micro-Diagnostic (Percepção Única dos Galvan)"
+  },
+  {
+    "id": "r_mapa_sonoro",
+    "nome": "Mapa sonoro",
+    "categoria": "racial",
+    "catalogo": "sonicos__analise_sonora",
+    "descricao": "Ouve os ecos: sabe se uma estrutura aguenta e percebe o coração acelerar de quem mente.",
+    "estatistica": "Sentidos 1 (audição analítica)",
+    "tags": [],
+    "so_racial": true,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Usos Criativos de Songtide Mapping (Percepção Única dos Auguravianos)"
+  },
+  {
+    "id": "r_criatura_espacial",
+    "nome": "Corpo de vácuo",
+    "categoria": "racial",
+    "catalogo": "cosmicos__criatura_espacial",
+    "descricao": "Sobrevive ao frio extremo, ao vácuo e à radiação do espaço.",
+    "estatistica": "Imunidade 5 (frio, sufocamento, radiação, vácuo)",
+    "tags": [],
+    "so_racial": true,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Usos Criativos de Necrofriggian (sobrevive ao vácuo)"
+  },
+  {
+    "id": "r_imune_fogo",
+    "nome": "Corpo de magma",
+    "categoria": "racial",
+    "catalogo": "eletricos__imunidade_eletrica",
+    "descricao": "Feito de fogo vivo: chamas e calor extremo não o machucam.",
+    "estatistica": "Imunidade 10 (fogo e calor)",
+    "tags": [],
+    "so_racial": true,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Usos Criativos de Pyrokinesis (\"tomar Pirocinese torna você imune a fogo\")"
+  },
+  {
+    "id": "r_correr_paredes",
+    "nome": "Corrida nas paredes",
+    "categoria": "racial",
+    "catalogo": "velozes__correr_subindo_paredes",
+    "descricao": "Sobe paredes e janelas correndo, como parte do movimento.",
+    "estatistica": "Movimento 1 (escalar paredes), só enquanto se move",
+    "tags": [],
+    "so_racial": true,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Usos Criativos de Surface Wall-Runner"
+  },
+  {
+    "id": "r_correr_agua",
+    "nome": "Corrida sobre a água",
+    "categoria": "racial",
+    "catalogo": "velozes__correr_sobre_a_agua",
+    "descricao": "Corre por cima da água e de superfícies lisas sem perder o equilíbrio.",
+    "estatistica": "Movimento 1 (andar na água), só enquanto se move",
+    "tags": [],
+    "so_racial": true,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Usos Criativos de Frictionless Acceleration"
+  },
+  {
+    "id": "r_asas",
+    "nome": "Asas",
+    "categoria": "racial",
+    "catalogo": "animais__asas",
+    "descricao": "Asas que o levantam do chão enquanto tiver fôlego.",
+    "estatistica": "Voo 3 (asas)",
+    "tags": [],
+    "graduacao": 3,
+    "so_racial": true,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Usos Criativos de Flight"
+  },
+  {
+    "id": "r_quatro_bracos",
+    "nome": "Quatro braços",
+    "categoria": "racial",
+    "catalogo": "de_transformacao__pseudopode",
+    "descricao": "Dois pares de braços: segura, escala e trabalha com as quatro mãos.",
+    "estatistica": "Membros Extras 2 (quatro braços)",
+    "tags": [],
+    "graduacao": 2,
+    "so_racial": true,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Usos Criativos de Poly-Limb Musculature"
+  },
+  {
+    "id": "r_salto",
+    "nome": "Pernas de mola",
+    "categoria": "racial",
+    "catalogo": "fortes__super_salto",
+    "descricao": "Pula por cima de cercas, carros e becos.",
+    "estatistica": "Salto 2",
+    "tags": [],
+    "graduacao": 2,
+    "so_racial": true,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Usos Criativos de Hyper Leaping"
+  },
+  {
+    "id": "r_fotossintese",
+    "nome": "Fotossíntese",
+    "categoria": "racial",
+    "catalogo": "vegetais__fotossintese",
+    "descricao": "Se alimenta de luz e de solo fértil.",
+    "estatistica": "Imunidade 1 (fome)",
+    "tags": [],
+    "so_racial": true,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Usos Criativos de Phytokinesis"
+  },
+  {
+    "id": "r_sentir_tremor",
+    "nome": "Sentido sísmico",
+    "categoria": "racial",
+    "catalogo": "terrestres__sentido_de_tremor",
+    "descricao": "Sente pelos pés as vibrações do chão.",
+    "estatistica": "Sentidos 1 (tato à distância, pelo chão)",
+    "tags": [],
+    "so_racial": true,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Usos Criativos de Geokinesis"
+  },
+  {
+    "id": "r_carapaca",
+    "nome": "Carapaça",
+    "categoria": "racial",
+    "catalogo": "animais__pele_protetora",
+    "descricao": "Placas duras nas costas e nos ombros.",
+    "estatistica": "Proteção 2",
+    "tags": [],
+    "graduacao": 2,
+    "so_racial": true,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Usos Criativos de Sphere Form"
+  },
+  {
+    "id": "r_sentir_vida",
+    "nome": "Sentir a mana",
+    "categoria": "racial",
+    "catalogo": "vitais__sentir_a_vida",
+    "descricao": "Percebe a energia vital (a mana) de tudo o que vive ao redor.",
+    "estatistica": "Sentidos 3 (detectar vida, à distância, acurado)",
+    "tags": [],
+    "so_racial": true,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Usos Criativos de [Casa] Anodita"
+  },
+  {
+    "id": "jato_de_plasma",
+    "nome": "Jato de plasma",
+    "categoria": "ofensivo",
+    "catalogo": "flamejantes__explosao_de_fogo",
+    "descricao": "Um jato concentrado de fogo; terreno inflamável pega fogo.",
+    "estatistica": "Dano à Distância (fogo)",
+    "tags": [
+      "combate",
+      "fogo"
+    ],
+    "graduacao_np": -1,
+    "pericia": "Combate à Distância: Rajadas alienígenas",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Pyrokinesis: Plasma Stream"
+  },
+  {
+    "id": "sopro_congelante",
+    "nome": "Sopro congelante",
+    "categoria": "ofensivo",
+    "catalogo": "congelantes__rajada_de_gelo",
+    "descricao": "Um raio de frio que congela o alvo.",
+    "estatistica": "Dano à Distância (frio)",
+    "tags": [
+      "combate",
+      "gelo"
+    ],
+    "graduacao_np": -1,
+    "pericia": "Combate à Distância: Rajadas alienígenas",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Cryokinesis: Frost Stream"
+  },
+  {
+    "id": "prisao_de_gelo",
+    "nome": "Prisão de gelo",
+    "categoria": "controle",
+    "catalogo": "congelantes__esquife_de_gelo",
+    "descricao": "Envolve o alvo num bloco de gelo.",
+    "estatistica": "Aflição Cumulativa à Distância (gelo; Esquiva, superada por Dano; impedido e vulnerável, indefeso e imobilizado)",
+    "tags": [
+      "combate",
+      "controle",
+      "gelo"
+    ],
+    "graduacao_np": -2,
+    "pericia": "Combate à Distância: Rajadas alienígenas",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Cryokinesis (Congelado) e Frost Stream crítico (Lento)"
+  },
+  {
+    "id": "raio_de_energia",
+    "nome": "Raio de energia",
+    "categoria": "ofensivo",
+    "catalogo": "eletricos__raio",
+    "descricao": "Um feixe de energia pura disparado das mãos, dos olhos ou de outra parte do corpo.",
+    "estatistica": "Dano à Distância (energia)",
+    "tags": [
+      "combate"
+    ],
+    "graduacao_np": -1,
+    "pericia": "Combate à Distância: Rajadas alienígenas",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Energy Blast: Focused Blast"
+  },
+  {
+    "id": "estilhacos",
+    "nome": "Estilhaços de cristal",
+    "categoria": "ofensivo",
+    "catalogo": "terrestres__rajada_terrestre",
+    "descricao": "Dispara lascas de cristal ou pedra das palmas.",
+    "estatistica": "Dano à Distância (cristal ou pedra)",
+    "tags": [
+      "combate"
+    ],
+    "graduacao_np": -1,
+    "pericia": "Combate à Distância: Rajadas alienígenas",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Geokinesis: Shard Projectile"
+  },
+  {
+    "id": "pulso_acustico",
+    "nome": "Pulso acústico",
+    "categoria": "ofensivo",
+    "catalogo": "sonicos__rajada_sonica",
+    "descricao": "Uma onda de vibração que pode empurrar o alvo para trás.",
+    "estatistica": "Dano à Distância (sônico)",
+    "tags": [
+      "combate"
+    ],
+    "graduacao_np": -1,
+    "pericia": "Combate à Distância: Rajadas alienígenas",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Vocal Resonators: Acoustic Pulse"
+  },
+  {
+    "id": "cuspe_caustico",
+    "nome": "Cuspe cáustico",
+    "categoria": "ofensivo",
+    "catalogo": "eletricos__raio",
+    "descricao": "Cospe ácido que corrói armaduras.",
+    "estatistica": "Dano à Distância (ácido)",
+    "tags": [
+      "combate"
+    ],
+    "graduacao_np": -1,
+    "pericia": "Combate à Distância: Rajadas alienígenas",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Toxicity: Caustic Spit"
+  },
+  {
+    "id": "explosao_de_mana",
+    "nome": "Explosão de mana",
+    "categoria": "ofensivo",
+    "catalogo": "eletricos__raio",
+    "descricao": "Disparos de energia rosada, pura mana.",
+    "estatistica": "Dano à Distância (mana)",
+    "tags": [
+      "combate"
+    ],
+    "graduacao_np": -1,
+    "pericia": "Combate à Distância: Rajadas alienígenas",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): [Casa] Energy Blast dos Anoditas"
+  },
+  {
+    "id": "chama_de_metano",
+    "nome": "Chama de metano",
+    "categoria": "ofensivo",
+    "catalogo": "flamejantes__explosao_de_fogo",
+    "descricao": "Solta gás metano e o acende com um estalo.",
+    "estatistica": "Dano à Distância (fogo de metano)",
+    "tags": [
+      "combate",
+      "fogo"
+    ],
+    "graduacao_np": -1,
+    "pericia": "Combate à Distância: Rajadas alienígenas",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): [Casa] Metanosianos (Phytokinesis)"
+  },
+  {
+    "id": "garras",
+    "nome": "Garras e esporões",
+    "categoria": "ofensivo",
+    "catalogo": "de_transformacao__armas_naturais",
+    "descricao": "Garras, esporões, presas ou lâminas do próprio corpo.",
+    "estatistica": "Dano Baseado em Força (cortante)",
+    "tags": [
+      "combate"
+    ],
+    "graduacao": 2,
+    "pericia": "Combate Corpo-a-Corpo: Armas naturais",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Natural Weapons: Biological Lethality"
+  },
+  {
+    "id": "golpe_brutal",
+    "nome": "Golpe brutal",
+    "categoria": "ofensivo",
+    "catalogo": "talentos_poderosos__forca_impressionante",
+    "descricao": "Músculos sobre-humanos: cada soco amassa aço.",
+    "estatistica": "Dano Baseado em Força (contuso)",
+    "tags": [
+      "combate",
+      "forca"
+    ],
+    "graduacao": 2,
+    "pericia": "Combate Corpo-a-Corpo: Desarmado",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Hyper-Musculature: Brute Force"
+  },
+  {
+    "id": "rajada_de_golpes",
+    "nome": "Rajada de golpes",
+    "categoria": "ofensivo",
+    "catalogo": "velozes__ataque_rapido",
+    "descricao": "Vários golpes de uma vez: com quatro braços ou rápido demais para ver.",
+    "estatistica": "Dano Baseado em Força, Multiataque",
+    "tags": [
+      "combate"
+    ],
+    "graduacao": 2,
+    "pericia": "Combate Corpo-a-Corpo: Desarmado",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Poly-Limb: Synchronized Flurry; Kineceleran Speed-Beast Striker"
+  },
+  {
+    "id": "onda_de_choque",
+    "nome": "Onda de choque",
+    "categoria": "ofensivo",
+    "catalogo": "fortes__onda_de_choque",
+    "descricao": "Esmurra o chão e derruba todo mundo por perto.",
+    "estatistica": "Aflição Área Explosão (Esquiva, superada por Fortitude; tonto e vulnerável, atordoado e caído)",
+    "tags": [
+      "combate",
+      "area"
+    ],
+    "graduacao_np": -3,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Tetramand Shockwave Champion"
+  },
+  {
+    "id": "arremesso",
+    "nome": "Arremesso brutal",
+    "categoria": "ofensivo",
+    "catalogo": "fortes__recuo_massivo",
+    "descricao": "O golpe joga o alvo longe e o derruba.",
+    "estatistica": "Mover Objetos, só para arremessar o alvo, ligado ao dano",
+    "tags": [
+      "combate"
+    ],
+    "graduacao": 4,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Hyper-Musculature: Heavy Push"
+  },
+  {
+    "id": "vinhas",
+    "nome": "Vinhas enredantes",
+    "categoria": "controle",
+    "catalogo": "vegetais__armadilha_de_seiva",
+    "descricao": "Raízes e cipós agarram o alvo.",
+    "estatistica": "Aflição Cumulativa à Distância (Esquiva, superada por Dano; impedido e vulnerável, indefeso e imobilizado)",
+    "tags": [
+      "combate",
+      "controle"
+    ],
+    "graduacao_np": -2,
+    "pericia": "Combate à Distância: Rajadas alienígenas",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Phytokinesis: Entangling Roots"
+  },
+  {
+    "id": "gosma_adesiva",
+    "nome": "Gosma adesiva",
+    "categoria": "controle",
+    "catalogo": "vegetais__armadilha_de_seiva",
+    "descricao": "Cospe gosma grudenta que prende o alvo no lugar.",
+    "estatistica": "Aflição Cumulativa à Distância (gosma; Esquiva, superada por Dano; impedido e vulnerável, indefeso e imobilizado)",
+    "tags": [
+      "combate",
+      "controle"
+    ],
+    "graduacao_np": -2,
+    "pericia": "Combate à Distância: Rajadas alienígenas",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Toxicity: Adhesive Slime Puddle"
+  },
+  {
+    "id": "nuvem_de_polen",
+    "nome": "Nuvem de pólen",
+    "categoria": "controle",
+    "catalogo": "vegetais__nuvem_de_polen",
+    "descricao": "Uma nuvem de esporos irritantes.",
+    "estatistica": "Aflição Área Nuvem (Fortitude; fatigado, exausto, incapacitado)",
+    "tags": [
+      "combate",
+      "area",
+      "controle"
+    ],
+    "graduacao_np": -3,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Phytokinesis: Irritant Puff"
+  },
+  {
+    "id": "couraca_flamejante",
+    "nome": "Couraça flamejante",
+    "categoria": "defensivo",
+    "catalogo": "flamejantes__aura_da_fogo",
+    "descricao": "Quem o golpeia de perto se queima.",
+    "estatistica": "Dano 2 (fogo), Reação (quando tocado)",
+    "tags": [
+      "combate",
+      "defesa"
+    ],
+    "graduacao": 2,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Pyronite Molten Armor; Pyrokinesis: Thermal Retaliation"
+  },
+  {
+    "id": "respingo_venenoso",
+    "nome": "Respingo venenoso",
+    "categoria": "defensivo",
+    "catalogo": "flamejantes__aura_da_fogo",
+    "descricao": "Fluidos ácidos espirram em quem o acerta de perto.",
+    "estatistica": "Dano 2 (ácido), Reação (quando tocado)",
+    "tags": [
+      "combate",
+      "defesa"
+    ],
+    "graduacao": 2,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Toxicity: Venomous Reaction"
+  },
+  {
+    "id": "investida_esferica",
+    "nome": "Investida de bola de canhão",
+    "categoria": "ofensivo",
+    "catalogo": "velozes__super_soco_sonico",
+    "descricao": "Enrola-se numa esfera blindada e atropela o alvo.",
+    "estatistica": "Dano Baseado em Força (impacto rolando)",
+    "tags": [
+      "combate"
+    ],
+    "graduacao": 3,
+    "pericia": "Combate Corpo-a-Corpo: Desarmado",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Sphere Form"
+  },
+  {
+    "id": "golpe_demolidor",
+    "nome": "Golpe demolidor",
+    "categoria": "ofensivo",
+    "catalogo": "fortes__armas_de_mao",
+    "descricao": "\"É hora de socar!\": o golpe atravessa barreiras, blindagem de veículos e estruturas.",
+    "estatistica": "Penetrante na Força",
+    "tags": [
+      "combate"
+    ],
+    "graduacao_np": -2,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Brawler: \"It's Punching Time!\""
+  },
+  {
+    "id": "reflexos_felinos",
+    "nome": "Reflexos felinos",
+    "categoria": "defensivo",
+    "catalogo": "velozes__defesa_rapida",
+    "descricao": "Reage a uma ameaça num piscar de olhos.",
+    "estatistica": "Esquiva Aumentada 2, Aparar Aumentado 2",
+    "tags": [
+      "defesa"
+    ],
+    "graduacao": 2,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Enhanced Agility: Cat-Like Reflexes",
+    "custo_por_graduacao": 2,
+    "_custo": "Defesa Rápida: 2 PP por graduação quando aumenta Esquiva e Aparar juntas (Perfis de Poder)."
+  },
+  {
+    "id": "corpo_resistente",
+    "nome": "Corpo resistente",
+    "categoria": "defensivo",
+    "catalogo": "fortes__super_resistencia",
+    "descricao": "Músculos densos e ossos reforçados: aguenta pancadas que derrubariam um caminhão.",
+    "estatistica": "Proteção",
+    "tags": [
+      "defesa"
+    ],
+    "graduacao_np": -3,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Enhanced Durability: Dense Physiology / Brace for Impact"
+  },
+  {
+    "id": "placas_de_quitina",
+    "nome": "Placas de quitina",
+    "categoria": "defensivo",
+    "catalogo": "blindados__armadura",
+    "descricao": "Placas duras de exoesqueleto cobrem o corpo.",
+    "estatistica": "Proteção (exoesqueleto)",
+    "tags": [
+      "defesa"
+    ],
+    "graduacao_np": -3,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Exoskeletal Dermis: Dense Chitin Plating"
+  },
+  {
+    "id": "armadura_cristalina",
+    "nome": "Armadura cristalina",
+    "categoria": "defensivo",
+    "catalogo": "terrestres__armadura_rochosa",
+    "descricao": "Corpo de cristal vivo, duro como diamante.",
+    "estatistica": "Proteção Impenetrável (cristal)",
+    "tags": [
+      "defesa"
+    ],
+    "graduacao_np": -4,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): [Casa] Petrosapiano (Exoskeletal Dermis)"
+  },
+  {
+    "id": "refletir_energia",
+    "nome": "Refletir energia",
+    "categoria": "defensivo",
+    "catalogo": "velozes__rebater",
+    "descricao": "Angula o corpo cristalino e devolve raios de energia.",
+    "estatistica": "Deflexão, Redirecionar, limitado a projéteis",
+    "tags": [
+      "defesa"
+    ],
+    "graduacao_np": -2,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): [Casa] Petrosapiano; Exoskeletal Dermis: Deflective Shell"
+  },
+  {
+    "id": "escudo_defletor",
+    "nome": "Malha defletora",
+    "categoria": "defensivo",
+    "catalogo": "blindados__campo_de_forca",
+    "descricao": "Um escudo pessoal de energia que acende diante do golpe.",
+    "estatistica": "Proteção, Sustentado (campo de força)",
+    "tags": [
+      "defesa",
+      "tecnologia"
+    ],
+    "graduacao_np": -4,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Omni-Tech Arsenal: Deflector Micro-Mesh"
+  },
+  {
+    "id": "escudo_de_mana",
+    "nome": "Escudo de mana",
+    "categoria": "defensivo",
+    "catalogo": "blindados__campo_de_forca",
+    "descricao": "Bolhas e paredes de mana sólida.",
+    "estatistica": "Proteção, Sustentado (mana)",
+    "tags": [
+      "defesa"
+    ],
+    "graduacao_np": -4,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): [Casa] Anodita"
+  },
+  {
+    "id": "regeneracao",
+    "nome": "Regeneração celular",
+    "categoria": "defensivo",
+    "catalogo": "velozes__cura_acelerada",
+    "descricao": "Fecha feridas e regenera membros.",
+    "estatistica": "Regeneração",
+    "tags": [
+      "defesa"
+    ],
+    "graduacao_np": -2,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Cellular Regeneration: Basic Regeneration"
+  },
+  {
+    "id": "fase_molecular",
+    "nome": "Fase molecular",
+    "categoria": "defensivo",
+    "catalogo": "elementais__fase_molecular",
+    "descricao": "Fica intangível e atravessa paredes.",
+    "estatistica": "Intangibilidade 4 (incorpóreo)",
+    "tags": [
+      "defesa",
+      "movimento"
+    ],
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Molecular Phasing: Phasing"
+  },
+  {
+    "id": "ancorado",
+    "nome": "Corpo denso",
+    "categoria": "defensivo",
+    "catalogo": "terrestres__imovel_2",
+    "descricao": "Fica pesado e não sai do lugar quando tentam arrastá-lo.",
+    "estatistica": "Imunidade 10 (ser movido), só tocando o chão",
+    "tags": [
+      "defesa"
+    ],
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Density Manipulation: Dense Footing"
+  },
+  {
+    "id": "autossustento",
+    "nome": "Autossustento",
+    "categoria": "defensivo",
+    "catalogo": "blindados__sistema_de_suporte_vital",
+    "descricao": "Não precisa comer, respirar nem dormir; aguenta o vácuo.",
+    "estatistica": "Imunidade 10 (Suporte Vital)",
+    "tags": [
+      "defesa"
+    ],
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Self-Sustenance: Sealed Respiration"
+  },
+  {
+    "id": "absorver_materia",
+    "nome": "Absorver matéria",
+    "categoria": "defensivo",
+    "catalogo": "blindados__armadura",
+    "descricao": "Toca metal, pedra ou madeira e cobre o corpo com a matéria absorvida.",
+    "estatistica": "Proteção (cobertura da matéria absorvida)",
+    "tags": [
+      "defesa"
+    ],
+    "graduacao_np": -2,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): [Casa] Osmosiano"
+  },
+  {
+    "id": "supervelocidade",
+    "nome": "Supervelocidade",
+    "categoria": "movimento",
+    "catalogo": "velozes__corrida_veloz",
+    "descricao": "Acelera sem atrito com as esferas dos pés.",
+    "estatistica": "Velocidade",
+    "tags": [
+      "movimento"
+    ],
+    "graduacao_np": 0,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Frictionless Acceleration: Sprint Acceleration"
+  },
+  {
+    "id": "rapidez",
+    "nome": "Rapidez",
+    "categoria": "movimento",
+    "catalogo": "velozes__acao_rapida",
+    "descricao": "Faz tarefas comuns num instante: arruma um quarto, revista todas as gavetas.",
+    "estatistica": "Rapidez",
+    "tags": [
+      "movimento",
+      "utilidade"
+    ],
+    "graduacao_np": -2,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Frictionless Acceleration (Usos Criativos)"
+  },
+  {
+    "id": "voo_de_chamas",
+    "nome": "Voo de chamas",
+    "categoria": "movimento",
+    "catalogo": "flamejantes__missil",
+    "descricao": "Jatos de fogo o levam pelo céu.",
+    "estatistica": "Voo 4 (jatos de fogo)",
+    "tags": [
+      "movimento"
+    ],
+    "graduacao": 4,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Flight (Pyronite) / Flare Aviator"
+  },
+  {
+    "id": "voo_de_energia",
+    "nome": "Voo de energia",
+    "categoria": "movimento",
+    "catalogo": "luminosos__voo_luminoso",
+    "descricao": "Flutua e voa numa aura de energia.",
+    "estatistica": "Voo 4",
+    "tags": [
+      "movimento"
+    ],
+    "graduacao": 4,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): [Casa] Anodita"
+  },
+  {
+    "id": "rolar_em_esfera",
+    "nome": "Rolar em esfera",
+    "categoria": "movimento",
+    "catalogo": "velozes__corrida_veloz",
+    "descricao": "Enrolado em bola, desce escadas e ladeiras numa velocidade absurda.",
+    "estatistica": "Velocidade 4 (rolando)",
+    "tags": [
+      "movimento"
+    ],
+    "graduacao": 4,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Sphere Form: Tuck & Roll"
+  },
+  {
+    "id": "grande_salto",
+    "nome": "Grande salto",
+    "categoria": "movimento",
+    "catalogo": "fortes__super_salto",
+    "descricao": "Salta prédios de uma vez.",
+    "estatistica": "Salto 5",
+    "tags": [
+      "movimento"
+    ],
+    "graduacao": 5,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Hyper Leaping: Mighty Spring"
+  },
+  {
+    "id": "alongamento",
+    "nome": "Membros elásticos",
+    "categoria": "movimento",
+    "catalogo": "blindados__extensor_de_membros",
+    "descricao": "Estica braços, língua, cipós ou gosma para alcançar longe.",
+    "estatistica": "Alongamento",
+    "tags": [
+      "movimento",
+      "utilidade"
+    ],
+    "graduacao_np": -2,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Extensible Organics: Elongated Grasp"
+  },
+  {
+    "id": "interface_alienigena",
+    "nome": "Mente de máquina",
+    "categoria": "utilitario",
+    "catalogo": "tecnologicos__interface",
+    "descricao": "Entende qualquer máquina de primeira: lê esquemas, códigos e mapas estelares num relance.",
+    "estatistica": "Compreender Máquinas 2",
+    "tags": [
+      "tecnologia"
+    ],
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Hyper-Cognition / Omni-Tech Arsenal (Usos Criativos)"
+  },
+  {
+    "id": "invasao_de_sistemas",
+    "nome": "Invasão de sistemas",
+    "categoria": "utilitario",
+    "catalogo": "tecnologicos__manipular_tecnologia",
+    "descricao": "Manda um sinal que abre portas blindadas, desliga câmeras e controla torretas.",
+    "estatistica": "Mover Objeto à Percepção 1, Preciso, só máquinas ligadas",
+    "tags": [
+      "tecnologia"
+    ],
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Omni-Tech: System Infiltration; Techno-Brain: Override; Quick Code Hack"
+  },
+  {
+    "id": "drone_batedor",
+    "nome": "Drone batedor",
+    "categoria": "utilitario",
+    "catalogo": "tecnologicos__rede_de_sensores",
+    "descricao": "Um drone que entra pelos dutos, rastreia calor e movimento e projeta iscas holográficas.",
+    "estatistica": "Sentido Remoto 3 (visual e auditivo, pelo drone)",
+    "tags": [
+      "tecnologia",
+      "percepcao"
+    ],
+    "graduacao": 3,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Omni-Tech Arsenal: Scout Drone"
+  },
+  {
+    "id": "sentidos_agucados",
+    "nome": "Sentidos aguçados",
+    "categoria": "utilitario",
+    "catalogo": "sonicos__audicao_melhorada",
+    "descricao": "Ouve um coração através de uma porta de aço e lê placas a quilômetros.",
+    "estatistica": "Sentidos 3 (audição e visão estendidas, olfato aguçado)",
+    "tags": [
+      "percepcao"
+    ],
+    "graduacao": 3,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Enhanced Senses: Sensory Radar"
+  },
+  {
+    "id": "falar_com_plantas",
+    "nome": "Falar com plantas",
+    "categoria": "utilitario",
+    "catalogo": "vegetais__falar_com_plantas",
+    "descricao": "Pergunta às plantas quem passou por ali.",
+    "estatistica": "Compreender 2 (plantas)",
+    "tags": [
+      "percepcao"
+    ],
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Phytokinesis: Plant Whispers"
+  },
+  {
+    "id": "mimetismo_vocal",
+    "nome": "Mimetismo vocal",
+    "categoria": "utilitario",
+    "catalogo": "sonicos__projecao_sonica",
+    "descricao": "Imita perfeitamente qualquer voz ou som e cria ruídos falsos para despistar.",
+    "estatistica": "Ilusão 4 (auditiva)",
+    "tags": [
+      "social",
+      "furtividade"
+    ],
+    "graduacao": 4,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Cantavian Harmonic Mimic (Caminho Evolutivo)"
+  },
+  {
+    "id": "voo_silencioso",
+    "nome": "Penas silenciosas",
+    "categoria": "utilitario",
+    "catalogo": "sonicos__mascara_sonica",
+    "descricao": "Penas especiais tornam seus movimentos completamente silenciosos.",
+    "estatistica": "Camuflagem 2 (audição)",
+    "tags": [
+      "furtividade"
+    ],
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Minimus Night-Raptor (Caminho Evolutivo)"
+  },
+  {
+    "id": "escapista",
+    "nome": "Escapista",
+    "categoria": "utilitario",
+    "catalogo": "talentos_poderosos__mestre_na_arte_da_fuga",
+    "descricao": "Sai de algemas, agarrões e teias como quem tira o casaco.",
+    "estatistica": "Intangibilidade 1, só para escapar",
+    "tags": [
+      "furtividade"
+    ],
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Outlaw: Slip the Plumber Cuffs"
+  },
+  {
+    "id": "omni_pyronite",
+    "nome": "Forma Pyronite",
+    "categoria": "omnitrix",
+    "catalogo": "flamejantes__explosao_de_fogo",
+    "descricao": "Vira um alienígena de magma e dispara jatos de fogo.",
+    "estatistica": "Dano à Distância (fogo)",
+    "tags": [
+      "combate",
+      "omnitrix"
+    ],
+    "graduacao_np": -1,
+    "pericia": "Combate à Distância: Rajadas alienígenas",
+    "arranjo": "Omnitrix",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): [Casa] Omnitrix"
+  },
+  {
+    "id": "omni_tetramand",
+    "nome": "Forma Tetramand",
+    "categoria": "omnitrix",
+    "catalogo": "talentos_poderosos__forca_impressionante",
+    "descricao": "Vira um brutamontes de quatro braços.",
+    "estatistica": "Dano Baseado em Força (quatro punhos)",
+    "tags": [
+      "combate",
+      "omnitrix"
+    ],
+    "graduacao_np": -2,
+    "pericia": "Combate Corpo-a-Corpo: Desarmado",
+    "arranjo": "Omnitrix",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): [Casa] Omnitrix"
+  },
+  {
+    "id": "omni_kineceleran",
+    "nome": "Forma Kineceleran",
+    "categoria": "omnitrix",
+    "catalogo": "velozes__corrida_veloz",
+    "descricao": "Vira um velocista que corre mais rápido que o som.",
+    "estatistica": "Velocidade",
+    "tags": [
+      "movimento",
+      "omnitrix"
+    ],
+    "graduacao_np": 0,
+    "arranjo": "Omnitrix",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): [Casa] Omnitrix"
+  },
+  {
+    "id": "omni_necrofriggiano",
+    "nome": "Forma Necrofriggiana",
+    "categoria": "omnitrix",
+    "catalogo": "congelantes__rajada_de_gelo",
+    "descricao": "Vira um fantasma alado que congela tudo com o sopro.",
+    "estatistica": "Dano à Distância (frio)",
+    "tags": [
+      "combate",
+      "omnitrix"
+    ],
+    "graduacao_np": -1,
+    "pericia": "Combate à Distância: Rajadas alienígenas",
+    "arranjo": "Omnitrix",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): [Casa] Omnitrix"
+  },
+  {
+    "id": "omni_petrosapiano",
+    "nome": "Forma Petrosapiana",
+    "categoria": "omnitrix",
+    "catalogo": "terrestres__rajada_terrestre",
+    "descricao": "Vira um gigante de cristal que dispara estilhaços.",
+    "estatistica": "Dano à Distância (cristal)",
+    "tags": [
+      "combate",
+      "omnitrix"
+    ],
+    "graduacao_np": -1,
+    "pericia": "Combate à Distância: Rajadas alienígenas",
+    "arranjo": "Omnitrix",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): [Casa] Omnitrix"
+  },
+  {
+    "id": "omni_lepidopterrano",
+    "nome": "Forma Lepidopterrana",
+    "categoria": "omnitrix",
+    "catalogo": "animais__asas",
+    "descricao": "Vira um inseto alado de olhos compridos.",
+    "estatistica": "Voo (asas)",
+    "tags": [
+      "movimento",
+      "omnitrix"
+    ],
+    "graduacao_np": -1,
+    "arranjo": "Omnitrix",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): [Casa] Omnitrix"
+  },
+  {
+    "id": "omni_arburiano",
+    "nome": "Forma Arburiana",
+    "categoria": "omnitrix",
+    "catalogo": "velozes__super_soco_sonico",
+    "descricao": "Vira uma bola de canhão blindada.",
+    "estatistica": "Dano Baseado em Força (impacto rolando)",
+    "tags": [
+      "combate",
+      "omnitrix"
+    ],
+    "graduacao_np": -2,
+    "pericia": "Combate Corpo-a-Corpo: Desarmado",
+    "arranjo": "Omnitrix",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): [Casa] Omnitrix"
+  },
+  {
+    "id": "omni_galvan",
+    "nome": "Forma Galvan",
+    "categoria": "omnitrix",
+    "catalogo": "tecnologicos__interface",
+    "descricao": "Vira um gênio de 13 centímetros que entende qualquer máquina.",
+    "estatistica": "Compreender Máquinas 2",
+    "tags": [
+      "tecnologia",
+      "omnitrix"
+    ],
+    "arranjo": "Omnitrix",
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): [Casa] Omnitrix"
+  },
+  {
+    "id": "propulsores",
+    "nome": "Propulsores de ombro",
+    "categoria": "movimento",
+    "catalogo": "blindados__propulsores",
+    "descricao": "Jatos nas costas ou nos ombros para voos curtos.",
+    "estatistica": "Voo 3",
+    "tags": [
+      "movimento"
+    ],
+    "graduacao": 3,
+    "so_npc": true,
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Sotoraggian Mercenary: Shoulder Thrusters"
+  }
+]

@@ -1,0 +1,426 @@
+# Livro do Mestre — Ben 10: Encanadores
+
+Guia para conduzir campanhas de **Ben 10** em **Mutantes & Malfeitores 3ª edição** (M&M 3e). A base é o playtest gratuito do *Ben 10 Beyond RPG*, convertido para as regras do M&M. O **Apêndice** gerado no fim deste livro traz os catálogos do site: espécies, arquétipos e estilos, poderes, equipamento, complicações, as vantagens, os efeitos, os modificadores e as fichas-base das ameaças.
+
+Marcações de origem: **[Básico]** é o livro básico de M&M 3e; **[Guia do Mestre]** é o *Guia do Mestre de Jogo* de M&M 3e; **[B10]** é uma ideia do playtest de Ben 10, reescrita com as regras do M&M; **[Casa]** é adaptação do projeto.
+
+> **Em validação.** O gênero é novo e ainda não foi testado na mesa. Os números das espécies, do Omnitrix e das regras [Casa] podem mudar. A lista do que falta conferir está em `doc/PENDENCIAS.md`.
+
+---
+
+## 1. Como usar este guia
+
+### 1.1 O tom da campanha
+
+Os personagens são recrutas dos **Encanadores**, a força que protege a Terra e a galáxia de ameaças alienígenas. A campanha mistura ação de desenho animado, humor, tecnologia estranha e muita gente para salvar. Ninguém morre por acaso. Uma luta ruim termina com o herói nocauteado, capturado ou humilhado, quase nunca morto.
+
+Três ideias guiam a mesa:
+
+- **Salvar vem antes de vencer.** Toda cena grande tem civis em perigo. O grupo ganha mais tirando gente do prédio do que derrubando o vilão.
+- **Cada espécie resolve de um jeito.** Um Pyronite derrete a porta; um Galvan desmonta a fechadura; um Kineceleran busca a chave do outro lado da cidade. Premie a solução que usa a biologia do herói.
+- **Os vilões falam demais.** Monólogos, planos mirabolantes e tecnologia roubada são parte do gênero. Deixe o vilão se explicar antes da briga.
+
+### 1.2 Nível de Poder da campanha [Casa]
+
+O playtest mede os heróis em **tiers**. Aqui cada tier vira um NP:
+
+| Tier | NP | Pontos de Poder | Perfil |
+|----|----|----|----|
+| D | 6 | 90 | Recruta recém-saído do treinamento. Padrão do gênero. |
+| C | 8 | 120 | Agente de campo com algumas missões no currículo. |
+| B | 10 | 150 | Veterano que já salvou uma cidade. |
+| A | 12 | 180 | Herói conhecido em vários planetas. |
+| S | 14 | 210 | Lenda da galáxia, do tipo que os vilões estudam. |
+
+No gerador do site, escolha o NP no primeiro passo. As ameaças também aceitam NP 4 para capangas e bandidos comuns.
+
+### 1.3 Ferramentas do site
+
+- **Ficha do Jogador:** gera o herói com espécie, arquétipo, estilo, poderes da espécie e equipamento dos Encanadores. A complicação da espécie entra sozinha.
+- **NPCs:** gera as ameaças (capangas, brutamontes, generais e caçadores de recompensas) e grupos prontos.
+- **Ainda não existem** o Escudo do Mestre, o Bestiário e o Livro do Jogador deste gênero. As regras de mesa que iriam para o escudo estão neste livro.
+
+---
+
+## 2. O básico do sistema [Básico]
+
+### 2.1 O teste
+
+> **Teste = d20 + graduação (habilidade, perícia ou poder) + modificadores, contra uma Classe de Dificuldade (CD)**
+
+Se o total igualar ou superar a CD, a ação dá certo.
+
+| CD | Dificuldade | Exemplo com os Encanadores |
+|----|----|----|
+| 0 | Muito fácil | Notar um disco voador pousado na praça. |
+| 5 | Fácil | Pular um muro baixo de Undertown. |
+| 10 | Médio | Ligar um blaster de modelo desconhecido. |
+| 15 | Difícil | Consertar um holovisor no meio do tiroteio. |
+| 20 | Desafiador | Achar a saída de um labirinto de esgoto alienígena. |
+| 25 | Formidável | Desativar uma bomba Galvan sem o manual. |
+| 30 | Heroico | Pilotar uma nave avariada pela atmosfera. |
+| 35 | Super-heroico | Convencer um Tetramand a desistir de um duelo de honra. |
+| 40 | Quase impossível | — |
+
+### 2.2 Graus de sucesso e de falha
+
+Cada 5 pontos acima ou abaixo da CD contam um grau. Acertar a CD exata é um grau de sucesso; ficar de 1 a 5 abaixo é um grau de falha.
+
+- **20 natural:** o resultado sobe um grau (pode virar uma falha em sucesso).
+- **Ataques:** 20 natural sempre acerta; 1 natural sempre erra.
+
+### 2.3 Tipos de teste
+
+- **Teste de rotina:** sem pressão, conte o d20 como 10.
+- **Teste oposto:** os dois lados rolam; vence o maior. Empate: vence o maior bônus.
+- **Teste de equipe:** os ajudantes fazem o mesmo teste contra CD 10. Um grau de sucesso dá +2 ao líder; três ou mais graus dão +5; dois ou mais graus de falha dão –2.
+- **Modificadores de circunstância:** +2 ou –2 para uma pequena vantagem ou desvantagem; +5 ou –5 para uma grande.
+- **Ferramentas:** sem a ferramenta certa, –5. Com ferramenta improvisada, –2. A protoferramenta dos Encanadores serve para quase tudo.
+
+### 2.4 A rodada de ação
+
+Uma rodada dura cerca de 6 segundos. Em seu turno, cada personagem tem **1 ação padrão e 1 ação de movimento**, mais ações livres e reações. A ação padrão pode virar uma segunda ação de movimento.
+
+**Iniciativa:** d20 + Agilidade + 4 por graduação de Iniciativa Aprimorada. Capangas rolam uma vez para o grupo todo.
+
+### 2.5 Esforço extra
+
+Uma vez por turno, como ação livre, o herói força o limite e escolhe um benefício: uma ação padrão extra; +2 num teste; um salvamento extra contra um efeito em andamento; +1 graduação de Força ou de velocidade; +1 graduação num poder ou uma façanha de poder.
+
+**Custo:** no início do turno seguinte o personagem fica **fatigado**. Fatigado que usa esforço extra fica exausto; exausto fica incapacitado. Gastar um ponto heroico nesse momento anula a fadiga.
+
+Equipamento não aceita esforço extra. Os poderes da espécie aceitam: é o Pyronite esquentando além do normal.
+
+### 2.6 Condições
+
+| Condição | Efeito |
+|----|----|
+| **Prejudicado** | –2 nos testes indicados. |
+| **Desabilitado** | –5 nos testes indicados. |
+| **Tonto** | Só ações livres e uma ação padrão por turno. |
+| **Atordoado** | Não pode agir. |
+| **Impedido** | Move-se à metade. |
+| **Imóvel** | Não se move do lugar. |
+| **Vulnerável** | Esquiva e Aparar pela metade. |
+| **Indefeso** | Esquiva e Aparar 0; atacantes podem fazer ataques de rotina. |
+| **Fatigado** | Impedido. Some com 1 hora de descanso. |
+| **Abatido** | Tonto e impedido. |
+| **Exausto** | Prejudicado e impedido. |
+| **Caído** | Atacantes corpo a corpo ganham +5; atacantes à distância sofrem –5. Impedido. Levantar-se é uma ação de movimento. |
+| **Restrito** | Impedido e vulnerável. |
+| **Amarrado** | Indefeso, imóvel e prejudicado. |
+| **Surpreso** | Atordoado e vulnerável. |
+| **Incapacitado** | Indefeso, atordoado e desatento; normalmente caído. |
+| **Moribundo** | Incapacitado e à beira da morte (seção 6.2). |
+
+---
+
+## 3. Criação de heróis
+
+### 3.1 Do playtest para o M&M [Casa]
+
+O playtest usa atributos e defesas próprios. A conversão é esta:
+
+| No playtest | No M&M |
+|----|----|
+| Força, Agilidade, Resistência | Força, Agilidade, Vigor |
+| Precisão | Destreza |
+| Mente | Intelecto e Prontidão |
+| Espírito | Presença (e a defesa Vontade) |
+| Energia, Defesa, bônus de ataque, dado de tier | Não existem: o NP e as graduações fazem esse papel. |
+| Pontos para comprar a ficha | Pontos de Poder (15 por NP) |
+| Condições de dano em três passos | Condições de dano do M&M (seção 6.1) |
+
+As perícias do playtest viram perícias do M&M. As de conhecimento alienígena (tecnologia alienígena, astronavegação, história galáctica, sobrevivência, xenobiologia) viram **Especialidade**. Diplomacia com outras espécies é **Persuasão**.
+
+### 3.2 Espécies [B10 + Casa]
+
+Cada espécie tem três partes na ficha:
+
+- **Poderes raciais:** sentidos, movimento e imunidades que a espécie sempre tem. Estão no custo da espécie.
+- **Aptidões evolutivas:** poderes que só aquela espécie pode comprar com Pontos de Poder. No gerador, elas entram junto com os poderes do arquétipo.
+- **Complicação da espécie:** uma fraqueza, um código ou um hábito. Rende pontos heroicos como qualquer complicação.
+
+As sete espécies do playtest são Humano, Auguraviano, Galvan, Kineceleran, Necrofriggiano, Pyronite e Tetramand. O projeto acrescentou sete da série, montadas com o mesmo molde e marcadas [Casa]: Petrosapiano, Lepidopterrano, Metanosiano, Arburiano Pelarota, Anodita, Osmosiano e Appoplexiano. Os valores de cada uma estão no Apêndice.
+
+Dicas para o mestre:
+
+- **Galvan** é Pequeno e muito inteligente, mas frágil. Em combate, ele brilha com equipamento, não com os punhos.
+- **Tetramand** e **Petrosapiano** aguentam o tranco. Use cenas de força bruta para dar espaço a eles.
+- **Kineceleran** chega antes de todo mundo. Dê a ele problemas espalhados pelo mapa, não só inimigos.
+- **Necrofriggiano** e **Anodita** lidam bem com o estranho: frio do espaço, energia mística, fantasmas.
+
+### 3.3 Arquétipos [B10 + Casa]
+
+| Arquétipo | Papel | Complicação fixa |
+|----|----|----|
+| **Brigão** | Linha de frente: agarra, derruba e aguenta. | Pavio curto |
+| **Fora da Lei** | Caçador, fugitivo ou contrabandista que agora ajuda os Encanadores. | Má reputação |
+| **Prodígio** | Talento natural. Tem a vantagem Sorte. | Excesso de confiança |
+| **Protetor** | Guarda-costas e escudo do grupo. Tem Interpor-se. | Código de proteção |
+| **Tecnocérebro** | Inventor, hacker ou artilheiro. Tem Inventor. | Pensa demais |
+| **Portador do Omnitrix** [Casa] | Raro: muda de forma com o relógio. | Relógio cobiçado |
+
+Cada arquétipo tem três **estilos** (os focos do gerador), que trocam as vantagens e os poderes preferidos.
+
+### 3.4 O Portador do Omnitrix [Casa]
+
+O playtest não traz regras para um portador do Omnitrix. O projeto criou um arquétipo raro para quem quiser jogar com um:
+
+- As formas alienígenas formam um **arranjo** de poderes: a forma mais cara paga o custo cheio e cada outra forma custa 1 PP. Só uma forma fica ativa por vez; trocar de forma é uma ação de movimento.
+- A **falha Recarga do Omnitrix** reduz o custo em 1 PP. Quando o mestre ativa a complicação, o relógio apaga até o fim da cena e o herói volta à forma normal.
+- As formas são efeitos de ataque e de movimento. Elas não aumentam habilidades nem defesas de forma permanente. Por isso, uma forma de força bruta num portador fraco bate menos do que bateria num Tetramand de verdade. Isso está em validação.
+- **Na mesa:** combine com o grupo se haverá um portador. Um por campanha basta. Os vilões querem o relógio, e isso rende aventuras.
+
+### 3.5 Equipamento dos Encanadores [Casa]
+
+O equipamento é pago com a vantagem **Equipamento** (5 pontos de equipamento por graduação). O arsenal inclui blasters, carabinas de plasma, lâminas de energia, trajes e armaduras dos Encanadores, distintivo, algemas de energia, protoferramenta e kits. Os custos estão no Apêndice.
+
+Lembre que equipamento pode ser tomado, quebrado ou perdido. Tirar o blaster de um herói é uma complicação legítima e rende ponto heroico.
+
+---
+
+## 4. Cenas e tensão
+
+### 4.1 Tensão da cena e CD [B10 + Casa]
+
+O playtest mede a dificuldade com uma escala de tensão. Use esta tabela para levar uma cena do playtest para o M&M:
+
+| Tensão no playtest | Alvo no playtest | CD no M&M |
+|----|----|----|
+| Rotina | 12 | 10 |
+| Desafiadora | 15 | 15 |
+| Difícil | 18 | 20 |
+| Extrema | 21 | 25 |
+| Impossível | 26 ou mais | 30 ou mais |
+
+### 4.2 Cenas de resgate e relógios de perigo [B10 + Casa]
+
+Uma cena de resgate tem um **relógio de perigo**: um círculo dividido em 4, 6 ou 8 partes. Quando o relógio enche, acontece o pior (o prédio cai, a nave explode, o reator vaza).
+
+- **Tamanho do relógio:** 4 partes para um perigo rápido; 6 para o padrão; 8 para uma crise longa.
+- **O relógio anda:** 1 parte no fim de cada rodada. Também anda 1 parte quando um herói falha por dois ou mais graus num teste ligado ao perigo.
+- **Os heróis seguram o relógio:** um teste bem-sucedido contra a CD da cena tira uma pessoa do perigo ou resolve uma parte do problema. Com três graus de sucesso, o relógio também volta 1 parte.
+- **Vilão na cena:** se houver inimigos, cada herói divide o turno entre lutar e salvar. O vilão pode gastar um Ponto de Vilão para avançar o relógio (seção 7.2).
+
+Para cenas longas, use as **Cenas de desafio** do Guia do Mestre: uma sequência de testes que precisa juntar um número de sucessos antes de um número de falhas.
+
+### 4.3 Interlúdios [B10 + Casa]
+
+Entre uma crise e outra, o grupo tem um intervalo curto. Cada herói escolhe uma atividade:
+
+| Atividade | Efeito no M&M |
+|----|----|
+| **Socorro de campo** | Teste de Tratamento CD 15 num aliado: remove uma condição de dano ou dá +2 no próximo salvamento de Resistência. |
+| **Manutenção** | Teste de Tecnologia CD 15: conserta um equipamento quebrado ou tira a falha de um aparelho. |
+| **Descanso** | Remove fatigado e as condições de dano (seção 6.3). |
+| **Planejamento** | Teste de Especialidade ou Investigação CD 15: o grupo ganha +2 no primeiro teste da próxima cena. |
+| **Laços de equipe** | Uma cena curta entre dois heróis. Se for boa, os dois ganham +2 num teste de equipe na próxima cena. |
+| **A crise piora** | Um herói fica de fora para vigiar. O mestre conta o que o vilão está fazendo, e o grupo ganha uma pista. |
+
+---
+
+## 5. Combate [Básico]
+
+### 5.1 Ataque e dano
+
+> **Ataque = d20 + bônus de ataque contra a defesa do alvo** (Aparar + 10 corpo a corpo; Esquiva + 10 à distância)
+
+- **20 natural:** acerto automático. Se o total também superar a defesa, é **crítico**: +5 na CD do efeito, um efeito adicional ou um efeito alternativo.
+- **1 natural:** erro automático.
+
+Quem é atingido faz um **salvamento de Resistência contra CD 15 + graduação do Dano**. O resultado está na seção 6.1.
+
+**Força e dano:** ataques desarmados e armas brancas somam a Força. Blasters e rajadas alienígenas não somam.
+
+### 5.2 Alcance
+
+| Alcance | Distância | Penalidade |
+|----|----|----|
+| **Curto** | graduação × 7,5 m | nenhuma |
+| **Médio** | graduação × 15 m | –2 no ataque |
+| **Longo** | graduação × 30 m | –5 no ataque |
+
+### 5.3 Camuflagem e cobertura
+
+- **Camuflagem parcial (–2) ou total (–5):** fumaça, escuridão, vapor de esgoto. O atacante precisa saber onde o alvo está.
+- **Cobertura parcial (–2) ou total (–5):** atrás de um carro, de uma caixa, de um balcão. Cobertura completa impede o ataque direto.
+
+### 5.4 Ações em combate
+
+| Ação | Tipo | Resumo |
+|----|----|----|
+| **Atacar** | Padrão | Um teste de ataque contra um alvo ao alcance. |
+| **Mirar** | Padrão | +5 no próximo ataque corpo a corpo; +2 à distância. Você fica vulnerável enquanto mira. |
+| **Agarrar** | Padrão | Ataque; o alvo resiste com Força ou Esquiva. 1 grau: restrito; 2 ou mais: amarrado. |
+| **Ajudar** | Padrão | Ataque contra CD 10; o aliado ganha +2 (ou +5 com três graus). |
+| **Carga** | Padrão | Move-se a toda velocidade em linha reta e ataca corpo a corpo com –2. |
+| **Defender-se** | Padrão | Até o próximo turno, a defesa vira teste oposto, e rolagens de 10 ou menos valem +10. |
+| **Derrubar** | Padrão | Ataque corpo a corpo com –2; depois, teste oposto de Acrobacia ou Atletismo. |
+| **Desarmar** | Padrão | Ataque com –2 (–5 à distância), depois dano contra a Força do alvo. |
+| **Recuperar-se** | Padrão | Uma vez por conflito: remove a pior condição de dano ou fadiga e dá +2 nas defesas ativas até o próximo turno. |
+| **Preparar** | Padrão | Define uma ação e o gatilho; age como reação quando ele acontecer. |
+| **Mover-se** | Movimento | Move-se até a sua velocidade. |
+| **Levantar-se** | Movimento | Livre com a vantagem De Pé. |
+| **Escapar** | Movimento | Acrobacia ou Atletismo contra a Força de quem agarra. |
+| **Comandar** | Movimento | Dá uma ordem a um capanga ou drone. |
+| **Atrasar** | Nenhuma | Age mais tarde na ordem de iniciativa. |
+
+### 5.5 Manobras
+
+| Manobra | Efeito |
+|----|----|
+| **Ataque Acurado** | Até –2 no efeito para +2 no ataque. |
+| **Ataque Poderoso** | Até –2 no ataque para +2 no efeito. |
+| **Ataque Defensivo** | Até –2 no ataque para +2 em Esquiva e Aparar. |
+| **Ataque Imprudente** | Até –2 em Esquiva e Aparar para +2 no ataque. |
+| **Ataque de Equipe** | Vários atacantes agem no mesmo ponto da iniciativa; cada acerto extra soma +2 (ou +5 com três graus) ao efeito principal. |
+| **Desmoralizar** | Intimidação contra Intuição ou Vontade: alvo prejudicado até o fim do próximo turno dele. |
+| **Fintar** | Enganação contra Enganação ou Intuição: alvo vulnerável contra o seu próximo ataque. |
+
+As vantagens de mesmo nome permitem trocar até 5 pontos em vez de 2.
+
+### 5.6 Poderes que não causam dano
+
+- **Aflição** (gelo, gosma, pólen): o alvo resiste com a defesa do poder. Um grau de falha aplica a primeira condição, dois graus a segunda e três graus a terceira. O alvo repete o salvamento no fim de cada turno para se livrar das duas primeiras.
+- **Prender** (vinhas, algemas de energia): o alvo fica preso até quebrar a prisão ou escapar.
+- **Ambiente e Ilusão:** ótimos para cenas de resgate. Um Necrofriggiano que congela o chão pode segurar um carro desgovernado.
+
+---
+
+## 6. Dano e recuperação
+
+### 6.1 Salvamento de Resistência [Básico]
+
+A letalidade padrão deste gênero é a **heroica**: a tabela do livro básico, sem mudanças.
+
+| Resultado | Efeito |
+|----|----|
+| Sucesso | Nenhum efeito. |
+| 1 grau de falha | –1 nos próximos salvamentos de Resistência (cumulativo). |
+| 2 graus de falha | –1 e tonto até o fim do próximo turno. |
+| 3 graus de falha | –1 e abatido. |
+| 4 graus de falha | Incapacitado. |
+
+Um alvo incapacitado que falha num salvamento contra dano fica **moribundo**. Em Ben 10 isso deve ser raro: a maioria dos vilões prefere capturar ou humilhar o herói.
+
+### 6.2 Moribundo [Básico]
+
+O personagem moribundo faz um **teste de Fortitude CD 15** a cada rodada. Dois graus de sucesso estabilizam. Três graus de falha somados matam. Um aliado estabiliza com **Tratamento CD 15** (ação padrão).
+
+### 6.3 Recuperação [Básico]
+
+O personagem recupera **uma condição de dano por minuto** de descanso, da pior para a melhor: incapacitado vira abatido, abatido some, e depois cada –1 na Resistência. O moribundo precisa ser estabilizado antes. O tonto do 2º grau some sozinho no fim do turno seguinte.
+
+**Tratamento CD 15** (ação padrão) remove tonto ou atordoado.
+
+---
+
+## 7. Pontos heroicos e Pontos de Vilão
+
+### 7.1 Pontos heroicos [Básico + B10]
+
+Cada herói começa a sessão com **1 ponto heroico**. Gastar um ponto é uma reação, e pode servir para:
+
+- **Melhorar uma rolagem:** rerrole o d20; um resultado de 1 a 10 vale +10.
+- **Feito heroico:** ganhe uma graduação de uma vantagem até o fim do próximo turno.
+- **Recuperar-se:** remova tonto, atordoado ou fatigado sem gastar ação.
+- **Editar a cena:** acrescente um detalhe útil ao cenário, com aprovação do mestre. O playtest gosta disso: um cano solto, um disco voador estacionado, um velho conhecido de Undertown.
+- **Inspiração:** receba uma pista do mestre.
+
+Os heróis ganham pontos quando as complicações (da espécie e do arquétipo) atrapalham de verdade, e por atos de heroísmo.
+
+### 7.2 Pontos de Vilão [B10 + Casa]
+
+O playtest equilibra os pontos heroicos com uma reserva do mestre. Para usar no M&M:
+
+- **Como ganhar:** cada vez que um herói gasta um ponto heroico, o mestre ganha 1 Ponto de Vilão.
+- **Limite:** a reserva guarda no máximo um ponto por jogador na mesa.
+- **Gasto:** no máximo 1 Ponto de Vilão por cena.
+
+| Uso | Efeito no M&M |
+|----|----|
+| **Contramedida** | O vilão revela uma defesa contra um poder do herói: Imunidade a esse poder até o fim da cena. |
+| **Brecha dimensional** | Chegam reforços: um grupo de capangas do NP da cena entra no fim da rodada. |
+| **Monólogo** | O vilão fala e ganha tempo: ele faz Recuperar-se como ação livre, mesmo que já tenha usado. |
+| **Pane de poder** | Um poder ou equipamento de um herói falha até o fim do próximo turno dele. O herói ganha 1 ponto heroico, como numa complicação. |
+| **Supertecnologia** | Uma máquina do vilão ganha +2 graduações num efeito até o fim da cena, ou o relógio de perigo avança 1 parte. |
+
+### 7.3 Dado Omni (opcional) [B10 + Casa]
+
+Para dar o clima de "qualquer coisa pode acontecer", role 1d10 no começo de cada conflito:
+
+- **10 — Hora do Herói:** cada herói ganha 1 ponto heroico.
+- **1 — Sorte do vilão:** o mestre ganha 1 Ponto de Vilão (respeitando o limite).
+- **2 a 9:** nada muda.
+
+### 7.4 Turbinadas alienígenas (opcional) [B10 + Casa]
+
+Aparelhos raros ligam o herói ao DNA de outra espécie por uma cena. No M&M, isso é um **poder emprestado**: o herói ganha um poder de outra espécie (do Apêndice) com graduação igual à metade do NP até o fim da cena. Use como prêmio de aventura, nunca como compra.
+
+---
+
+## 8. Ameaças
+
+### 8.1 Os quatro tipos [B10 + Casa]
+
+| Ameaça | No site | Como usar |
+|----|----|----|
+| **Capanga** | Arquétipo Capanga | Capanga do M&M (seção 8.2). Vem em bando. |
+| **Brutamontes** | Arquétipo Brutamontes | Bate forte e aguenta muito. Um por cena. |
+| **General** | Arquétipo General | Comanda o bando. Use as regras da seção 8.3. |
+| **Caçador de recompensas** | Arquétipo Caçador | Persegue o grupo por várias aventuras. |
+
+### 8.2 Capangas [Básico]
+
+- Qualquer falha num salvamento aplica o pior grau: um capanga que falha contra Dano está fora de combate.
+- Não fazem críticos contra heróis.
+- Os heróis podem atacá-los com testes de rotina.
+
+### 8.3 Truques das ameaças [B10 + Casa]
+
+O playtest dá um truque a cada tipo de ameaça. No M&M:
+
+- **Brutamontes — Pancada certeira:** uma vez por rodada, o Brutamontes rola o primeiro ataque corpo a corpo duas vezes e fica com o melhor resultado.
+- **General — Ordem:** como ação de movimento, o General deixa um aliado se mover sem gastar a ação dele.
+- **General — De pé, soldado!:** uma vez por aventura, o General remove a condição incapacitado de um aliado ao alcance da voz. O aliado volta abatido.
+- **Caçador — Rastro:** o Caçador nunca perde a pista do alvo por mais de uma cena, a não ser que o grupo gaste um ponto heroico.
+
+### 8.4 Perigos do ambiente [B10 + Casa]
+
+Use a graduação do perigo pelo NP da campanha:
+
+| Perigo | Graduação | Exemplo |
+|----|----|----|
+| **Leve** | NP – 2 | Fio desencapado, vapor quente, entulho caindo. |
+| **Sério** | NP | Fogo químico, vácuo parcial, desabamento. |
+| **Grave** | NP + 2 | Reator vazando, colapso de túnel inteiro. |
+
+O perigo ataca como Dano (ou Aflição, se for gás ou frio) com a graduação da tabela. O alvo resiste com Resistência ou Fortitude.
+
+---
+
+## 9. Ganchos de aventura
+
+### 9.1 Undertown
+
+Undertown é o mercado alienígena escondido sob a cidade. Lá se vende de tudo: peças de nave, armas proibidas, comida de outros planetas e informação. Os Encanadores toleram o lugar, porque ele mantém os alienígenas longe da superfície.
+
+- **Hora do rush:** um túnel de Undertown desaba no horário de pico. O grupo precisa tirar gente do entulho (relógio de 6 partes) enquanto mercenários aproveitam a confusão para roubar uma carga.
+- **Peça falsa:** um Galvan vende peças de Omnitrix falsificadas. Quem usa uma vira outra espécie por um dia e não consegue voltar.
+- **Dívida antiga:** o Fora da Lei do grupo é reconhecido por um Caçador de recompensas, que oferece um acordo: entregar um amigo em troca da dívida.
+
+### 9.2 Ganchos na superfície
+
+- **Feira de ciências:** um aluno constrói um aparelho com tecnologia alienígena. Agora três facções querem o aparelho, e o aluno.
+- **Chuva de meteoros:** os meteoros trazem uma forma de vida que se espalha pela cidade. Cada parte isolada é fraca, mas o todo é um Brutamontes.
+- **Visita oficial:** um embaixador Tetramand chega à Terra, e o grupo é a escolta. O embaixador desafia um dos heróis para um duelo de honra.
+
+---
+
+## 10. Notas de conversão [Casa]
+
+- **Fonte:** o playtest gratuito traz só o primeiro grau das Aptidões, sete espécies, cinco arquétipos e uma aventura curta. Quando o livro completo sair, os graus seguintes e as novas espécies entram no gerador.
+- **O que não foi convertido para a ficha:** o Dado Omni, os Pontos de Vilão e as cenas de resgate. Eles estão neste livro como regras de mesa e ainda vão para o Escudo do Mestre.
+- **Graduações:** os poderes das espécies acompanham o NP da campanha. No playtest, cada grau de Aptidão é comprado à parte.
+- **Para conferir na mesa:** os custos das espécies [Casa], o arranjo do Omnitrix, o preço do equipamento e as fichas das ameaças. Anote o que parecer fraco ou forte demais.

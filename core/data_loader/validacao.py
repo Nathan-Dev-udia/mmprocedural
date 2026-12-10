@@ -207,6 +207,13 @@ def _conferir_jogador(bruto, vantagens_validas, equipamentos, erros, poderes_do_
         for poder in raca.get("poderes", []):
             if poder not in (poderes_do_genero or {}):
                 erros.append(f"{rotulo}: poder racial desconhecido '{poder}' (não está em powers.json).")
+        implantes = raca.get("implantes", {})
+        for poder in implantes.get("essenciais", []) + implantes.get("opcionais", []):
+            if poder not in (poderes_do_genero or {}):
+                erros.append(f"{rotulo}: aptidão desconhecida '{poder}' (não está em powers.json).")
+        complicacao = raca.get("complicacao")
+        if complicacao is not None and not (complicacao.get("nome") and complicacao.get("detalhe")):
+            erros.append(f"{rotulo}: a complicação da raça precisa de 'nome' e 'detalhe'.")
         if raca.get("tamanho") and raca["tamanho"] not in rules.TAMANHOS:
             erros.append(f"{rotulo}: tamanho desconhecido '{raca['tamanho']}' (use {', '.join(rules.TAMANHOS)}).")
     quiz_raca = jogador.get("quiz_raca")
