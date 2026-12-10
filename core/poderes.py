@@ -110,8 +110,10 @@ def custo_total(poderes):
 
 
 def graduacao_no_np(entrada, np):
-    """Graduação de um poder do gênero que acompanha o NP ("graduacao_np": ajuste somado ao NP, mínimo 1)."""
-    return max(1, np + entrada["graduacao_np"])
+    """Graduação de um poder do gênero que acompanha o NP ("graduacao_np": ajuste somado ao NP, mínimo 1).
+
+    Com "divisor_np", acompanha uma fração do NP (o Omnitrix do Ben 10: uma forma a cada 2 NP)."""
+    return max(1, np // entrada.get("divisor_np", 1) + entrada["graduacao_np"])
 
 
 def graduacao_padrao(item):

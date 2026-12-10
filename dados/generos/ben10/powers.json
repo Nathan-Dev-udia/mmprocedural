@@ -811,128 +811,18 @@
     "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Outlaw: Slip the Plumber Cuffs"
   },
   {
-    "id": "omni_pyronite",
-    "nome": "Forma Pyronite",
+    "id": "omnitrix",
+    "nome": "Omnitrix",
     "categoria": "omnitrix",
-    "catalogo": "flamejantes__explosao_de_fogo",
-    "descricao": "Vira um alienígena de magma e dispara jatos de fogo.",
-    "estatistica": "Dano à Distância (fogo)",
+    "catalogo": "animais__forma_animal",
+    "descricao": "Relógio alienígena que reescreve o DNA: cada forma é um personagem novo, com corpo, poderes e temperamento próprios. Trocar de forma é uma ação livre, uma vez por rodada.",
+    "estatistica": "Morfar 2 (formas alienígenas do relógio), Metamorfo: uma ficha completa por graduação",
     "tags": [
-      "combate",
-      "omnitrix"
-    ],
-    "graduacao_np": -1,
-    "pericia": "Combate à Distância: Rajadas alienígenas",
-    "arranjo": "Omnitrix",
-    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): [Casa] Omnitrix"
-  },
-  {
-    "id": "omni_tetramand",
-    "nome": "Forma Tetramand",
-    "categoria": "omnitrix",
-    "catalogo": "talentos_poderosos__forca_impressionante",
-    "descricao": "Vira um brutamontes de quatro braços.",
-    "estatistica": "Dano Baseado em Força (quatro punhos)",
-    "tags": [
-      "combate",
-      "omnitrix"
-    ],
-    "graduacao_np": -2,
-    "pericia": "Combate Corpo-a-Corpo: Desarmado",
-    "arranjo": "Omnitrix",
-    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): [Casa] Omnitrix"
-  },
-  {
-    "id": "omni_kineceleran",
-    "nome": "Forma Kineceleran",
-    "categoria": "omnitrix",
-    "catalogo": "velozes__corrida_veloz",
-    "descricao": "Vira um velocista que corre mais rápido que o som.",
-    "estatistica": "Velocidade",
-    "tags": [
-      "movimento",
       "omnitrix"
     ],
     "graduacao_np": 0,
-    "arranjo": "Omnitrix",
-    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): [Casa] Omnitrix"
-  },
-  {
-    "id": "omni_necrofriggiano",
-    "nome": "Forma Necrofriggiana",
-    "categoria": "omnitrix",
-    "catalogo": "congelantes__rajada_de_gelo",
-    "descricao": "Vira um fantasma alado que congela tudo com o sopro.",
-    "estatistica": "Dano à Distância (frio)",
-    "tags": [
-      "combate",
-      "omnitrix"
-    ],
-    "graduacao_np": -1,
-    "pericia": "Combate à Distância: Rajadas alienígenas",
-    "arranjo": "Omnitrix",
-    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): [Casa] Omnitrix"
-  },
-  {
-    "id": "omni_petrosapiano",
-    "nome": "Forma Petrosapiana",
-    "categoria": "omnitrix",
-    "catalogo": "terrestres__rajada_terrestre",
-    "descricao": "Vira um gigante de cristal que dispara estilhaços.",
-    "estatistica": "Dano à Distância (cristal)",
-    "tags": [
-      "combate",
-      "omnitrix"
-    ],
-    "graduacao_np": -1,
-    "pericia": "Combate à Distância: Rajadas alienígenas",
-    "arranjo": "Omnitrix",
-    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): [Casa] Omnitrix"
-  },
-  {
-    "id": "omni_lepidopterrano",
-    "nome": "Forma Lepidopterrana",
-    "categoria": "omnitrix",
-    "catalogo": "animais__asas",
-    "descricao": "Vira um inseto alado de olhos compridos.",
-    "estatistica": "Voo (asas)",
-    "tags": [
-      "movimento",
-      "omnitrix"
-    ],
-    "graduacao_np": -1,
-    "arranjo": "Omnitrix",
-    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): [Casa] Omnitrix"
-  },
-  {
-    "id": "omni_arburiano",
-    "nome": "Forma Arburiana",
-    "categoria": "omnitrix",
-    "catalogo": "velozes__super_soco_sonico",
-    "descricao": "Vira uma bola de canhão blindada.",
-    "estatistica": "Dano Baseado em Força (impacto rolando)",
-    "tags": [
-      "combate",
-      "omnitrix"
-    ],
-    "graduacao_np": -2,
-    "pericia": "Combate Corpo-a-Corpo: Desarmado",
-    "arranjo": "Omnitrix",
-    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): [Casa] Omnitrix"
-  },
-  {
-    "id": "omni_galvan",
-    "nome": "Forma Galvan",
-    "categoria": "omnitrix",
-    "catalogo": "tecnologicos__interface",
-    "descricao": "Vira um gênio de 13 centímetros que entende qualquer máquina.",
-    "estatistica": "Compreender Máquinas 2",
-    "tags": [
-      "tecnologia",
-      "omnitrix"
-    ],
-    "arranjo": "Omnitrix",
-    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): [Casa] Omnitrix"
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): [Casa] Omnitrix",
+    "divisor_np": 2
   },
   {
     "id": "propulsores",

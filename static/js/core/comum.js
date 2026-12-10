@@ -147,8 +147,10 @@ async function copiar(texto) {
 
 // O TXT leva a ficha e, depois, a referência (o que cada vantagem, poder e item faz).
 function textoComReferencia(ficha) {
-  if (!ficha.referencia_texto) return ficha.texto;
-  return `${ficha.texto}\n\n${"=".repeat(60)}\n\n${ficha.referencia_texto}`;
+  const separador = `\n\n${"=".repeat(60)}\n\n`;
+  const texto = ficha.referencia_texto ? `${ficha.texto}${separador}${ficha.referencia_texto}` : ficha.texto;
+  // As formas alternativas (o Portador do Omnitrix) vêm depois da ficha do portador.
+  return [texto, ...(ficha.formas || []).map(textoComReferencia)].join(separador);
 }
 
 // Comprado (passo Companheiro, kit ou Escolher), parceiro (vantagem) ou invocado (poder de Invocar).

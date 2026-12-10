@@ -19,7 +19,7 @@ function cartao(ficha, { regerar = false, aberto = false } = {}) {
   ].join("");
   const subtitulo = ehJogador
     ? `${ficha.raca ? `${escapar(ficha.raca.nome)} · ` : ""}${escapar(ficha.arquetipo.nome)}` +
-      `${ficha.divindade ? ` de ${escapar(ficha.divindade.nome)}` : ""} · personagem de jogador · NP ${ficha.np_pretendido}` +
+      `${ficha.divindade ? ` de ${escapar(ficha.divindade.nome)}` : ""} · ${ficha.forma_de ? `forma de ${escapar(ficha.forma_de)}` : "personagem de jogador"} · NP ${ficha.np_pretendido}` +
       (ficha.jogador ? ` · jogador: ${escapar(ficha.jogador)}` : "")
     : `${escapar(ficha.arquetipo.nome)} · ficha-base ${escapar(ficha.faixa.nome)} · NP pretendido ` +
       `${ficha.np_pretendido} <span class="discreto">(estimado: ${v.np_efetivo})</span>`;

@@ -216,6 +216,25 @@ def _conferir_jogador(bruto, vantagens_validas, equipamentos, erros, poderes_do_
             erros.append(f"{rotulo}: a complicação da raça precisa de 'nome' e 'detalhe'.")
         if raca.get("tamanho") and raca["tamanho"] not in rules.TAMANHOS:
             erros.append(f"{rotulo}: tamanho desconhecido '{raca['tamanho']}' (use {', '.join(rules.TAMANHOS)}).")
+    # Formas alternativas (Morfar com Metamorfo; ver core/geracao/player/formas.py).
+    for arq in arquetipos.values():
+        regra = arq.get("formas")
+        if regra is None:
+            continue
+        rotulo = f"player.json ({arq['id']}, formas)"
+        if regra.get("poder") not in (poderes_do_genero or {}):
+            erros.append(f"{rotulo}: poder de forma desconhecido '{regra.get('poder')}' (não está em powers.json).")
+        if not regra.get("arquetipo_por_raca"):
+            erros.append(f"{rotulo}: falta 'arquetipo_por_raca'.")
+        for raca_id, arquetipo_id in (regra.get("arquetipo_por_raca") or {}).items():
+            if raca_id not in racas:
+                erros.append(f"{rotulo}: raça desconhecida '{raca_id}'.")
+            if arquetipo_id not in arquetipos or arquetipos[arquetipo_id].get("formas"):
+                erros.append(f"{rotulo}: '{arquetipo_id}' não é um arquétipo de jogador sem formas.")
+        for foco in arq["focos"]:
+            for raca_id in foco.get("formas_preferidas", []):
+                if raca_id not in (regra.get("arquetipo_por_raca") or {}):
+                    erros.append(f"{rotulo}: forma preferida '{raca_id}' do foco {foco.get('id')} não está na regra.")
     quiz_raca = jogador.get("quiz_raca")
     if quiz_raca is not None:
         perguntas = quiz_raca.get("perguntas") if isinstance(quiz_raca, dict) else None

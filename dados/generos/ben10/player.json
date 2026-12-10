@@ -1132,17 +1132,9 @@
       },
       "implantes": {
         "essenciais": [
-          "omni_pyronite",
-          "omni_tetramand",
-          "omni_kineceleran"
+          "omnitrix"
         ],
-        "opcionais": [
-          "omni_necrofriggiano",
-          "omni_petrosapiano",
-          "omni_lepidopterrano",
-          "omni_arburiano",
-          "omni_galvan"
-        ]
+        "opcionais": []
       },
       "sugestoes": {
         "motivacoes": [
@@ -1155,6 +1147,11 @@
           {
             "nome": "Relógio cobiçado",
             "detalhe": "Metade dos vilões da galáxia quer o Omnitrix, e não liga para o braço que o usa.",
+            "fixa": true
+          },
+          {
+            "nome": "Recarga do Omnitrix",
+            "detalhe": "Perda de poder: depois de alguns minutos (ou quando o mestre ativar a complicação), o relógio apaga, o herói volta à forma humana e só troca de novo quando recarregar.",
             "fixa": true
           },
           {
@@ -1179,14 +1176,10 @@
           ],
           "armas": [],
           "itens": [],
-          "falhas": [
-            {
-              "id": "recarga_do_omnitrix",
-              "nome": "Recarga do Omnitrix",
-              "arranjo": "Omnitrix",
-              "custo": -1,
-              "descricao": "O relógio volta para a forma original depois de alguns minutos e precisa recarregar (falha de Ativação/Desvanecer do arranjo inteiro, –1 PP)."
-            }
+          "formas_preferidas": [
+            "pyronite",
+            "tetramand",
+            "kineceleran"
           ]
         },
         {
@@ -1202,19 +1195,10 @@
           ],
           "armas": [],
           "itens": [],
-          "implantes": [
-            "omni_galvan",
-            "omni_necrofriggiano",
-            "omni_petrosapiano"
-          ],
-          "falhas": [
-            {
-              "id": "recarga_do_omnitrix",
-              "nome": "Recarga do Omnitrix",
-              "arranjo": "Omnitrix",
-              "custo": -1,
-              "descricao": "O relógio volta para a forma original depois de alguns minutos e precisa recarregar (falha de Ativação/Desvanecer do arranjo inteiro, –1 PP)."
-            }
+          "formas_preferidas": [
+            "galvan",
+            "petrosapiano",
+            "necrofriggiano"
           ]
         }
       ],
@@ -1226,7 +1210,25 @@
         "Vig",
         "Pro"
       ],
-      "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest)"
+      "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest)",
+      "formas": {
+        "poder": "omnitrix",
+        "arquetipo_por_raca": {
+          "tetramand": "brigao",
+          "arburiano": "brigao",
+          "osmosiano": "brigao",
+          "appoplexiano": "brigao",
+          "necrofriggiano": "fora_da_lei",
+          "lepidopterrano": "fora_da_lei",
+          "pyronite": "prodigio",
+          "kineceleran": "prodigio",
+          "anodita": "prodigio",
+          "metanosiano": "prodigio",
+          "petrosapiano": "protetor",
+          "auguraviano": "protetor",
+          "galvan": "tecnocerebro"
+        }
+      }
     }
   ]
 }

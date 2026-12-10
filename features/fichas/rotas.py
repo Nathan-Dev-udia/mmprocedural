@@ -11,6 +11,7 @@ from flask import Blueprint, current_app, request, send_file
 from core import formatter, referencia, validator
 from core.export import docx_export, pdf_export, referencia_pdf
 from core.geracao import companheiros, generator
+from core.geracao.player.formas import MAX_FORMAS
 
 from core.web import MIME_DOCX, MIME_PDF, MIME_ZIP, dados, nome_de_arquivo
 
@@ -29,7 +30,16 @@ def preparar(npc):
     ref = montar_referencia(npc)
     npc["referencia_texto"] = referencia.texto(ref) if ref else ""
     npc["companheiro_texto"] = "\n\n".join(companheiros.texto(bloco, posse) for bloco, posse in companheiros_do_npc(npc))
+    for forma in formas_do_npc(npc):
+        preparar(forma)
     return npc
+
+
+def formas_do_npc(npc):
+    """As fichas das formas alternativas (o Portador do Omnitrix), sem passar do teto: a ficha vem da página."""
+    formas = npc.get("formas")
+    return [f for f in formas[:MAX_FORMAS] if isinstance(f, dict) and not f.get("formas")] \
+        if isinstance(formas, list) else []
 
 
 def relatorio(npc):
@@ -96,6 +106,8 @@ def _pdf_do_companheiro(npc, bloco, posse):
 
 
 def _docx_dos_npcs(npcs):
+    """Uma ficha por NPC; as formas alternativas de um personagem vêm logo depois dele."""
+    npcs = [f for npc in npcs for f in [npc] + formas_do_npc(npc)]
     com_relatorio = [(npc, relatorio(npc)) for npc in npcs]
     return docx_export.gerar_docx([(npc, rel, montar_referencia(npc, rel), companheiros_do_npc(npc))
                                    for npc, rel in com_relatorio])
@@ -104,7 +116,8 @@ def _docx_dos_npcs(npcs):
 def _texto_completo(npc):
     """O texto da ficha seguido da referência (o TXT baixado)."""
     extras = [e for e in (npc.get("companheiro_texto"), npc.get("referencia_texto")) if e]
-    return npc.get("texto", "") + "".join(SEPARADOR_DA_REFERENCIA + extra for extra in extras)
+    texto = npc.get("texto", "") + "".join(SEPARADOR_DA_REFERENCIA + extra for extra in extras)
+    return texto + "".join(SEPARADOR_DA_REFERENCIA + _texto_completo(f) for f in formas_do_npc(npc))
 
 
 def _npc_do_pedido():

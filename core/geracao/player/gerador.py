@@ -60,6 +60,7 @@ from core.geracao.player.foco import (
     resumo_da_divindade,
     teto_dos_poderes,
 )
+from core.geracao.player.formas import gerar_formas
 from core.geracao.player.passos import (
     PARTE_DAS_PERICIAS,
     _aplicar_forca_minima,
@@ -72,7 +73,7 @@ from core.geracao.player.passos import (
 def gerar_personagem(dados, arquetipo_id, np, foco_id, riqueza_id, complicacoes,
                      nome=None, jogador="", rng=None, equipamento=None, vantagens=None, implantes=None,
                      raca=None, variante=None, divindade=None, panteao=None, companheiro=None,
-                     parceiro=None, varinha=None, quadribol=None):
+                     parceiro=None, varinha=None, quadribol=None, poder_da_forma=None):
     """Gera uma ficha de PJ.
 
     equipamento: {"modo": "auto"} (padrão) ou {"modo": "manual", "ids": [...], "excesso": "pontos" | "divida"}.
@@ -91,6 +92,11 @@ def gerar_personagem(dados, arquetipo_id, np, foco_id, riqueza_id, complicacoes,
                  que acabar no equipamento (o pedido, o do kit ou o marcado em "Escolher") entra em "companheiros".
     parceiro:    id de um animal (companheiros.parceiros) que vira a vantagem Parceiro: custa PP (graduação = PP
                  de ficha do animal ÷ 5, arredondado para cima), não dinheiro. O gerador não sobe essa graduação.
+    poder_da_forma: uso interno de formas.gerar_formas. A ficha é uma forma alternativa (Morfar com Metamorfo) e
+                 leva o mesmo poder de forma do portador; ela não gera formas próprias.
+
+    Se o arquétipo tem "formas" (o Portador do Omnitrix), o resultado traz em "formas" uma ficha completa por
+    graduação do poder de forma (ver core/geracao/player/formas.py).
     """
     arquetipo = _arquetipo(dados, arquetipo_id)
     config = dados["configuracoes"]
@@ -248,6 +254,8 @@ def gerar_personagem(dados, arquetipo_id, np, foco_id, riqueza_id, complicacoes,
                 dados, ficha, pedidos, np, opcoes, dinheiro=caixa)
         else:
             sorteados = _implantes_automaticos(arquetipo, foco, rng, raca)
+            if poder_da_forma:
+                sorteados = [poder_da_forma] + [i for i in sorteados if i != poder_da_forma]
             instalados, implantes_fora, compras_de_implantes = _instalar_implantes(
                 dados, ficha, sorteados, np, opcoes, teto_de_pontos=teto_dos_poderes(orcamento), dinheiro=caixa)
     _aplicar_falhas_do_foco(ficha, foco)
@@ -332,6 +340,11 @@ def gerar_personagem(dados, arquetipo_id, np, foco_id, riqueza_id, complicacoes,
     quadribol_resumo = _resolver_quadribol(dados, quadribol)
     if quadribol_resumo:
         observacao += f" Quadribol: {quadribol_resumo['nome']} ({quadribol_resumo['papel']})."
+    formas = [] if poder_da_forma else gerar_formas(dados, arquetipo, foco, ficha, np, riqueza["id"], nome,
+                                                     jogador, rng)
+    if formas:
+        observacao += (f" Formas ({len(formas)}, uma ficha completa cada, com o mesmo total de PP): "
+                       + ", ".join(f["raca"]["nome"] for f in formas) + ".")
     escolhas = {"equipamento": "manual" if manual_equipamento else "auto",
                 "vantagens": "manual" if manual_vantagens else "auto"}
     if tem_implantes:
@@ -370,6 +383,7 @@ def gerar_personagem(dados, arquetipo_id, np, foco_id, riqueza_id, complicacoes,
         "implantes": {"instalados": instalados, "fora": implantes_fora} if tem_implantes else None,
         "escolhas": escolhas,
         "companheiros": fichas_dos_animais,
+        "formas": formas,
         "regras_validacao": regras,
         "ficha": ficha,
         "validacao": relatorio,

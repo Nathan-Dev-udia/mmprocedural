@@ -4,7 +4,7 @@ import random
 
 import pytest
 
-from core import data_loader, poderes as poderes_mod
+from core import data_loader
 from core.geracao import generator, player
 
 ESPECIES_DO_PLAYTEST = {"auguraviano", "galvan", "humano", "kineceleran", "necrofriggiano", "pyronite", "tetramand"}
@@ -70,28 +70,62 @@ def test_a_especie_traz_a_aptidao_dela_e_a_complicacao_da_biologia(dados):
 
 
 def test_aptidoes_da_especie_entram_depois_das_da_classe(dados):
-    arquetipo = dados["jogador"]["arquetipos"]["portador_do_omnitrix"]
-    foco = arquetipo["focos"][0]
+    arquetipo = dados["jogador"]["arquetipos"]["protetor"]
+    foco = next(f for f in arquetipo["focos"] if f["id"] == "guarda_costas")
     raca = dados["jogador"]["racas"]["pyronite"]
+    da_classe, opcionais_da_classe = player.implantes_da_escolha(arquetipo, foco)
     essenciais, opcionais = player.implantes_da_escolha(arquetipo, foco, raca)
-    assert essenciais[:3] == ["omni_pyronite", "omni_tetramand", "omni_kineceleran"]
+    assert essenciais[:len(da_classe)] == da_classe
     assert "jato_de_plasma" in essenciais and "voo_de_chamas" in opcionais
-    # Sem raça, nada muda para os outros gêneros.
-    assert player.implantes_da_escolha(arquetipo, foco) == (
-        ["omni_pyronite", "omni_tetramand", "omni_kineceleran"],
-        [i for i in arquetipo["implantes"]["opcionais"]])
+    assert opcionais[:len(opcionais_da_classe)] == [i for i in opcionais_da_classe if i not in essenciais]
 
 
-def test_omnitrix_e_um_arranjo_com_a_falha_da_recarga(dados):
-    ficha = _gerar(dados, "portador_do_omnitrix", "heroi_impulsivo", "humano")
-    poderes = ficha["ficha"]["poderes"]
-    formas = {i: p for i, p in poderes.items() if p.get("arranjo") == "Omnitrix"}
-    assert len(formas) >= 3
-    papeis = poderes_mod.papeis_no_arranjo(formas)
-    assert list(papeis.values()).count("principal") == 1
-    assert poderes["falha_recarga_do_omnitrix"]["custo_informado"] == -1
-    # As formas não sobem habilidades nem defesas de forma permanente.
-    assert all(not p["ajustes"] for p in formas.values())
+@pytest.mark.parametrize("np, formas", [(6, 3), (10, 5), (14, 7)])
+def test_omnitrix_da_uma_ficha_completa_por_forma(dados, np, formas):
+    """Morfar 2 com Metamorfo (livro básico): uma ficha nova por graduação, com o mesmo total de PP."""
+    portador = _gerar(dados, "portador_do_omnitrix", "heroi_impulsivo", "humano", np=np)
+    omnitrix = portador["ficha"]["poderes"]["omnitrix"]
+    assert omnitrix["graduacao"] == formas and omnitrix["custo_informado"] == 10 + formas
+    assert len(portador["formas"]) == formas
+    # As preferidas do estilo entram primeiro; nenhuma espécie se repete; o humano não é forma.
+    racas = [f["raca"]["id"] for f in portador["formas"]]
+    assert racas[:3] == ["pyronite", "tetramand", "kineceleran"]
+    assert len(set(racas)) == formas and "humano" not in racas
+    regra = dados["jogador"]["arquetipos"]["portador_do_omnitrix"]["formas"]
+    for forma in portador["formas"]:
+        validacao = forma["validacao"]
+        assert not validacao["problemas"], (forma["nome"], validacao["problemas"])
+        assert validacao["total_pp"] == portador["validacao"]["total_pp"]       # mesmo total de PP
+        assert forma["arquetipo"]["id"] == regra["arquetipo_por_raca"][forma["raca"]["id"]]
+        assert forma["ficha"]["poderes"]["omnitrix"]["graduacao"] == formas     # o Morfar inteiro em cada forma
+        assert forma["forma_de"] == portador["nome"] and not forma["formas"]
+    # Nada é herdado: a forma Tetramand é um Brigão com a força e o temperamento dela.
+    tetramand = next(f for f in portador["formas"] if f["raca"]["id"] == "tetramand")
+    assert "r_quatro_bracos" in tetramand["ficha"]["poderes"]
+    assert any(c["nome"] == "Pavio curto" for c in tetramand["complicacoes"])
+    assert any(c["nome"] == "Recarga do Omnitrix" for c in portador["complicacoes"])
+
+
+def test_sem_o_omnitrix_nao_ha_formas(dados):
+    sem = _gerar(dados, "portador_do_omnitrix", "estrategista", "humano",
+                 implantes={"modo": "manual", "ids": []})
+    assert "omnitrix" not in sem["ficha"]["poderes"] and sem["formas"] == []
+    # Outros arquétipos não geram formas.
+    assert _gerar(dados, "brigao", "agarrador", "tetramand")["formas"] == []
+
+
+def test_formas_vao_para_o_docx_e_o_txt(dados):
+    from app import app
+    from features.fichas import rotas
+    portador = _gerar(dados, "portador_do_omnitrix", "estrategista", "humano")
+    with app.test_request_context():
+        rotas.preparar(portador)
+        assert all(f["texto"] for f in portador["formas"])
+        texto = rotas._texto_completo(portador)
+    for forma in portador["formas"]:
+        assert forma["nome"] in texto
+    resposta = app.test_client().post("/api/ficha.docx", json={"npc": portador})
+    assert resposta.status_code == 200
 
 
 def test_o_prodigio_ganha_sorte_como_o_ponto_heroico_extra(dados):

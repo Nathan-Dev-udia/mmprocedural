@@ -53,9 +53,10 @@ Pelarota, Anodita, Osmosiano, Appoplexiano.
 - Os 5 do livro (Brigão, Fora da Lei, Prodígio, Protetor, Tecnocérebro). **Bônus** → vantagem essencial
   (o +1 Ponto Heroico do Prodígio vira Sorte). **Falha/Código** → complicação fixa. As quatro **Habilidades de
   Arquétipo** (o livro manda escolher duas) → três estilos (focos) por arquétipo.
-- **Portador do Omnitrix** [Casa], que não existe no playtest: arranjo "Omnitrix" de formas alienígenas (o mais
-  caro paga cheio, cada outra 1 PP) com a falha "Recarga do Omnitrix" (–1 PP). As formas são efeitos de ataque ou
-  movimento, sem Característica Aumentada, para não subir habilidades e defesas de forma permanente.
+- **Portador do Omnitrix** [Casa], que não existe no playtest: **Morfar 2 com o extra Metamorfo** (livro básico).
+  Cada graduação do extra é uma forma com ficha completa (mesmo total de PP, mesmos limites de NP), gerada por
+  `core/geracao/player/formas.py` como um PJ da espécie, com o arquétipo de `ARQUETIPO_DA_FORMA`. Nada é herdado
+  do portador (decisão do usuário: "até o humor muda"). Formas = metade do NP. A Recarga é complicação fixa.
 
 ### Perícias
 

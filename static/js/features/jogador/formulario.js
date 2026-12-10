@@ -286,7 +286,12 @@ function prepararEnvioFormulario() {
 
   el("cartao-pj").addEventListener("click", (evento) => {
     const botao = evento.target.closest("button[data-acao]");
-    if (botao) acaoDeArquivo(botao.dataset.acao, estado.pj.personagem, botao.dataset.animal, botao.dataset.tipo);
+    if (!botao) return;
+    // O portador e cada forma do Omnitrix têm cartão e botões próprios.
+    const personagem = estado.pj.personagem;
+    const uid = botao.closest(".cartao")?.dataset.uid;
+    const ficha = [personagem, ...(personagem.formas || [])].find((f) => f.uid === uid) || personagem;
+    acaoDeArquivo(botao.dataset.acao, ficha, botao.dataset.animal, botao.dataset.tipo);
   });
 }
 
@@ -306,12 +311,24 @@ function prepararAbaJogador() {
   prepararEnvioFormulario();
 }
 
+// Formas alternativas (Morfar com Metamorfo): cada uma é uma ficha completa, com cartão próprio.
+function cartoesDasFormas(personagem) {
+  const formas = personagem.formas || [];
+  if (!formas.length) return "";
+  return `<section class="formas-alternativas">
+    <h3>Formas (${formas.length})</h3>
+    <p class="discreto">Cada forma é uma ficha completa, com o mesmo total de PP. Trocar de forma é uma ação livre,
+    uma vez por rodada. O DOCX e o TXT do portador já trazem todas as formas; o PDF é um por forma.</p>
+    ${formas.map((f) => cartao(f)).join("")}
+  </section>`;
+}
+
 async function gerarPersonagem(parametros) {
   try {
     const dados = await chamar("/api/jogador/gerar", parametros);
     estado.pj = { parametros, personagem: dados.personagem };
     el("resultado-pj").hidden = false;
-    el("cartao-pj").innerHTML = cartao(dados.personagem, { aberto: true });
+    el("cartao-pj").innerHTML = cartao(dados.personagem, { aberto: true }) + cartoesDasFormas(dados.personagem);
     el("resultado-pj").scrollIntoView({ behavior: "smooth", block: "start" });
   } catch (erro) {
     mostrarMensagem(erro.message, true);

@@ -163,13 +163,17 @@ Dicas para o mestre:
 
 Cada arquétipo tem três **estilos** (os focos do gerador), que trocam as vantagens e os poderes preferidos.
 
-### 3.4 O Portador do Omnitrix [Casa]
+### 3.4 O Portador do Omnitrix [Básico + Casa]
 
-O playtest não traz regras para um portador do Omnitrix. O projeto criou um arquétipo raro para quem quiser jogar com um:
+O playtest não traz regras para um portador do Omnitrix. O projeto usa a regra do livro básico para quem vira outra pessoa: o efeito **Morfar com o extra Metamorfo**.
 
-- As formas alienígenas formam um **arranjo** de poderes: a forma mais cara paga o custo cheio e cada outra forma custa 1 PP. Só uma forma fica ativa por vez; trocar de forma é uma ação de movimento.
-- A **falha Recarga do Omnitrix** reduz o custo em 1 PP. Quando o mestre ativa a complicação, o relógio apaga até o fim da cena e o herói volta à forma normal.
-- As formas são efeitos de ataque e de movimento. Elas não aumentam habilidades nem defesas de forma permanente. Por isso, uma forma de força bruta num portador fraco bate menos do que bateria num Tetramand de verdade. Isso está em validação.
+- **O poder:** Omnitrix = Morfar 2 (as formas do relógio) + Metamorfo, uma graduação por forma. Custa 10 PP mais 1 PP por forma.
+- **Cada forma é uma ficha completa.** Ela tem as próprias habilidades, perícias, vantagens, poderes, equipamento e complicações, com o mesmo total de PP e os mesmos limites de NP do portador. O livro deixa o mestre exigir que as formas dividam a mente do portador; esta mesa não exige. Na forma Tetramand, o herói pensa e reage como um Tetramand.
+- **Quantas formas:** metade do NP. São 3 formas no NP 6, 5 no NP 10 e 7 no NP 14. O relógio "desbloqueia" DNA novo conforme a campanha avança.
+- **O arquétipo da forma** vem da espécie: Tetramand, Arburiano, Osmosiano e Appoplexiano são Brigões; Necrofriggiano e Lepidopterrano, Foras da Lei; Pyronite, Kineceleran, Anodita e Metanosiano, Prodígios; Petrosapiano e Auguraviano, Protetores; Galvan, Tecnocérebro.
+- **Trocar de forma** é uma ação livre, uma vez por rodada. Condições e penalidades de dano continuam na forma nova: trocar de corpo não cura ninguém.
+- **Recarga do Omnitrix** é uma complicação fixa do portador. Quando o mestre a ativa, o relógio apaga, o herói volta à forma humana e só troca de novo quando recarregar. O jogador ganha o ponto heroico normalmente.
+- **Na ficha do site:** o portador vem com um cartão por forma. Cada forma tem PDF próprio; o DOCX e o TXT do portador trazem todas as formas.
 - **Na mesa:** combine com o grupo se haverá um portador. Um por campanha basta. Os vilões querem o relógio, e isso rende aventuras.
 
 ### 3.5 Equipamento dos Encanadores [Casa]
@@ -423,4 +427,4 @@ Undertown é o mercado alienígena escondido sob a cidade. Lá se vende de tudo:
 - **Fonte:** o playtest gratuito traz só o primeiro grau das Aptidões, sete espécies, cinco arquétipos e uma aventura curta. Quando o livro completo sair, os graus seguintes e as novas espécies entram no gerador.
 - **O que não foi convertido para a ficha:** o Dado Omni, os Pontos de Vilão e as cenas de resgate. Eles estão neste livro como regras de mesa e ainda vão para o Escudo do Mestre.
 - **Graduações:** os poderes das espécies acompanham o NP da campanha. No playtest, cada grau de Aptidão é comprado à parte.
-- **Para conferir na mesa:** os custos das espécies [Casa], o arranjo do Omnitrix, o preço do equipamento e as fichas das ameaças. Anote o que parecer fraco ou forte demais.
+- **Para conferir na mesa:** os custos das espécies [Casa], o número de formas do Omnitrix, o preço do equipamento e as fichas das ameaças. Anote o que parecer fraco ou forte demais.

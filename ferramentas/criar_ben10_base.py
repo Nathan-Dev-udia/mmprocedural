@@ -183,8 +183,6 @@ def racial(id_, nome, catalogo, descricao, estatistica, livro="", **extras):
                  livro=f"Usos Criativos de {livro}" if livro else "", **extras)
 
 
-OMNITRIX = "Omnitrix"
-
 PODERES = [
     # ======== Usos Criativos (raciais)
     racial("r_visao_termica", "Visão térmica", "congelantes__visao_termal",
@@ -393,31 +391,14 @@ PODERES = [
           "Sai de algemas, agarrões e teias como quem tira o casaco.",
           "Intangibilidade 1, só para escapar", tags=["furtividade"], livro="Outlaw: Slip the Plumber Cuffs"),
 
-    # ======== Omnitrix [Casa]: um arranjo de formas alienígenas (o mais caro paga cheio; cada outro, 1 PP)
-    poder("omni_pyronite", "Forma Pyronite", "omnitrix", "flamejantes__explosao_de_fogo",
-          "Vira um alienígena de magma e dispara jatos de fogo.", "Dano à Distância (fogo)", graduacao_np=-1,
-          pericia=CD_RAJADA, arranjo=OMNITRIX, tags=["combate", "omnitrix"], livro="[Casa] Omnitrix"),
-    poder("omni_tetramand", "Forma Tetramand", "omnitrix", "talentos_poderosos__forca_impressionante",
-          "Vira um brutamontes de quatro braços.", "Dano Baseado em Força (quatro punhos)", graduacao_np=-2,
-          pericia=CC_DESARMADO, arranjo=OMNITRIX, tags=["combate", "omnitrix"], livro="[Casa] Omnitrix"),
-    poder("omni_kineceleran", "Forma Kineceleran", "omnitrix", "velozes__corrida_veloz",
-          "Vira um velocista que corre mais rápido que o som.", "Velocidade", graduacao_np=0, arranjo=OMNITRIX,
-          tags=["movimento", "omnitrix"], livro="[Casa] Omnitrix"),
-    poder("omni_necrofriggiano", "Forma Necrofriggiana", "omnitrix", "congelantes__rajada_de_gelo",
-          "Vira um fantasma alado que congela tudo com o sopro.", "Dano à Distância (frio)", graduacao_np=-1,
-          pericia=CD_RAJADA, arranjo=OMNITRIX, tags=["combate", "omnitrix"], livro="[Casa] Omnitrix"),
-    poder("omni_petrosapiano", "Forma Petrosapiana", "omnitrix", "terrestres__rajada_terrestre",
-          "Vira um gigante de cristal que dispara estilhaços.", "Dano à Distância (cristal)", graduacao_np=-1,
-          pericia=CD_RAJADA, arranjo=OMNITRIX, tags=["combate", "omnitrix"], livro="[Casa] Omnitrix"),
-    poder("omni_lepidopterrano", "Forma Lepidopterrana", "omnitrix", "animais__asas",
-          "Vira um inseto alado de olhos compridos.", "Voo (asas)", graduacao_np=-1, arranjo=OMNITRIX,
-          tags=["movimento", "omnitrix"], livro="[Casa] Omnitrix"),
-    poder("omni_arburiano", "Forma Arburiana", "omnitrix", "velozes__super_soco_sonico",
-          "Vira uma bola de canhão blindada.", "Dano Baseado em Força (impacto rolando)", graduacao_np=-2,
-          pericia=CC_DESARMADO, arranjo=OMNITRIX, tags=["combate", "omnitrix"], livro="[Casa] Omnitrix"),
-    poder("omni_galvan", "Forma Galvan", "omnitrix", "tecnologicos__interface",
-          "Vira um gênio de 13 centímetros que entende qualquer máquina.", "Compreender Máquinas 2",
-          arranjo=OMNITRIX, tags=["tecnologia", "omnitrix"], livro="[Casa] Omnitrix"),
+    # ======== Omnitrix [Casa]: Morfar 2 com o extra Metamorfo (livro básico, efeito Morfar). Cada graduação do
+    # extra é uma forma alienígena com ficha completa, com o mesmo total de PP (as fichas saem de
+    # core/geracao/player/formas.py). Graduação = metade do NP (3 formas no NP 6, 7 no NP 14).
+    poder("omnitrix", "Omnitrix", "omnitrix", "animais__forma_animal",
+          "Relógio alienígena que reescreve o DNA: cada forma é um personagem novo, com corpo, poderes e "
+          "temperamento próprios. Trocar de forma é uma ação livre, uma vez por rodada.",
+          "Morfar 2 (formas alienígenas do relógio), Metamorfo: uma ficha completa por graduação",
+          graduacao_np=0, divisor_np=2, tags=["omnitrix"], livro="[Casa] Omnitrix"),
 
     # ======== Só para as Ameaças
     poder("propulsores", "Propulsores de ombro", "movimento", "blindados__propulsores",
@@ -593,7 +574,7 @@ ESPECIES = [
 # ---------------------------------------------------------------- player.json: arquétipos
 
 def foco(id_, nome, descricao, vantagens=(), prioridades=(), armas=(), itens=(), implantes=(), opcionais=(),
-         falhas=(), livro=""):
+         falhas=(), livro="", formas_preferidas=()):
     dados = {"id": id_, "nome": nome, "descricao": descricao, "vantagens": list(vantagens),
              "prioridades": list(prioridades), "armas": list(armas), "itens": list(itens)}
     if implantes:
@@ -602,6 +583,8 @@ def foco(id_, nome, descricao, vantagens=(), prioridades=(), armas=(), itens=(),
         dados["implantes_opcionais"] = list(opcionais)
     if falhas:
         dados["falhas"] = list(falhas)
+    if formas_preferidas:
+        dados["formas_preferidas"] = list(formas_preferidas)
     if livro:
         dados["fonte"] = f"{LIVRO}: {livro}"
     return dados
@@ -619,10 +602,6 @@ def arquetipo(id_, nome, conceito, vant_ess, vant_opc, prioridades, armas, itens
 def fixa(nome, detalhe):
     return {"nome": nome, "detalhe": detalhe, "fixa": True}
 
-
-RECARGA = {"id": "recarga_do_omnitrix", "nome": "Recarga do Omnitrix", "arranjo": OMNITRIX, "custo": -1,
-           "descricao": "O relógio volta para a forma original depois de alguns minutos e precisa recarregar "
-                        "(falha de Ativação/Desvanecer do arranjo inteiro, –1 PP)."}
 
 ARQUETIPOS = [
     arquetipo(
@@ -777,21 +756,34 @@ ARQUETIPOS = [
         {"essenciais": [], "opcionais": ["kit_primeiros_socorros", "relogio_cronossalto"]},
         ["Fazer o Bem", "Adrenalina", "Reconhecimento", "Responsabilidade"],
         [fixa("Relógio cobiçado", "Metade dos vilões da galáxia quer o Omnitrix, e não liga para o braço que o usa."),
+         fixa("Recarga do Omnitrix", "Perda de poder: depois de alguns minutos (ou quando o mestre ativar a "
+                                     "complicação), o relógio apaga, o herói volta à forma humana e só troca de novo "
+                                     "quando recarregar."),
          {"nome": "Relacionamento", "detalhe": "Um primo ou uma prima que vive dizendo o que ele faz de errado."},
          {"nome": "Excesso de confiança", "detalhe": "Aperta o relógio antes de pensar, e às vezes sai a forma errada."}],
         [
             foco("heroi_impulsivo", "Herói impulsivo", "Prefere as formas de briga: fogo, quatro braços e velocidade.",
-                 [], ["habilidade:Lut", "habilidade:For"], falhas=[RECARGA]),
+                 [], ["habilidade:Lut", "habilidade:For"], formas_preferidas=["pyronite", "tetramand", "kineceleran"]),
             foco("estrategista", "Estrategista", "Escolhe a forma certa para o problema: gênio, cristal ou fantasma.",
                  ["Bem Informado"], ["habilidade:Int", "pericia:Investigação"],
-                 implantes=["omni_galvan", "omni_necrofriggiano", "omni_petrosapiano"], falhas=[RECARGA]),
+                 formas_preferidas=["galvan", "petrosapiano", "necrofriggiano"]),
         ],
         ["Agi", "Lut", "Pre", "Des", "Vig", "Pro"],
-        implantes={"essenciais": ["omni_pyronite", "omni_tetramand", "omni_kineceleran"],
-                   "opcionais": ["omni_necrofriggiano", "omni_petrosapiano", "omni_lepidopterrano", "omni_arburiano",
-                                 "omni_galvan"]},
+        implantes={"essenciais": ["omnitrix"], "opcionais": []},
     ),
 ]
+
+# [Casa] As formas do Omnitrix: cada uma é uma ficha de PJ completa da espécie, com o arquétipo que combina com ela
+# (livro básico, Morfar com Metamorfo: mesmo total de PP e mesmos limites de NP). Nada é herdado do portador:
+# nem a mente, nem o temperamento (as complicações também são sorteadas de novo).
+ARQUETIPO_DA_FORMA = {
+    "tetramand": "brigao", "arburiano": "brigao", "osmosiano": "brigao", "appoplexiano": "brigao",
+    "necrofriggiano": "fora_da_lei", "lepidopterrano": "fora_da_lei",
+    "pyronite": "prodigio", "kineceleran": "prodigio", "anodita": "prodigio", "metanosiano": "prodigio",
+    "petrosapiano": "protetor", "auguraviano": "protetor",
+    "galvan": "tecnocerebro",
+}
+ARQUETIPOS[-1]["formas"] = {"poder": "omnitrix", "arquetipo_por_raca": ARQUETIPO_DA_FORMA}
 
 gravar("player.json", {
     "_fonte": (f"Arquétipos, espécies, Aptidões Evolutivas, perícias, traços e equipamento do {LIVRO}, convertidos "
@@ -988,6 +980,7 @@ gravar("complications.json", {
         {"nome": "Código de proteção", "exemplo": "Civis primeiro, sempre (Protector: Code of Protection)."},
         {"nome": "Pensa demais", "exemplo": "Ainda está calculando quando todo mundo já correu (Techno-Brain: Overthinking)."},
         {"nome": "Relógio cobiçado", "exemplo": "Todo vilão quer o Omnitrix."},
+        {"nome": "Recarga do Omnitrix", "exemplo": "O relógio apaga no pior momento e o herói volta à forma humana."},
         # Gerais do livro básico
         {"nome": "Fraqueza", "exemplo": "A biologia da espécie tem um ponto fraco (a Complicação da espécie no playtest)."},
         {"nome": "Peculiaridade", "exemplo": "Um hábito ou instinto da espécie que atrapalha na hora errada."},
