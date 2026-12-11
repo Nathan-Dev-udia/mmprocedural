@@ -60,7 +60,7 @@ from core.geracao.player.foco import (
     resumo_da_divindade,
     teto_dos_poderes,
 )
-from core.geracao.player.formas import gerar_formas
+from core.geracao.player.formas import escolher_formas, gerar_formas
 from core.geracao.player.passos import (
     PARTE_DAS_PERICIAS,
     _aplicar_forca_minima,
@@ -92,11 +92,12 @@ def gerar_personagem(dados, arquetipo_id, np, foco_id, riqueza_id, complicacoes,
                  que acabar no equipamento (o pedido, o do kit ou o marcado em "Escolher") entra em "companheiros".
     parceiro:    id de um animal (companheiros.parceiros) que vira a vantagem Parceiro: custa PP (graduação = PP
                  de ficha do animal ÷ 5, arredondado para cima), não dinheiro. O gerador não sobe essa graduação.
-    poder_da_forma: uso interno de formas.gerar_formas. A ficha é uma forma alternativa (Morfar com Metamorfo) e
-                 leva o mesmo poder de forma do portador; ela não gera formas próprias.
+    poder_da_forma: uso interno de formas.gerar_forma. A ficha é uma forma alternativa (Morfar com Metamorfo) de
+                 ficha fixa. O poder de forma é um Dispositivo pago na ficha do portador: a forma não o compra
+                 de novo e não gera formas próprias.
 
-    Se o arquétipo tem "formas" (o Portador do Omnitrix), o resultado traz em "formas" uma ficha completa por
-    graduação do poder de forma (ver core/geracao/player/formas.py).
+    Se o arquétipo tem "formas" (o Portador do Omnitrix), o resultado traz em "formas" uma ficha fixa por
+    graduação do poder de forma, entre as liberadas pelo NP (ver core/geracao/player/formas.py).
     """
     arquetipo = _arquetipo(dados, arquetipo_id)
     config = dados["configuracoes"]
@@ -255,10 +256,12 @@ def gerar_personagem(dados, arquetipo_id, np, foco_id, riqueza_id, complicacoes,
         else:
             sorteados = _implantes_automaticos(arquetipo, foco, rng, raca)
             if poder_da_forma:
-                sorteados = [poder_da_forma] + [i for i in sorteados if i != poder_da_forma]
+                sorteados = [i for i in sorteados if i != poder_da_forma]
             instalados, implantes_fora, compras_de_implantes = _instalar_implantes(
                 dados, ficha, sorteados, np, opcoes, teto_de_pontos=teto_dos_poderes(orcamento), dinheiro=caixa)
     _aplicar_falhas_do_foco(ficha, foco)
+    # As formas (o Omnitrix) saem antes do resto do orçamento: o preço do poder depende de quais aliens são.
+    racas_das_formas = [] if poder_da_forma else escolher_formas(dados, arquetipo, foco, ficha, rng)
     if compras_de_implantes:
         compras = compras + compras_de_implantes
         troco = round(troco - sum(c["preco"] for c in compras_de_implantes), 2)
@@ -340,11 +343,15 @@ def gerar_personagem(dados, arquetipo_id, np, foco_id, riqueza_id, complicacoes,
     quadribol_resumo = _resolver_quadribol(dados, quadribol)
     if quadribol_resumo:
         observacao += f" Quadribol: {quadribol_resumo['nome']} ({quadribol_resumo['papel']})."
-    formas = [] if poder_da_forma else gerar_formas(dados, arquetipo, foco, ficha, np, riqueza["id"], nome,
-                                                     jogador, rng)
+    formas = gerar_formas(dados, arquetipo, racas_das_formas, riqueza["id"], nome, jogador)
     if formas:
-        observacao += (f" Formas ({len(formas)}, uma ficha completa cada, com o mesmo total de PP): "
-                       + ", ".join(f["raca"]["nome"] for f in formas) + ".")
+        modelo = ficha["poderes"][arquetipo["formas"]["poder"]]["modelo"]
+        observacao += (f" {modelo['nome']} (aliens até NP {modelo['np_maximo']}). Formas ({len(formas)}, uma ficha "
+                       "fixa cada, com NP próprio): "
+                       + ", ".join(f"{f['raca']['nome']} (NP {f['np_pretendido']})" for f in formas) + ".")
+    if poder_da_forma:
+        nome_do_poder = dados["poderes_do_genero"][poder_da_forma]["nome"]
+        observacao += f" Forma alternativa: o {nome_do_poder} é um dispositivo pago na ficha do portador."
     escolhas = {"equipamento": "manual" if manual_equipamento else "auto",
                 "vantagens": "manual" if manual_vantagens else "auto"}
     if tem_implantes:

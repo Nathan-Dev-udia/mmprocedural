@@ -819,14 +819,15 @@
     "nome": "Omnitrix",
     "categoria": "omnitrix",
     "catalogo": "animais__forma_animal",
-    "descricao": "Relógio alienígena que reescreve o DNA: cada forma é um personagem novo, com corpo, poderes e temperamento próprios. Trocar de forma é uma ação livre, uma vez por rodada.",
-    "estatistica": "Morfar 2 (formas alienígenas do relógio), Metamorfo: uma ficha completa por graduação",
+    "descricao": "Relógio alienígena que reescreve o DNA de quem o usa: o poder é do aparelho, não do portador. Cada forma é um alienígena de ficha e NP fixos. A transformação dura 10 rodadas em combate (uma cena fora dele); depois o relógio apaga e recarrega por 10 rodadas. Trocar de alien é uma ação livre, uma vez por rodada, e não zera a contagem.",
+    "estatistica": "Morfar 2 (formas alienígenas do relógio), Metamorfo: uma ficha fixa por graduação; Removível",
     "tags": [
       "omnitrix"
     ],
     "graduacao_np": 0,
     "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): [Casa] Omnitrix",
-    "divisor_np": 2
+    "divisor_np": 2,
+    "removivel": 1
   },
   {
     "id": "propulsores",

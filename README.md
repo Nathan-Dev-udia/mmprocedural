@@ -134,7 +134,7 @@ Convertido do playtest gratuito do *Ben 10 Beyond RPG* (`referencias/b10/`, fora
 
 - **Tiers viram NP:** D 6, C 8, B 10, A 12, S 14.
 - **Espécies** (`player.json`): as 7 do playtest (Auguraviano, Galvan, Humano, Kineceleran, Necrofriggiano, Pyronite, Tetramand) e 7 da série [Casa]. Os Usos Criativos são poderes raciais; as Aptidões Evolutivas são poderes compráveis **da espécie** (`implantes` na raça, somados aos da classe); a Complicação da espécie entra na ficha.
-- **Arquétipos:** Brigão, Fora da Lei, Prodígio, Protetor e Tecnocérebro, com a Falha como complicação fixa e as Habilidades de Arquétipo como estilos; mais o **Portador do Omnitrix** [Casa]: Morfar com Metamorfo, em que cada forma alienígena é uma ficha completa com o mesmo total de PP (metade do NP em formas; `core/geracao/player/formas.py`).
+- **Arquétipos:** Brigão, Fora da Lei, Prodígio, Protetor e Tecnocérebro, com a Falha como complicação fixa e as Habilidades de Arquétipo como estilos; mais o **Portador do Omnitrix** [Casa]: um Dispositivo Removível com Morfar e Metamorfo, em que cada forma alienígena é uma ficha fixa da espécie, de NP próprio, limitada pelo modelo do relógio e paga com metade do NP dela em PP (`core/geracao/player/formas.py`).
 - **Equipamento** do arsenal dos Encanadores, pago com a vantagem Equipamento. **Ameaças:** Capanga, Brutamontes, General e Caçador de recompensas.
 - **Livro do Mestre** (`dados/livros/ben10_mestre.md`) com as regras de mesa [Casa]: Tensão → CD, Cenas de Resgate, Pontos de Vilão e Dado Omni.
 - **Ainda não tem:** escudo, bestiário e Livro do Jogador. Tudo está em validação (veja `doc/PENDENCIAS.md`).

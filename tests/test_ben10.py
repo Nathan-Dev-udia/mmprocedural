@@ -80,30 +80,67 @@ def test_aptidoes_da_especie_entram_depois_das_da_classe(dados):
     assert opcionais[:len(opcionais_da_classe)] == [i for i in opcionais_da_classe if i not in essenciais]
 
 
-@pytest.mark.parametrize("np, formas", [(6, 3), (10, 5), (14, 7)])
-def test_omnitrix_da_uma_ficha_completa_por_forma(dados, np, formas):
-    """Morfar 2 com Metamorfo (livro básico): uma ficha nova por graduação, com o mesmo total de PP."""
-    portador = _gerar(dados, "portador_do_omnitrix", "heroi_impulsivo", "humano", np=np)
+@pytest.mark.parametrize("np, formas, modelo", [(6, 3, "prototipo"), (10, 5, "omnitrix"), (14, 7, "supremo")])
+def test_omnitrix_e_um_dispositivo_com_uma_ficha_fixa_por_forma(dados, np, formas, modelo):
+    """Morfar 2 com Metamorfo num Dispositivo (Removível): uma ficha fixa por graduação, limitada pelo modelo."""
+    from core.poderes import custo_removivel
+    portador = _gerar(dados, "portador_do_omnitrix", "heroi_impulsivo", "humano", np=np, variante=modelo)
+    regra = dados["jogador"]["arquetipos"]["portador_do_omnitrix"]["formas"]
+    teto = regra["modelos"][modelo]["np_maximo"]
     omnitrix = portador["ficha"]["poderes"]["omnitrix"]
-    assert omnitrix["graduacao"] == formas and omnitrix["custo_informado"] == 10 + formas
+    racas = [f["raca"]["id"] for f in portador["formas"]]
+    # 10 (Morfar 2) + o modelo + metade do NP de cada alien, menos 1 a cada 5 PP pela falha Removível.
+    custo = 10 + regra["modelos"][modelo]["custo"] + sum(regra["por_raca"][r]["np"] // 2 for r in racas)
+    assert omnitrix["graduacao"] == formas and omnitrix["custo_informado"] == custo_removivel(custo)
     assert len(portador["formas"]) == formas
     # As preferidas do estilo entram primeiro; nenhuma espécie se repete; o humano não é forma.
-    racas = [f["raca"]["id"] for f in portador["formas"]]
     assert racas[:3] == ["pyronite", "tetramand", "kineceleran"]
     assert len(set(racas)) == formas and "humano" not in racas
-    regra = dados["jogador"]["arquetipos"]["portador_do_omnitrix"]["formas"]
     for forma in portador["formas"]:
+        fixa = regra["por_raca"][forma["raca"]["id"]]
         validacao = forma["validacao"]
         assert not validacao["problemas"], (forma["nome"], validacao["problemas"])
-        assert validacao["total_pp"] == portador["validacao"]["total_pp"]       # mesmo total de PP
-        assert forma["arquetipo"]["id"] == regra["arquetipo_por_raca"][forma["raca"]["id"]]
-        assert forma["ficha"]["poderes"]["omnitrix"]["graduacao"] == formas     # o Morfar inteiro em cada forma
+        assert forma["np_pretendido"] == fixa["np"] <= teto                            # NP fixo, até o modelo
+        assert forma["arquetipo"]["id"] == fixa["arquetipo"] and forma["estilo"]["id"] == fixa["foco"]
+        assert "omnitrix" not in forma["ficha"]["poderes"]                              # pago pelo portador
         assert forma["forma_de"] == portador["nome"] and not forma["formas"]
     # Nada é herdado: a forma Tetramand é um Brigão com a força e o temperamento dela.
     tetramand = next(f for f in portador["formas"] if f["raca"]["id"] == "tetramand")
     assert "r_quatro_bracos" in tetramand["ficha"]["poderes"]
     assert any(c["nome"] == "Pavio curto" for c in tetramand["complicacoes"])
     assert any(c["nome"] == "Recarga do Omnitrix" for c in portador["complicacoes"])
+
+
+def test_o_modelo_limita_os_aliens_e_nao_o_np_do_portador(dados):
+    """Um humano comum de NP 6 pode virar um alien mais forte que ele, se o relógio aguenta."""
+    forte = _gerar(dados, "portador_do_omnitrix", "estrategista", "humano", np=6, variante="omnitrix")
+    necro = next(f for f in forte["formas"] if f["raca"]["id"] == "necrofriggiano")      # preferida, NP 10
+    assert necro["np_pretendido"] == 10 and necro["validacao"]["total_pp"] > forte["validacao"]["total_pp"]
+    fraco = _gerar(dados, "portador_do_omnitrix", "estrategista", "humano", np=14, variante="prototipo")
+    assert all(f["np_pretendido"] <= 8 for f in fraco["formas"])
+    assert "necrofriggiano" not in [f["raca"]["id"] for f in fraco["formas"]]
+
+
+def test_a_mesma_forma_sai_igual_para_qualquer_portador(dados):
+    """Ficha fixa: Quatro Braços é sempre o mesmo Tetramand, não importa o portador, o NP dele ou a semente."""
+    def tetramand(np, semente, foco):
+        portador = _gerar(dados, "portador_do_omnitrix", foco, "humano", np=np, semente=semente)
+        forma = next(f for f in portador["formas"] if f["raca"]["id"] == "tetramand")
+        return forma["ficha"], [c["nome"] for c in forma["complicacoes"]]
+    assert tetramand(6, 1, "heroi_impulsivo") == tetramand(14, 99, "heroi_impulsivo")
+
+
+def test_todas_as_formas_fixas_geram_fichas_validas(dados):
+    from core.geracao.player.formas import gerar_forma
+    regra = dados["jogador"]["arquetipos"]["portador_do_omnitrix"]["formas"]
+    for modelo in regra["modelos"].values():      # até o Protótipo tem 6 aliens para escolher
+        assert len([r for r, f in regra["por_raca"].items() if f["np"] <= modelo["np_maximo"]]) >= 6, modelo
+    for raca_id, fixa in regra["por_raca"].items():
+        forma = gerar_forma(dados, regra, raca_id, "encanador", "Ben", "")
+        validacao = forma["validacao"]
+        assert not validacao["problemas"], (raca_id, validacao["problemas"])
+        assert validacao["total_pp"] == validacao["orcamento"], raca_id
+        assert forma["np_pretendido"] == fixa["np"], raca_id
 
 
 def test_sem_o_omnitrix_nao_ha_formas(dados):

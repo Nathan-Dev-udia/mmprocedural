@@ -311,14 +311,15 @@ function prepararAbaJogador() {
   prepararEnvioFormulario();
 }
 
-// Formas alternativas (Morfar com Metamorfo): cada uma é uma ficha completa, com cartão próprio.
+// Formas alternativas (Morfar com Metamorfo num dispositivo): cada uma é uma ficha fixa, com cartão próprio.
 function cartoesDasFormas(personagem) {
   const formas = personagem.formas || [];
   if (!formas.length) return "";
   return `<section class="formas-alternativas">
     <h3>Formas (${formas.length})</h3>
-    <p class="discreto">Cada forma é uma ficha completa, com o mesmo total de PP. Trocar de forma é uma ação livre,
-    uma vez por rodada. O DOCX e o TXT do portador já trazem todas as formas; o PDF é um por forma.</p>
+    <p class="discreto">Cada forma é uma ficha fixa da espécie, com NP próprio. A transformação dura 10 rodadas e o
+    relógio recarrega por outras 10. Trocar de forma é uma ação livre, uma vez por rodada. O DOCX e o TXT do portador
+    já trazem todas as formas; o PDF é um por forma.</p>
     ${formas.map((f) => cartao(f)).join("")}
   </section>`;
 }

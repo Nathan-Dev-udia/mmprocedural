@@ -53,10 +53,14 @@ Pelarota, Anodita, Osmosiano, Appoplexiano.
 - Os 5 do livro (Brigão, Fora da Lei, Prodígio, Protetor, Tecnocérebro). **Bônus** → vantagem essencial
   (o +1 Ponto Heroico do Prodígio vira Sorte). **Falha/Código** → complicação fixa. As quatro **Habilidades de
   Arquétipo** (o livro manda escolher duas) → três estilos (focos) por arquétipo.
-- **Portador do Omnitrix** [Casa], que não existe no playtest: **Morfar 2 com o extra Metamorfo** (livro básico).
-  Cada graduação do extra é uma forma com ficha completa (mesmo total de PP, mesmos limites de NP), gerada por
-  `core/geracao/player/formas.py` como um PJ da espécie, com o arquétipo de `ARQUETIPO_DA_FORMA`. Nada é herdado
-  do portador (decisão do usuário: "até o humor muda"). Formas = metade do NP. A Recarga é complicação fixa.
+- **Portador do Omnitrix** [Casa], que não existe no playtest: **Morfar 2 com o extra Metamorfo** (livro básico)
+  num **Dispositivo Removível**: o poder é do relógio, não do portador. Cada graduação do extra é uma forma de
+  **ficha fixa** (NP, arquétipo e estilo da espécie em `FORMAS_DO_OMNITRIX`, semente fixa), gerada por
+  `core/geracao/player/formas.py`. Quem limita o NP do alien é o modelo do relógio (variante do estilo,
+  `MODELOS_DO_OMNITRIX`), não o NP do portador; cada alien custa metade do NP dele em PP. A forma não paga o
+  relógio de novo. Nada é herdado do portador (decisão do usuário: "até o humor muda"). Formas = metade do NP.
+  A transformação dura 10 rodadas e o relógio recarrega por 10 (o playtest não tem regra de Omnitrix); a Recarga
+  é complicação fixa para o mestre cortar antes.
 
 ### Perícias
 

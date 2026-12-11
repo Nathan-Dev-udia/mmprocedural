@@ -224,16 +224,21 @@ def _conferir_jogador(bruto, vantagens_validas, equipamentos, erros, poderes_do_
         rotulo = f"player.json ({arq['id']}, formas)"
         if regra.get("poder") not in (poderes_do_genero or {}):
             erros.append(f"{rotulo}: poder de forma desconhecido '{regra.get('poder')}' (não está em powers.json).")
-        if not regra.get("arquetipo_por_raca"):
-            erros.append(f"{rotulo}: falta 'arquetipo_por_raca'.")
-        for raca_id, arquetipo_id in (regra.get("arquetipo_por_raca") or {}).items():
+        if not regra.get("por_raca"):
+            erros.append(f"{rotulo}: falta 'por_raca'.")
+        for raca_id, forma in (regra.get("por_raca") or {}).items():
             if raca_id not in racas:
                 erros.append(f"{rotulo}: raça desconhecida '{raca_id}'.")
+            arquetipo_id = forma.get("arquetipo")
             if arquetipo_id not in arquetipos or arquetipos[arquetipo_id].get("formas"):
                 erros.append(f"{rotulo}: '{arquetipo_id}' não é um arquétipo de jogador sem formas.")
+            elif not any(f["id"] == forma.get("foco") for f in arquetipos[arquetipo_id]["focos"]):
+                erros.append(f"{rotulo}: o estilo '{forma.get('foco')}' não existe em '{arquetipo_id}'.")
+            if not isinstance(forma.get("np"), int) or forma["np"] < 1:
+                erros.append(f"{rotulo}: a forma {raca_id} precisa de um 'np' fixo (inteiro).")
         for foco in arq["focos"]:
             for raca_id in foco.get("formas_preferidas", []):
-                if raca_id not in (regra.get("arquetipo_por_raca") or {}):
+                if raca_id not in (regra.get("por_raca") or {}):
                     erros.append(f"{rotulo}: forma preferida '{raca_id}' do foco {foco.get('id')} não está na regra.")
     quiz_raca = jogador.get("quiz_raca")
     if quiz_raca is not None:

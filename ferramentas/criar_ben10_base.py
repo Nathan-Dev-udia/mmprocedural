@@ -395,14 +395,18 @@ PODERES = [
           "Sai de algemas, agarrões e teias como quem tira o casaco.",
           "Intangibilidade 1, só para escapar", tags=["furtividade"], livro="Outlaw: Slip the Plumber Cuffs"),
 
-    # ======== Omnitrix [Casa]: Morfar 2 com o extra Metamorfo (livro básico, efeito Morfar). Cada graduação do
-    # extra é uma forma alienígena com ficha completa, com o mesmo total de PP (as fichas saem de
-    # core/geracao/player/formas.py). Graduação = metade do NP (3 formas no NP 6, 7 no NP 14).
+    # ======== Omnitrix [Casa]: um Dispositivo (falha Removível) com Morfar 2 e o extra Metamorfo (livro básico,
+    # efeito Morfar). O poder é do relógio, não do portador. Cada graduação do extra é uma forma alienígena com
+    # ficha fixa da espécie, de NP fixo (FORMAS_DO_OMNITRIX, abaixo; as fichas saem de
+    # core/geracao/player/formas.py). Graduação = metade do NP (3 formas no NP 6, 7 no NP 14). O custo daqui
+    # (10 + 1 por forma) é refeito pelo gerador: 10 + o modelo do relógio + metade do NP de cada alien.
     poder("omnitrix", "Omnitrix", "omnitrix", "animais__forma_animal",
-          "Relógio alienígena que reescreve o DNA: cada forma é um personagem novo, com corpo, poderes e "
-          "temperamento próprios. Trocar de forma é uma ação livre, uma vez por rodada.",
-          "Morfar 2 (formas alienígenas do relógio), Metamorfo: uma ficha completa por graduação",
-          graduacao_np=0, divisor_np=2, tags=["omnitrix"], livro="[Casa] Omnitrix"),
+          "Relógio alienígena que reescreve o DNA de quem o usa: o poder é do aparelho, não do portador. Cada "
+          "forma é um alienígena de ficha e NP fixos. A transformação dura 10 rodadas em combate (uma cena fora "
+          "dele); depois o relógio apaga e recarrega por 10 rodadas. Trocar de alien é uma ação livre, uma vez por "
+          "rodada, e não zera a contagem.",
+          "Morfar 2 (formas alienígenas do relógio), Metamorfo: uma ficha fixa por graduação; Removível",
+          graduacao_np=0, divisor_np=2, removivel=1, tags=["omnitrix"], livro="[Casa] Omnitrix"),
 
     # ======== Só para as Ameaças
     poder("propulsores", "Propulsores de ombro", "movimento", "blindados__propulsores",
@@ -760,9 +764,9 @@ ARQUETIPOS = [
         {"essenciais": [], "opcionais": ["kit_primeiros_socorros", "relogio_cronossalto"]},
         ["Fazer o Bem", "Adrenalina", "Reconhecimento", "Responsabilidade"],
         [fixa("Relógio cobiçado", "Metade dos vilões da galáxia quer o Omnitrix, e não liga para o braço que o usa."),
-         fixa("Recarga do Omnitrix", "Perda de poder: depois de alguns minutos (ou quando o mestre ativar a "
-                                     "complicação), o relógio apaga, o herói volta à forma humana e só troca de novo "
-                                     "quando recarregar."),
+         fixa("Recarga do Omnitrix", "Perda de poder: a forma dura 10 rodadas e o relógio recarrega por outras 10. "
+                                     "O mestre pode ativar a complicação para apagar o relógio antes (ou sair o alien "
+                                     "errado), e o jogador ganha o ponto heroico."),
          {"nome": "Relacionamento", "detalhe": "Um primo ou uma prima que vive dizendo o que ele faz de errado."},
          {"nome": "Excesso de confiança", "detalhe": "Aperta o relógio antes de pensar, e às vezes sai a forma errada."}],
         [
@@ -777,17 +781,48 @@ ARQUETIPOS = [
     ),
 ]
 
-# [Casa] As formas do Omnitrix: cada uma é uma ficha de PJ completa da espécie, com o arquétipo que combina com ela
-# (livro básico, Morfar com Metamorfo: mesmo total de PP e mesmos limites de NP). Nada é herdado do portador:
-# nem a mente, nem o temperamento (as complicações também são sorteadas de novo).
-ARQUETIPO_DA_FORMA = {
-    "tetramand": "brigao", "arburiano": "brigao", "osmosiano": "brigao", "appoplexiano": "brigao",
-    "necrofriggiano": "fora_da_lei", "lepidopterrano": "fora_da_lei",
-    "pyronite": "prodigio", "kineceleran": "prodigio", "anodita": "prodigio", "metanosiano": "prodigio",
-    "petrosapiano": "protetor", "auguraviano": "protetor",
-    "galvan": "tecnocerebro",
+# [Casa] As formas do Omnitrix: cada espécie tem uma ficha fixa, com NP, arquétipo e estilo fixos. Quatro Braços
+# é sempre o mesmo Tetramand, seja quem for o portador. Quem limita o NP do alien é o modelo do relógio, não o
+# NP do portador: um humano comum de NP 6 pode virar um Tetramand de NP 6 ou um Kineceleran de NP 8. Isso passa
+# da regra do Metamorfo (a forma não teria mais PP que o personagem), e por isso cada alien custa metade do NP
+# dele em PP, e não 1 PP. Nada é herdado do portador: nem a mente, nem o temperamento.
+FORMAS_DO_OMNITRIX = {
+    #  espécie          arquétipo        estilo                    NP
+    "pyronite":       ("prodigio",     "heroi_nato",              6),
+    "tetramand":      ("brigao",       "demolidor",               6),
+    "galvan":         ("tecnocerebro", "inventor",                6),
+    "kineceleran":    ("prodigio",     "incansavel",              8),
+    "petrosapiano":   ("protetor",     "baluarte",                8),
+    "lepidopterrano": ("fora_da_lei",  "cacador_de_recompensas",  8),
+    "necrofriggiano": ("fora_da_lei",  "escapista",               10),
+    "metanosiano":    ("prodigio",     "incansavel",              10),
+    "auguraviano":    ("protetor",     "socorrista",              10),
+    "arburiano":      ("brigao",       "imparavel",               12),
+    "osmosiano":      ("brigao",       "agarrador",               12),
+    "anodita":        ("prodigio",     "experimentador",          12),
+    "appoplexiano":   ("brigao",       "imparavel",               14),
 }
-ARQUETIPOS[-1]["formas"] = {"poder": "omnitrix", "arquetipo_por_raca": ARQUETIPO_DA_FORMA}
+# Os modelos do relógio (a variante dos estilos do portador): até que NP de alien cada um aguenta e quanto o
+# upgrade custa em PP, somado ao Omnitrix. Um modelo ganho na história (Azmuth trouxe um novo) pode vir de graça,
+# a critério do mestre.
+MODELOS_DO_OMNITRIX = [
+    ("prototipo", "Protótipo", 8, 0, "Primeira versão: aguenta aliens até NP 8."),
+    ("omnitrix", "Omnitrix", 10, 2, "O relógio completo: aguenta aliens até NP 10 (+2 PP)."),
+    ("evoluido", "Omnitrix evoluído", 12, 4, "Recalibrado por um Galvan: aguenta aliens até NP 12 (+4 PP)."),
+    ("supremo", "Modelo supremo", 14, 6, "A versão mais avançada: aguenta aliens até NP 14 (+6 PP)."),
+]
+ARQUETIPOS[-1]["formas"] = {
+    "poder": "omnitrix",
+    "custo_base": 10,                                       # Morfar 2
+    "modelos": {id_: {"nome": nome, "np_maximo": np_max, "custo": custo}
+                for id_, nome, np_max, custo, _ in MODELOS_DO_OMNITRIX},
+    "por_raca": {raca: {"arquetipo": arq, "foco": foco_id, "np": np}
+                 for raca, (arq, foco_id, np) in FORMAS_DO_OMNITRIX.items()},
+}
+for _foco in ARQUETIPOS[-1]["focos"]:
+    _foco["rotulo_variante"] = "Modelo do relógio"
+    _foco["variantes"] = [{"id": id_, "nome": nome, "descricao": descricao}
+                          for id_, nome, _, _, descricao in MODELOS_DO_OMNITRIX]
 
 gravar("player.json", {
     "_fonte": (f"Arquétipos, espécies, Aptidões Evolutivas, perícias, traços e equipamento do {LIVRO}, convertidos "
@@ -984,7 +1019,7 @@ gravar("complications.json", {
         {"nome": "Código de proteção", "exemplo": "Civis primeiro, sempre (Protector: Code of Protection)."},
         {"nome": "Pensa demais", "exemplo": "Ainda está calculando quando todo mundo já correu (Techno-Brain: Overthinking)."},
         {"nome": "Relógio cobiçado", "exemplo": "Todo vilão quer o Omnitrix."},
-        {"nome": "Recarga do Omnitrix", "exemplo": "O relógio apaga no pior momento e o herói volta à forma humana."},
+        {"nome": "Recarga do Omnitrix", "exemplo": "O relógio apaga antes das 10 rodadas, no pior momento, e o herói volta à forma humana."},
         # Gerais do livro básico
         {"nome": "Fraqueza", "exemplo": "A biologia da espécie tem um ponto fraco (a Complicação da espécie no playtest)."},
         {"nome": "Peculiaridade", "exemplo": "Um hábito ou instinto da espécie que atrapalha na hora errada."},

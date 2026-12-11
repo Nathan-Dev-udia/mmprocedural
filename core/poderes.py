@@ -65,6 +65,12 @@ def custo(item, graduacao, por_graduacao=None, fixo=None):
     return math.ceil(total)
 
 
+def custo_removivel(total, grau=1):
+    """Falha Removível do livro básico (Dispositivo): –1 PP a cada 5 PP do custo total (–2 se Facilmente Removível,
+    grau 2), nunca abaixo de 1 PP."""
+    return max(1, total - grau * (total // 5))
+
+
 def papeis_no_arranjo(poderes):
     """{id do poder: "principal" | "alternativo"} para os poderes que estão em algum arranjo.
 
@@ -145,14 +151,16 @@ def resolver(entrada, catalogo):
         nome_completo = f"{rotulo} ({item['nome']}: {item['estatistica']})"
     else:
         nome_completo = f"{rotulo} ({item['estatistica']})"
+    # "custo_pp" é o preço fixo da casa (a escada da visão no escuro, o desconto racial); vale mais que o do catálogo.
+    custo_pp = (entrada["custo_pp"] if "custo_pp" in entrada
+                else custo(item, graduacao, entrada.get("custo_por_graduacao"), entrada.get("custo_fixo")))
+    if entrada.get("removivel") and "custo_pp" not in entrada:
+        custo_pp = custo_removivel(custo_pp, entrada["removivel"])
     poder = {
         "nome": nome_completo,
         "descricao": entrada.get("descricao", ""),
         "nome_curto": rotulo,
-        # "custo_pp" é o preço fixo da casa (a escada da visão no escuro, o desconto racial); vale mais que o do catálogo.
-        "custo_informado": (entrada["custo_pp"] if "custo_pp" in entrada
-                            else custo(item, graduacao, entrada.get("custo_por_graduacao"),
-                                       entrada.get("custo_fixo"))),
+        "custo_informado": custo_pp,
         "ajustes": {},
         "catalogo": item["id"],
         "graduacao": graduacao,
