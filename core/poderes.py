@@ -42,21 +42,23 @@ class PoderInvalido(Exception):
     pass
 
 
-def custo(item, graduacao, por_graduacao=None):
+def custo(item, graduacao, por_graduacao=None, fixo=None):
     """Custo em PP: fixo + por graduação × graduação (frações arredondadas para cima).
 
-    por_graduacao substitui o valor lido do livro quando a entrada traz mais de um preço
+    por_graduacao e fixo substituem os valores lidos do livro quando a entrada traz mais de um preço
     (ex.: Defesa Rápida: 1 PP por graduação de uma defesa, 2 PP por graduação de ambas).
     """
     c = dict(item["custo"])
     if por_graduacao is not None:
         c["por_graduacao"] = por_graduacao
+    if fixo is not None:
+        c["fixo"] = fixo
     if c.get("fixo") is None:
         # O extrator guardou só a parte por graduação de custos como "3 pontos por graduação + 2 pontos";
         # a parte fixa (os extras e falhas de custo fixo do livro) está no texto.
-        fixo = re.search(r"\+\s*(\d+)\s*pontos?\b", c.get("texto") or "")
-        if fixo:
-            c["fixo"] = int(fixo.group(1))
+        m_fixo = re.search(r"\+\s*(\d+)\s*pontos?\b", c.get("texto") or "")
+        if m_fixo:
+            c["fixo"] = int(m_fixo.group(1))
     if c.get("por_graduacao") is None and c.get("fixo") is None:
         raise PoderInvalido(f"{item['nome']}: o livro não traz um custo simples ({c.get('texto')}).")
     total = (c.get("fixo") or 0) + (c.get("por_graduacao") or 0) * (graduacao or 0)
@@ -149,7 +151,8 @@ def resolver(entrada, catalogo):
         "nome_curto": rotulo,
         # "custo_pp" é o preço fixo da casa (a escada da visão no escuro, o desconto racial); vale mais que o do catálogo.
         "custo_informado": (entrada["custo_pp"] if "custo_pp" in entrada
-                            else custo(item, graduacao, entrada.get("custo_por_graduacao"))),
+                            else custo(item, graduacao, entrada.get("custo_por_graduacao"),
+                                       entrada.get("custo_fixo"))),
         "ajustes": {},
         "catalogo": item["id"],
         "graduacao": graduacao,

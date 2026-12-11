@@ -5,7 +5,7 @@ Falta: escudo do mestre, bestiário e livros (veja o fim).
 
 ## Fonte
 
-`referencias/b10/` (fora do git): *Ben 10 Beyond RPG — Quickstart* (playtest gratuito, Entropy System, d20 + Dado
+`referencias/ben10/` (fora do git): *Ben 10 Beyond RPG — Quickstart* (playtest gratuito, Entropy System, d20 + Dado
 Omni d10) e a ficha de herói. O livro completo ainda não saiu: o playtest traz só o grau 1 das Aptidões, 7 espécies
 e 5 arquétipos. Não há livro de M&M para Ben 10, então **toda a conversão é [Casa]**.
 

@@ -145,10 +145,10 @@ As sete espécies do playtest são Humano, Auguraviano, Galvan, Kineceleran, Nec
 
 Dicas para o mestre:
 
-- **Galvan** é Pequeno e muito inteligente, mas frágil. Em combate, ele brilha com equipamento, não com os punhos.
+- **Galvan** é Pequeno e muito inteligente, mas frágil. Em combate, ele brilha com equipamento, não com os punhos. Como simplificação [Casa], o gerador usa o porte **Pequeno** (–3 graduações de tamanho); na série e no playtest o Galvan é ainda menor (perto do tamanho Miúdo).
 - **Tetramand** e **Petrosapiano** aguentam o tranco. Use cenas de força bruta para dar espaço a eles.
 - **Kineceleran** chega antes de todo mundo. Dê a ele problemas espalhados pelo mapa, não só inimigos.
-- **Necrofriggiano** e **Anodita** lidam bem com o estranho: frio do espaço, energia mística, fantasmas.
+- **Necrofriggiano** e **Anodita** lidam bem com o estranho: frio do espaço, energia mística, fantasmas. Os poderes de gelo e **Fase molecular** do Necrofriggiano formam um arranjo (não ataca fisicamente enquanto intangível), o que permite caberem já no NP 6.
 
 ### 3.3 Arquétipos [B10 + Casa]
 
@@ -167,7 +167,7 @@ Cada arquétipo tem três **estilos** (os focos do gerador), que trocam as vanta
 
 O playtest não traz regras para um portador do Omnitrix. O projeto usa a regra do livro básico para quem vira outra pessoa: o efeito **Morfar com o extra Metamorfo**.
 
-- **O poder:** Omnitrix = Morfar 2 (as formas do relógio) + Metamorfo, uma graduação por forma. Custa 10 PP mais 1 PP por forma.
+- **O poder:** Omnitrix = Morfar 2 (grupo restrito às formas alienígenas gravadas no relógio) + Metamorfo, uma graduação por forma. Custa 10 PP mais 1 PP por forma. Mesas que exijam regra mais estrita podem usar Morfar 3 (grupo amplo, 15 PP + 1/forma). O relógio não leva a falha *Removível* [Casa]: perda temporária e descarga entram pelas complicações fixas.
 - **Cada forma é uma ficha completa.** Ela tem as próprias habilidades, perícias, vantagens, poderes, equipamento e complicações, com o mesmo total de PP e os mesmos limites de NP do portador. O livro deixa o mestre exigir que as formas dividam a mente do portador; esta mesa não exige. Na forma Tetramand, o herói pensa e reage como um Tetramand.
 - **Quantas formas:** metade do NP. São 3 formas no NP 6, 5 no NP 10 e 7 no NP 14. O relógio "desbloqueia" DNA novo conforme a campanha avança.
 - **O arquétipo da forma** vem da espécie: Tetramand, Arburiano, Osmosiano e Appoplexiano são Brigões; Necrofriggiano e Lepidopterrano, Foras da Lei; Pyronite, Kineceleran, Anodita e Metanosiano, Prodígios; Petrosapiano e Auguraviano, Protetores; Galvan, Tecnocérebro.
@@ -178,7 +178,7 @@ O playtest não traz regras para um portador do Omnitrix. O projeto usa a regra 
 
 ### 3.5 Equipamento dos Encanadores [Casa]
 
-O equipamento é pago com a vantagem **Equipamento** (5 pontos de equipamento por graduação). O arsenal inclui blasters, carabinas de plasma, lâminas de energia, trajes e armaduras dos Encanadores, distintivo, algemas de energia, protoferramenta e kits. Os custos estão no Apêndice.
+O equipamento é pago com a vantagem **Equipamento** (5 pontos de equipamento por graduação). Como se trata de um cenário de ficção científica espacial, tecnologia padrão dos Encanadores (blasters, armaduras, holovisores, máscaras de identidade) é comprada normalmente como Equipamento; itens exóticos ou fora de série, como o *Relógio Cronossalto*, podem ser tratados como Dispositivos (*Removível*) a critério do mestre. Os custos estão no Apêndice.
 
 Lembre que equipamento pode ser tomado, quebrado ou perdido. Tirar o blaster de um herói é uma complicação legítima e rende ponto heroico.
 
@@ -222,6 +222,14 @@ Entre uma crise e outra, o grupo tem um intervalo curto. Cada herói escolhe uma
 | **Laços de equipe** | Uma cena curta entre dois heróis. Se for boa, os dois ganham +2 num teste de equipe na próxima cena. |
 | **A crise piora** | Um herói fica de fora para vigiar. O mestre conta o que o vilão está fazendo, e o grupo ganha uma pista. |
 
+### 4.4 Esquadrão e Percepção combinada [B10 + Casa]
+
+- **Fusão de Perspectivas (*Perspective Splice*):** duas espécies diferentes observando o mesmo local podem gastar 1 ação padrão cada para cruzar suas **Percepções Únicas** (por exemplo, a visão térmica do Necrofriggiano com o microdiagnóstico do Galvan). O mestre revela uma pista que nenhum dos dois veria sozinho, e a dupla ganha **1 ponto heroico compartilhado** para *Editar a cena* — sem gerar Ponto de Vilão para o mestre.
+- **Base e habilidade do esquadrão:** no início da campanha, o grupo escolhe uma base (**Posto Abandonado dos Encanadores** ou a van **Lata-Velha / Rustbucket**) e um benefício de esquadrão:
+  - *Treinamento Básico:* +1 em Esquiva e Aparar por outro Encanador aliado na mesma zona (até o limite de NP).
+  - *Faro para Encrenca:* +2 no primeiro teste de Investigação ou Percepção para achar pistas em cada cena.
+  - *Arsenal dos Encanadores:* no início do episódio, cada recruta recebe 1 aparelho descartável (algemas de luz sólida, holovisor, máscara de identidade ou sinalizador UV) com **1 carga**.
+
 ---
 
 ## 5. Combate [Básico]
@@ -255,13 +263,13 @@ Quem é atingido faz um **salvamento de Resistência contra CD 15 + graduação 
 | Ação | Tipo | Resumo |
 |----|----|----|
 | **Atacar** | Padrão | Um teste de ataque contra um alvo ao alcance. |
-| **Mirar** | Padrão | +5 no próximo ataque corpo a corpo; +2 à distância. Você fica vulnerável enquanto mira. |
+| **Mirar** | Padrão | +5 no próximo ataque corpo a corpo ou à distância em alcance curto; +2 à distância em alcance médio ou longo. Você fica vulnerável enquanto mira. |
 | **Agarrar** | Padrão | Ataque; o alvo resiste com Força ou Esquiva. 1 grau: restrito; 2 ou mais: amarrado. |
 | **Ajudar** | Padrão | Ataque contra CD 10; o aliado ganha +2 (ou +5 com três graus). |
 | **Carga** | Padrão | Move-se a toda velocidade em linha reta e ataca corpo a corpo com –2. |
 | **Defender-se** | Padrão | Até o próximo turno, a defesa vira teste oposto, e rolagens de 10 ou menos valem +10. |
 | **Derrubar** | Padrão | Ataque corpo a corpo com –2; depois, teste oposto de Acrobacia ou Atletismo. |
-| **Desarmar** | Padrão | Ataque com –2 (–5 à distância), depois dano contra a Força do alvo. |
+| **Desarmar** | Padrão | Ataque com –2 (–5 à distância), sem causar dano; depois, teste oposto da graduação de ataque (ou Força) contra a Força do alvo. |
 | **Recuperar-se** | Padrão | Uma vez por conflito: remove a pior condição de dano ou fadiga e dá +2 nas defesas ativas até o próximo turno. |
 | **Preparar** | Padrão | Define uma ação e o gatilho; age como reação quando ele acontecer. |
 | **Mover-se** | Movimento | Move-se até a sua velocidade. |
@@ -287,7 +295,7 @@ As vantagens de mesmo nome permitem trocar até 5 pontos em vez de 2.
 ### 5.6 Poderes que não causam dano
 
 - **Aflição** (gelo, gosma, pólen): o alvo resiste com a defesa do poder. Um grau de falha aplica a primeira condição, dois graus a segunda e três graus a terceira. O alvo repete o salvamento no fim de cada turno para se livrar das duas primeiras.
-- **Prender** (vinhas, algemas de energia): o alvo fica preso até quebrar a prisão ou escapar.
+- **Prender** (vinhas, algemas de energia): no M&M 3e, é uma **Aflição Cumulativa à Distância com Condição Extra** (*impedido e vulnerável*; *indefeso e imobilizado*), resistida por Esquiva. O alvo escapa vencendo a CD 10 + graduação do efeito com Dano (para quebrar a prisão) ou com Acrobacia/Prestidigitação (ação de movimento).
 - **Ambiente e Ilusão:** ótimos para cenas de resgate. Um Necrofriggiano que congela o chão pode segurar um carro desgovernado.
 
 ---
@@ -344,23 +352,27 @@ O playtest equilibra os pontos heroicos com uma reserva do mestre. Para usar no 
 
 | Uso | Efeito no M&M |
 |----|----|
-| **Contramedida** | O vilão revela uma defesa contra um poder do herói: Imunidade a esse poder até o fim da cena. |
+| **Contramedida** | O vilão revela uma defesa contra a biologia de um herói (espuma anti-fogo, disruptor sônico, frio intenso): ganha **+5 de bônus de circunstância** no próximo ataque ou efeito contra ele. *(Se o mestre apenas ativar a complicação da espécie, não gasta Ponto de Vilão — apenas rende 1 ponto heroico normalmente.)* |
 | **Brecha dimensional** | Chegam reforços: um grupo de capangas do NP da cena entra no fim da rodada. |
-| **Monólogo** | O vilão fala e ganha tempo: ele faz Recuperar-se como ação livre, mesmo que já tenha usado. |
-| **Pane de poder** | Um poder ou equipamento de um herói falha até o fim do próximo turno dele. O herói ganha 1 ponto heroico, como numa complicação. |
-| **Supertecnologia** | Uma máquina do vilão ganha +2 graduações num efeito até o fim da cena, ou o relógio de perigo avança 1 parte. |
+| **Monólogo** | O vilão para tudo para se gabar. O grupo escolhe: **ouvir** (cada herói ganha 1 ponto heroico e o vilão faz *Recuperar-se* como ação livre, mesmo que já tenha usado) ou **interromper** com ataque/reação (cancela a recuperação). |
+| **Pane de poder** | Um poder ou equipamento de um herói falha até o fim do próximo turno dele (sem conceder ponto heroico; se o mestre preferir ativar como complicação normal, não gasta Ponto de Vilão e o herói ganha 1 ponto heroico). |
+| **Supertecnologia** | Uma máquina do vilão ganha +2 graduações temporárias num efeito por **2 rodadas** (pode passar o limite de NP, como um Esforço Extra do vilão), ou o relógio de perigo avança 1 parte. |
 
 ### 7.3 Dado Omni (opcional) [B10 + Casa]
 
-Para dar o clima de "qualquer coisa pode acontecer", role 1d10 no começo de cada conflito:
+No playtest, cada herói começa o episódio com **1 Dado Omni (1d10)** para somar a um teste quando escolher (ou comprar outro com 1 ponto heroico):
 
-- **10 — Hora do Herói:** cada herói ganha 1 ponto heroico.
+- **10 — Hora do Herói:** além do +10, o herói ganha um efeito extra na cena (segundo ataque, movimento extra ou poder emprestado da espécie até o fim do próximo turno).
 - **1 — Sorte do vilão:** o mestre ganha 1 Ponto de Vilão (respeitando o limite).
-- **2 a 9:** nada muda.
+- **2 a 9:** apenas o bônus somado ao teste.
+
+*Versão simplificada de mesa:* se não quiser controlar o dado por jogador, role 1d10 no começo de cada conflito (10 dá 1 ponto heroico a cada herói; 1 dá 1 Ponto de Vilão ao mestre).
 
 ### 7.4 Turbinadas alienígenas (opcional) [B10 + Casa]
 
-Aparelhos raros ligam o herói ao DNA de outra espécie por uma cena. No M&M, isso é um **poder emprestado**: o herói ganha um poder de outra espécie (do Apêndice) com graduação igual à metade do NP até o fim da cena. Use como prêmio de aventura, nunca como compra.
+Aparelhos raros (Xeno-Jacks, Alienadores e Omni-Ups) ligam o herói ao DNA de outra espécie por uma cena. No M&M, isso é um **poder emprestado**: o herói ganha um poder de outra espécie (do Apêndice) com graduação igual à metade do NP e a Percepção Única dela até o fim da cena. Use como prêmio de aventura, nunca como compra.
+
+Cada turbinada carrega uma **Desvantagem** contínua (que rende 1 ponto heroico quando atrapalha) e um risco de **Sobrecarga**: em falha crítica com o poder ou se o mestre gastar *Pane de poder*, o perigo do artefato dispara e ele não pode ser desligado até ser contido.
 
 ---
 
@@ -383,12 +395,12 @@ Aparelhos raros ligam o herói ao DNA de outra espécie por uma cena. No M&M, is
 
 ### 8.3 Truques das ameaças [B10 + Casa]
 
-O playtest dá um truque a cada tipo de ameaça. No M&M:
+O playtest dá um truque a cada tipo de ameaça. Eles funcionam como atalhos diretos de mesa — nas fichas, o General e o Caçador já trazem as vantagens equivalentes do M&M 3e (**Liderança** / **Inspirar** e **Rastrear**):
 
 - **Brutamontes — Pancada certeira:** uma vez por rodada, o Brutamontes rola o primeiro ataque corpo a corpo duas vezes e fica com o melhor resultado.
 - **General — Ordem:** como ação de movimento, o General deixa um aliado se mover sem gastar a ação dele.
-- **General — De pé, soldado!:** uma vez por aventura, o General remove a condição incapacitado de um aliado ao alcance da voz. O aliado volta abatido.
-- **Caçador — Rastro:** o Caçador nunca perde a pista do alvo por mais de uma cena, a não ser que o grupo gaste um ponto heroico.
+- **General — De pé, soldado!:** uma vez por aventura, o General remove a condição incapacitado de um aliado ao alcance da voz (aplicando o efeito de **Liderança** / **Inspirar**). O aliado volta abatido.
+- **Caçador — Rastro:** o Caçador nunca perde a pista do alvo por mais de uma cena (apoiado pela vantagem **Rastrear** e por **Sentidos (Rastrear)**), a não ser que o grupo gaste um ponto heroico.
 
 ### 8.4 Perigos do ambiente [B10 + Casa]
 
@@ -400,7 +412,7 @@ Use a graduação do perigo pelo NP da campanha:
 | **Sério** | NP | Fogo químico, vácuo parcial, desabamento. |
 | **Grave** | NP + 2 | Reator vazando, colapso de túnel inteiro. |
 
-O perigo ataca como Dano (ou Aflição, se for gás ou frio) com a graduação da tabela. O alvo resiste com Resistência ou Fortitude.
+O perigo ataca como Dano (ou Aflição, se for gás ou frio) com a graduação da tabela. O alvo resiste com Resistência ou Fortitude. Perigos leves de fumaça ou clima severo também impõem camuflagem parcial (–2 nos ataques à distância).
 
 ---
 

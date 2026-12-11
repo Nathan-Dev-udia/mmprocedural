@@ -149,3 +149,22 @@ def test_poderes_so_de_npc_nao_aparecem_para_o_jogador(dados):
     do_jogador = {p["id"] for p in player.implantes_do_jogador(dados)}
     assert "propulsores" not in do_jogador
     assert not {p for p in do_jogador if p.startswith("r_")}
+
+
+def test_custos_e_arranjo_corrigidos_pela_conferencia_mm(dados):
+    from core import poderes
+
+    assert player.poder_do_genero(dados, "onda_de_choque", 6)["custo_informado"] == 3
+    assert player.poder_do_genero(dados, "rajada_de_golpes", 6)["custo_informado"] == 4
+    assert dados["equipamentos"]["distintivo"]["custo"] == 7
+    assert dados["equipamentos"]["holovisor"]["custo"] == 4
+    assert dados["equipamentos"]["relogio_cronossalto"]["custo"] == 4
+
+    # No NP 6, Fase molecular cabe no teto de 35% (31 PP) em arranjo com Sopro congelante (21 PP juntos).
+    necro = _gerar(dados, "fora_da_lei", "cacador_de_recompensas", "necrofriggiano", np=6,
+                   implantes={"modo": "manual", "ids": ["sopro_congelante", "fase_molecular"]})
+    assert not necro["validacao"].get("problemas")
+    assert {"sopro_congelante", "fase_molecular"} <= set(necro["ficha"]["poderes"])
+    arranjo = {k: v for k, v in necro["ficha"]["poderes"].items()
+               if v.get("arranjo") == "Fisiologia Necrofriggiana"}
+    assert poderes.custo_total(arranjo) == 21

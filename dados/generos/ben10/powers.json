@@ -95,7 +95,7 @@
     "categoria": "racial",
     "catalogo": "de_transformacao__pseudopode",
     "descricao": "Dois pares de braços: segura, escala e trabalha com as quatro mãos.",
-    "estatistica": "Membros Extras 2 (quatro braços)",
+    "estatistica": "Membros Extras 2 (quatro braços, permanente)",
     "tags": [],
     "graduacao": 2,
     "so_racial": true,
@@ -153,7 +153,7 @@
     "categoria": "racial",
     "catalogo": "vitais__sentir_a_vida",
     "descricao": "Percebe a energia vital (a mana) de tudo o que vive ao redor.",
-    "estatistica": "Sentidos 3 (detectar vida, à distância, acurado)",
+    "estatistica": "Sentidos 3 (detectar vida, à distância, aguçado)",
     "tags": [],
     "so_racial": true,
     "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Usos Criativos de [Casa] Anodita"
@@ -186,6 +186,7 @@
     ],
     "graduacao_np": -1,
     "pericia": "Combate à Distância: Rajadas alienígenas",
+    "arranjo": "Fisiologia Necrofriggiana",
     "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Cryokinesis: Frost Stream"
   },
   {
@@ -202,6 +203,7 @@
     ],
     "graduacao_np": -2,
     "pericia": "Combate à Distância: Rajadas alienígenas",
+    "arranjo": "Fisiologia Necrofriggiana",
     "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Cryokinesis (Congelado) e Frost Stream crítico (Lento)"
   },
   {
@@ -322,14 +324,13 @@
     "id": "rajada_de_golpes",
     "nome": "Rajada de golpes",
     "categoria": "ofensivo",
-    "catalogo": "velozes__ataque_rapido",
+    "catalogo": "fortes__armas_de_mao",
     "descricao": "Vários golpes de uma vez: com quatro braços ou rápido demais para ver.",
-    "estatistica": "Dano Baseado em Força, Multiataque",
+    "estatistica": "Multiataque na Força (até a graduação)",
     "tags": [
       "combate"
     ],
-    "graduacao": 2,
-    "pericia": "Combate Corpo-a-Corpo: Desarmado",
+    "graduacao_np": -2,
     "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Poly-Limb: Synchronized Flurry; Kineceleran Speed-Beast Striker"
   },
   {
@@ -338,13 +339,15 @@
     "categoria": "ofensivo",
     "catalogo": "fortes__onda_de_choque",
     "descricao": "Esmurra o chão e derruba todo mundo por perto.",
-    "estatistica": "Aflição Área Explosão (Esquiva, superada por Fortitude; tonto e vulnerável, atordoado e caído)",
+    "estatistica": "Aflição Área Explosão (Esquiva, superada por Fortitude; tonto e vulnerável, atordoado e caído), Limitado ao solo",
     "tags": [
       "combate",
       "area"
     ],
     "graduacao_np": -3,
-    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Tetramand Shockwave Champion"
+    "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Tetramand Shockwave Champion",
+    "custo_fixo": 0,
+    "_custo": "1 PP/grad; o '+1 ponto' do livro é só para aumentar a área."
   },
   {
     "id": "arremesso",
@@ -577,6 +580,7 @@
       "defesa",
       "movimento"
     ],
+    "arranjo": "Fisiologia Necrofriggiana",
     "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest): Molecular Phasing: Phasing"
   },
   {

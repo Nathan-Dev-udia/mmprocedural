@@ -216,8 +216,8 @@ def _custo_de_subir(poder, dados, poder_id):
         passo = round(1 / por_graduacao)
         return f"1 PP a cada {passo} graduações"
     try:
-        delta = (poderes_mod.custo(item, graduacao + 1, entrada.get("custo_por_graduacao"))
-                 - poderes_mod.custo(item, graduacao, entrada.get("custo_por_graduacao")))
+        delta = (poderes_mod.custo(item, graduacao + 1, entrada.get("custo_por_graduacao"), entrada.get("custo_fixo"))
+                 - poderes_mod.custo(item, graduacao, entrada.get("custo_por_graduacao"), entrada.get("custo_fixo")))
     except poderes_mod.PoderInvalido:
         return None
     return f"+{delta} PP por graduação"
@@ -232,7 +232,8 @@ def _custo_cheio(poder, dados, poder_id):
     if "custo_pp" in entrada:
         return entrada["custo_pp"]
     try:
-        return poderes_mod.custo(item, poder.get("graduacao"), entrada.get("custo_por_graduacao"))
+        return poderes_mod.custo(item, poder.get("graduacao"), entrada.get("custo_por_graduacao"),
+                                   entrada.get("custo_fixo"))
     except poderes_mod.PoderInvalido:
         return None
 
