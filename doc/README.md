@@ -4,7 +4,7 @@ Este diretório centraliza a documentação de arquitetura funcional, histórico
 
 ## Índice dos documentos
 
-- [**Pendências e histórico de decisões (`PENDENCIAS.md`)**](PENDENCIAS.md): registro detalhado das entregas recentes, decisões de conversão de sistemas, ajustes pendentes e notas de revisão editorial.
+- **Pendências e entregas ([GitHub Issues](https://github.com/Nathan-Dev-udia/mmprocedural/issues))**: gerenciadas via GitHub CLI (`gh issue list` / `gh issue create` / `gh issue close`), conforme regra em `ARCHITECTURES_GUIDE.md`.
 - [**Ideias de novos temas**](../dados/generos/IDEIAS_DE_TEMAS.md): rascunhos para gêneros futuros (Delta Green, Samurai, Kaiju e outros).
 - **Preparação por gênero (`PREPARACAO_GENERO.md`)**:
   - [Fantasia Medieval](../dados/generos/fantasia/PREPARACAO_GENERO.md)
@@ -36,7 +36,7 @@ Este diretório centraliza a documentação de arquitetura funcional, histórico
 | **Cyberpunk** | Sim | Jogador, Mestre | Armas, Itens, Poderes | Sim | Sim | — |
 | **Chamado de Cthulhu** | Sim | Jogador, Mestre, Bestiário | Armas, Itens, Poderes | Sim | Sim | 7 criaturas |
 | **Escola de Magia** | Sim | Jogador, Mestre, Magias | Armas, Itens, Poderes, Poções | Sim (8 abas + Quadribol) | Sim | — |
-| **Star Wars (Era da Rebelião)** | Sim (18 espécies + Força + naves) | Jogador, Mestre | Armas, Itens, Poderes | Sim (9 abas + hiperespaço/comércio) | Viagem espacial e hiperespaço | Pendente (`PENDENCIAS.md`) |
+| **Star Wars (Era da Rebelião)** | Sim (18 espécies + Força + naves) | Jogador, Mestre | Armas, Itens, Poderes | Sim (9 abas + hiperespaço/comércio) | Viagem espacial e hiperespaço | Pendente (GitHub Issues) |
 
 ---
 

@@ -332,3 +332,11 @@ Valem para qualquer código gerado nos meus projetos.
 13. Siga a estrutura que o projeto já tem. Se ela divergir deste guia, avise em vez de reorganizar.
 14. Mexa no menor número de arquivos possível e diga quais foram alterados.
 15. Ao criar uma funcionalidade nova, crie também o teste da lógica (`logic/`, `services.py` ou `service.go`).
+
+**Gestão de pendências e entregas (GitHub CLI)**
+
+16. Sempre gerencie pendências e o que foi feito usando o **GitHub CLI (`gh`)** via terminal — **não use MCP** para isso, para economizar tokens:
+    - Listar pendências: `gh issue list` (ou `gh issue list --state all` para ver também o que foi concluído).
+    - Criar pendência: `gh issue create --title "..." --body "..."`.
+    - Concluir/registrar entrega: `gh issue close <numero> --comment "..."`.
+    - No Windows, se o terminal ainda não tiver recarregado o `PATH` após a instalação, use `"C:\Program Files\GitHub CLI\gh.exe"`.
