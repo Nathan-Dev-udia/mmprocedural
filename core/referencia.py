@@ -130,6 +130,12 @@ CONDICOES = [
     ("cego", "Cego", "Impedido, vulnerável e sem ver nada: tudo tem camuflagem total contra ele."),
     ("paralisado", "Paralisado", "Indefeso, imóvel e fisicamente atordoado; ainda percebe o que acontece."),
     ("incapacitado", "Incapacitado", "Indefeso, atordoado e desatento; normalmente caído."),
+    ("fadigado", "Fadigado", "O mesmo que fatigado: impedido; passa com 1 hora de descanso."),
+    ("debilitado", "Debilitado", "O mesmo que desabilitado: –5 em todos os testes (ou nos indicados)."),
+    ("adormecido", "Adormecido", "Indefeso, atordoado e desatento; um barulho alto ou uma sacudida acorda."),
+    ("moribundo", "Moribundo", "Incapacitado e perto da morte; a cada turno faz Fortitude para não morrer "
+                               "(livro básico, cap. 8)."),
+    ("transformado", "Transformado", "Muda de forma ou de natureza, como a linha do poder descreve."),
 ]
 
 # Qualidades escritas nas notas das armas (as do Gadget Guide ficam em rules.QUALIDADES_DE_ARMA).
@@ -249,6 +255,110 @@ def _estatistica(poder):
     return ""
 
 
+# ---------------------------------------------------------------- aflição, grau a grau
+
+_DEFESAS = r"(Vontade|Fortitude|Esquiva|Força|Resistência|Aparar|Dano|Tecnologia)"
+_SUPERA = r"(?:superad|sobrepujad)\w*"
+_RESISTIDO = re.compile(r"resistid\w*\s+(?:e\s+" + _SUPERA + r"\s+)?(?:(?:por|pela|pelo)\s+)?" + _DEFESAS, re.I)
+_SUPERADO = re.compile(_SUPERA + r"\s+(?:(?:por|pela|pelo)\s+)?(?:perícia\s+\w+\s+ou\s+)?" + _DEFESAS, re.I)
+_SO_DEFESA = re.compile(r"^\s*" + _DEFESAS + r"\b", re.I)
+_PARENTESES = re.compile(r"\(([^()]*)\)")
+
+
+def _e_regra(texto):
+    return bool(_RESISTIDO.search(texto) or _SUPERADO.search(texto) or _SO_DEFESA.match(texto))
+
+
+def _e_condicao(texto):
+    baixo = texto.lower()
+    return any(re.search(_raiz(trecho), baixo) for trecho, _r, _e in CONDICOES)
+
+
+def _raiz(trecho):
+    """'prejudicado' -> casa também 'prejudicada' (visão prejudicada)."""
+    return r"\b" + re.escape(trecho[:-1] if trecho.endswith("o") else trecho)
+
+
+def _explicar_condicao(texto):
+    """'em Transe' -> 'em transe (fica parado, só observando; ...)'; desconhecida volta só com o nome."""
+    nome = texto.strip().lower()
+    for trecho, _rotulo, regra in CONDICOES:
+        if re.search(_raiz(trecho), nome):
+            if not regra.startswith(("Esquiva", "Indefeso", "Impedido", "Prejudicado", "Tonto", "Incapacitado")):
+                regra = regra[0].lower() + regra[1:]
+            regra = regra.rstrip(".").replace(" (ou nos indicados)", ", ou nos indicados")
+            return f"{nome} ({regra})"
+    return nome
+
+
+def _partes_da_aflicao(estatistica):
+    """(resistido, superado, [graus]) lidos da estatística de uma Aflição; None se não der para ler."""
+    if "aflição" not in estatistica.lower():
+        return None
+    texto = estatistica + ")" * max(0, estatistica.count("(") - estatistica.count(")"))
+    for grupo in _PARENTESES.findall(texto):
+        pedacos = [p.strip() for p in grupo.split(";") if p.strip()]
+        if len(pedacos) > 1:
+            # "(gelo; Resistido e Superado por Esquiva; Impedido e Vulnerável, Indefeso e Caído)"
+            regra = next((p for p in pedacos[:-1] if _e_regra(p)), "")
+            condicoes = pedacos[-1]
+        else:
+            # "(Resistido por Fortitude, Tonto, Atordoado)" ou só "(Tonto, Atordoado, Incapacitado)"
+            itens = [p.strip() for p in grupo.split(",")]
+            regra = itens[0] if itens and _e_regra(itens[0]) and not _e_condicao(itens[0]) else ""
+            condicoes = ", ".join(itens[1:] if regra else itens)
+        if not _e_condicao(condicoes):
+            continue
+        # A regra pode estar fora do parêntese: "Aflição (Tonto, ...), Resistido e Superado por Fortitude".
+        regra = regra or texto
+        resistido = _RESISTIDO.search(regra) or _SO_DEFESA.match(regra)
+        superado = _SUPERADO.search(regra)
+        resistido = (resistido or superado).group(1).capitalize() if (resistido or superado) else None
+        superado = superado.group(1).capitalize() if superado else resistido
+        graus = [re.sub(r"^e\s+", "", g.strip(), flags=re.I) for g in condicoes.split(",") if g.strip()]
+        return resistido, superado, graus
+    return None
+
+
+def _linhas_da_aflicao(estatistica, cd, resistido_validado=None):
+    """Explica uma Aflição grau a grau: quem resiste, quem supera e o que cada grau de falha faz com o alvo.
+
+    resistido_validado é a defesa que o gerador conferiu (vence o texto: no Aard a Esquiva é só a da área)."""
+    partes = _partes_da_aflicao(estatistica)
+    if not partes:
+        return []
+    resistido, superado, graus = partes
+    if resistido_validado and resistido_validado != "Resistência":
+        superado = superado if superado != resistido else resistido_validado
+        resistido = resistido_validado
+    if not resistido:
+        return []
+    baixo = estatistica.lower()
+    cd_txt = f" CD {cd}" if cd else ""
+    linhas = [f"Resistido por {resistido}{cd_txt}: o alvo testa quando é atingido. Cada grau de falha piora a "
+              f"condição (falha por 1 a 4 = 1 grau; por 5 a 9 = 2 graus; por 10 ou mais = 3 graus).",
+              f"Superado por {superado}{cd_txt}: no fim de cada turno o alvo testa de novo; se passar, sai da "
+              f"condição de 1º ou 2º grau."]
+    if not graus:
+        return linhas
+    so_terceiro = len(graus) == 1 and "terceiro" in baixo
+    inicio = 3 if so_terceiro else 1
+    for numero, grau in enumerate(graus[:3], start=inicio):
+        condicoes = [c for c in re.split(r"\s+e\s+", grau) if c.strip()]
+        texto = " e ".join(_explicar_condicao(c) for c in condicoes)
+        rotulo = "1 grau de falha" if numero == 1 else f"{numero} graus de falha"
+        linha = f"{rotulo}: fica {texto}."
+        if numero == 3:
+            linha += (f" Esta não passa com o teste de {superado} no fim do turno: só com um minuto de "
+                      f"recuperação ou com ajuda (Tratamento).")
+        linhas.append(linha)
+    if so_terceiro:
+        linhas.insert(2, "1 ou 2 graus de falha: nada acontece; só o 3º grau tem efeito.")
+    elif "grau limitado" in baixo and len(graus) <= 2:
+        linhas.append("3 graus de falha: nada além do 2º grau (Grau Limitado: a Aflição para no 2º grau).")
+    return linhas
+
+
 def _secao_poderes(npc, dados, relatorio):
     poderes = npc["ficha"].get("poderes", {})
     if not poderes:
@@ -284,6 +394,9 @@ def _secao_poderes(npc, dados, relatorio):
         ataque = ataques.get(_sem_detalhe(rotulo)) or ataques.get(re.sub(r"\s+\d+$", "", rotulo))
         if ataque:
             linhas.append(_linha_do_teste(ataque))
+        cd = (ataque or {}).get("cd_resistencia") or (10 + poder["graduacao"] if poder.get("graduacao") else None)
+        linhas.extend(_linhas_da_aflicao(estatistica, cd, (ataque or {}).get("resistido_por")))
+        if ataque:
             limite = _limite_do_np(ataque, np)
             if limite:
                 linhas.append(limite)

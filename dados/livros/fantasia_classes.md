@@ -691,13 +691,13 @@ Rápidos e traiçoeiros. Finta Ágil, Agilidade, Esquiva e Furtividade vêm prim
 
 #### Escola do Grifo
 
-Estudiosos e cavalheirescos, com os Sinais mais fortes de todas as escolas. O **Yrden** (um círculo que prende quem entra) vira essencial, e os Sinais e a Especialidade: Bruxo vêm primeiro.
+Estudiosos e cavalheirescos, com os Sinais mais fortes de todas as escolas. O **Yrden** (um círculo que prende quem entra) vira essencial, e os Sinais e a Especialidade: Bruxo vêm primeiro. Aard, Axii, Yrden e Quen saem **uma graduação acima** dos das outras escolas (no NP 7: Aard 7, Axii 7, Yrden 6, Quen 6); o Igni continua no NP, que já é o teto de um ataque em área. Se a graduação extra estourar algum limite do NP, aquele Sinal volta à graduação normal.
 
 {{escola:bruxo:cacador_monstros:grifo}}
 
 #### Escola da Víbora
 
-Caçam pessoas, não monstros. Investigam, se infiltram e matam com um par de adagas longas no lugar das espadas. Esconder-se à Plena Vista deixa o víbora sumir no meio da multidão.
+Caçam pessoas, não monstros. Investigam, se infiltram e matam com um par de adagas longas no lugar das espadas. Esconder-se à Plena Vista deixa o víbora sumir no meio da multidão. O Sinal base da escola é o **Axii**, não o Igni: o Axii da Víbora não tem Grau Limitado (com 3 graus de falha o alvo fica controlado) e vem na graduação do NP, como efeito principal do arranjo; o Igni fica um grau abaixo.
 
 {{escola:bruxo:cacador_monstros:vibora}}
 

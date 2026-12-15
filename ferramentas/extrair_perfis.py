@@ -83,6 +83,15 @@ def ler_custo(t):
     return custo
 
 
+# "Distância de Percepção", "à Distância Percepção", "Distância Aumentada: Percepção", "alcance de percepção"...
+ALCANCE_DE_PERCEPCAO = re.compile(r"(?:alcance|dist[âa]ncia)(?:\s+(?:aumentad[oa]|aumenta|aumento))?:?\s+"
+                                  r"(?:(?:a|à|de|por|com)\s+)?percepção|aumento de distância: percepção")
+
+
+def alcance_de_percepcao(baixo):
+    return bool(ALCANCE_DE_PERCEPCAO.search(baixo)) or ("percepção" in baixo and "alcance" in baixo)
+
+
 def ler_efeito(t):
     """Identifica efeito-base, graduação, alcance, área e defesa de um trecho de estatística."""
     t_limpo = t.strip()
@@ -92,7 +101,7 @@ def ler_efeito(t):
         m = re.search(rf"{re.escape(efeito)}\s+(\d+)", t_limpo)
         grad = int(m.group(1)) if m else None
     baixo = t_limpo.lower()
-    if "percepção" in baixo and ("alcance" in baixo or "distância a percepção" in baixo or "aumento de distância: percepção" in baixo):
+    if alcance_de_percepcao(baixo):
         alcance = "percepcao"
     elif "à distância" in baixo or "a distância" in baixo or re.search(r"\bdistância\b", baixo):
         alcance = "distancia"

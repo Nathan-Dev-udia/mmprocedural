@@ -104,9 +104,11 @@ def preco_do_implante(dados, implante_id):
 
 
 def implantes_do_jogador(dados):
-    """Poderes do gênero (implantes no cyberpunk) que um PJ pode escolher."""
+    """Poderes do gênero (implantes no cyberpunk) que um PJ pode escolher.
+
+    Os com "so_variante" vêm só com a variante (ex.: o Axii da Escola da Víbora) e não aparecem soltos."""
     return [i for i in dados.get("poderes_do_genero", {}).values()
-            if not i.get("so_racial") and not i.get("so_npc")]
+            if not i.get("so_racial") and not i.get("so_npc") and not i.get("so_variante")]
 
 
 # ---------------------------------------------------------------- raças (gêneros com "racas" no player.json)
@@ -200,11 +202,13 @@ def texto_do_tamanho(tamanho_id):
     return (f"{tamanho['nome']} ({tamanho['custo_racial']} PP): " + ", ".join(partes)).replace("-", "–")
 
 
-def poder_do_genero(dados, implante_id, np):
-    """O poder pronto para a ficha; os que têm "graduacao_np" são refeitos na graduação do NP pedido."""
+def poder_do_genero(dados, implante_id, np, mais=0):
+    """O poder pronto para a ficha; os que têm "graduacao_np" são refeitos na graduação do NP pedido.
+
+    mais: graduações a mais que a escolha dá (ex.: os Sinais da Escola do Grifo); só vale para "graduacao_np"."""
     item = dados["poderes_do_genero"][implante_id]
     if "graduacao_np" in item:
-        entrada = dict(item, graduacao=poderes_mod.graduacao_no_np(item, np))
+        entrada = dict(item, graduacao=poderes_mod.graduacao_no_np(item, np) + mais)
         poder = poderes_mod.resolver(entrada, dados["poderes"])
     else:
         poder = copy.deepcopy(item["poder"])

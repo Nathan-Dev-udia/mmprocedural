@@ -2002,7 +2002,17 @@
                   "nome": "Honra",
                   "detalhe": "O código do Grifo: protege os fracos, cumpre a palavra e nunca abandona um contrato."
                 }
-              ]
+              ],
+              "graduacao_extra": {
+                "ids": [
+                  "aard",
+                  "axii",
+                  "yrden",
+                  "quen"
+                ],
+                "mais": 1,
+                "motivo": "Escola do Grifo"
+              }
             },
             {
               "id": "vibora",
@@ -2016,7 +2026,9 @@
                 "pericia:Investigação",
                 "pericia:Furtividade",
                 "pericia:Intimidação",
-                "pericia:Enganação"
+                "pericia:Enganação",
+                "pericia:Persuasão",
+                "pericia:Intuição"
               ],
               "substitui": {
                 "prioridades": [
@@ -2044,6 +2056,19 @@
                   "secundarias": [
                     "besta_mao",
                     "dardos"
+                  ]
+                },
+                "implantes": {
+                  "essenciais": [
+                    "axii_vibora",
+                    "igni_vibora",
+                    "quen",
+                    "aard",
+                    "sentidos_de_bruxo",
+                    "metabolismo_mutante"
+                  ],
+                  "opcionais": [
+                    "yrden"
                   ]
                 }
               },

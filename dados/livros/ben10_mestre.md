@@ -159,21 +159,39 @@ Dicas para o mestre:
 | **Prodígio** | Talento natural. Tem a vantagem Sorte. | Excesso de confiança |
 | **Protetor** | Guarda-costas e escudo do grupo. Tem Interpor-se. | Código de proteção |
 | **Tecnocérebro** | Inventor, hacker ou artilheiro. Tem Inventor. | Pensa demais |
-| **Portador do Omnitrix** [Casa] | Raro: muda de forma com o relógio. | Relógio cobiçado |
+| **Portador do Omnitrix** [Casa] | Raro: muda de forma com o relógio (um Dispositivo). | Relógio cobiçado |
 
 Cada arquétipo tem três **estilos** (os focos do gerador), que trocam as vantagens e os poderes preferidos.
 
 ### 3.4 O Portador do Omnitrix [Básico + Casa]
 
-O playtest não traz regras para um portador do Omnitrix. O projeto usa a regra do livro básico para quem vira outra pessoa: o efeito **Morfar com o extra Metamorfo**.
+O playtest não traz regras para um portador do Omnitrix. Na série, a transformação não é uma mutação do herói: é um **aparelho** que reescreve o DNA de quem o usa por um tempo. Por isso o poder fica no relógio, e não no personagem. O projeto usa o efeito **Morfar com o extra Metamorfo** do livro básico, comprado como **Dispositivo**.
 
-- **O poder:** Omnitrix = Morfar 2 (grupo restrito às formas alienígenas gravadas no relógio) + Metamorfo, uma graduação por forma. Custa 10 PP mais 1 PP por forma. Mesas que exijam regra mais estrita podem usar Morfar 3 (grupo amplo, 15 PP + 1/forma). O relógio não leva a falha *Removível* [Casa]: perda temporária e descarga entram pelas complicações fixas.
-- **Cada forma é uma ficha completa.** Ela tem as próprias habilidades, perícias, vantagens, poderes, equipamento e complicações, com o mesmo total de PP e os mesmos limites de NP do portador. O livro deixa o mestre exigir que as formas dividam a mente do portador; esta mesa não exige. Na forma Tetramand, o herói pensa e reage como um Tetramand.
-- **Quantas formas:** metade do NP. São 3 formas no NP 6, 5 no NP 10 e 7 no NP 14. O relógio "desbloqueia" DNA novo conforme a campanha avança.
-- **O arquétipo da forma** vem da espécie: Tetramand, Arburiano, Osmosiano e Appoplexiano são Brigões; Necrofriggiano e Lepidopterrano, Foras da Lei; Pyronite, Kineceleran, Anodita e Metanosiano, Prodígios; Petrosapiano e Auguraviano, Protetores; Galvan, Tecnocérebro.
-- **Trocar de forma** é uma ação livre, uma vez por rodada. Condições e penalidades de dano continuam na forma nova: trocar de corpo não cura ninguém.
-- **Recarga do Omnitrix** é uma complicação fixa do portador. Quando o mestre a ativa, o relógio apaga, o herói volta à forma humana e só troca de novo quando recarregar. O jogador ganha o ponto heroico normalmente.
-- **Na ficha do site:** o portador vem com um cartão por forma. Cada forma tem PDF próprio; o DOCX e o TXT do portador trazem todas as formas.
+- **O poder:** Omnitrix = Morfar 2 (grupo restrito às formas alienígenas gravadas no relógio) + Metamorfo, uma graduação por alien, com a falha **Removível**. Custa 10 PP, mais o modelo do relógio, mais **metade do NP de cada alien**, menos 1 PP a cada 5 PP. Exemplo: o Protótipo com Pyronite (NP 6), Tetramand (NP 6) e Kineceleran (NP 8) custa 10 + 0 + 3 + 3 + 4 = 20, menos 4 = **16 PP**.
+- **Removível, não Facilmente Removível:** o relógio fica preso ao pulso. Ninguém o arranca com um desarme no meio da luta, mas um herói atordoado, derrotado ou indefeso pode perdê-lo. Sem o relógio, ele volta à forma humana e não se transforma até recuperá-lo.
+- **Cada alien é uma ficha fixa.** A espécie define o NP, o arquétipo, o estilo, as habilidades, as perícias, as vantagens, os poderes e as complicações da forma. Quatro Braços é sempre o mesmo Tetramand, seja quem for o portador. Nada é herdado do portador: na forma Tetramand, o herói pensa e reage como um Tetramand.
+- **Quem limita o alien é o relógio, não o portador.** Um humano comum de NP 6 pode virar um Kineceleran de NP 8 ou um Necrofriggiano de NP 10, se o modelo do relógio aguentar. Isso passa da regra do livro básico (no Metamorfo, a forma não tem mais PP que o personagem). Por isso cada alien custa metade do NP dele, e não 1 PP. A forma não paga o Omnitrix de novo: o relógio já está pago na ficha do portador.
+
+| Modelo do relógio | Aliens até | Custo extra |
+|----|----|----|
+| Protótipo | NP 8 | — |
+| Omnitrix | NP 10 | +2 PP |
+| Omnitrix evoluído | NP 12 | +4 PP |
+| Modelo supremo | NP 14 | +6 PP |
+
+| NP da forma | Espécies (arquétipo) |
+|----|----|
+| 6 | Pyronite (Prodígio), Tetramand (Brigão), Galvan (Tecnocérebro) |
+| 8 | Kineceleran (Prodígio), Petrosapiano (Protetor), Lepidopterrano (Fora da Lei) |
+| 10 | Necrofriggiano (Fora da Lei), Metanosiano (Prodígio), Auguraviano (Protetor) |
+| 12 | Arburiano (Brigão), Osmosiano (Brigão), Anodita (Prodígio) |
+| 14 | Appoplexiano (Brigão) |
+
+- **Na criação:** o gerador dá metade do NP do portador em aliens (3 no NP 6, 5 no NP 10, 7 no NP 14), entre os que o modelo aguenta, com as formas preferidas do estilo primeiro. O modelo é escolhido no gerador, no campo *Modelo do relógio*.
+- **Progressão:** o portador não precisa subir de NP para crescer. Os PP ganhos nas aventuras podem ir para o relógio: cada alien novo custa metade do NP dele (um Kineceleran, 4 PP). Trocar de modelo custa a diferença (do Protótipo para o Omnitrix, 2 PP). O mestre também pode dar o modelo novo pela história, sem custo: Azmuth aparece com um upgrade, o grupo acha outro relógio, um vilão deixa o dele para trás. Alien desbloqueado no meio de um episódio também é uma boa recompensa de história.
+- **Tempo de transformação [Casa]:** o playtest não tem regra para isso, e no desenho o relógio dura uns 10 minutos, longo demais para pesar numa luta. Na mesa, a forma dura **10 rodadas** em combate, ou uma cena fora dele. Depois o relógio apaga, o herói volta à forma humana e o Omnitrix **recarrega por 10 rodadas**. Trocar de alien durante a transformação é uma ação livre, uma vez por rodada, e não zera a contagem. Condições e penalidades de dano continuam na forma nova: trocar de corpo não cura ninguém.
+- **Recarga do Omnitrix** é uma complicação fixa do portador. O mestre pode ativá-la para apagar o relógio antes das 10 rodadas ou para sair o alien errado. O jogador ganha o ponto heroico normalmente.
+- **Na ficha do site:** o portador vem com um cartão por forma, e a observação diz o modelo do relógio. Cada forma tem PDF próprio; o DOCX e o TXT do portador trazem todas as formas.
 - **Na mesa:** combine com o grupo se haverá um portador. Um por campanha basta. Os vilões querem o relógio, e isso rende aventuras.
 
 ### 3.5 Equipamento dos Encanadores [Casa]

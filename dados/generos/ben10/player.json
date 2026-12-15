@@ -1151,7 +1151,7 @@
           },
           {
             "nome": "Recarga do Omnitrix",
-            "detalhe": "Perda de poder: depois de alguns minutos (ou quando o mestre ativar a complicação), o relógio apaga, o herói volta à forma humana e só troca de novo quando recarregar.",
+            "detalhe": "Perda de poder: a forma dura 10 rodadas e o relógio recarrega por outras 10. O mestre pode ativar a complicação para apagar o relógio antes (ou sair o alien errado), e o jogador ganha o ponto heroico.",
             "fixa": true
           },
           {
@@ -1180,6 +1180,29 @@
             "pyronite",
             "tetramand",
             "kineceleran"
+          ],
+          "rotulo_variante": "Modelo do relógio",
+          "variantes": [
+            {
+              "id": "prototipo",
+              "nome": "Protótipo",
+              "descricao": "Primeira versão: aguenta aliens até NP 8."
+            },
+            {
+              "id": "omnitrix",
+              "nome": "Omnitrix",
+              "descricao": "O relógio completo: aguenta aliens até NP 10 (+2 PP)."
+            },
+            {
+              "id": "evoluido",
+              "nome": "Omnitrix evoluído",
+              "descricao": "Recalibrado por um Galvan: aguenta aliens até NP 12 (+4 PP)."
+            },
+            {
+              "id": "supremo",
+              "nome": "Modelo supremo",
+              "descricao": "A versão mais avançada: aguenta aliens até NP 14 (+6 PP)."
+            }
           ]
         },
         {
@@ -1199,6 +1222,29 @@
             "galvan",
             "petrosapiano",
             "necrofriggiano"
+          ],
+          "rotulo_variante": "Modelo do relógio",
+          "variantes": [
+            {
+              "id": "prototipo",
+              "nome": "Protótipo",
+              "descricao": "Primeira versão: aguenta aliens até NP 8."
+            },
+            {
+              "id": "omnitrix",
+              "nome": "Omnitrix",
+              "descricao": "O relógio completo: aguenta aliens até NP 10 (+2 PP)."
+            },
+            {
+              "id": "evoluido",
+              "nome": "Omnitrix evoluído",
+              "descricao": "Recalibrado por um Galvan: aguenta aliens até NP 12 (+4 PP)."
+            },
+            {
+              "id": "supremo",
+              "nome": "Modelo supremo",
+              "descricao": "A versão mais avançada: aguenta aliens até NP 14 (+6 PP)."
+            }
           ]
         }
       ],
@@ -1213,20 +1259,95 @@
       "fonte": "[Casa] conversão do Ben 10 Beyond RPG — Quickstart (playtest)",
       "formas": {
         "poder": "omnitrix",
-        "arquetipo_por_raca": {
-          "tetramand": "brigao",
-          "arburiano": "brigao",
-          "osmosiano": "brigao",
-          "appoplexiano": "brigao",
-          "necrofriggiano": "fora_da_lei",
-          "lepidopterrano": "fora_da_lei",
-          "pyronite": "prodigio",
-          "kineceleran": "prodigio",
-          "anodita": "prodigio",
-          "metanosiano": "prodigio",
-          "petrosapiano": "protetor",
-          "auguraviano": "protetor",
-          "galvan": "tecnocerebro"
+        "custo_base": 10,
+        "modelos": {
+          "prototipo": {
+            "nome": "Protótipo",
+            "np_maximo": 8,
+            "custo": 0
+          },
+          "omnitrix": {
+            "nome": "Omnitrix",
+            "np_maximo": 10,
+            "custo": 2
+          },
+          "evoluido": {
+            "nome": "Omnitrix evoluído",
+            "np_maximo": 12,
+            "custo": 4
+          },
+          "supremo": {
+            "nome": "Modelo supremo",
+            "np_maximo": 14,
+            "custo": 6
+          }
+        },
+        "por_raca": {
+          "pyronite": {
+            "arquetipo": "prodigio",
+            "foco": "heroi_nato",
+            "np": 6
+          },
+          "tetramand": {
+            "arquetipo": "brigao",
+            "foco": "demolidor",
+            "np": 6
+          },
+          "galvan": {
+            "arquetipo": "tecnocerebro",
+            "foco": "inventor",
+            "np": 6
+          },
+          "kineceleran": {
+            "arquetipo": "prodigio",
+            "foco": "incansavel",
+            "np": 8
+          },
+          "petrosapiano": {
+            "arquetipo": "protetor",
+            "foco": "baluarte",
+            "np": 8
+          },
+          "lepidopterrano": {
+            "arquetipo": "fora_da_lei",
+            "foco": "cacador_de_recompensas",
+            "np": 8
+          },
+          "necrofriggiano": {
+            "arquetipo": "fora_da_lei",
+            "foco": "escapista",
+            "np": 10
+          },
+          "metanosiano": {
+            "arquetipo": "prodigio",
+            "foco": "incansavel",
+            "np": 10
+          },
+          "auguraviano": {
+            "arquetipo": "protetor",
+            "foco": "socorrista",
+            "np": 10
+          },
+          "arburiano": {
+            "arquetipo": "brigao",
+            "foco": "imparavel",
+            "np": 12
+          },
+          "osmosiano": {
+            "arquetipo": "brigao",
+            "foco": "agarrador",
+            "np": 12
+          },
+          "anodita": {
+            "arquetipo": "prodigio",
+            "foco": "experimentador",
+            "np": 12
+          },
+          "appoplexiano": {
+            "arquetipo": "brigao",
+            "foco": "imparavel",
+            "np": 14
+          }
         }
       }
     }

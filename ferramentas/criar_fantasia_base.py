@@ -56,6 +56,8 @@ gravar("genero.json", {
 M = "Livro básico de M&M, cap. 7"
 PHB = "preço do Livro do Jogador (D&D 5e), cap. 5"
 LITE = "Manual dos Mecanismos Lite, armaduras"
+BARDA = (LITE + " (a barda protege como a armadura equivalente); preço e peso do Livro do Jogador (D&D 5e), "
+         "cap. 5: barda custa 4 vezes e pesa 2 vezes a armadura")
 GERAL = M + ": itens de equipamento geral são uma Característica de 1 graduação (1 ponto)"
 
 
@@ -153,17 +155,17 @@ PESOS = {
     "pitoes": 0, "sabao": 0, "saco": 0.25, "sinete": 0, "sino": 0, "tinta": 0, "vara": 3.5, "velas": 0,
     "kit_refeicao": 0.5, "armadilha_caca": 12.5,
     # Poções e alquimia: poções, elixires, óleos, bombas e reagentes pesam o que diz ferramentas/gerar_planilha_pocoes.py
-    "antitoxina": 0, "veneno": 0,
+    "antitoxina": 0.25, "veneno": 0.25,   # * um frasco pequeno
     # Comida e bebida (* o livro não pesa pão, queijo, carne nem bebidas)
     "racoes": 5, "vinho": 2, "cerveja": 4, "pao": 0.25, "queijo": 0.25, "carne": 0.5, "refeicao": 0,
     "cerveja_caneca": 0, "vinho_fino": 1,
     # Arreios e veículos (os animais não têm peso de item: veja MONTARIAS)
-    "sela": 12.5, "alforjes": 4, "carroca": 100, "carruagem": 300, "barco_remo": 45,
+    "sela": 12.5, "sela_militar": 15, "alforjes": 4, "barda_couro": 10, "barda_malha": 55, "barda_placas": 65, "carroca": 100, "carruagem": 300, "barco_remo": 45,
     # Roupas
     "roupas_viajante": 2, "roupas_finas": 3, "robes": 2, "roupas_comuns": 1.5, "traje_artista": 2,
 }
 PESO_ESTIMADO = {"adaga_longa", "adaga_longa_prata", "broquel", "escudo_torre", "giz_runico",
-                 "vinho", "cerveja", "pao", "queijo", "carne", "vinho_fino"}
+                 "vinho", "cerveja", "pao", "queijo", "carne", "vinho_fino", "antitoxina", "veneno"}
 
 # Onde cada item se compra (coluna Comércio das planilhas): pela categoria, salvo os itens listados à parte.
 COMERCIO_POR_CATEGORIA = {
@@ -175,11 +177,11 @@ COMERCIO_POR_CATEGORIA = {
 }
 COMERCIO_POR_ITEM = {
     "Carpinteiro": "porrete bordao clava_grande barril bau ariete vara ferramentas_carpinteiro",
-    "Curtidor": "couro couro_batido gibao_peles chicote mochila bolsa_cinto cantil aljava saco",
+    "Curtidor": "couro couro_batido gibao_peles chicote mochila bolsa_cinto cantil aljava saco barda_couro",
     "Alfaiate": "acolchoada manto cobertor saco_dormir tenda kit_disfarce",
     "Alquimista": "frasco_acido fogo_alquimico frasco sabao kit_herbalismo suprimentos_alquimista foco_druidico",
     "Ferreiro": "algemas cadeado corrente pitoes pe_de_cabra gancho esferas estrepes picareta pa martelo "
-                "ferramentas_ferreiro armadilha_caca",
+                "ferramentas_ferreiro armadilha_caca barda_malha barda_placas",
     "Templo": "agua_benta simbolo_sagrado kit_primeiros_socorros",
     "Livreiro": "livro papel pergaminho tinta pena_escrever estojo_mapas sinete ferramentas_cartografo kit_estudioso",
     "Luthier": "alaude flauta lira viola tambor trompa gaita_foles",
@@ -570,6 +572,16 @@ gravar("equipment.json", com_comercio(com_precos_dos_kits(com_pesos([
     item("camelo", "Camelo", "Montaria", 50, "Atravessa o deserto dias sem beber.", custo=None),
     item("mastim", "Mastim", "Montaria", 25, "Cão de guarda e de caça.", custo=None),
     item("alforjes", "Alforjes", "Montaria", 4, "Bolsas presas à sela.", custo=None, vai_na_montaria=True),
+    item("sela_militar", "Sela militar", "Montaria", 20,
+         "Sela alta que prende o cavaleiro: +2 em Cavalgar para não cair da montaria.", custo=None,
+         vai_na_montaria=True),
+    # Bardas: protegem a montaria como a armadura equivalente (o animal paga 4 vezes o preço e 2 vezes o peso).
+    *[item(f"barda_{id_}", f"Barda de {nome}", "Montaria", preco, f"{texto}: Proteção {protecao} no animal.",
+           custo=None, fonte_=BARDA, vai_na_montaria=True, protecao_da_montaria=protecao)
+      for id_, nome, preco, texto, protecao in (
+          ("couro", "couro", 40, "Armadura de couro para a montaria", 1),
+          ("malha", "cota de malha", 300, "Cota de malha para a montaria", 3),
+          ("placas", "placas", 6000, "Placas articuladas para a montaria", 6))],
     item("carroca", "Carroça", "Veículos", 35, "Puxada por um cavalo ou burro; leva a carga do grupo.", custo=None),
     item("carruagem", "Carruagem", "Veículos", 100, "Para viajar com conforto (e chamar atenção).", custo=None),
     item("barco_remo", "Barco a remo", "Veículos", 50, "Leva quatro pessoas por rios e lagos.", custo=None),
@@ -745,7 +757,8 @@ gravar("powers.json", [
           tags=["utilidade"]),
     magia("companheiro_animal", "Companheiro animal", "natureza", "animais__companheiro_animal",
           "Um animal leal que luta ao lado do patrulheiro.", graduacao=2,
-          estatistica="Invocar Companheiro Animal, Heroico", tags=["combate"]),
+          estatistica="Invocar Companheiro Animal, Heroico", tags=["combate"],
+          companheiros=["lobo", "cao"]),
     # ---- dons marciais (guerreiro, bárbaro, monge, ladino)
     magia("retomar_folego", "Retomar o fôlego", "marcial", "marciais__segundo_folego",
           "Um último fôlego quando o combate aperta.", graduacao=2,
@@ -793,7 +806,8 @@ gravar("powers.json", [
           estatistica="Dano à Distância (gravidade)", pericia=FEITICO, tags=["combate"]),
     magia("invocar_elemental", "Invocar elemental", "arcana", "animais__companheiro_animal",
           "Chama um pequeno elemental de outro plano para lutar ao lado do mago. Fica de fora do arranjo.",
-          graduacao=2, estatistica="Invocar Elemental menor, Heroico", tags=["combate"]),
+          graduacao=2, estatistica="Invocar Elemental menor, Heroico", tags=["combate"],
+          companheiros=["elemental_menor"]),
     # ---- infusões do artífice
     magia("elixir_experimental", "Elixir experimental", "infusao", "luminosos__cura_luminosa",
           "Um frasco borbulhante preparado na hora que fecha feridas de quem bebe.", INFUSOES, graduacao_np=-1,
@@ -807,10 +821,12 @@ gravar("powers.json", [
           tags=["combate"]),
     magia("defensor_de_aco", "Defensor de aço", "infusao", "animais__companheiro_animal",
           "Um constructo leal, do tamanho de um cão grande, que protege e conserta. Fica de fora do arranjo.",
-          graduacao=2, estatistica="Invocar Defensor de aço, Heroico", tags=["combate"]),
+          graduacao=2, estatistica="Invocar Defensor de aço, Heroico", tags=["combate"],
+          companheiros=["defensor_de_aco"]),
     magia("servo_homunculo", "Servo homúnculo", "infusao", "animais__companheiro_animal",
           "Uma criaturinha mecânica que espia, carrega coisas e ajuda nas invenções. Fica de fora do arranjo.",
-          graduacao=1, estatistica="Invocar Homúnculo, Heroico", tags=["utilidade"]),
+          graduacao=1, estatistica="Invocar Homúnculo, Heroico", tags=["utilidade"],
+          companheiros=["homunculo"]),
     # ---- subclasses do compêndio (clérigo, ladino, bruxo e patrulheiro)
     magia("olhos_da_noite", "Olhos da noite", "divina", "sombrios__visao_no_escuro",
           "O deus do crepúsculo deixa o clérigo enxergar no breu mais fundo. Fica de fora do arranjo.",
@@ -902,12 +918,24 @@ gravar("powers.json", [
     magia("aard", "Aard", "sinais", "marciais__grito_de_kiai",
           "Sinal telecinético: uma onda de força em cone que derruba e desarma.", SINAIS, graduacao_np=-1,
           estatistica="Aflição, Área Cone (Esquiva, superada por Fortitude; impedido e vulnerável, indefeso e caído)",
-          tags=["controle", "area"]),
+          # A onda de força é resistida com Fortitude (o Grito de Kiai do catálogo seria Vontade).
+          resistido_por="Fortitude", tags=["controle", "area"]),
     magia("axii", "Axii", "sinais", "luminosos__strobo_hipinotico",
           "Sinal de influência: confunde a mente e acalma feras.", SINAIS, graduacao_np=-1,
           estatistica="Aflição com Distância de Percepção (Resistido e Superado por Vontade; em Transe, Compelido), "
                       "Grau Limitado, Depende de Visão", pericia=SINAL,
           tags=["controle", "social"]),
+    # Escola da Víbora: o Axii é o Sinal base (sem Grau Limitado, chega a Controlado; 2 PP por graduação) e
+    # o Igni sai um grau abaixo, para o Axii ser o principal do arranjo. Só vêm com a escola ("so_variante").
+    magia("axii_vibora", "Axii da Víbora", "sinais", "luminosos__strobo_hipinotico",
+          "Sinal de influência da Escola da Víbora: o Sinal base desses assassinos, forte o bastante para dobrar a "
+          "vontade de um guarda ou de um rei.", SINAIS, graduacao_np=0, custo_por_graduacao=2,
+          estatistica="Aflição com Distância de Percepção (Resistido e Superado por Vontade; em Transe, Compelido, "
+                      "Controlado), Depende de Visão", so_variante="vibora", tags=["controle", "social"]),
+    magia("igni_vibora", "Igni da Víbora", "sinais", "flamejantes__baforada_de_fogo",
+          "Sinal de fogo: na Escola da Víbora, que prefere a influência ao fogo, o cone de chamas sai um grau mais "
+          "fraco.", SINAIS, graduacao_np=-1, estatistica="Dano, Área Cone (chama arcana)", so_variante="vibora",
+          tags=["combate", "area"]),
     magia("yrden", "Yrden", "sinais", "elementais__encaixotar",
           "Sinal de armadilha: um círculo mágico que prende criaturas e espectros.", SINAIS, graduacao_np=-2,
           estatistica="Aflição à Distância (Esquiva; impedido e vulnerável, indefeso e imóvel), círculo no chão",
@@ -1045,7 +1073,7 @@ def foco(id_, nome, descricao, vantagens=(), prioridades=(), armas=(), itens=(),
 
 
 def variante(id_, nome, descricao, vantagens=(), prioridades=(), armas=(), itens=(), implantes=(), substitui=None,
-             complicacoes=()):
+             complicacoes=(), graduacao_extra=None):
     dados = {"id": id_, "nome": nome, "descricao": descricao}
     for campo, valor in (("vantagens", vantagens), ("prioridades", prioridades), ("armas", armas), ("itens", itens),
                          ("implantes", implantes)):
@@ -1055,6 +1083,8 @@ def variante(id_, nome, descricao, vantagens=(), prioridades=(), armas=(), itens
         dados["substitui"] = substitui
     if complicacoes:
         dados["complicacoes"] = [{"nome": n, "detalhe": d} for n, d in complicacoes]
+    if graduacao_extra:
+        dados["graduacao_extra"] = graduacao_extra   # poderes que a variante põe graduações acima
     return dados
 
 
@@ -1095,6 +1125,8 @@ ESCOLAS_DE_BRUXO = [
              prioridades=p("pericia:Combate à Distância: Sinais", "pericia:Especialidade: Bruxo", "habilidade:Des",
                            "defesa:Vontade"),
              implantes=["yrden"],
+             # Os Sinais alternativos sobem 1 graduação (o Igni não: Área já está no teto do NP).
+             graduacao_extra={"ids": ["aard", "axii", "yrden", "quen"], "mais": 1, "motivo": "Escola do Grifo"},
              complicacoes=[("Honra", "O código do Grifo: protege os fracos, cumpre a palavra e nunca abandona "
                                      "um contrato.")]),
     variante("vibora", "Escola da Víbora",
@@ -1102,9 +1134,13 @@ ESCOLAS_DE_BRUXO = [
              "no lugar das espadas. Muitos servem a reis como assassinos.",
              vantagens=["Esconder-se à Plena Vista"],
              prioridades=p("pericia:Combate Corpo-a-Corpo: Adagas", "pericia:Investigação", "pericia:Furtividade",
-                           "pericia:Intimidação", "pericia:Enganação"),
+                           "pericia:Intimidação", "pericia:Enganação", "pericia:Persuasão", "pericia:Intuição"),
              substitui={"prioridades": [x.replace("Espadas", "Adagas") for x in PRIORIDADES_DO_BRUXO],
-                        "armas": {"principais": ["kit_bruxo_vibora"], "secundarias": ["besta_mao", "dardos"]}},
+                        "armas": {"principais": ["kit_bruxo_vibora"], "secundarias": ["besta_mao", "dardos"]},
+                        # O Axii é o Sinal base da Víbora (veja axii_vibora em powers.json).
+                        "implantes": {"essenciais": ["axii_vibora", "igni_vibora", "quen", "aard", "sentidos_de_bruxo",
+                                                     "metabolismo_mutante"],
+                                      "opcionais": ["yrden"]}},
              complicacoes=[("Segredo", "Já matou um rei a mando de outro; se descobrirem, a cabeça dele vale ouro."),
                            ("Responsabilidade", "Serve a um senhor que paga bem e não aceita recusas.")]),
     variante("urso", "Escola do Urso",

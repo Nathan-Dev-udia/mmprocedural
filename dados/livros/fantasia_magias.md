@@ -570,6 +570,14 @@ Ergue um escudo cinético sustentado ao redor do corpo do bruxo, aumentando sua 
 
 {{poder:quen}}
 
+### Os Sinais da Escola da Víbora
+
+Os assassinos da Víbora invertem a ordem dos Sinais: o **Axii** é o Sinal base e o mais forte. O Axii da Víbora não tem Grau Limitado, então com 3 graus de falha o alvo fica *Controlado*, e vem na graduação do NP como efeito principal do arranjo **Sinais**. O Igni deles sai um grau abaixo. Esses dois só vêm com a escola: não aparecem na lista para escolher.
+
+{{poder:axii_vibora}}
+
+{{poder:igni_vibora}}
+
 ---
 
 ## Dons Marciais e de Ki

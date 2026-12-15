@@ -570,7 +570,10 @@
     ],
     "graduacao": 2,
     "estatistica": "Invocar Companheiro Animal, Heroico",
-    "companheiros": ["lobo", "cao"]
+    "companheiros": [
+      "lobo",
+      "cao"
+    ]
   },
   {
     "id": "retomar_folego",
@@ -746,7 +749,9 @@
     ],
     "graduacao": 2,
     "estatistica": "Invocar Elemental menor, Heroico",
-    "companheiros": ["elemental_menor"]
+    "companheiros": [
+      "elemental_menor"
+    ]
   },
   {
     "id": "elixir_experimental",
@@ -800,7 +805,9 @@
     ],
     "graduacao": 2,
     "estatistica": "Invocar Defensor de aço, Heroico",
-    "companheiros": ["defensor_de_aco"]
+    "companheiros": [
+      "defensor_de_aco"
+    ]
   },
   {
     "id": "servo_homunculo",
@@ -813,7 +820,9 @@
     ],
     "graduacao": 1,
     "estatistica": "Invocar Homúnculo, Heroico",
-    "companheiros": ["homunculo"]
+    "companheiros": [
+      "homunculo"
+    ]
   },
   {
     "id": "olhos_da_noite",
@@ -1175,8 +1184,8 @@
     ],
     "arranjo": "Sinais",
     "graduacao_np": -1,
-    "resistido_por": "Fortitude",
-    "estatistica": "Aflição, Área Cone (Esquiva, superada por Fortitude; impedido e vulnerável, indefeso e caído)"
+    "estatistica": "Aflição, Área Cone (Esquiva, superada por Fortitude; impedido e vulnerável, indefeso e caído)",
+    "resistido_por": "Fortitude"
   },
   {
     "id": "axii",
@@ -1192,6 +1201,37 @@
     "graduacao_np": -1,
     "estatistica": "Aflição com Distância de Percepção (Resistido e Superado por Vontade; em Transe, Compelido), Grau Limitado, Depende de Visão",
     "pericia": "Combate à Distância: Sinais"
+  },
+  {
+    "id": "axii_vibora",
+    "nome": "Axii da Víbora",
+    "categoria": "sinais",
+    "catalogo": "luminosos__strobo_hipinotico",
+    "descricao": "Sinal de influência da Escola da Víbora: o Sinal base desses assassinos, forte o bastante para dobrar a vontade de um guarda ou de um rei.",
+    "tags": [
+      "controle",
+      "social"
+    ],
+    "arranjo": "Sinais",
+    "graduacao_np": 0,
+    "estatistica": "Aflição com Distância de Percepção (Resistido e Superado por Vontade; em Transe, Compelido, Controlado), Depende de Visão",
+    "custo_por_graduacao": 2,
+    "so_variante": "vibora"
+  },
+  {
+    "id": "igni_vibora",
+    "nome": "Igni da Víbora",
+    "categoria": "sinais",
+    "catalogo": "flamejantes__baforada_de_fogo",
+    "descricao": "Sinal de fogo: na Escola da Víbora, que prefere a influência ao fogo, o cone de chamas sai um grau mais fraco.",
+    "tags": [
+      "combate",
+      "area"
+    ],
+    "arranjo": "Sinais",
+    "graduacao_np": -1,
+    "estatistica": "Dano, Área Cone (chama arcana)",
+    "so_variante": "vibora"
   },
   {
     "id": "yrden",
