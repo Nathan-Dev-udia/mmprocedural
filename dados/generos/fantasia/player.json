@@ -2016,7 +2016,9 @@
                 "pericia:Investigação",
                 "pericia:Furtividade",
                 "pericia:Intimidação",
-                "pericia:Enganação"
+                "pericia:Enganação",
+                "pericia:Persuasão",
+                "pericia:Intuição"
               ],
               "substitui": {
                 "prioridades": [
@@ -2044,6 +2046,19 @@
                   "secundarias": [
                     "besta_mao",
                     "dardos"
+                  ]
+                },
+                "implantes": {
+                  "essenciais": [
+                    "axii_vibora",
+                    "igni_vibora",
+                    "quen",
+                    "aard",
+                    "sentidos_de_bruxo",
+                    "metabolismo_mutante"
+                  ],
+                  "opcionais": [
+                    "yrden"
                   ]
                 }
               },

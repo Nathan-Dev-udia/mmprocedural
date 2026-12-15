@@ -104,9 +104,11 @@ def preco_do_implante(dados, implante_id):
 
 
 def implantes_do_jogador(dados):
-    """Poderes do gênero (implantes no cyberpunk) que um PJ pode escolher."""
+    """Poderes do gênero (implantes no cyberpunk) que um PJ pode escolher.
+
+    Os com "so_variante" vêm só com a variante (ex.: o Axii da Escola da Víbora) e não aparecem soltos."""
     return [i for i in dados.get("poderes_do_genero", {}).values()
-            if not i.get("so_racial") and not i.get("so_npc")]
+            if not i.get("so_racial") and not i.get("so_npc") and not i.get("so_variante")]
 
 
 # ---------------------------------------------------------------- raças (gêneros com "racas" no player.json)

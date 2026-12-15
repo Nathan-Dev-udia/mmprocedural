@@ -1194,6 +1194,37 @@
     "pericia": "Combate à Distância: Sinais"
   },
   {
+    "id": "axii_vibora",
+    "nome": "Axii da Víbora",
+    "categoria": "sinais",
+    "catalogo": "luminosos__strobo_hipinotico",
+    "descricao": "Sinal de influência da Escola da Víbora: o Sinal base desses assassinos, forte o bastante para dobrar a vontade de um guarda ou de um rei.",
+    "tags": [
+      "controle",
+      "social"
+    ],
+    "arranjo": "Sinais",
+    "graduacao_np": 0,
+    "custo_por_graduacao": 2,
+    "estatistica": "Aflição com Distância de Percepção (Resistido e Superado por Vontade; em Transe, Compelido, Controlado), Depende de Visão",
+    "so_variante": "vibora"
+  },
+  {
+    "id": "igni_vibora",
+    "nome": "Igni da Víbora",
+    "categoria": "sinais",
+    "catalogo": "flamejantes__baforada_de_fogo",
+    "descricao": "Sinal de fogo: na Escola da Víbora, que prefere a influência ao fogo, o cone de chamas sai um grau mais fraco.",
+    "tags": [
+      "combate",
+      "area"
+    ],
+    "arranjo": "Sinais",
+    "graduacao_np": -1,
+    "estatistica": "Dano, Área Cone (chama arcana)",
+    "so_variante": "vibora"
+  },
+  {
     "id": "yrden",
     "nome": "Yrden",
     "categoria": "sinais",

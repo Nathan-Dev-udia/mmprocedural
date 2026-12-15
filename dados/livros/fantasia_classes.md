@@ -697,7 +697,7 @@ Estudiosos e cavalheirescos, com os Sinais mais fortes de todas as escolas. O **
 
 #### Escola da Víbora
 
-Caçam pessoas, não monstros. Investigam, se infiltram e matam com um par de adagas longas no lugar das espadas. Esconder-se à Plena Vista deixa o víbora sumir no meio da multidão.
+Caçam pessoas, não monstros. Investigam, se infiltram e matam com um par de adagas longas no lugar das espadas. Esconder-se à Plena Vista deixa o víbora sumir no meio da multidão. O Sinal base da escola é o **Axii**, não o Igni: o Axii da Víbora não tem Grau Limitado (com 3 graus de falha o alvo fica controlado) e vem na graduação do NP, como efeito principal do arranjo; o Igni fica um grau abaixo.
 
 {{escola:bruxo:cacador_monstros:vibora}}
 

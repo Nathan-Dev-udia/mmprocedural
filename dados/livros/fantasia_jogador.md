@@ -620,7 +620,7 @@ O Caçador de monstros é a subclasse do bruxo inspirada nos bruxos da série *T
 | **Igni** | Cone de chamas: Dano em área. | NP | Efeito principal |
 | **Quen** | Escudo cinético: Proteção sustentada. | NP – 2 | Alternativo (1 PP) |
 | **Aard** | Onda de força em cone: o alvo resiste com Esquiva e depois Fortitude; fica impedido e vulnerável, ou caído e indefeso. | NP – 1 | Alternativo (1 PP) |
-| **Axii** | Aflição com Distância de Percepção, resistida e superada por Vontade; deixa o alvo em transe, aberto à sugestão e compelido. Grau Limitado e Dependente de Visão. | NP – 1 | Alternativo (1 PP) |
+| **Axii** | Aflição com Distância de Percepção, resistida e superada por Vontade; deixa o alvo em transe, aberto à sugestão e compelido. Grau Limitado e Dependente de Visão. Acerta sozinho quem o bruxo vê: não tem teste de ataque. | NP – 1 | Alternativo (1 PP) |
 | **Yrden** | Círculo mágico no chão que prende quem entra. Opcional. | NP – 2 | Alternativo (1 PP) |
 
 No NP 5, o Igni (Dano 5 em cone) custa 11 PP; Quen, Aard e Axii somam 3 PP; o arranjo inteiro sai por 14 PP (15 com Yrden). A **planilha de poderes** do site traz o custo de cada Sinal em todos os NPs.
@@ -638,7 +638,7 @@ Depois da subclasse, você escolhe a **escola** onde o caçador foi treinado (ou
 | **Lobo** | O bruxo clássico: espada, Sinais e saber na mesma medida. | Nada: é o caçador descrito acima. |
 | **Gato** | Rápido e traiçoeiro: agilidade, esquiva e ataques das sombras. | Finta Ágil; Agilidade, Esquiva, Furtividade e Acrobacia primeiro. Fama de assassino de aluguel (Reputação). |
 | **Grifo** | Estudioso e cavalheiresco, com os Sinais mais fortes. | Yrden vira essencial; Combate à Distância: Sinais e Especialidade: Bruxo primeiro. Código de honra (Honra). |
-| **Víbora** | Caça pessoas, não monstros: investiga, se infiltra e mata. | Esconder-se à Plena Vista; **Kit de bruxo da Víbora** (120 po), com um par de adagas longas (uma de prata) no lugar das espadas e um kit de disfarce; Investigação, Furtividade, Intimidação e Enganação primeiro. Um passado de assassino (Segredo). |
+| **Víbora** | Caça pessoas, não monstros: investiga, se infiltra e mata. | Esconder-se à Plena Vista; **Kit de bruxo da Víbora** (120 po), com um par de adagas longas (uma de prata) no lugar das espadas e um kit de disfarce; Investigação, Furtividade, Intimidação, Enganação, Persuasão e Intuição primeiro. **Axii da Víbora** como Sinal base: sem Grau Limitado (o 3º grau deixa o alvo controlado), na graduação do NP, a 2 PP por graduação; o **Igni da Víbora** sai um grau abaixo (NP – 1). Um passado de assassino (Segredo). |
 | **Urso** | Bruto e solitário, de armadura pesada. | Ataque Poderoso e Duro de Matar; **Kit de bruxo do Urso** (150 po), com cota de malha (Proteção 3) no lugar do couro batido; Força, Vigor e Fortitude primeiro. Pavio curto (Irritação). |
 | **Manticora** | Alquimista: elixires, óleos e ervas. | Inventor; mais elixires e uma poção de cura; Especialidade: Bruxo, Intelecto e Tratamento primeiro. Toma elixires demais (Vício). |
 | **Lince** | Atirador, que prefere acertar o monstro de longe. | Mira Aprimorada; besta leve; Combate à Distância: Bestas, Destreza e Percepção primeiro. |

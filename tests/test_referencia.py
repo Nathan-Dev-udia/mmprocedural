@@ -63,6 +63,25 @@ def test_sinais_explicam_teste_custo_e_arranjo(fantasia, bruxo):
     assert "Imunidade" in metabolismo
 
 
+def test_aflicao_explica_cada_grau_de_falha(fantasia, bruxo):
+    poderes = _secao(referencia.montar(bruxo, fantasia), "Magias e dons")
+    axii = _item(poderes, "Axii")["linhas"]
+    assert any(l.startswith("Resistido por Vontade CD") for l in axii)
+    assert any(l.startswith("Superado por Vontade CD") for l in axii)
+    assert any(l.startswith("1 grau de falha: fica em transe (fica parado") for l in axii)
+    assert any(l.startswith("2 graus de falha: fica compelido (quem o controla") for l in axii)
+    assert any(l.startswith("3 graus de falha: nada além do 2º grau (Grau Limitado") for l in axii)
+    aard = _item(poderes, "Aard")["linhas"]
+    assert any(l.startswith("Resistido por Fortitude") for l in aard)   # a Esquiva do texto é só a da área
+
+
+def test_aflicao_sem_condicoes_conhecidas_fica_so_com_a_estatistica():
+    assert referencia._linhas_da_aflicao("Aflição à Distância (Vontade; apaga memórias)", 15) == []
+    linhas = referencia._linhas_da_aflicao(
+        "Aflição (Resistido e Superado por Fortitude; Tonto, Atordoado, Incapacitado)", 17)
+    assert linhas[-1].startswith("3 graus de falha: fica incapacitado") and "um minuto" in linhas[-1]
+
+
 def test_aard_e_resistido_por_fortitude_e_o_igni_continua_na_resistencia(fantasia):
     """A onda de força do Aard é resistida por Fortitude (o Grito de Kiai do catálogo seria Vontade)."""
     aard = player.poder_do_genero(fantasia, "aard", 5)["ataque"]

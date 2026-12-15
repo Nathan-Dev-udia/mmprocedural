@@ -814,7 +814,7 @@ O foco usa `substitui` e troca quase tudo da classe:
 
 | Poder | Efeito | Graduação | No NP 7 |
 |----|----|----|----|
-| **Igni** | Dano, Área Cone (chama arcana). Efeito principal do arranjo *Sinais*. | NP | Dano 7 · Esquiva CD 17 · 14 PP |
+| **Igni** | Dano, Área Cone (chama arcana). Efeito principal do arranjo *Sinais*. | NP | Dano 7 · Esquiva CD 17 · 15 PP |
 | **Quen** | Proteção, Sustentado (escudo cinético). Alternativo. | NP – 2 | Proteção 5 · 1 PP |
 | **Aard** | Aflição, Área Cone (Esquiva, superada por Fortitude; impedido e vulnerável, depois indefeso e caído). Alternativo. | NP – 1 | 6 · CD 16 · 1 PP |
 | **Axii** | Aflição com Distância de Percepção (Resistida e Superada por Vontade; em Transe, Compelido), Grau Limitado, Depende de Visão. Alternativo. | NP – 1 | 6 · CD 16 · 1 PP |
@@ -822,7 +822,9 @@ O foco usa `substitui` e troca quase tudo da classe:
 | **Sentidos de bruxo** | Sentidos 6: visão no escuro 3 (breu até 18 m), faro aguçado, rastrear pelo faro e percepção da magia. Mutação. | 6 | 6 PP |
 | **Metabolismo mutante** | Imunidade 2 (doenças e venenos), limitada a metade do efeito. Mutação. Também soma +2 ao limite de elixires e reduz em 1 grau a falha de toxicidade (seção 8.5.1). | 2 | 1 PP |
 
-Com o Yrden, o caçador de NP 7 gasta 25 PP em "Magias e dons": 14 do Igni, 4 dos alternativos e 7 das mutações.
+Com o Yrden, o caçador de NP 7 gasta 26 PP em "Magias e dons": 15 do Igni, 4 dos alternativos e 7 das mutações.
+
+**Escola da Víbora.** Na Víbora o Sinal base é o Axii. O **Axii da Víbora** é Aflição com Distância de Percepção (Resistida e Superada por Vontade; em Transe, Compelido, Controlado), Depende de Visão: sem Grau Limitado, a 2 PP por graduação, na graduação do NP (no NP 7: 7 · CD 17 · 14 PP), e vira o efeito principal do arranjo. O **Igni da Víbora** fica em NP – 1 (Dano 6 · 13 PP sozinho, 1 PP como alternativo). Os outros Sinais não mudam.
 
 **Atenção ao Quen [Básico].** O Quen está **dentro** do arranjo dos Sinais, como na ficha de referência. Pela regra do Efeito Alternativo, enquanto o caçador usa Igni, Aard, Axii ou Yrden, **o Quen está desligado**. A ficha do gerador mostra a Resistência de sempre, **sem** o Quen (com o couro batido do kit), e confere à parte, nos limites, a Resistência "com Quen ativo" (Proteção do Quen e do couro não se somam: vale a maior). Na mesa:
 

@@ -386,7 +386,7 @@
           "texto": "Variável (Poder Possuídos pelos Catalisadores), Limitado a Catalisadores a Distância de Percepção",
           "efeito_base": "Variável",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": null
         }
@@ -2410,7 +2410,7 @@
           "texto": "Mover Objetos, Distância Percepção, Limitado a Água",
           "efeito_base": "Mover Objetos",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": null
         }
@@ -3510,7 +3510,7 @@
           "texto": "Aflição, Distância Aumentada: Percepção (Resistido por Esquiva; Desatento), Sustentado, recuperação instantânea, Grau Limitado (Terceiro Apenas), Limitado à alvos com Pálpebras, Limitado à Visão",
           "efeito_base": "Aflição",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": "Esquiva"
         }
@@ -3538,7 +3538,7 @@
           "texto": "Aflição, distância aumentada: percepção (Resistido por Esquiva, Transformado), Sustentado, Recuperação Instantânea, Grau Limitado (Terceiro Apenas), Limitado a Mantendo a boca do alvo fechada (–2)",
           "efeito_base": "Aflição",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": "Esquiva"
         }
@@ -4030,7 +4030,7 @@
           "texto": "Mover Objetos Distância à Percepção",
           "efeito_base": "Mover Objetos",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": null
         }
@@ -5366,7 +5366,7 @@
           "texto": "Mover Objetos, Distância Percepção, Limitado a Gelo e Neve",
           "efeito_base": "Mover Objetos",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": null
         }
@@ -9267,7 +9267,7 @@
           "texto": "Aflição Distância de Percepção (Resistido e Superado por Fortitude; Transformado), Grau Limitado (terceiro apenas), Progressivo, Depende de Visão",
           "efeito_base": "Aflição",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": "Fortitude"
         }
@@ -9659,7 +9659,7 @@
           "texto": "Aflição a Distância Percepção (Resistido e Superado por Vontade; Transe, Atordoado, Incapacitado)",
           "efeito_base": "Aflição",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": "Vontade"
         }
@@ -11185,7 +11185,7 @@
           "texto": "Aflição à Distância por Percepção Cumulativa (Fatigado, Exausto, Incapacitado)",
           "efeito_base": "Aflição",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": null
         }
@@ -11633,7 +11633,7 @@
           "texto": "Dano por Fogo à Distância por Percepção, Área Moldável, Limitado à fogo existente",
           "efeito_base": "Dano",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": true,
           "resistido_por": null
         }
@@ -12895,7 +12895,7 @@
           "texto": "Dano A Distância Percepção, Resistência Alternativa (Vontade), Resistido por Vontade (Remove o Dano), Variável 2 (Efeitos Ilusórios)",
           "efeito_base": "Variável",
           "graduacao": 2,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": "Vontade"
         }
@@ -12923,7 +12923,7 @@
           "texto": "Aflição A Distância Percepção (Resistido e Superado por Vontade), Condição Variável, Reversível, Sutil",
           "efeito_base": "Variável",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": "Vontade"
         }
@@ -12951,7 +12951,7 @@
           "texto": "Aflição Cumulativa a Distância Percepção (Resistido e Superado por Vontade; Prejudicado, Desabilitado, Incapacitado)",
           "efeito_base": "Aflição",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": "Vontade"
         }
@@ -12979,7 +12979,7 @@
           "texto": "Aflição Cumulativa a Distância Percepção (Resistido e Superado por Vontade; Impedido, Caído, Incapacitado)",
           "efeito_base": "Aflição",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": "Vontade"
         }
@@ -13571,7 +13571,7 @@
           "texto": "Aflição com Distância de Percepção (Resistido e Superado por Vontade; em Transe, Compelido), Grau Limitado, Depende de Visão",
           "efeito_base": "Aflição",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": "Vontade"
         }
@@ -14925,7 +14925,7 @@
           "texto": "Aflição a Distância Percepção (Resistido e Superado por Vontade; Transe, Compelido e Controlado), Progressivo, Limitado a causar comportamento errático ou insano",
           "efeito_base": "Aflição",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": "Vontade"
         }
@@ -15321,7 +15321,7 @@
           "texto": "Aflição a Distância de Percepção (Resistido e Superado por Vontade; Transe e Vulnerável, Indefeso e Imóvel, incapacitado), Condição Extra",
           "efeito_base": "Aflição",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": "Vontade"
         }
@@ -15801,7 +15801,7 @@
           "texto": "Aflição a Distância Percepção (Resistido e Superado por Vontade; Controlado), Progressivo, Grau Limitado, Limitado a Comunicação, Limitado a Especificar Informações",
           "efeito_base": "Comunicação",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": "Vontade"
         }
@@ -17947,7 +17947,7 @@
           "texto": "Aflição (prejudicado, desabilitado, Incapacitado) Cumulativa Distância aumentada: Percepção, resistido por Vontade, Sutil, descritor variável (emoções)",
           "efeito_base": "Variável",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": "Vontade"
         }
@@ -17975,7 +17975,7 @@
           "texto": "Aflição (Tonto, Compelido, Controlado) Cumulativo Distância Aumentada: Percepção, Resistido por Vontade, Sutil",
           "efeito_base": "Aflição",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": "Vontade"
         }
@@ -18003,7 +18003,7 @@
           "texto": "Aflição (Tonto, Compelido, Controlado) Distância Aumentada: Percepção Cumulativo, Resistido por Vontade, Extra: Funde-se ao Alvo, Sutil",
           "efeito_base": "Aflição",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": "Vontade"
         }
@@ -18031,7 +18031,7 @@
           "texto": "Dano Distância Aumentada: Percepção, Resistência alternativa (Vontade), Sutil",
           "efeito_base": "Dano",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": null
         }
@@ -18059,7 +18059,7 @@
           "texto": "Aflição (Transformado) Distância Aumentada: Percepção, Cumulativa, Resistido Por Vontade, Traiçoeiro, Sutil, Grau Limitado (Terceiro Apenas), Efeito Colateral (A mente do alvo controla o seu corpo)",
           "efeito_base": "Aflição",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": "Vontade"
         }
@@ -18087,7 +18087,7 @@
           "texto": "Aflição (Fadigado, Exausto, Incapacitado) Distância Aumentada: Percepção Cumulativo, Resistido por Vontade, Sutil, Ligado Cura, Energizante, Sutil, Limitado (Apenas Energizante), Limitado (Si Mesmo)",
           "efeito_base": "Aflição",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": "Vontade"
         }
@@ -18115,7 +18115,7 @@
           "texto": "Dano, Distância Aumenta: percepção, Resistência Alternativa (Vontade), Reação (Quando você faz um teste de resistência de Vontade contra um Poder Mental), Sutil, Limitado a fonte de poderes mental",
           "efeito_base": "Dano",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": null
         }
@@ -18567,7 +18567,7 @@
           "texto": "Variável (Perícias Aumentadas Perícias e Línguas), Afeta Outros, Ação Livre, Limitado a Perícias de Intelecto, Limitado as Graduações de Perícias do sujeito, Distância Aumentada: Percepção, Depende de Sentidos (Contato Mental com o Sujeito)",
           "efeito_base": "Sentidos",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": null
         }
@@ -19853,7 +19853,7 @@
           "texto": "Movimento à Distância por Percepção (Viagem Dimensional até um “mundo das sombras”), Ataque (Resistido por Vontade, CD 11)",
           "efeito_base": "Movimento",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": "Vontade"
         }
@@ -19997,7 +19997,7 @@
           "texto": "Aflição à Distância Percepção (Resistido e Superado pela Vontade; Transe, Compelido, Controlado), Limitado a fugir ou se encolher de terror",
           "efeito_base": "Aflição",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": "Vontade"
         }
@@ -20565,7 +20565,7 @@
           "texto": "Aflição à Distância Percepção (Resistida e Superada por Vontade; Transformado – Adormecido), Grau Limitado (apenas o terceiro), Limitada a Alvos Adormecidos",
           "efeito_base": "Aflição",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": "Vontade"
         }
@@ -20593,7 +20593,7 @@
           "texto": "Aflição Cumulativa à distância Percepção (Resistido e Superado por Vontade; Fatigado, Exausto, Adormecido)",
           "efeito_base": "Aflição",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": "Vontade"
         }
@@ -20621,7 +20621,7 @@
           "texto": "Aflição À distância Percepção (Resistido e Superado por Vontade; Fatigado, Exausto, Incapacitado), Progressivo, Sutil, Limitado a um teste por dia",
           "efeito_base": "Aflição",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": "Vontade"
         }
@@ -20649,7 +20649,7 @@
           "texto": "Aflição à distância Percepção (Resistido e Superado por Vontade; as condições variam), Condições Variáveis, Descritor Variável 1 (pesadelo), Limitado à alvos dormindo",
           "efeito_base": "Variável",
           "graduacao": 1,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": "Vontade"
         }
@@ -22095,7 +22095,7 @@
           "texto": "Mover Objeto à distância por Percepção 1, Preciso, Limitado a máquinas em operação",
           "efeito_base": "Mover Objetos",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": false,
           "resistido_por": null
         }
@@ -22587,7 +22587,7 @@
           "texto": "Teleporte, Ataque Área Explosão Distância Aumentada: Percepção, Limitado a coisas que você pode mover normalmente",
           "efeito_base": "Teleporte",
           "graduacao": null,
-          "alcance": "distancia",
+          "alcance": "percepcao",
           "area": true,
           "resistido_por": null
         }

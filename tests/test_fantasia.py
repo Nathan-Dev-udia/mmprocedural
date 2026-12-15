@@ -272,6 +272,23 @@ def test_cacador_de_monstros_segue_a_ficha_de_referencia(fantasia):
     assert {"Ritualista", "Artífice", "Rastrear"} <= set(pj["ficha"]["vantagens"])
 
 
+def test_vibora_tem_o_axii_como_sinal_base(fantasia):
+    """Na Víbora o Axii (sem Grau Limitado, alcance de Percepção) é o principal e o Sinal mais forte."""
+    pj = gerar_pj(fantasia, "bruxo", 7, "cacador_monstros", variante="vibora")
+    poderes = pj["ficha"]["poderes"]
+    papeis = poderes_mod_papeis(poderes)
+    assert "axii" not in poderes and "igni" not in poderes
+    assert papeis["axii_vibora"] == "principal" and poderes["axii_vibora"]["graduacao"] == 7
+    assert poderes["axii_vibora"]["ataque"]["tipo"] == "percepcao"
+    assert papeis["igni_vibora"] == "alternativo" and poderes["igni_vibora"]["graduacao"] == 6
+    assert "Controlado" in poderes["axii_vibora"]["nome"] and "Grau Limitado" not in poderes["axii_vibora"]["nome"]
+
+
+def test_axii_da_escola_nao_aparece_solto(fantasia):
+    ids = {i["id"] for i in player.implantes_do_jogador(fantasia)}
+    assert "axii" in ids and "axii_vibora" not in ids and "igni_vibora" not in ids
+
+
 def poderes_mod_papeis(poderes_da_ficha):
     return poderes.papeis_no_arranjo(poderes_da_ficha)
 

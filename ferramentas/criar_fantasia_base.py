@@ -908,6 +908,17 @@ gravar("powers.json", [
           estatistica="Aflição com Distância de Percepção (Resistido e Superado por Vontade; em Transe, Compelido), "
                       "Grau Limitado, Depende de Visão", pericia=SINAL,
           tags=["controle", "social"]),
+    # Escola da Víbora: o Axii é o Sinal base (sem Grau Limitado, chega a Controlado; 2 PP por graduação) e
+    # o Igni sai um grau abaixo, para o Axii ser o principal do arranjo. Só vêm com a escola ("so_variante").
+    magia("axii_vibora", "Axii da Víbora", "sinais", "luminosos__strobo_hipinotico",
+          "Sinal de influência da Escola da Víbora: o Sinal base desses assassinos, forte o bastante para dobrar a "
+          "vontade de um guarda ou de um rei.", SINAIS, graduacao_np=0, custo_por_graduacao=2,
+          estatistica="Aflição com Distância de Percepção (Resistido e Superado por Vontade; em Transe, Compelido, "
+                      "Controlado), Depende de Visão", so_variante="vibora", tags=["controle", "social"]),
+    magia("igni_vibora", "Igni da Víbora", "sinais", "flamejantes__baforada_de_fogo",
+          "Sinal de fogo: na Escola da Víbora, que prefere a influência ao fogo, o cone de chamas sai um grau mais "
+          "fraco.", SINAIS, graduacao_np=-1, estatistica="Dano, Área Cone (chama arcana)", so_variante="vibora",
+          tags=["combate", "area"]),
     magia("yrden", "Yrden", "sinais", "elementais__encaixotar",
           "Sinal de armadilha: um círculo mágico que prende criaturas e espectros.", SINAIS, graduacao_np=-2,
           estatistica="Aflição à Distância (Esquiva; impedido e vulnerável, indefeso e imóvel), círculo no chão",
@@ -1102,9 +1113,13 @@ ESCOLAS_DE_BRUXO = [
              "no lugar das espadas. Muitos servem a reis como assassinos.",
              vantagens=["Esconder-se à Plena Vista"],
              prioridades=p("pericia:Combate Corpo-a-Corpo: Adagas", "pericia:Investigação", "pericia:Furtividade",
-                           "pericia:Intimidação", "pericia:Enganação"),
+                           "pericia:Intimidação", "pericia:Enganação", "pericia:Persuasão", "pericia:Intuição"),
              substitui={"prioridades": [x.replace("Espadas", "Adagas") for x in PRIORIDADES_DO_BRUXO],
-                        "armas": {"principais": ["kit_bruxo_vibora"], "secundarias": ["besta_mao", "dardos"]}},
+                        "armas": {"principais": ["kit_bruxo_vibora"], "secundarias": ["besta_mao", "dardos"]},
+                        # O Axii é o Sinal base da Víbora (veja axii_vibora em powers.json).
+                        "implantes": {"essenciais": ["axii_vibora", "igni_vibora", "quen", "aard", "sentidos_de_bruxo",
+                                                     "metabolismo_mutante"],
+                                      "opcionais": ["yrden"]}},
              complicacoes=[("Segredo", "Já matou um rei a mando de outro; se descobrirem, a cabeça dele vale ouro."),
                            ("Responsabilidade", "Serve a um senhor que paga bem e não aceita recusas.")]),
     variante("urso", "Escola do Urso",
