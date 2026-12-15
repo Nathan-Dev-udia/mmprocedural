@@ -1056,7 +1056,7 @@ def foco(id_, nome, descricao, vantagens=(), prioridades=(), armas=(), itens=(),
 
 
 def variante(id_, nome, descricao, vantagens=(), prioridades=(), armas=(), itens=(), implantes=(), substitui=None,
-             complicacoes=()):
+             complicacoes=(), graduacao_extra=None):
     dados = {"id": id_, "nome": nome, "descricao": descricao}
     for campo, valor in (("vantagens", vantagens), ("prioridades", prioridades), ("armas", armas), ("itens", itens),
                          ("implantes", implantes)):
@@ -1066,6 +1066,8 @@ def variante(id_, nome, descricao, vantagens=(), prioridades=(), armas=(), itens
         dados["substitui"] = substitui
     if complicacoes:
         dados["complicacoes"] = [{"nome": n, "detalhe": d} for n, d in complicacoes]
+    if graduacao_extra:
+        dados["graduacao_extra"] = graduacao_extra   # poderes que a variante põe graduações acima
     return dados
 
 
@@ -1106,6 +1108,8 @@ ESCOLAS_DE_BRUXO = [
              prioridades=p("pericia:Combate à Distância: Sinais", "pericia:Especialidade: Bruxo", "habilidade:Des",
                            "defesa:Vontade"),
              implantes=["yrden"],
+             # Os Sinais alternativos sobem 1 graduação (o Igni não: Área já está no teto do NP).
+             graduacao_extra={"ids": ["aard", "axii", "yrden", "quen"], "mais": 1, "motivo": "Escola do Grifo"},
              complicacoes=[("Honra", "O código do Grifo: protege os fracos, cumpre a palavra e nunca abandona "
                                      "um contrato.")]),
     variante("vibora", "Escola da Víbora",

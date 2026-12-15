@@ -691,7 +691,7 @@ Rápidos e traiçoeiros. Finta Ágil, Agilidade, Esquiva e Furtividade vêm prim
 
 #### Escola do Grifo
 
-Estudiosos e cavalheirescos, com os Sinais mais fortes de todas as escolas. O **Yrden** (um círculo que prende quem entra) vira essencial, e os Sinais e a Especialidade: Bruxo vêm primeiro.
+Estudiosos e cavalheirescos, com os Sinais mais fortes de todas as escolas. O **Yrden** (um círculo que prende quem entra) vira essencial, e os Sinais e a Especialidade: Bruxo vêm primeiro. Aard, Axii, Yrden e Quen saem **uma graduação acima** dos das outras escolas (no NP 7: Aard 7, Axii 7, Yrden 6, Quen 6); o Igni continua no NP, que já é o teto de um ataque em área. Se a graduação extra estourar algum limite do NP, aquele Sinal volta à graduação normal.
 
 {{escola:bruxo:cacador_monstros:grifo}}
 

@@ -284,6 +284,18 @@ def test_vibora_tem_o_axii_como_sinal_base(fantasia):
     assert "Controlado" in poderes["axii_vibora"]["nome"] and "Grau Limitado" not in poderes["axii_vibora"]["nome"]
 
 
+def test_grifo_tem_os_sinais_um_grau_acima(fantasia):
+    lobo = gerar_pj(fantasia, "bruxo", 7, "cacador_monstros", variante="lobo")["ficha"]["poderes"]
+    grifo = gerar_pj(fantasia, "bruxo", 7, "cacador_monstros", variante="grifo")["ficha"]["poderes"]
+    assert grifo["igni"]["graduacao"] == lobo["igni"]["graduacao"] == 7
+    for sinal in ("aard", "axii", "quen"):
+        assert grifo[sinal]["graduacao"] == lobo[sinal]["graduacao"] + 1, sinal
+    assert grifo["yrden"]["graduacao"] == 6
+    papeis = poderes_mod_papeis(grifo)
+    assert papeis["igni"] == "principal" and papeis["aard"] == "alternativo"
+    assert "Escola do Grifo" in grifo["aard"]["descricao"]
+
+
 def test_axii_da_escola_nao_aparece_solto(fantasia):
     ids = {i["id"] for i in player.implantes_do_jogador(fantasia)}
     assert "axii" in ids and "axii_vibora" not in ids and "igni_vibora" not in ids

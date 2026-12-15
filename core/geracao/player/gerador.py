@@ -252,13 +252,14 @@ def gerar_personagem(dados, arquetipo_id, np, foco_id, riqueza_id, complicacoes,
             if desconhecidos:
                 raise GeneratorError(f"{rotulo} desconhecidos: {', '.join(desconhecidos)}.")
             instalados, implantes_fora, compras_de_implantes = _instalar_implantes(
-                dados, ficha, pedidos, np, opcoes, dinheiro=caixa)
+                dados, ficha, pedidos, np, opcoes, dinheiro=caixa, graduacao_extra=foco.get("graduacao_extra"))
         else:
             sorteados = _implantes_automaticos(arquetipo, foco, rng, raca)
             if poder_da_forma:
                 sorteados = [i for i in sorteados if i != poder_da_forma]
             instalados, implantes_fora, compras_de_implantes = _instalar_implantes(
-                dados, ficha, sorteados, np, opcoes, teto_de_pontos=teto_dos_poderes(orcamento), dinheiro=caixa)
+                dados, ficha, sorteados, np, opcoes, teto_de_pontos=teto_dos_poderes(orcamento), dinheiro=caixa,
+                graduacao_extra=foco.get("graduacao_extra"))
     _aplicar_falhas_do_foco(ficha, foco)
     # As formas (o Omnitrix) saem antes do resto do orçamento: o preço do poder depende de quais aliens são.
     racas_das_formas = [] if poder_da_forma else escolher_formas(dados, arquetipo, foco, ficha, rng)

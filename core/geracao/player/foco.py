@@ -61,6 +61,8 @@ def foco_com_variante(arquetipo, foco, variante):
         substitui["sugestoes"] = {**sugestoes, "complicacoes": [{**c, "da_variante": True} for c in variante["complicacoes"]]
                                   + [c for c in sugestoes["complicacoes"] if c["nome"] not in novas]}
     resultado["substitui"] = substitui
+    if variante.get("graduacao_extra"):
+        resultado["graduacao_extra"] = variante["graduacao_extra"]
     if variante.get("np_minimo"):
         resultado["np_minimo"] = max(foco.get("np_minimo", 0), variante["np_minimo"])
     resultado.pop("variantes", None)
@@ -253,8 +255,31 @@ def _aplicar_falhas_do_foco(ficha, foco):
                 "custo_informado": falha["custo"], "ajustes": {}, "falha": True}
 
 
-def _instalar_implantes(dados, ficha, ids, np, opcoes, teto_de_pontos=None, dinheiro=None):
+def _subir_pela_escolha(dados, ficha, implante_id, np, opcoes, graduacao_extra):
+    """Troca o poder recém-instalado pela versão com as graduações extras da escolha, se couber no NP e se
+    não mudar quem é o principal do arranjo. True se trocou."""
+    extra = graduacao_extra or {}
+    if implante_id not in extra.get("ids", []) or "graduacao_np" not in dados["poderes_do_genero"][implante_id]:
+        return False
+    normal = ficha["poderes"][implante_id]
+    papeis_antes = poderes_mod.papeis_no_arranjo(ficha["poderes"])
+    subido = poder_do_genero(dados, implante_id, np, mais=extra.get("mais", 1))
+    if extra.get("motivo"):
+        subido["descricao"] = (f"{subido['descricao']} {extra['motivo']}: "
+                               f"{extra.get('mais', 1)} graduação acima do normal.").strip()
+    ficha["poderes"][implante_id] = subido
+    estourados, _ = _limites_estourados(dados, ficha, np, opcoes)
+    if estourados or poderes_mod.papeis_no_arranjo(ficha["poderes"]) != papeis_antes:
+        ficha["poderes"][implante_id] = normal
+        return False
+    return True
+
+
+def _instalar_implantes(dados, ficha, ids, np, opcoes, teto_de_pontos=None, dinheiro=None, graduacao_extra=None):
     """Põe os poderes do gênero na ficha, um por um; os que estouram o NP (ou o teto de PP) ficam de fora.
+
+    graduacao_extra: {"ids": [...], "mais": n, "motivo": "Escola do Grifo"} da escolha. Esses poderes entram n
+    graduações acima; se assim estourarem um limite do NP, entram na graduação normal.
 
     dinheiro: quanto há para pagar o cyberware (gêneros com implantes_em_dinheiro). No sorteio, o implante
     que não cabe no dinheiro é pulado; na escolha do jogador, fica anotado como de fora.
@@ -278,6 +303,8 @@ def _instalar_implantes(dados, ficha, ids, np, opcoes, teto_de_pontos=None, dinh
             del ficha["poderes"][implante_id]
             continue
         estourados, _ = _limites_estourados(dados, ficha, np, opcoes)
+        if not estourados and _subir_pela_escolha(dados, ficha, implante_id, np, opcoes, graduacao_extra):
+            custo = (poderes_mod.custo_total(ficha["poderes"]) or 0) - antes
         if estourados:
             del ficha["poderes"][implante_id]
             fora.append(f"{item['nome']} ({estourados[0]['nome']} passaria de {estourados[0]['maximo']})")

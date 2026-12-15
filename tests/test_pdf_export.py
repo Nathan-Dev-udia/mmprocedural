@@ -165,7 +165,7 @@ def test_pdf_do_bruxo_inclui_graduacoes_e_efeitos_das_magias():
     ]
     bruxo = player.gerar_personagem(
         dados, "bruxo", 7, "cacador_monstros", "classe_media", complicacoes,
-        nome="Osric da Ponte", rng=random.Random(1),
+        nome="Osric da Ponte", rng=random.Random(1), variante="lobo",
     )
     pdf = pdf_export.gerar_pdf(
         dados["ficha_pdf"], bruxo, bruxo["validacao"], dados["genero"]["nome"]

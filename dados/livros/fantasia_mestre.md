@@ -826,6 +826,8 @@ Com o Yrden, o caçador de NP 7 gasta 26 PP em "Magias e dons": 15 do Igni, 4 do
 
 **Escola da Víbora.** Na Víbora o Sinal base é o Axii. O **Axii da Víbora** é Aflição com Distância de Percepção (Resistida e Superada por Vontade; em Transe, Compelido, Controlado), Depende de Visão: sem Grau Limitado, a 2 PP por graduação, na graduação do NP (no NP 7: 7 · CD 17 · 14 PP), e vira o efeito principal do arranjo. O **Igni da Víbora** fica em NP – 1 (Dano 6 · 13 PP sozinho, 1 PP como alternativo). Os outros Sinais não mudam.
 
+**Escola do Grifo.** Aard, Axii, Yrden e Quen sobem uma graduação (no NP 7: Aard 7 · CD 17, Axii 7 · CD 17, Yrden 6 · CD 16, Quen: Proteção 6). Como alternativos, continuam custando 1 PP, e nenhum passa do custo do Igni (o Aard 7 sozinho custaria 14 PP, contra 15 do Igni). O Igni não sobe: um ataque em área já está no teto do NP. Se a graduação extra estourar algum limite (o Quen e a Resistência, por exemplo), o gerador deixa aquele Sinal na graduação normal.
+
 **Atenção ao Quen [Básico].** O Quen está **dentro** do arranjo dos Sinais, como na ficha de referência. Pela regra do Efeito Alternativo, enquanto o caçador usa Igni, Aard, Axii ou Yrden, **o Quen está desligado**. A ficha do gerador mostra a Resistência de sempre, **sem** o Quen (com o couro batido do kit), e confere à parte, nos limites, a Resistência "com Quen ativo" (Proteção do Quen e do couro não se somam: vale a maior). Na mesa:
 
 - **Com o Quen ativo:** Resistência = Vigor + Proteção do Quen.
